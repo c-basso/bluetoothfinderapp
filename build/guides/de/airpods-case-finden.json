@@ -3,18 +3,18 @@
   "ct": "g-apcase",
   "en_slug": "find-lost-airpods-case",
   "title": "AirPods Case verloren? So findest du das Ladecase",
-  "description": "AirPods Case verloren, mit oder ohne AirPods darin? Die ehrliche Antwort: wann du das Ladecase orten kannst (AirPods Pro 2, Deckel offen) und wie du es sonst findest.",
+  "description": "AirPods Case verloren? Bei AirPods Pro 2, Pro 3 und AirPods 4 (ANC) klingelt das Case und erscheint in „Wo ist?“. So findest du auch ältere Ladecases ohne Ortung.",
   "keywords": "airpods case verloren, airpods case finden, airpods ladecase finden, airpods case orten, airpods hülle verloren, airpods case ohne airpods finden",
   "h1": "AirPods Case verloren? So findest du es",
   "nav_label": "AirPods Case finden",
   "card_title": "AirPods Case finden",
   "card_summary": "Die ehrliche Antwort zum Ladecase: wann du es orten kannst, wann nicht und was du jeweils tun solltest.",
-  "quick_answer": "Ob du ein verlorenes AirPods Case orten kannst, hängt vom Modell ab. Das Case der AirPods Pro 2 hat einen eigenen Lautsprecher und ist in „Wo ist?“ ortbar – nutze „Wo ist?“ und spiel einen Ton ab. Standard-Cases haben keine Ortungselektronik, und ein geschlossenes Case schickt die AirPods darin schlafen, also sendet nichts. Deine Optionen: Momente mit offenem Deckel (dann senden die AirPods kurz), die Suche über die Ohrhörer, falls sie außerhalb sind, und eine kluge physische Suche.",
+  "quick_answer": "Öffne „Wo ist?“ → Geräte → deine AirPods. Bei AirPods Pro 2, AirPods Pro 3, AirPods 4 mit aktiver Geräuschunterdrückung und AirPods 5 mit kabellosem Ladecase hat das Case einen eigenen Standort auf der Karte, einen Lautsprecher für „Ton abspielen“ und einen eigenen Verloren-Modus; bei AirPods Pro 2 und Pro 3 zeigt „Wo ist?“ zusätzlich Richtung und Entfernung. Ältere Cases (AirPods der 1. bis 3. Generation, die ersten AirPods Pro, AirPods 4 ohne ANC) haben keine eigene Ortung: Prüfe, wo „Wo ist?“ die Ohrhörer zuletzt gesehen hat – das Case liegt meist in der Nähe –, such Ladeplätze, Hosentaschen und Rucksäcke ab und scanne mit einem Bluetooth-Finder, falls der Deckel offen ist.",
   "sections": [
     {
       "heading": "Warum das Case der schwierigste Verlust ist",
       "paragraphs": [
-        "Das Ladecase ist im Grunde ein Akku mit Deckel. Bei allen Modellen außer dem Case der AirPods Pro 2 (und neuer) hat es weder Lautsprecher noch eigenen Eintrag in „Wo ist?“ – Apple ortet die Ohrhörer, nicht die Box. Liegen die Ohrhörer mit geschlossenem Deckel darin, gehen sie in den Ruhezustand und schalten damit die einzigen Sender des Sets stumm.",
+        "Das Ladecase ist im Grunde ein Akku mit Deckel. Außer bei AirPods Pro 2, AirPods Pro 3, AirPods 4 mit aktiver Geräuschunterdrückung und AirPods 5 hat es weder Lautsprecher noch eigenen Eintrag in „Wo ist?“ – Apple ortet die Ohrhörer, nicht die Box. Liegen die Ohrhörer mit geschlossenem Deckel darin, gehen sie in den Ruhezustand und schalten damit die einzigen Sender des Sets stumm.",
         "Deshalb ist „Case mit AirPods darin verloren“ der schwierigste Fall, und ehrlicher Rat zählt: Kein Bluetooth-Finder kann ein komplett geschlossenes, schlafendes Case erkennen. Du kannst aber die Momente nutzen, in denen das Set sendet."
       ]
     },
@@ -24,7 +24,7 @@
         "Drei Situationen bringen wieder ein Signal in die Luft:"
       ],
       "list": [
-        "Case der AirPods Pro 2 oder neuer: direkt in „Wo ist?“ – spiel einen Ton ab und folge dem Piepen",
+        "Case der AirPods Pro 2, Pro 3, AirPods 4 mit aktiver Geräuschunterdrückung oder AirPods 5: direkt in „Wo ist?“ – spiel einen Ton ab und folge dem Piepen",
         "Deckel offen: Ist der Deckel offen (oder in einer Tasche einen Spalt auf), wachen die Ohrhörer darin auf und senden Bluetooth – ein Scanner kann sie erkennen",
         "Leeres Case, Ohrhörer bei dir: Es gibt nichts zu orten, aber das Case liegt dort, wo du es zuletzt geladen oder eingesteckt hast – das grenzt die Suche stark ein"
       ]
@@ -35,7 +35,7 @@
     "items": [
       {
         "name": "Zuerst in „Wo ist?“ nachsehen",
-        "text": "Bei AirPods Pro 2 und neuer wähle das Case und spiel einen Ton ab. Bei anderen Modellen notier den letzten bekannten Standort der Ohrhörer – das Case ist meist bei ihnen."
+        "text": "Bei AirPods Pro 2, Pro 3, AirPods 4 (ANC) und AirPods 5 wähle das Case und spiel einen Ton ab. Bei anderen Modellen notier den letzten bekannten Standort der Ohrhörer – das Case ist meist bei ihnen."
       },
       {
         "name": "Mit der App scannen",
@@ -58,7 +58,7 @@
   "faq": [
     {
       "question": "Kann ich ein leeres AirPods Case orten?",
-      "answer": "Standard-Cases (AirPods 2/3, erste AirPods Pro) nicht: Ein leeres, geschlossenes Case hat keinen aktiven Sender. Die Ausnahme ist das Case der AirPods Pro 2 und neuer: Es ist mit „Wo ist?“ kompatibel und hat einen eingebauten Lautsprecher für Töne."
+      "answer": "Standard-Cases (AirPods 2/3, erste AirPods Pro) nicht: Ein leeres, geschlossenes Case hat keinen aktiven Sender. Die Ausnahme sind die Cases der AirPods Pro 2, Pro 3, AirPods 4 mit aktiver Geräuschunterdrückung und AirPods 5: Es ist mit „Wo ist?“ kompatibel und hat einen eingebauten Lautsprecher für Töne."
     },
     {
       "question": "Sendet das Case Bluetooth, wenn die AirPods darin sind?",

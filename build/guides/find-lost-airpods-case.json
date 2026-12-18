@@ -2,31 +2,57 @@
   "priority": 10,
   "ct": "g-apcase",
   "es_slug": "encontrar-estuche-airpods-perdido",
-  "title": "How to Find a Lost AirPods Case – The Honest Guide",
-  "description": "A closed AirPods case with buds inside doesn't broadcast Bluetooth. Here's when a lost case IS findable, how to search for it, and how Find My handles cases by model.",
-  "keywords": "find lost airpods case, lost airpods case only, find airpods charging case, airpods case finder, track airpods case",
+  "title": "How to Find a Lost AirPods Case (With or Without Find My)",
+  "description": "Lost your AirPods case? AirPods Pro 2, Pro 3 and AirPods 4 (ANC) cases ring and show on the Find My map. Older cases don't — here's how to find them anyway.",
+  "keywords": "how to find airpod case, find my airpods case, find lost airpods case, how to find airpods case without find my, track airpods case, find dead airpods case, lost airpods case only",
   "h1": "How to Find a Lost AirPods Case",
   "nav_label": "Find Lost AirPods Case",
   "card_title": "Find a Lost AirPods Case",
-  "card_summary": "The honest answer about tracking a case — when it's findable, when it isn't, and what to do either way.",
-  "quick_answer": "Whether a lost AirPods case is trackable depends on the model. The AirPods Pro 2 case has its own speaker and Find My support — use Find My and play a sound. Standard cases have no electronics for tracking, and a closed case puts the earbuds inside to sleep, so nothing broadcasts. Your options: open-case moments (a case with the lid open and buds inside briefly advertises), searching by the buds if they're out of the case, and a smart physical search.",
+  "card_summary": "Which cases Find My can ring and track, and how to find an older case that has no tracking of its own.",
+  "quick_answer": "Open Find My → Devices → your AirPods. On AirPods Pro 2, AirPods Pro 3, AirPods 4 with Active Noise Cancellation and AirPods 5 with the Wireless Charging Case, the case has its own spot on the map, a speaker you can ring with Play Sound, and its own Mark As Lost — Pro 2 and Pro 3 can also point you to it with an arrow and distance. Older cases (AirPods 1st–3rd generation, the first AirPods Pro, AirPods 4 without ANC) have no tracking of their own: check where Find My last saw the earbuds — the case is usually close by — then search charging spots, pockets and bags, and scan with a Bluetooth finder in case the lid is open.",
   "sections": [
     {
-      "heading": "Why Cases Are the Hardest AirPods Loss",
+      "heading": "Which AirPods Cases Can Find My Track?",
       "paragraphs": [
-        "The charging case is mostly a battery with a lid. On every model except the AirPods Pro 2 (and later) case, it has no speaker and no independent Find My presence — Apple tracks the earbuds, not the box. And when the buds are inside with the lid shut, they sleep to save power, which silences the only transmitters in the package.",
-        "That's why \"lost the case with the buds inside\" is the worst-case scenario, and honest advice matters: no Bluetooth finder can detect a fully closed, sleeping case. What you can do is exploit the moments when the package does transmit."
+        "It depends entirely on the model. Not sure which one you have? Go to Settings → Bluetooth → ⓘ next to your AirPods → About."
+      ],
+      "list": [
+        "AirPods Pro 2 and AirPods Pro 3: the case shows on the Find My map, plays a sound, can be marked as lost on its own, and Find My can show an arrow and the distance to it.",
+        "AirPods 4 with Active Noise Cancellation and AirPods 5 with the Wireless Charging Case: the case shows on the map, plays a sound and can be marked as lost on its own.",
+        "AirPods (1st, 2nd and 3rd generation), AirPods Pro (1st generation) and AirPods 4 without ANC: the case has no tracking of its own. Find My only knows where the earbuds were last connected."
       ]
     },
     {
-      "heading": "When a Lost Case IS Findable",
+      "heading": "Find a Trackable Case With Find My",
       "paragraphs": [
-        "Three situations put a signal back on the air:"
+        "Open Find My → Devices → your AirPods and pick the case. If it's nearby, tap Play Sound and follow the beeps; on AirPods Pro 2 and Pro 3, use Find to get an arrow and the distance. If it's far away, tap Directions to go to its location on the map.",
+        "The case needs some charge to ring or update its location. Playing a sound on the case works from the Find My app on iPhone, iPad or Mac, but not from iCloud.com. If you still can't find it, turn on Mark As Lost for the case alone: you'll be notified when it's seen again, and whoever finds it sees your contact details."
+      ]
+    },
+    {
+      "heading": "Find an Older Case That Has No Tracking",
+      "paragraphs": [
+        "Start with the earbuds. If they were in the case when you lost it, Find My shows where they were last online — that's where the case is. If the earbuds are with you and only the case is missing, think back to the last time you charged them or put them away: the case is wherever that happened.",
+        "A closed case with the earbuds inside is silent: the buds sleep and nothing broadcasts. With the lid open or ajar — common in a bag — the earbuds wake and advertise over Bluetooth, so a scan with a Bluetooth finder can catch them. Scan again each time you shake out a bag or move cushions, because that's exactly what pops a lid open."
+      ]
+    },
+    {
+      "heading": "Where Lost AirPods Cases Usually Turn Up",
+      "paragraphs": [
+        "Cases end up in the same handful of places. Check these first:"
       ],
       "list": [
-        "AirPods Pro 2 / later case: it participates in Find My directly — play a sound from the app and follow the beeps",
-        "Lid open: with the lid open (or ajar in a bag), the earbuds inside wake and advertise over Bluetooth — a scanner can catch them",
-        "Empty case, buds with you: track nothing — but the case is wherever you last charged or pocketed it, which narrows the physical search dramatically"
+        "Next to chargers, on desks, nightstands and kitchen counters",
+        "Jacket, jeans and coat pockets — including clothes in the laundry",
+        "Side pockets and linings of bags and backpacks",
+        "Car cup holders, door pockets and the gaps beside the seats",
+        "Couch cushions and the floor under the sofa or bed"
+      ]
+    },
+    {
+      "heading": "Can't Find It? You Can Replace Just the Case",
+      "paragraphs": [
+        "If the case is gone for good, you don't need new AirPods: Apple sells a replacement charging case for your model through Apple Support and Apple Stores, and your existing earbuds pair with it. If you lose only an earbud, the one-lost-AirPod guide below shows how to find it by its own signal."
       ]
     }
   ],
@@ -35,7 +61,7 @@
     "items": [
       {
         "name": "Check Find My first",
-        "text": "For AirPods Pro 2 and later, select the case and play a sound. For other models, note the last known location of the earbuds — the case is usually with them."
+        "text": "Open Find My → Devices → your AirPods. On AirPods Pro 2, Pro 3, AirPods 4 (ANC) and AirPods 5, select the case and tap Play Sound. On older models, note the last known location of the earbuds — the case is usually with them."
       },
       {
         "name": "Scan with Find Bluetooth Device",
@@ -51,14 +77,30 @@
       },
       {
         "name": "Prevent the next loss",
-        "text": "Keep a Bluetooth finder installed and consider a Find My-capable case model — the difference in findability is enormous."
+        "text": "Turn on the Find My network and separation alerts for your AirPods, and keep a Bluetooth finder installed. A case caught while it's still trackable takes minutes to find instead of days."
       }
     ]
   },
   "faq": [
     {
+      "question": "Can Find My find my AirPods case?",
+      "answer": "On AirPods Pro 2, AirPods Pro 3, AirPods 4 with Active Noise Cancellation and AirPods 5 with the Wireless Charging Case — yes: the case appears on the map, can play a sound and can be marked as lost on its own. On older models Find My tracks only the earbuds, so it shows where they were last connected, not the case."
+    },
+    {
+      "question": "How do I find my AirPods case without Find My?",
+      "answer": "Retrace where you last charged or used the AirPods, search chargers, pockets, bags, the car and couch gaps, and scan with a Bluetooth finder: if the lid is open and the earbuds are inside, they advertise a signal you can follow."
+    },
+    {
       "question": "Can I track an empty AirPods case?",
-      "answer": "Standard cases (AirPods 2/3, original Pro): no — an empty closed case has no active transmitter. The AirPods Pro 2 and later case is the exception: it has Find My support and a built-in speaker for sound alerts."
+      "answer": "Only a case that has its own tracking: AirPods Pro 2, AirPods Pro 3, AirPods 4 (ANC) and AirPods 5 with the Wireless Charging Case. An empty case from an older model has no active transmitter, so nothing can locate it — search by where you last had it."
+    },
+    {
+      "question": "Can I find a dead AirPods case?",
+      "answer": "Not by signal: a case with no charge can't ring or update its location. Find My still shows where a trackable case was last seen — search there, and turn on Mark As Lost so you're notified if it comes back online."
+    },
+    {
+      "question": "Can I play a sound on my AirPods case from iCloud.com?",
+      "answer": "No. iCloud.com can show your AirPods on the map, but playing a sound on the charging case works only in the Find My app on an Apple device."
     },
     {
       "question": "Does the case broadcast Bluetooth when the buds are inside?",

@@ -27,7 +27,7 @@
       "list": [
         "ふたが閉じていてAirPodsが中にある → 信号なし。最後の場所と定番の場所を物理的に探す",
         "ふたが開いている、またはAirPodsがケースの外 → Bluetoothスキャンで検出できる",
-        "AirPods Pro 2以降のケース → 「探す」で位置確認とサウンド再生が可能"
+        "AirPods Pro 2・Pro 3、AirPods 4（アクティブノイズキャンセリング搭載）、AirPods 5のケース → 「探す」で位置確認とサウンド再生が可能"
       ]
     }
   ],
@@ -59,7 +59,7 @@
   "faq": [
     {
       "question": "空のAirPodsケースは探せますか？",
-      "answer": "旧モデルの空のケースは信号を出さないため、Bluetoothスキャンでは探せません。AirPods Pro 2以降のケースは「探す」で探せます。"
+      "answer": "旧モデルの空のケースは信号を出さないため、Bluetoothスキャンでは探せません。AirPods Pro 2・Pro 3、AirPods 4（ANC搭載）、AirPods 5のケースは「探す」で探せます。"
     },
     {
       "question": "ケースの中のAirPodsは検出できますか？",

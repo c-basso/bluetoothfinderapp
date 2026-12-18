@@ -34,14 +34,14 @@
 - [All guides](https://bluetoothfinderapp.com/guides/)
 - [How to Find Lost AirPods](https://bluetoothfinderapp.com/guides/how-to-find-lost-airpods/): Lost your AirPods? Use Find My for the map location, then track the live Bluetooth signal to pinpoint them. Step-by-step guide that works even without Find My.
 - [How to Find AirPods Without Find My](https://bluetoothfinderapp.com/guides/find-airpods-without-find-my/): No Find My, no iCloud, secondhand AirPods? You can still find them: AirPods broadcast Bluetooth while powered on. Track the signal with an iPhone — here's how.
-- [How to Find One Lost AirPod](https://bluetoothfinderapp.com/guides/find-one-lost-airpod/): One AirPod missing? Each earbud broadcasts its own Bluetooth signal while charged. Track it with your iPhone using hot–cold signal guidance — step-by-step guide.
-- [How to Find Dead AirPods](https://bluetoothfinderapp.com/guides/find-dead-airpods/): Find My says Offline? Here's how to tell if your AirPods are dead, search their last location and get alerted the moment they get any charge.
+- [How to Find One Lost AirPod](https://bluetoothfinderapp.com/guides/find-one-lost-airpod/): Lost one AirPod? Put the other in its case, play a sound on just the missing one in Find My, then follow its Bluetooth signal when the chirp is muffled.
+- [How to Find a Dead AirPod](https://bluetoothfinderapp.com/guides/find-dead-airpods/): Dead AirPods can't ring, but you can still find them: use Find My's last location, get notified when they reconnect, and search the spots they usually end up.
 - [How to Find Lost Bluetooth Headphones](https://bluetoothfinderapp.com/guides/find-lost-bluetooth-headphones/): No Find My for Bose, Sony or JBL? If they're on, your iPhone follows their Bluetooth signal. If they're turned off, here's where to look first.
 - [How to Find Lost Earbuds (Any Brand)](https://bluetoothfinderapp.com/guides/find-lost-earbuds/): Lost wireless earbuds of any brand? While they're out of the case and powered on, they broadcast Bluetooth. Track the signal with your iPhone — here's the full method.
 - [How to Find a Lost Smartwatch or Fitness Tracker](https://bluetoothfinderapp.com/guides/find-lost-smartwatch/): Fitbit, Garmin, Amazfit and most fitness trackers can't play a sound or show a map. Track their Bluetooth signal with your iPhone instead — a step-by-step guide.
 - [How to Find a Lost Bluetooth Speaker](https://bluetoothfinderapp.com/guides/find-lost-bluetooth-speaker/): Yes — if your JBL, Bose or Anker speaker is powered on and within ~30 m, you can track its Bluetooth signal with your iPhone and walk straight to it. Here's how, plus what to do if it's off.
 - [Bluetooth Scanner for iPhone: See Every Device Around You](https://bluetoothfinderapp.com/guides/bluetooth-scanner-iphone/): iPhone Settings only shows paired devices. A Bluetooth scanner app reveals every device around you with signal strength, manufacturer and model — here's how to use one.
-- [How to Find a Lost AirPods Case](https://bluetoothfinderapp.com/guides/find-lost-airpods-case/): A closed AirPods case with buds inside doesn't broadcast Bluetooth. Here's when a lost case IS findable, how to search for it, and how Find My handles cases by model.
+- [How to Find a Lost AirPods Case](https://bluetoothfinderapp.com/guides/find-lost-airpods-case/): Lost your AirPods case? AirPods Pro 2, Pro 3 and AirPods 4 (ANC) cases ring and show on the Find My map. Older cases don't — here's how to find them anyway.
 
 ## Guides in full (English)
 
@@ -88,7 +88,7 @@ A: Not reliably. AirPods sleep inside a closed case and stop advertising. If the
 ### How to Find One Lost AirPod
 URL: https://bluetoothfinderapp.com/guides/find-one-lost-airpod/
 
-A single AirPod can be found because each earbud broadcasts its own Bluetooth signal while it's out of the case and charged. Use Find My's Play Sound if the AirPods were registered (it can chirp the missing bud individually), and use a Bluetooth finder app to follow the earbud's signal strength when the sound is too quiet, muffled by a cushion, or Find My isn't an option.
+Put the AirPod you still have in its case and close the lid. Then open Find My → Devices → your AirPods, choose the missing earbud and tap Play Sound — you can mute the other side so only the lost one chirps. If you can't hear it, or Find My wasn't set up, scan with a Bluetooth finder app: each earbud broadcasts its own signal while it's out of the case and charged, so you can follow the signal strength until it's within arm's reach.
 
 1. Keep the found earbud in its case: Close the case with the remaining bud inside. It stops broadcasting, so the only AirPods signal left in the room is the lost one.
 2. Scan with Find Bluetooth Device: Open the app and scan. Your lost AirPod appears in the device list with its live signal strength.
@@ -105,7 +105,10 @@ A: Each earbud advertises independently over Bluetooth Low Energy. A finder app 
 Q: What if I lost one AirPod outside?
 A: Retrace your route while scanning. Bluetooth reaches farther outdoors — often 30+ meters with a clear line of sight — so walk the path slowly and watch for the signal to appear, then follow the hot–cold guidance.
 
-### How to Find Dead AirPods
+Q: How do I find a missing AirPod bud in my house?
+A: Start in the room where it disconnected. Put the other bud in its case, play a sound on the missing one in Find My, and listen near the floor and soft furniture. If the chirp is muffled, scan with a Bluetooth finder and follow the hot–cold signal — it rises as you get closer, even through cushions.
+
+### How to Find a Dead AirPod
 URL: https://bluetoothfinderapp.com/guides/find-dead-airpods/
 
 You can't track a dead AirPod live, but you can still find it. Open Find My and note the last location and time, even if it says Offline: that's roughly where the battery ran out. Turn on Notify When Found (and Mark As Lost on supported models) so your iPhone alerts you the moment they get any charge. Search that spot by hand, starting where dead AirPods usually end up: couch and car-seat gaps, pockets, laundry, under the bed. Then re-scan with a Bluetooth finder a few times a day, because a resting battery can recover enough charge to broadcast briefly.
@@ -121,6 +124,9 @@ A: It shows where they were last online, with a timestamp — not where they are
 
 Q: Can I find a dead AirPod in my house?
 A: Yes, but by searching, not by signal. If Find My's last location is your home, the earbud is usually within a few meters of where you last wore it. Check couch and bed gaps, the laundry basket and washing machine drum, coat pockets and the floor along your usual routes. Scan with a Bluetooth finder each morning and evening in case it briefly wakes up.
+
+Q: How do I find a dead AirPod that's out of the case?
+A: Open Find My and note where and when it was last online — a loose earbud dies within hours, so that's roughly where it stopped. Search within a few meters of that spot, low and in soft places (cushions, bedding, pockets, car seats), and scan with a Bluetooth finder morning and evening in case it briefly wakes up.
 
 Q: Will I get a notification when my dead AirPods turn back on?
 A: Yes, if they're linked to your Apple Account in Find My: when offline AirPods reconnect, Apple notifies the devices they're paired with. Turning on Mark As Lost (on supported models) also shows your contact details to whoever finds them.
@@ -245,16 +251,28 @@ A: Yes. Scanning passively receives public advertisements that devices broadcast
 ### How to Find a Lost AirPods Case
 URL: https://bluetoothfinderapp.com/guides/find-lost-airpods-case/
 
-Whether a lost AirPods case is trackable depends on the model. The AirPods Pro 2 case has its own speaker and Find My support — use Find My and play a sound. Standard cases have no electronics for tracking, and a closed case puts the earbuds inside to sleep, so nothing broadcasts. Your options: open-case moments (a case with the lid open and buds inside briefly advertises), searching by the buds if they're out of the case, and a smart physical search.
+Open Find My → Devices → your AirPods. On AirPods Pro 2, AirPods Pro 3, AirPods 4 with Active Noise Cancellation and AirPods 5 with the Wireless Charging Case, the case has its own spot on the map, a speaker you can ring with Play Sound, and its own Mark As Lost — Pro 2 and Pro 3 can also point you to it with an arrow and distance. Older cases (AirPods 1st–3rd generation, the first AirPods Pro, AirPods 4 without ANC) have no tracking of their own: check where Find My last saw the earbuds — the case is usually close by — then search charging spots, pockets and bags, and scan with a Bluetooth finder in case the lid is open.
 
-1. Check Find My first: For AirPods Pro 2 and later, select the case and play a sound. For other models, note the last known location of the earbuds — the case is usually with them.
+1. Check Find My first: Open Find My → Devices → your AirPods. On AirPods Pro 2, Pro 3, AirPods 4 (ANC) and AirPods 5, select the case and tap Play Sound. On older models, note the last known location of the earbuds — the case is usually with them.
 2. Scan with Find Bluetooth Device: Run a scan in the search area. If the lid is open or ajar, the buds inside may be advertising — if they appear, follow the hot–cold guidance.
 3. Search charge-and-pocket spots: No signal? Cases live in predictable places: chargers, desk edges, jacket and jeans pockets, bag side pouches, car cup holders and couch gaps.
 4. Re-scan after moving things: Shaking out a bag or moving cushions can pop a lid open. Scan again after each area you disturb.
-5. Prevent the next loss: Keep a Bluetooth finder installed and consider a Find My-capable case model — the difference in findability is enormous.
+5. Prevent the next loss: Turn on the Find My network and separation alerts for your AirPods, and keep a Bluetooth finder installed. A case caught while it's still trackable takes minutes to find instead of days.
+
+Q: Can Find My find my AirPods case?
+A: On AirPods Pro 2, AirPods Pro 3, AirPods 4 with Active Noise Cancellation and AirPods 5 with the Wireless Charging Case — yes: the case appears on the map, can play a sound and can be marked as lost on its own. On older models Find My tracks only the earbuds, so it shows where they were last connected, not the case.
+
+Q: How do I find my AirPods case without Find My?
+A: Retrace where you last charged or used the AirPods, search chargers, pockets, bags, the car and couch gaps, and scan with a Bluetooth finder: if the lid is open and the earbuds are inside, they advertise a signal you can follow.
 
 Q: Can I track an empty AirPods case?
-A: Standard cases (AirPods 2/3, original Pro): no — an empty closed case has no active transmitter. The AirPods Pro 2 and later case is the exception: it has Find My support and a built-in speaker for sound alerts.
+A: Only a case that has its own tracking: AirPods Pro 2, AirPods Pro 3, AirPods 4 (ANC) and AirPods 5 with the Wireless Charging Case. An empty case from an older model has no active transmitter, so nothing can locate it — search by where you last had it.
+
+Q: Can I find a dead AirPods case?
+A: Not by signal: a case with no charge can't ring or update its location. Find My still shows where a trackable case was last seen — search there, and turn on Mark As Lost so you're notified if it comes back online.
+
+Q: Can I play a sound on my AirPods case from iCloud.com?
+A: No. iCloud.com can show your AirPods on the map, but playing a sound on the charging case works only in the Find My app on an Apple device.
 
 Q: Does the case broadcast Bluetooth when the buds are inside?
 A: Only while the lid is open — the earbuds wake and advertise briefly. With the lid closed, everything sleeps and nothing is detectable. This is why scanning can work for a case in a bag with a flipped-open lid, but not a shut one.
@@ -273,7 +291,7 @@ A: That's the easy version: the missing bud broadcasts on its own while charged.
 - [Cómo encontrar un reloj inteligente o una pulsera de actividad perdidos](https://bluetoothfinderapp.com/es/guias/encontrar-reloj-inteligente-perdido/): Fitbit, Garmin, Xiaomi Band y la mayoría de pulseras no pueden reproducir un sonido ni mostrar un mapa. Rastrea su señal Bluetooth con tu iPhone. Guía paso a paso.
 - [Cómo encontrar un altavoz Bluetooth perdido](https://bluetoothfinderapp.com/es/guias/encontrar-altavoz-bluetooth-perdido/): Sí: si tu altavoz (bocina o parlante) JBL, Bose o Anker está encendido y a unos 30 m, sigue su señal Bluetooth con tu iPhone. Y qué hacer si está apagado.
 - [Escáner Bluetooth para iPhone: ve todos los dispositivos a tu alrededor](https://bluetoothfinderapp.com/es/guias/escaner-bluetooth-iphone/): Ajustes del iPhone solo muestra lo emparejado. Un escáner Bluetooth revela todos los dispositivos cercanos con su señal, fabricante y modelo.
-- [Cómo encontrar el estuche de los AirPods perdido](https://bluetoothfinderapp.com/es/guias/encontrar-estuche-airpods-perdido/): Un estuche de AirPods cerrado no emite Bluetooth. Descubre cuándo SÍ se puede encontrar, cómo buscarlo y qué estuches son compatibles con Buscar.
+- [Cómo encontrar el estuche de los AirPods perdido](https://bluetoothfinderapp.com/es/guias/encontrar-estuche-airpods-perdido/): ¿Perdiste el estuche de los AirPods? Los de AirPods Pro 2, Pro 3 y AirPods 4 (ANC) suenan y salen en Buscar. Los anteriores no, pero también puedes encontrarlos.
 
 ## How-to guides (Deutsch)
 - [Deutsch guides hub](https://bluetoothfinderapp.com/de/ratgeber/)
@@ -286,7 +304,7 @@ A: That's the easy version: the missing bud broadcasts on its own while charged.
 - [Smartwatch oder Fitnessarmband finden](https://bluetoothfinderapp.com/de/ratgeber/smartwatch-finden/): Fitbit, Garmin, Xiaomi Band oder Apple Watch verlegt? Smartwatches senden fast ständig Bluetooth. So findest du deine Uhr in Wohnung oder Sporttasche mit dem iPhone.
 - [Bluetooth-Lautsprecher finden: Kann man eine JBL Box orten?](https://bluetoothfinderapp.com/de/ratgeber/bluetooth-lautsprecher-finden/): Kann man eine JBL Box orten? Ja, solange sie eingeschaltet ist. So findest du einen verlorenen Bluetooth-Lautsprecher (JBL, Bose, Anker, Sony) mit dem iPhone.
 - [Bluetooth-Geräte in der Nähe finden – mit dem iPhone](https://bluetoothfinderapp.com/de/ratgeber/bluetooth-geraete-in-der-naehe-finden/): Das iPhone zeigt nicht alle Bluetooth-Geräte. Mit einem Bluetooth-Scanner siehst du jedes Gerät in der Nähe mit Signalstärke, Hersteller und Modell.
-- [AirPods Case verloren? So findest du es](https://bluetoothfinderapp.com/de/ratgeber/airpods-case-finden/): AirPods Case verloren, mit oder ohne AirPods darin? Die ehrliche Antwort: wann du das Ladecase orten kannst (AirPods Pro 2, Deckel offen) und wie du es sonst findest.
+- [AirPods Case verloren? So findest du es](https://bluetoothfinderapp.com/de/ratgeber/airpods-case-finden/): AirPods Case verloren? Bei AirPods Pro 2, Pro 3 und AirPods 4 (ANC) klingelt das Case und erscheint in „Wo ist?“. So findest du auch ältere Ladecases ohne Ortung.
 
 ## How-to guides (Français)
 - [Français guides hub](https://bluetoothfinderapp.com/fr/guides/)
@@ -338,7 +356,7 @@ A: That's the easy version: the missing bud broadcasts on its own while charged.
 - [잃어버린 스마트워치·스마트밴드 찾는법](https://bluetoothfinderapp.com/ko/guides/find-lost-smartwatch/): 미밴드, 핏빗, 가민 등 많은 스마트워치와 밴드는 소리를 내거나 지도를 보여 주지 못합니다. 대신 iPhone으로 블루투스 신호를 따라가 찾는 방법을 단계별로 설명합니다.
 - [잃어버린 블루투스 스피커 찾는법](https://bluetoothfinderapp.com/ko/guides/find-lost-bluetooth-speaker/): 가능합니다. JBL, 보스, 앤커 스피커가 켜져 있고 약 30미터 안에 있다면 iPhone으로 블루투스 신호를 따라가 바로 찾을 수 있습니다. 꺼져 있을 때의 대처법도 알려 드립니다.
 - [iPhone 블루투스 검색: 주변의 모든 블루투스 기기 보기](https://bluetoothfinderapp.com/ko/guides/bluetooth-scanner-iphone/): iPhone 설정은 페어링된 기기만 보여 줍니다. 블루투스 스캐너 앱을 쓰면 주변의 모든 기기를 신호 강도, 제조사, 모델과 함께 볼 수 있습니다. 사용법을 알려 드립니다.
-- [에어팟 케이스(본체) 잃어버렸을 때 찾는법](https://bluetoothfinderapp.com/ko/guides/find-lost-airpods-case/): 이어폰이 든 채 뚜껑이 닫힌 에어팟 케이스는 블루투스 신호를 보내지 않습니다. 잃어버린 케이스를 찾을 수 있는 경우, 찾는 방법, 모델별 나의 찾기 지원을 정리했습니다.
+- [에어팟 케이스(본체) 잃어버렸을 때 찾는법](https://bluetoothfinderapp.com/ko/guides/find-lost-airpods-case/): 에어팟 본체만 잃어버렸나요? AirPods Pro 2·Pro 3, AirPods 4(ANC) 케이스는 나의 찾기 지도에 표시되고 소리도 납니다. 이전 모델 케이스를 찾는 방법도 정리했습니다.
 
 ## How-to guides (Nederlands)
 - [Nederlands guides hub](https://bluetoothfinderapp.com/nl/gidsen/)

@@ -1,7 +1,7 @@
 {
   "pages": {
     "guide:de:airpods-case-finden": {
-      "hash": "245eec80d89d02838c502ff834c931b11da332f9",
+      "hash": "eb6a9dea02c22cdd4c5020b51749eb0bb729fb9d",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
@@ -51,52 +51,52 @@
       "published": "2026-12-18"
     },
     "guide:en:bluetooth-scanner-iphone": {
-      "hash": "3fd8323c92edc590359b2ebb3afd61f18b1b4424",
+      "hash": "3ff4a25aecdb5ed15efcc18c5397ed5d585d254b",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
     "guide:en:find-airpods-without-find-my": {
-      "hash": "2ec6323b78eb6cf092bae6f60d03f04ff3b3bf7f",
+      "hash": "f6320dc112f2db360adaf97dc9ea883496cc5bb3",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
     "guide:en:find-dead-airpods": {
-      "hash": "29122f6c9aade5630486383f0ca0b1d56f06503d",
+      "hash": "5b0190d2a9a4148cbb9a20dd41f40dc54926ef63",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
     "guide:en:find-lost-airpods-case": {
-      "hash": "e4957167488dbdd84c74e1b08e86daa9b03b7041",
+      "hash": "f3776fb91dc286a983331319b460a843d8c8422d",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
     "guide:en:find-lost-bluetooth-headphones": {
-      "hash": "6dc2c0058285d8ab0e6b90a043c5df0250d1d0cb",
+      "hash": "5ee9843d387e47b2c562b5292a237886b48b6310",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
     "guide:en:find-lost-bluetooth-speaker": {
-      "hash": "a35744d2e9550e01133b592f1d4abb82bc4ff42f",
+      "hash": "fa9d214622bdcf37bae3babb046fa18fc3cd1aeb",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
     "guide:en:find-lost-earbuds": {
-      "hash": "5a79eae68c4ebc7a6cc1a60ffc02de1d37580e2f",
+      "hash": "3a91d0b0481167478dfc4605264858b0635fb72b",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
     "guide:en:find-lost-smartwatch": {
-      "hash": "de71f3172857a75bc42d45e3c459e00e51e1a9b8",
+      "hash": "9c07e571e737c1e1ebbeb6adba0fc333e61df948",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
     "guide:en:find-one-lost-airpod": {
-      "hash": "3612d24157557a6577b956bf60443db69061d896",
+      "hash": "62122eb14bd7c5a2db4f2a601cf622ad4a7f5f02",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
     "guide:en:how-to-find-lost-airpods": {
-      "hash": "d02b6d82ed30d03fb24ae1aeaa16f0c5ba413f4d",
+      "hash": "b96b0090b1dfca40b031be1d19008b0d2a9f20c8",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
@@ -131,7 +131,7 @@
       "published": "2026-12-18"
     },
     "guide:es:encontrar-estuche-airpods-perdido": {
-      "hash": "b65777f7e9605b498a36bf7845e77d7361165c18",
+      "hash": "4d8cedd33fa1a0729391b26ff4aedea8cc37b4db",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
@@ -266,7 +266,7 @@
       "published": "2026-12-18"
     },
     "guide:jp:find-lost-airpods-case": {
-      "hash": "b198779a3e4e761cf6a15ef30bbdac173825a956",
+      "hash": "9b8e1ed1e93ca4f057473a2b01dd0bf5b5d2af97",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
@@ -316,7 +316,7 @@
       "published": "2026-12-18"
     },
     "guide:ko:find-lost-airpods-case": {
-      "hash": "6a1388558e83c75869f7b81fceb0aa5b64e2fd54",
+      "hash": "8a9bb44c87a10da0936c56788c27735e61be334d",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
@@ -346,7 +346,7 @@
       "published": "2026-12-18"
     },
     "guide:ko:how-to-find-lost-airpods": {
-      "hash": "88d0944c9674ce9ada9d2560444a94ebcf1c6cd8",
+      "hash": "52d5e7a93ac4bb2f75adf6d42baf32bcefd79a2b",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
@@ -806,7 +806,7 @@
       "published": "2026-12-18"
     },
     "home:en": {
-      "hash": "d0c4098b8caf615b0d7deefa9fa64e408e97c2b2",
+      "hash": "1a46b3c7c9e34addfe82c29f138576d1f3d5550e",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
@@ -886,7 +886,7 @@
       "published": "2026-12-18"
     },
     "hub:en": {
-      "hash": "18a0964e9472dc44750496f54b552d9f268dbc6c",
+      "hash": "8b6fd639e00aebde9a8b766671cd893c6f16aebb",
       "date": "2026-12-18",
       "published": "2026-12-18"
     },

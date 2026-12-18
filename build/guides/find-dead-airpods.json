@@ -2,10 +2,10 @@
   "priority": 4,
   "ct": "g-apdead",
   "es_slug": "encontrar-airpods-sin-bateria",
-  "title": "How to Find a Dead AirPod (and Tell If It's Really Dead)",
-  "description": "Find My says Offline? Here's how to tell if your AirPods are dead, search their last location and get alerted the moment they get any charge.",
+  "title": "How to Find Dead AirPods (Even When Find My Says Offline)",
+  "description": "Dead AirPods can't ring, but you can still find them: use Find My's last location, get notified when they reconnect, and search the spots they usually end up.",
   "keywords": "how to find a dead airpod, find dead airpods, how to know if airpods are dead, find airpods if they are dead, will find my find dead airpods, dead airpods location",
-  "h1": "How to Find Dead AirPods",
+  "h1": "How to Find a Dead AirPod",
   "nav_label": "Find Dead AirPods",
   "card_title": "How to Find Dead AirPods",
   "card_summary": "What actually works when the battery is gone, and how to be ready before it happens again.",
@@ -99,6 +99,10 @@
     {
       "question": "Can I find a dead AirPod in my house?",
       "answer": "Yes, but by searching, not by signal. If Find My's last location is your home, the earbud is usually within a few meters of where you last wore it. Check couch and bed gaps, the laundry basket and washing machine drum, coat pockets and the floor along your usual routes. Scan with a Bluetooth finder each morning and evening in case it briefly wakes up."
+    },
+    {
+      "question": "How do I find a dead AirPod that's out of the case?",
+      "answer": "Open Find My and note where and when it was last online — a loose earbud dies within hours, so that's roughly where it stopped. Search within a few meters of that spot, low and in soft places (cushions, bedding, pockets, car seats), and scan with a Bluetooth finder morning and evening in case it briefly wakes up."
     },
     {
       "question": "Will I get a notification when my dead AirPods turn back on?",
