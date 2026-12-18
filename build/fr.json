@@ -38,21 +38,33 @@
     "items": [
       {
         "src": "/img/appstore/screenshot-1-cover.webp",
+        "srcset": "/img/appstore/screenshot-1-cover-320.webp 320w, /img/appstore/screenshot-1-cover-480.webp 480w, /img/appstore/screenshot-1-cover.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "App « Retrouver appareil Bluetooth » sur iPhone : écran d'accueil pour retrouver des AirPods et écouteurs perdus",
         "caption": "Lancez le scan d'un seul geste"
       },
       {
         "src": "/img/appstore/screenshot-2-track.webp",
+        "srcset": "/img/appstore/screenshot-2-track-320.webp 320w, /img/appstore/screenshot-2-track-480.webp 480w, /img/appstore/screenshot-2-track.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "Écran de localisation avec guidage chaud-froid et pourcentage de proximité vers un appareil Bluetooth perdu",
         "caption": "Guidage chaud-froid et pourcentage de proximité"
       },
       {
         "src": "/img/appstore/screenshot-3-scan.webp",
+        "srcset": "/img/appstore/screenshot-3-scan-320.webp 320w, /img/appstore/screenshot-3-scan-480.webp 480w, /img/appstore/screenshot-3-scan.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "Scanner Bluetooth sur iPhone : liste des appareils Bluetooth à proximité avec l'intensité du signal",
         "caption": "Tous les appareils à proximité, avec l'intensité du signal"
       },
       {
         "src": "/img/appstore/screenshot-4-info.webp",
+        "srcset": "/img/appstore/screenshot-4-info-320.webp 320w, /img/appstore/screenshot-4-info-480.webp 480w, /img/appstore/screenshot-4-info.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "Fiche détaillée d'un appareil Bluetooth avec son nom, son fabricant et son modèle",
         "caption": "Nom, fabricant et modèle"
       }

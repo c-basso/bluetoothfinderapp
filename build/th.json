@@ -38,21 +38,33 @@
     "items": [
       {
         "src": "/img/appstore/screenshot-1-cover.webp",
+        "srcset": "/img/appstore/screenshot-1-cover-320.webp 320w, /img/appstore/screenshot-1-cover-480.webp 480w, /img/appstore/screenshot-1-cover.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "Bluetooth Finder บน iPhone: หน้าจอเริ่มต้นสำหรับหา AirPods และหูฟังที่หาย",
         "caption": "สแกนได้ในแตะเดียว"
       },
       {
         "src": "/img/appstore/screenshot-2-track.webp",
+        "srcset": "/img/appstore/screenshot-2-track-320.webp 320w, /img/appstore/screenshot-2-track-480.webp 480w, /img/appstore/screenshot-2-track.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "หน้าจอค้นหาที่มีระบบบอก ร้อน–เย็น และเปอร์เซ็นต์ความใกล้ไปยังอุปกรณ์ Bluetooth ที่หาย",
         "caption": "ร้อน–เย็น พร้อมเปอร์เซ็นต์ความใกล้"
       },
       {
         "src": "/img/appstore/screenshot-3-scan.webp",
+        "srcset": "/img/appstore/screenshot-3-scan-320.webp 320w, /img/appstore/screenshot-3-scan-480.webp 480w, /img/appstore/screenshot-3-scan.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "สแกนบลูทูธบน iPhone: รายการอุปกรณ์ Bluetooth ใกล้ตัวพร้อมความแรงสัญญาณ",
         "caption": "อุปกรณ์ใกล้ตัวทั้งหมดพร้อมความแรงสัญญาณ"
       },
       {
         "src": "/img/appstore/screenshot-4-info.webp",
+        "srcset": "/img/appstore/screenshot-4-info-320.webp 320w, /img/appstore/screenshot-4-info-480.webp 480w, /img/appstore/screenshot-4-info.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "ข้อมูลอุปกรณ์ Bluetooth: ชื่อ ผู้ผลิต และรุ่น",
         "caption": "ชื่อ ผู้ผลิต และรุ่น"
       }

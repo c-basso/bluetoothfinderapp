@@ -38,21 +38,33 @@
     "items": [
       {
         "src": "/img/appstore/screenshot-1-cover.webp",
+        "srcset": "/img/appstore/screenshot-1-cover-320.webp 320w, /img/appstore/screenshot-1-cover-480.webp 480w, /img/appstore/screenshot-1-cover.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "Bluetooth Apparaat Zoeker op de iPhone: startscherm om verloren AirPods en oortjes terug te vinden",
         "caption": "Start een scan met één tik"
       },
       {
         "src": "/img/appstore/screenshot-2-track.webp",
+        "srcset": "/img/appstore/screenshot-2-track-320.webp 320w, /img/appstore/screenshot-2-track-480.webp 480w, /img/appstore/screenshot-2-track.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "Zoekscherm met warm-koudindicator en nabijheidspercentage naar een verloren bluetooth-apparaat",
         "caption": "Warm-koudindicator met nabijheidspercentage"
       },
       {
         "src": "/img/appstore/screenshot-3-scan.webp",
+        "srcset": "/img/appstore/screenshot-3-scan-320.webp 320w, /img/appstore/screenshot-3-scan-480.webp 480w, /img/appstore/screenshot-3-scan.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "Bluetooth-scanner op de iPhone: lijst met bluetooth-apparaten in de buurt en hun signaalsterkte",
         "caption": "Alle apparaten in de buurt met signaalsterkte"
       },
       {
         "src": "/img/appstore/screenshot-4-info.webp",
+        "srcset": "/img/appstore/screenshot-4-info-320.webp 320w, /img/appstore/screenshot-4-info-480.webp 480w, /img/appstore/screenshot-4-info.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "Apparaatgegevens van een bluetooth-apparaat: naam, fabrikant en model",
         "caption": "Naam, fabrikant en model"
       }

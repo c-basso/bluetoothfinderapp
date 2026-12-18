@@ -38,21 +38,33 @@
     "items": [
       {
         "src": "/img/appstore/screenshot-1-cover.webp",
+        "srcset": "/img/appstore/screenshot-1-cover-320.webp 320w, /img/appstore/screenshot-1-cover-480.webp 480w, /img/appstore/screenshot-1-cover.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "App „Verlorenes Gerät finden“ auf dem iPhone: Startbildschirm, um verlorene AirPods und Kopfhörer zu finden",
         "caption": "Scan mit einem Tippen starten"
       },
       {
         "src": "/img/appstore/screenshot-2-track.webp",
+        "srcset": "/img/appstore/screenshot-2-track-320.webp 320w, /img/appstore/screenshot-2-track-480.webp 480w, /img/appstore/screenshot-2-track.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "Ortungsbildschirm mit Heiß-Kalt-Anzeige und Nähe in Prozent zu einem verlorenen Bluetooth-Gerät",
         "caption": "Heiß-Kalt-Anzeige mit Nähe in Prozent"
       },
       {
         "src": "/img/appstore/screenshot-3-scan.webp",
+        "srcset": "/img/appstore/screenshot-3-scan-320.webp 320w, /img/appstore/screenshot-3-scan-480.webp 480w, /img/appstore/screenshot-3-scan.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "Bluetooth-Scanner auf dem iPhone: Liste der Bluetooth-Geräte in der Nähe mit Signalstärke",
         "caption": "Alle Geräte in der Nähe mit Signalstärke"
       },
       {
         "src": "/img/appstore/screenshot-4-info.webp",
+        "srcset": "/img/appstore/screenshot-4-info-320.webp 320w, /img/appstore/screenshot-4-info-480.webp 480w, /img/appstore/screenshot-4-info.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "Detailansicht eines Bluetooth-Geräts mit Name, Hersteller und Modell",
         "caption": "Name, Hersteller und Modell"
       }

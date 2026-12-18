@@ -38,21 +38,33 @@
     "items": [
       {
         "src": "/img/appstore/screenshot-1-cover.webp",
+        "srcset": "/img/appstore/screenshot-1-cover-320.webp 320w, /img/appstore/screenshot-1-cover-480.webp 480w, /img/appstore/screenshot-1-cover.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "iPhone'da Bluetooth Finder: kaybolan AirPods ve kulaklıkları bulmak için başlangıç ekranı",
         "caption": "Tek dokunuşla tarama"
       },
       {
         "src": "/img/appstore/screenshot-2-track.webp",
+        "srcset": "/img/appstore/screenshot-2-track-320.webp 320w, /img/appstore/screenshot-2-track-480.webp 480w, /img/appstore/screenshot-2-track.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "Kaybolan bir Bluetooth cihazına sıcak–soğuk yönlendirmesi ve yakınlık yüzdesi gösteren arama ekranı",
         "caption": "Sıcak–soğuk ve yakınlık yüzdesi"
       },
       {
         "src": "/img/appstore/screenshot-3-scan.webp",
+        "srcset": "/img/appstore/screenshot-3-scan-320.webp 320w, /img/appstore/screenshot-3-scan-480.webp 480w, /img/appstore/screenshot-3-scan.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "iPhone'da Bluetooth tarayıcı: yakındaki Bluetooth cihazlarının sinyal gücüyle listesi",
         "caption": "Yakındaki tüm cihazlar ve sinyal güçleri"
       },
       {
         "src": "/img/appstore/screenshot-4-info.webp",
+        "srcset": "/img/appstore/screenshot-4-info-320.webp 320w, /img/appstore/screenshot-4-info-480.webp 480w, /img/appstore/screenshot-4-info.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "Bir Bluetooth cihazının bilgileri: ad, üretici ve model",
         "caption": "Ad, üretici ve model"
       }

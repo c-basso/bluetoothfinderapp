@@ -1,4 +1,7 @@
     :root {
+      /* System fonts: no web font requests, nothing blocks the first render */
+      --font-body: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+      --font-display: ui-rounded, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
       --primary-blue: #0066FF;
       --primary-cyan: #00D4FF;
       --primary-purple: #7B61FF;
@@ -20,7 +23,7 @@
     }
 
     body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-family: var(--font-body);
       line-height: 1.6;
       color: var(--text-primary);
       background: var(--dark-bg);
@@ -124,7 +127,7 @@
     }
 
     h1 {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: clamp(2.5rem, 8vw, 5rem);
       font-weight: 700;
       background: linear-gradient(135deg, var(--text-primary) 0%, var(--primary-cyan) 50%, var(--primary-blue) 100%);
@@ -268,7 +271,7 @@
     }
 
     h2 {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: clamp(2rem, 5vw, 3.5rem);
       font-weight: 700;
       color: var(--text-primary);
@@ -341,7 +344,7 @@
     }
 
     .feature-number {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: 3rem;
       font-weight: 700;
       background: linear-gradient(135deg, var(--primary-blue), var(--primary-cyan));
@@ -353,7 +356,7 @@
     }
 
     .feature-card h3 {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: 1.5rem;
       font-weight: 600;
       color: var(--text-primary);
@@ -534,14 +537,14 @@
       align-items: center;
       justify-content: center;
       border-radius: 12px;
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: 1.2rem;
       font-weight: 700;
       color: white;
       background: linear-gradient(135deg, var(--primary-blue), var(--primary-purple));
     }
     .step-card h3 {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: 1.2rem;
       font-weight: 600;
       color: var(--text-primary);
@@ -576,7 +579,7 @@
       box-shadow: 0 16px 48px rgba(0, 102, 255, 0.2);
     }
     .guide-card h3 {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: 1.25rem;
       font-weight: 600;
       color: var(--text-primary);
@@ -622,7 +625,7 @@
       gap: 12px;
       text-decoration: none;
       color: var(--text-primary);
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-weight: 600;
       font-size: 1.15rem;
     }
@@ -764,7 +767,7 @@
     .qr-card strong {
       display: block;
       color: var(--text-primary);
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: var(--font-display);
       font-size: 1.05rem;
       margin-bottom: 4px;
     }
@@ -1025,13 +1028,13 @@
       }
     }
   
-/* Japanese pages: CJK font fallbacks (Inter / Space Grotesk have no kana/kanji) + Japanese line breaking */
+/* Japanese pages: CJK system fonts first + Japanese line breaking */
 html:lang(ja) body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', system-ui, sans-serif;
       line-break: strict;
       overflow-wrap: anywhere;
 }
 html:lang(ja) h1, html:lang(ja) h2, html:lang(ja) h3, html:lang(ja) h4 {
-      font-family: 'Space Grotesk', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic UI', 'Meiryo', system-ui, sans-serif;
       letter-spacing: 0;
 }

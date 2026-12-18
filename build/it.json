@@ -38,21 +38,33 @@
     "items": [
       {
         "src": "/img/appstore/screenshot-1-cover.webp",
+        "srcset": "/img/appstore/screenshot-1-cover-320.webp 320w, /img/appstore/screenshot-1-cover-480.webp 480w, /img/appstore/screenshot-1-cover.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "App Trovare Cuffie Bluetooth su iPhone: schermata iniziale per ritrovare AirPods e cuffie persi",
         "caption": "Avvia la scansione con un tocco"
       },
       {
         "src": "/img/appstore/screenshot-2-track.webp",
+        "srcset": "/img/appstore/screenshot-2-track-320.webp 320w, /img/appstore/screenshot-2-track-480.webp 480w, /img/appstore/screenshot-2-track.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "Schermata di ricerca con guida caldo-freddo e percentuale di prossimità verso un dispositivo Bluetooth perso",
         "caption": "Guida caldo-freddo e percentuale di prossimità"
       },
       {
         "src": "/img/appstore/screenshot-3-scan.webp",
+        "srcset": "/img/appstore/screenshot-3-scan-320.webp 320w, /img/appstore/screenshot-3-scan-480.webp 480w, /img/appstore/screenshot-3-scan.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "Scanner Bluetooth su iPhone: elenco dei dispositivi Bluetooth vicini con l'intensità del segnale",
         "caption": "Tutti i dispositivi vicini, con l'intensità del segnale"
       },
       {
         "src": "/img/appstore/screenshot-4-info.webp",
+        "srcset": "/img/appstore/screenshot-4-info-320.webp 320w, /img/appstore/screenshot-4-info-480.webp 480w, /img/appstore/screenshot-4-info.webp 640w",
+        "width": 640,
+        "height": 1385,
         "alt": "Scheda di un dispositivo Bluetooth con nome, produttore e modello",
         "caption": "Nome, produttore e modello"
       }

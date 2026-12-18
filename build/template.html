@@ -11,7 +11,7 @@
     <section class="hero" role="banner">
       <div class="hero-content">
         <div class="logo-wrapper">
-          <img src="/img/appstore/icon-512.webp" alt="{{header.logo_alt}}" class="logo" width="140" height="140" loading="eager" decoding="async">
+          <img src="/img/appstore/icon-288.webp" srcset="/img/appstore/icon-192.webp 192w, /img/appstore/icon-288.webp 288w, /img/appstore/icon-512.webp 512w" sizes="140px" alt="{{header.logo_alt}}" class="logo" width="140" height="140" loading="eager" fetchpriority="high" decoding="async">
         </div>
         <h1>{{header.title}}</h1>
         <p class="subtitle">{{header.tagline}}</p>
@@ -34,7 +34,7 @@
       <div class="screenshots-grid">
         {{#each screenshots.items as |screenshot|}}
         <figure class="screenshot-wrapper">
-          <img src="{{screenshot.src}}" alt="{{screenshot.alt}}" class="screenshot" loading="lazy" decoding="async">
+          <img src="{{screenshot.src}}"{{#if screenshot.srcset}} srcset="{{screenshot.srcset}}" sizes="(max-width: 768px) calc(100vw - 48px), (max-width: 1024px) calc(50vw - 34px), 330px" width="{{screenshot.width}}" height="{{screenshot.height}}"{{/if}} alt="{{screenshot.alt}}" class="screenshot" loading="lazy" decoding="async">
           {{#if screenshot.caption}}
           <figcaption class="screenshot-caption">{{screenshot.caption}}</figcaption>
           {{/if}}
