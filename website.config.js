@@ -21,6 +21,18 @@ module.exports = {
         guideLanguageLinks: true,
         // llms.txt is a short index; llms-full.txt has the guide texts, the guides of every language and the Q&A.
         llmsFull: true,
+        // First-screen rules of site.css, inlined in <head> (partials/head.html); site.css itself loads without blocking.
+        // List everything visible before the first scroll: the home hero and the top of guide and hub pages.
+        criticalCss: {
+            selectors: [
+                ':root', '*', 'html', 'body', 'h1', 'h2', '.container',
+                '.hero', '.hero-content', '.logo-wrapper', '.logo', '.subtitle', '.hero-meta', '.cta-button',
+                '.qr-card', '.android-note', '.sticky-cta',
+                '.guide-nav', '.guide-nav-brand', '.guide-nav-cta', '.guide-article', '.guide-breadcrumbs', '.guide-header',
+                '.guide-updated', '.guide-answer', '.tldr-box', '.tldr-label', '.tldr-text', '.guide-inline-cta', '.guide-section',
+                '.guide-hub', '.guide-hub-grid', '.guides-grid', '.guide-card', '.guide-card-link'
+            ]
+        },
         // `__APP_STORE_URL__` inside locale texts: a link with its own campaign.
         appStorePlaceholderUrl: (lang) => site.appStoreCampaignUrl(`${lang}-home-text`),
         // site.webmanifest is kept as written (its name is longer than siteName; the App Store entry is already there).

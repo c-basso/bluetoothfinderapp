@@ -2,7 +2,6 @@
   {{> platform-class}}
   
   <!-- Preconnect to external domains for performance -->
-  <link rel="preconnect" href="https://apps.apple.com">
   <link rel="preconnect" href="https://mc.yandex.ru">
   <link rel="dns-prefetch" href="https://apps.apple.com">
   <link rel="dns-prefetch" href="https://mc.yandex.ru">
@@ -73,4 +72,7 @@
   <!-- Application Name -->
   <meta name="application-name" content="{{header.application_name}}">
   
-  <link rel="stylesheet" href="/site.css?v={{meta.version}}">
+  <!-- First-screen styles inline (copied from site.css on every build: criticalCss in website.config.js); the full stylesheet loads without blocking -->
+  <style>{{meta.critical_css}}</style>
+  <link rel="stylesheet" href="/site.css?v={{meta.version}}" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="/site.css?v={{meta.version}}"></noscript>

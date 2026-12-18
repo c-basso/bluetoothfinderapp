@@ -850,25 +850,8 @@
     }
 
     /* How to Use Section */
-    .how-to-section {
-      background: linear-gradient(135deg, rgba(0, 102, 255, 0.05) 0%, rgba(123, 97, 255, 0.05) 100%);
-      border-radius: 48px;
-      padding: 80px 60px;
-      margin: 100px 0;
-      border: 1px solid rgba(0, 212, 255, 0.1);
-    }
 
-    .how-to-content {
-      max-width: 800px;
-      margin: 0 auto;
-      text-align: center;
-    }
 
-    .how-to-content p {
-      font-size: 1.2rem;
-      color: var(--text-secondary);
-      line-height: 1.8;
-    }
 
     /* Download Section */
     .download-section {
@@ -985,10 +968,6 @@
         gap: 24px;
       }
 
-      .how-to-section {
-        padding: 50px 30px;
-        border-radius: 32px;
-      }
 
       .feature-card {
         padding: 30px;
