@@ -34,7 +34,7 @@
       <div class="screenshots-grid">
         {{#each screenshots.items as |screenshot|}}
         <figure class="screenshot-wrapper">
-          <img src="{{screenshot.src}}"{{#if screenshot.srcset}} srcset="{{screenshot.srcset}}" sizes="(max-width: 768px) calc(100vw - 48px), (max-width: 1024px) calc(50vw - 34px), 330px" width="{{screenshot.width}}" height="{{screenshot.height}}"{{/if}} alt="{{screenshot.alt}}" class="screenshot" loading="lazy" decoding="async">
+          <img src="{{screenshot.src}}"{{#if screenshot.srcset}} srcset="{{screenshot.srcset}}" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 768px) calc(100vw - 48px), (max-width: 1024px) calc(50vw - 34px), 330px" width="{{screenshot.width}}" height="{{screenshot.height}}"{{/if}} alt="{{screenshot.alt}}" class="screenshot" loading="lazy" decoding="async">
           {{#if screenshot.caption}}
           <figcaption class="screenshot-caption">{{screenshot.caption}}</figcaption>
           {{/if}}
