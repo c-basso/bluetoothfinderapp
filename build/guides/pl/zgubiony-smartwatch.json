@@ -1,0 +1,85 @@
+{
+  "priority": 7,
+  "en_slug": "find-lost-smartwatch",
+  "breadcrumb": "Zgubiony smartwatch",
+  "meta_title": "Zgubiony smartwatch lub opaska Mi Band – jak je znaleźć",
+  "meta_description": "Zgubiony smartwatch, opaska Mi Band, Garmin lub Fitbit? Tak znajdziesz je iPhone’em w domu, w samochodzie lub w torbie na siłownię po sygnale Bluetooth.",
+  "keywords": "zgubiony smartwatch, jak znaleźć smartwatch, zgubiona opaska mi band, jak znaleźć opaskę xiaomi, zgubiony garmin, zgubiony fitbit, zgubiony zegarek bluetooth",
+  "h1": "Zgubiony smartwatch lub opaska sportowa – jak je znaleźć",
+  "quick_answer": "Smartwatche i opaski sportowe nadają Bluetooth niemal bez przerwy, żeby synchronizować się z telefonem – dlatego łatwo je wykryć. Zeskanuj okolicę aplikacją Bluetooth Finder, wybierz zegarek po nazwie lub producencie (Xiaomi, Garmin, Fitbit, Huawei) i idź za wskazówkami gorąco–zimno do najsilniejszego sygnału.",
+  "sections": [
+    {
+      "title": "Co oferują aplikacje producentów",
+      "paragraphs": [
+        "Apple Watch znajdziesz w aplikacji Znajdź, Galaxy Watch w SmartThings Find. Opaski Mi Band, Garmin, Fitbit czy Amazfit zwykle oferują najwyżej funkcję „znajdź opaskę”, która ją wibruje – ale tylko gdy jest połączona z telefonem, a wibrację trudno usłyszeć pod poduszką.",
+        "Jeśli opaska straciła połączenie, aplikacja producenta przestaje pomagać. Sygnał Bluetooth, który zegarek nadaje dalej, nadal da się odczytać."
+      ]
+    },
+    {
+      "title": "Dlaczego zegarki łatwo namierzyć po sygnale",
+      "paragraphs": [
+        "Urządzenia do noszenia nadają często i regularnie, bo stale próbują przesłać kroki, tętno i powiadomienia. W aplikacji Bluetooth Finder zwykle pojawiają się z pełną nazwą, np. „Mi Smart Band 8” czy „Forerunner 255”.",
+        "Ich bateria starcza na wiele dni, więc nawet zegarek zgubiony wczoraj zwykle nadal nadaje. To daje ci więcej czasu niż w przypadku słuchawek."
+      ]
+    }
+  ],
+  "steps_title": "Jak znaleźć smartwatch w aplikacji Bluetooth Finder",
+  "steps": [
+    {
+      "title": "Zainstaluj Bluetooth Finder",
+      "description": "Pobierz aplikację z App Store (za darmo, 24,2 MB, iOS 17.1+)."
+    },
+    {
+      "title": "Zamknij aplikację producenta",
+      "description": "Wyłącz na chwilę synchronizację lub Bluetooth w aplikacji zegarka – niepołączony zegarek częściej nadaje i łatwiej go wykryć."
+    },
+    {
+      "title": "Rozpocznij skanowanie",
+      "description": "Szukaj nazwy modelu lub producenta: Xiaomi, Garmin, Fitbit, Huawei, Amazfit."
+    },
+    {
+      "title": "Idź za wskazówkami gorąco–zimno",
+      "description": "Przechodź z pokoju do pokoju, obserwując procent bliskości. Wybierz pomieszczenie z najwyższą wartością."
+    },
+    {
+      "title": "Przeszukaj miejsce przy „bardzo gorąco”",
+      "description": "Sprawdź torbę na siłownię, kieszenie, pościel, łazienkę i miejsca, gdzie zdejmujesz zegarek do ładowania."
+    }
+  ],
+  "tips": [
+    "Zegarki często giną w łazience, przy umywalce i na nocnej szafce – zacznij od nich.",
+    "Jeśli to Apple Watch, najpierw użyj Znajdź → Urządzenia → Odtwórz dźwięk.",
+    "W szatni siłowni wiele osób nosi zegarki – sprawdzaj nazwę i model, by śledzić właściwy.",
+    "Zegarek pod materacem lub w szufladzie ma słabszy sygnał – opuść iPhone’a niżej."
+  ],
+  "faq": [
+    {
+      "question": "Czy znajdę opaskę Mi Band iPhone’em?",
+      "answer": "Tak, jeśli jest naładowana i w zasięgu. Mi Band nadaje Bluetooth jak każda opaska, a Bluetooth Finder wykrywa ją bez aplikacji Xiaomi."
+    },
+    {
+      "question": "Czy można znaleźć zegarek Garmin lub Fitbit bez aplikacji producenta?",
+      "answer": "Tak. Aplikacja do szukania urządzeń Bluetooth odczytuje sygnał zegarka bezpośrednio, więc nie potrzebujesz połączenia z Garmin Connect ani Fitbit."
+    },
+    {
+      "question": "Jak długo zgubiony smartwatch będzie nadawał?",
+      "answer": "Zwykle tyle, ile starcza bateria – od jednego dnia do kilku tygodni, zależnie od modelu. Opaski sportowe wytrzymują zwykle dłużej niż smartwatche z dużym ekranem."
+    }
+  ],
+  "cta_title": "Twój zegarek nadal nadaje",
+  "cta_text": "Zeskanuj okolicę i idź za sygnałem do smartwatcha lub opaski. Za darmo, bez konfiguracji.",
+  "related": [
+    {
+      "url": "/pl/poradniki/skaner-bluetooth-iphone/",
+      "title": "Skaner Bluetooth na iPhone’a"
+    },
+    {
+      "url": "/pl/poradniki/zgubione-sluchawki-douszne/",
+      "title": "Zgubione słuchawki douszne"
+    },
+    {
+      "url": "/pl/poradniki/zgubiony-glosnik-bluetooth/",
+      "title": "Zgubiony głośnik Bluetooth"
+    }
+  ]
+}

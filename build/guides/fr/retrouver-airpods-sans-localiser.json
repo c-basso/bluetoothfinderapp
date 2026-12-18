@@ -1,0 +1,90 @@
+{
+  "priority": 2,
+  "en_slug": "find-airpods-without-find-my",
+  "breadcrumb": "Retrouver des AirPods sans « Localiser »",
+  "meta_title": "Retrouver des AirPods sans « Localiser » ni iCloud",
+  "meta_description": "AirPods absents de « Localiser », d'occasion ou sans iCloud ? Retrouvez-les en suivant leur signal Bluetooth avec l'iPhone. Méthode pas à pas.",
+  "keywords": "retrouver airpods sans localiser, localiser airpods sans localiser, airpods pas dans localiser, retrouver airpods sans icloud, airpods d'occasion perdus, airpods hors ligne localiser",
+  "h1": "Retrouver des AirPods sans « Localiser »",
+  "quick_answer": "Vous pouvez retrouver des AirPods perdus sans « Localiser » en suivant leur signal Bluetooth. Tant qu'ils sont hors du boîtier et chargés, ils émettent des signaux Bluetooth Low Energy d'une portée d'environ 10 à 30 mètres en intérieur. Une app de localisation Bluetooth sur iPhone lit l'intensité du signal en direct et vous guide jusqu'aux écouteurs – sans iCloud, sans compte Apple et sans que « Localiser » ait jamais été configuré.",
+  "sections": [
+    {
+      "title": "Pourquoi « Localiser » n'est souvent pas une option",
+      "paragraphs": [
+        "« Localiser » ne fonctionne qu'avec des AirPods associés à votre compte Apple avant la perte. Beaucoup de gens se retrouvent donc sans solution officielle :"
+      ],
+      "list": [
+        "« Localiser » n'a jamais été activé ou les AirPods ont été réinitialisés",
+        "Les AirPods sont d'occasion et encore associés au compte Apple de l'ancien propriétaire",
+        "Vous êtes déconnecté d'iCloud ou n'avez plus accès à votre compte",
+        "Les AirPods apparaissent « Hors ligne » ou « Aucune position trouvée » dans « Localiser »",
+        "Vous cherchez des AirPods jumelés à un téléphone Android ou à un ordinateur"
+      ]
+    },
+    {
+      "title": "Le signal est toujours là – il suffit d'un récepteur",
+      "paragraphs": [
+        "Aucune de ces situations n'empêche les AirPods d'émettre. C'est le signal Bluetooth qui les rend détectables, et il ne dépend pas du réseau d'Apple. Tant qu'un écouteur est hors du boîtier et chargé, il se signale plusieurs fois par seconde.",
+        "Une app de localisation Bluetooth transforme votre iPhone en récepteur de ces signaux. L'intensité du signal (RSSI) augmente de façon fiable à mesure que vous vous rapprochez : l'app vous dit donc, en Chaud et Froid, si chaque pas vous rapproche ou non."
+      ]
+    }
+  ],
+  "steps_title": "Retrouver des AirPods sans « Localiser », étape par étape",
+  "steps": [
+    {
+      "title": "Installez « Retrouver appareil Bluetooth »",
+      "description": "Gratuit dans l'App Store, 24,2 Mo, iOS 17.1+. Ni compte ni inscription – l'app fonctionne uniquement avec le scan Bluetooth en direct."
+    },
+    {
+      "title": "Scannez là où vous les aviez en dernier",
+      "description": "Commencez par la pièce la plus probable. Le scan affiche tous les appareils Bluetooth allumés à portée avec l'intensité de leur signal."
+    },
+    {
+      "title": "Repérez vos AirPods dans la liste",
+      "description": "Cherchez leur nom ou Apple comme fabricant dans les détails de l'appareil. Un appareil Apple sans nom au signal stable est un bon candidat."
+    },
+    {
+      "title": "Suivez le guidage chaud-froid",
+      "description": "Sélectionnez l'appareil et déplacez-vous lentement. Froid : cherchez ailleurs ; Chaud : vous vous rapprochez ; le pourcentage confirme la direction."
+    },
+    {
+      "title": "Fouillez le point chaud",
+      "description": "À Très chaud / au-delà de 90 %, arrêtez-vous et cherchez dans un rayon d'un mètre : sous les coussins, dans les poches de veste, entre les sièges de voiture, dans les sacs."
+    }
+  ],
+  "tips": [
+    "Si plusieurs appareils Apple apparaissent, rangez vos autres appareils connectés à l'iPhone dans un tiroir et relancez un scan.",
+    "Un scan depuis le centre de la pièce donne des valeurs plus claires que depuis la porte.",
+    "Dans un boîtier fermé, les AirPods n'émettent pas. Si vous avez le boîtier et qu'il ne manque qu'un écouteur, cette méthode retrouvera l'écouteur."
+  ],
+  "faq": [
+    {
+      "question": "Peut-on retrouver des AirPods associés au compte Apple de quelqu'un d'autre ?",
+      "answer": "Oui. La localisation Bluetooth ne touche pas au compte Apple : elle lit les signaux Bluetooth publics que les AirPods émettent quand ils sont allumés. Vous pouvez donc retrouver physiquement des AirPods achetés d'occasion."
+    },
+    {
+      "question": "Faut-il une connexion Internet ?",
+      "answer": "Non. Le scan Bluetooth s'effectue entièrement sur votre iPhone – même à la cave, dans un parking souterrain ou partout sans réseau."
+    },
+    {
+      "question": "Est-ce que ça marche si les AirPods sont dans le boîtier ?",
+      "answer": "Pas de façon fiable. Dans un boîtier fermé, les AirPods se mettent en veille et n'émettent plus. Si c'est tout le boîtier qui a disparu, lisez notre guide sur le boîtier AirPods."
+    }
+  ],
+  "cta_title": "Pas de « Localiser » ? Pas de problème.",
+  "cta_text": "Suivez le signal en direct de vos AirPods – sans compte et sans configuration. Gratuit dans l'App Store.",
+  "related": [
+    {
+      "url": "/fr/guides/retrouver-airpods-perdus/",
+      "title": "Retrouver des AirPods perdus"
+    },
+    {
+      "url": "/fr/guides/retrouver-boitier-airpods-perdu/",
+      "title": "Retrouver un boîtier AirPods perdu"
+    },
+    {
+      "url": "/fr/guides/retrouver-ecouteurs-sans-fil-perdus/",
+      "title": "Retrouver des écouteurs sans fil perdus"
+    }
+  ]
+}

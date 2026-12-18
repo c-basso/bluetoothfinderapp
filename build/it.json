@@ -131,6 +131,42 @@
     ]
   },
   "guides": {
+    "lang": "it",
+    "og_locale": "it_IT",
+    "date_locale": "it-IT",
+    "home_url": "/it/",
+    "guides_url": "/it/guide/",
+    "guides_path": "it/guide",
+    "site_name": "Bluetooth Finder",
+    "nav_name": "Trovare Cuffie Bluetooth",
+    "labels": {
+      "home": "Home",
+      "guides": "Guide",
+      "logo_alt": "Icona dell'app Trovare Cuffie Bluetooth",
+      "nav_cta": "Scarica",
+      "quick_answer": "Risposta rapida",
+      "tips_title": "Consigli per aumentare le probabilità",
+      "faq_title": "Domande frequenti",
+      "related_title": "Guide correlate",
+      "read_label": "Leggi la guida →",
+      "updated": "Ultimo aggiornamento",
+      "cta_button": "Scarica su App Store",
+      "cta_aria": "Scarica Trovare Cuffie Bluetooth su App Store"
+    },
+    "footer": {
+      "copyright": "© {year} Bluetooth Finder. Tutti i diritti riservati.",
+      "privacy_link": "Informativa sulla privacy",
+      "terms_link": "Termini di utilizzo"
+    },
+    "hub": {
+      "h1": "Guide: come ritrovare i tuoi dispositivi persi",
+      "meta_title": "Guide: come trovare un dispositivo Bluetooth perso",
+      "meta_description": "Guide passo passo per ritrovare AirPods, auricolari, cuffie, smartwatch o casse Bluetooth persi con l'iPhone – anche senza Dov'è.",
+      "intro_label": "Cosa trovi qui",
+      "intro": "Guide pratiche e oneste per ogni situazione: AirPods con o senza Dov'è, un solo auricolare perso, cuffie Sony, Bose e JBL, smartwatch, casse e batterie scariche. Ogni guida spiega cosa funziona davvero e ti mostra come ritrovare il tuo dispositivo con l'app Trovare Cuffie Bluetooth su iPhone.",
+      "cta_title": "Un'unica app per tutte le guide di questa pagina",
+      "cta_text": "Trovare Cuffie Bluetooth scansiona i segnali Bluetooth vicini e ti guida verso qualsiasi dispositivo acceso con la guida caldo-freddo e la percentuale di prossimità. Gratis, 24,2 MB, iOS 17.1+."
+    },
     "title": "Guide: ritrova il tuo dispositivo",
     "subtitle": "Guide passo passo per le situazioni più comuni: cosa funziona, cosa no, e come recuperare il tuo dispositivo.",
     "read_label": "Leggi la guida →",

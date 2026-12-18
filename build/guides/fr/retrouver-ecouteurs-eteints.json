@@ -1,0 +1,91 @@
+{
+  "priority": 4,
+  "en_slug": "find-dead-airpods",
+  "breadcrumb": "Retrouver des écouteurs éteints",
+  "meta_title": "AirPods sans batterie ou écouteurs éteints : que faire ?",
+  "meta_description": "AirPods déchargés ou écouteurs éteints ? Ce qui marche vraiment : dernière position connue, scans réguliers et recherche ciblée. La réponse honnête.",
+  "keywords": "localiser airpods sans batterie, retrouver écouteurs éteints, airpods déchargés perdus, retrouver airpods hors ligne, localiser casque éteint, appareil bluetooth éteint",
+  "h1": "Retrouver des écouteurs éteints ou des AirPods sans batterie",
+  "quick_answer": "Des écouteurs éteints ou complètement déchargés ne peuvent pas être localisés en direct : ils n'émettent plus de Bluetooth, donc aucune app – pas même « Localiser » – ne peut les détecter. Ce qui aide : consulter la dernière position connue dans « Localiser » ou dans l'app du fabricant et chercher à cet endroit ; relancer régulièrement un scan avec une app de localisation Bluetooth, car les appareils qui gardent un reste de batterie se réveillent brièvement ; et fouiller méthodiquement les cachettes habituelles. Ce guide détaille ces trois étapes.",
+  "sections": [
+    {
+      "title": "La physique honnête d'un appareil éteint",
+      "paragraphs": [
+        "Toutes les méthodes de recherche – « Localiser », localisation précise, émettre un son, scan Bluetooth – supposent que l'appareil émet un signal radio. Sans énergie, pas de signal ; sans signal, rien à détecter. Toute app qui promet de localiser en direct un AirPod complètement déchargé promet trop.",
+        "La recherche n'est pas vaine pour autant. Seule la stratégie change : on passe du suivi du signal à la réduction de la zone de recherche – et à la capacité de capter le signal dès qu'il revient."
+      ]
+    },
+    {
+      "title": "Éteint, déchargé ou simplement hors de portée ?",
+      "paragraphs": [
+        "Vérifiez d'abord si c'est vraiment la batterie. Des AirPods déchargés donnent des signes clairs : « Localiser » indique « Hors ligne » ou « Aucune position trouvée » avec une heure ancienne, « Émettre un son » échoue, ils n'apparaissent ni dans la liste Bluetooth ni dans le widget Batteries de l'iPhone, et un scan Bluetooth ne les trouve pas.",
+        "Si « Localiser » affiche une position en direct ou une heure récente comme « Maintenant » ou « Il y a 2 minutes », la batterie n'est pas vide : émettez un son et scannez immédiatement. Si la dernière heure remonte à plusieurs heures, partez du principe que la batterie s'est vidée à ce moment-là – ce lieu et cette heure définissent votre zone de recherche. Les casques Sony, Bose ou JBL, eux, s'éteignent généralement automatiquement 5 à 30 minutes après la fin de la musique et se trouvent presque toujours à une ou deux pièces de l'endroit où vous les avez utilisés."
+      ]
+    },
+    {
+      "title": "Trois choses qui marchent vraiment",
+      "paragraphs": [
+        "Un : la dernière position connue. Si « Localiser » était configuré, il a enregistré l'endroit où les AirPods étaient connectés pour la dernière fois ; beaucoup d'apps de fabricants (Sony, Bose, JBL) enregistrent au moins l'heure de la dernière connexion. Ce lieu est votre zone de recherche.",
+        "Deux : le reste de batterie. Une batterie « vide » récupère souvent un peu après une pause, et des AirPods remis brièvement dans un boîtier chargé émettent de nouveau. Scanner la zone toutes les quelques heures avec une app de localisation Bluetooth ne coûte rien et réussit souvent.",
+        "Trois : les probabilités. Les écouteurs déchargés réapparaissent toujours aux mêmes endroits : dans le linge (vérifiez le tambour de la machine à laver !), dans les interstices du canapé et de la voiture, dans les poches de veste et de sac, sous le lit et dans les chaussures. Cherchez là en premier."
+      ]
+    }
+  ],
+  "steps_title": "La marche à suivre avec « Retrouver appareil Bluetooth »",
+  "steps": [
+    {
+      "title": "Notez la dernière position",
+      "description": "Ouvrez « Localiser » → Appareils → vos AirPods (ou l'app du fabricant de votre casque). Notez l'heure et le lieu de la dernière connexion, même si « Hors ligne » est affiché."
+    },
+    {
+      "title": "Scannez sur place avec l'app",
+      "description": "Lancez un scan Bluetooth à la dernière position connue. Si l'appareil a encore un peu de batterie et est allumé, il apparaît dans la liste – suivez immédiatement le guidage chaud-froid."
+    },
+    {
+      "title": "Fouillez méthodiquement",
+      "description": "Pas de signal ? Vérifiez les endroits les plus probables : coussins, sacs, linge, sous les meubles, rails de sièges de voiture et doublures de sacs."
+    },
+    {
+      "title": "Relancez des scans régulièrement",
+      "description": "Répétez le scan matin et soir pendant quelques jours. Une brève récupération de la batterie, ou quelqu'un qui déplace ou rallume les écouteurs, fait revenir le signal."
+    },
+    {
+      "title": "Préparez-vous pour la prochaine fois",
+      "description": "Gardez une app de localisation Bluetooth installée et activez les alertes d'oubli dans « Localiser ». Un appareil qui émet encore se retrouve en quelques minutes au lieu de quelques jours."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Peut-on localiser des AirPods avec 0 % de batterie ?",
+      "answer": "Pas en direct. À 0 %, les AirPods n'émettent plus aucun signal. « Localiser » peut seulement afficher la dernière position enregistrée avant l'extinction ; c'est là qu'il faut chercher."
+    },
+    {
+      "question": "« Localiser » indique « Hors ligne » : mes AirPods sont-ils déchargés ?",
+      "answer": "Le plus souvent, oui – ou ils sont dans un boîtier fermé, ou hors de portée de tout appareil Apple. Regardez l'heure de la dernière position : si elle date de plusieurs heures, la batterie s'est probablement vidée à ce moment-là."
+    },
+    {
+      "question": "Un casque Bluetooth éteint peut-il être détecté ?",
+      "answer": "Non. Un casque éteint (souvent par extinction automatique après quelques minutes sans musique) n'émet rien. Cherchez près du dernier lieu d'utilisation et relancez un scan si quelqu'un a pu le rallumer."
+    },
+    {
+      "question": "Mes AirPods sont-ils passés à la machine à laver ?",
+      "answer": "C'est l'une des cachettes les plus fréquentes. Vérifiez le tambour, le filtre et les poches du linge. Des AirPods lavés réémettent parfois une fois secs et rechargés – mais leur fonctionnement n'est plus garanti."
+    }
+  ],
+  "cta_title": "Soyez prêt dès que le signal revient",
+  "cta_text": "Gardez « Retrouver appareil Bluetooth » sur votre iPhone : dès que vos écouteurs se réveillent, un scan les trouve. Gratuit dans l'App Store.",
+  "related": [
+    {
+      "url": "/fr/guides/retrouver-airpods-perdus/",
+      "title": "Retrouver des AirPods perdus"
+    },
+    {
+      "url": "/fr/guides/retrouver-casque-bluetooth-perdu/",
+      "title": "Retrouver un casque ou des écouteurs Bluetooth"
+    },
+    {
+      "url": "/fr/guides/retrouver-un-airpod-perdu/",
+      "title": "Retrouver un seul AirPod perdu"
+    }
+  ]
+}

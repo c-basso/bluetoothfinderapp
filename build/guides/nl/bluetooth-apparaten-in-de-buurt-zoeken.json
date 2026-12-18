@@ -1,0 +1,81 @@
+{
+  "priority": 9,
+  "en_slug": "bluetooth-scanner-iphone",
+  "breadcrumb": "Bluetooth-apparaten in de buurt",
+  "meta_title": "Bluetooth-apparaten in de buurt zoeken met je iPhone (scanner)",
+  "meta_description": "Bluetooth-apparaten zoeken op je iPhone: zie alle apparaten in de buurt met signaalsterkte, fabrikant en model – meer dan Instellingen je laat zien.",
+  "keywords": "bluetooth apparaten zoeken, bluetooth apparaat zoeken, bluetooth apparaten in de buurt, bluetooth scanner iphone, bluetooth scanner app, verborgen bluetooth apparaten vinden, bluetooth apparaten opsporen",
+  "h1": "Bluetooth-apparaten in de buurt zoeken met je iPhone",
+  "quick_answer": "In Instellingen → Bluetooth toont je iPhone alleen gekoppelde apparaten en apparaten in koppelmodus, niet het hele plaatje. Een bluetooth-scanner-app zoals Bluetooth Apparaat Zoeker toont alle apparaten die in de buurt uitzenden – met naam, fabrikant, model en live signaalsterkte. Zo vind je verloren apparaten terug, herken je onbekende apparaten en zie je wat er om je heen echt uitzendt.",
+  "sections": [
+    {
+      "title": "Wat je iPhone-instellingen je niet laten zien",
+      "paragraphs": [
+        "iOS houdt de bluetooth-lijst in Instellingen bewust kort: je gekoppelde apparaten en accessoires in koppelmodus. Om je heen zenden echter veel meer apparaten uit: oortjes in rust, smartwatches, tv’s, fitnesstrackers, speakers en apparaten van anderen. Niets daarvan zie je in Instellingen.",
+        "Een scanner-app luistert naar dezelfde bluetooth low energy-meldingen die je iPhone toch al ontvangt en toont ze allemaal: elk apparaat, de signaalsterkte en de herkenningsgegevens, als het apparaat die meestuurt."
+      ]
+    },
+    {
+      "title": "Wat je met een volledige scan kunt doen",
+      "paragraphs": [
+        "De scanlijst is in veel dagelijkse situaties handig:"
+      ],
+      "list": [
+        "Verloren apparaten vinden: je oortjes of horloge herkennen in de lijst en opsporen via de signaalsterkte",
+        "Onbekende apparaten herkennen: fabrikant en model verraden wat er achter een naamloos signaal zit",
+        "Een ruimte controleren: zien wat er uitzendt in een vakantiehuis, hotelkamer of vergaderruimte – ook verborgen bluetooth-apparaten",
+        "Bevestigen dat een apparaat aan staat: zendt het uit, dan is het aan en binnen bereik – dat verkleint elke zoektocht meteen",
+        "Het signaal volgen: stijgt de sterkte terwijl je loopt, dan kom je dichter bij de bron"
+      ]
+    }
+  ],
+  "steps_title": "Zo zoek je bluetooth-apparaten met Bluetooth Apparaat Zoeker",
+  "steps": [
+    {
+      "title": "Open de app en scan",
+      "description": "Bluetooth Apparaat Zoeker begint meteen: alle apparaten die binnen bereik uitzenden, verschijnen in een live lijst."
+    },
+    {
+      "title": "Lees de signaalsterkte",
+      "description": "De sterkste signalen zijn fysiek het dichtstbij. Je eigen apparaten in je zak staan bovenaan, verre apparaten onderaan."
+    },
+    {
+      "title": "Bekijk de apparaatgegevens",
+      "description": "Tik op een item om naam, fabrikant en model te zien, als die beschikbaar zijn – meestal genoeg om precies te weten wat het is."
+    },
+    {
+      "title": "Spoor het apparaat op",
+      "description": "Kies een apparaat en gebruik de warm-koudindicator en het nabijheidspercentage om er recht naartoe te lopen."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Waarom toont mijn iPhone niet alle bluetooth-apparaten in Instellingen?",
+      "answer": "Dat is zo bedoeld: Instellingen toont alleen gekoppelde apparaten en accessoires in koppelmodus. Om alle signalen in de buurt te zien, heb je een scanner-app nodig die bluetooth low energy-meldingen rechtstreeks leest."
+    },
+    {
+      "question": "Ziet een bluetooth-scanner ook apparaten die niet in koppelmodus staan?",
+      "answer": "Ja, daar is hij juist voor. De meeste bluetooth-apparaten melden zich voortdurend als ze aan staan, niet alleen bij het koppelen. Een scanner toont die meldingen met signaalsterkte en apparaatgegevens."
+    },
+    {
+      "question": "Is scannen naar bluetooth-apparaten legaal en privé?",
+      "answer": "Ja. De scan ontvangt passief openbare meldingen die apparaten bewust voor iedereen uitzenden – dezelfde signalen die je telefoon toch al voortdurend verwerkt. De app maakt geen verbinding met andermans apparaten en verandert niets. De scan draait op je iPhone."
+    }
+  ],
+  "cta_title": "Zie wat er om je heen uitzendt",
+  "cta_text": "Scan alle bluetooth-apparaten in de buurt met signaalsterkte, fabrikant en model. Gratis, 24,2 MB.",
+  "related": [
+    {
+      "url": "/nl/gidsen/bluetooth-koptelefoon-kwijt/",
+      "title": "Bluetooth-koptelefoon kwijt"
+    },
+    {
+      "url": "/nl/gidsen/smartwatch-kwijt/",
+      "title": "Smartwatch of fitnesstracker kwijt"
+    },
+    {
+      "url": "/nl/gidsen/airpods-kwijt-terugvinden/",
+      "title": "AirPods kwijt? Zo vind je ze terug"
+    }
+  ]
+}

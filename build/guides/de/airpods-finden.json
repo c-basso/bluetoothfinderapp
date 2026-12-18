@@ -1,0 +1,85 @@
+{
+  "priority": 1,
+  "en_slug": "how-to-find-lost-airpods",
+  "breadcrumb": "AirPods finden",
+  "meta_title": "AirPods finden: verlorene AirPods orten (mit & ohne „Wo ist?“)",
+  "meta_description": "AirPods verloren? So findest du sie: Standort in „Wo ist?“ prüfen und dem Live-Bluetooth-Signal bis in Griffweite folgen – auch ganz ohne „Wo ist?“.",
+  "keywords": "airpods finden, airpods verloren, airpods suchen, airpods orten, verlorene airpods finden, airpods in der wohnung verloren, airpods mit iphone finden",
+  "h1": "AirPods finden: So spürst du verlorene AirPods auf",
+  "quick_answer": "War „Wo ist?“ aktiviert, öffne zuerst die „Wo ist?“-App: Sie zeigt deine AirPods auf einer Karte und kann einen Ton abspielen, solange sie außerhalb des Case sind und Akku haben. Ist „Wo ist?“ nicht verfügbar, zeigt nur einen alten Standort oder ist der Ton zu leise, nimm eine Bluetooth-Finder-App: AirPods senden im eingeschalteten Zustand ein Bluetooth-Signal, und wenn du dessen Stärke folgst, landest du direkt bei ihnen.",
+  "sections": [
+    {
+      "title": "Starte mit „Wo ist?“ – und kenne seine Grenzen",
+      "paragraphs": [
+        "Für AirPods, die mit deinem iPhone verknüpft sind, ist Apples „Wo ist?“ der erste Schritt: „Wo ist?“ → Geräte → deine AirPods, Karte ansehen und „Ton abspielen“ tippen, wenn sie in der Nähe sind. AirPods Pro 2 und neuer bieten sogar eine genaue Suche mit Richtungspfeil.",
+        "In drei typischen Situationen hilft „Wo ist?“ aber nicht weiter. Der Kartenstandort ist meist nur auf Gebäudeebene genau – welches Sofakissen, verrät er nicht. Der Ton ist leise und funktioniert nicht, wenn die AirPods im Case liegen. Und wurden die AirPods nie in „Wo ist?“ eingerichtet, gehören sie zu einem anderen Apple Account (gebraucht gekauft) oder stehen auf „Offline“, kann die App nichts tun."
+      ]
+    },
+    {
+      "title": "Warum das Bluetooth-Signal findet, was „Wo ist?“ nicht kann",
+      "paragraphs": [
+        "Solange AirPods außerhalb des Case sind und Akku haben, sendet jeder Ohrhörer Bluetooth-Low-Energy-Signale. Sie reichen in Innenräumen etwa 10–30 Meter weit, und ihre Stärke nimmt deutlich zu, je näher du kommst.",
+        "Eine Bluetooth-Finder-App liest dieses Signal direkt – ohne Apple Account, ohne Einrichtung und ohne „Wo ist?“-Netzwerk. Deshalb ist sie das praktische Werkzeug für die letzten 30 Meter: „Wo ist?“ bringt dich ins richtige Zimmer, das Signal zum richtigen Kissen."
+      ]
+    }
+  ],
+  "steps_title": "So findest du deine AirPods mit „Verlorenes Gerät finden“",
+  "steps": [
+    {
+      "title": "App laden und öffnen",
+      "description": "Installiere „Verlorenes Gerät finden“ aus dem App Store (kostenlos, 24,2 MB, iOS 17.1+) und erlaube den Bluetooth-Zugriff, wenn die App danach fragt."
+    },
+    {
+      "title": "Geräte in der Nähe scannen",
+      "description": "Starte einen Scan. Alle eingeschalteten Bluetooth-Geräte in Reichweite erscheinen mit ihrer Live-Signalstärke in einer Liste – such deine AirPods nach Namen."
+    },
+    {
+      "title": "AirPods auswählen",
+      "description": "Tippe deine AirPods in der Liste an. Zeigen sie keinen Namen, prüf in den Details, ob als Hersteller Apple angegeben ist."
+    },
+    {
+      "title": "Langsam durch den Bereich gehen",
+      "description": "Geh durch die Räume, in denen du sie zuletzt hattest. Die Anzeige wechselt von Kalt über Warm zu Heiß, je stärker das Signal wird."
+    },
+    {
+      "title": "Bei Sehr heiß zugreifen",
+      "description": "Zeigt die App Sehr heiß und liegt die Nähe in Prozent über 90 %, sind deine AirPods in Griffweite: Sieh unter Kissen, in Taschen, Rucksäcken und unter Möbeln nach."
+    }
+  ],
+  "tips": [
+    "Such Raum für Raum, merk dir den höchsten Prozentwert in jedem Raum und konzentrier dich auf den besten.",
+    "Halte das iPhone in verschiedenen Höhen: Das Signal ist am stärksten, wenn nichts zwischen dir und dem Gerät steht.",
+    "Im geschlossenen Case schlafen AirPods. Vermutest du sie im Case, prüf den letzten bekannten Standort in „Wo ist?“.",
+    "Such möglichst bald: Ein AirPod außerhalb des Case sendet, bis sein Akku leer ist."
+  ],
+  "faq": [
+    {
+      "question": "Kann ich verlorene AirPods ohne die „Wo ist?“-App finden?",
+      "answer": "Ja, solange sie außerhalb des Case sind und Akku haben. AirPods senden Bluetooth-Signale, deren Stärke eine Finder-App verfolgen kann – ohne „Wo ist?“-Einrichtung und ohne iCloud-Konto."
+    },
+    {
+      "question": "Aus welcher Entfernung kann man verlorene AirPods erkennen?",
+      "answer": "Die Bluetooth-Reichweite liegt in Innenräumen meist bei 10–30 Metern, je nach Wänden und Störquellen. Im Freien ohne Hindernisse kann sie größer sein. Erscheint nichts, geh in den nächsten Raum und scanne erneut."
+    },
+    {
+      "question": "Müssen die AirPods Akku haben, damit man sie findet?",
+      "answer": "Ja. Ein komplett leerer AirPod sendet nicht mehr, und keine App – auch „Wo ist?“ nicht – kann ihn live erkennen. Könnte der Akku leer sein, such am letzten bekannten Standort in „Wo ist?“ und scanne zwischendurch erneut."
+    }
+  ],
+  "cta_title": "Deine AirPods sind sehr wahrscheinlich gerade in Reichweite",
+  "cta_text": "Scanne sie und folge der Heiß-Kalt-Anzeige, bis du sie vor dir hast. Kostenlos, ohne Einrichtung.",
+  "related": [
+    {
+      "url": "/de/ratgeber/airpods-finden-ohne-wo-ist/",
+      "title": "AirPods finden ohne „Wo ist?“"
+    },
+    {
+      "url": "/de/ratgeber/einzelnen-airpod-finden/",
+      "title": "Einzelnen AirPod finden"
+    },
+    {
+      "url": "/de/ratgeber/ausgeschaltete-kopfhoerer-finden/",
+      "title": "Ausgeschaltete Kopfhörer finden"
+    }
+  ]
+}

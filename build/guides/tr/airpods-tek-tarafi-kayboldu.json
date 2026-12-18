@@ -1,0 +1,85 @@
+{
+  "priority": 3,
+  "en_slug": "find-one-lost-airpod",
+  "breadcrumb": "AirPods'un tek tarafı",
+  "meta_title": "AirPods'un tek tarafı kayboldu: nasıl bulunur",
+  "meta_description": "AirPods'un tek tarafını mı kaybettiniz? Her kulaklık kendi Bluetooth sinyalini yayar. Sağ veya sol AirPods'u iPhone ile adım adım bulun.",
+  "keywords": "airpods tek tarafı kayboldu, airpods sağ teki kayboldu, airpods sol teki kayboldu, tek airpods bulma, kulaklığın tek tarafı kayboldu",
+  "h1": "AirPods'un tek tarafı kayboldu – nasıl bulunur",
+  "quick_answer": "AirPods'un her tarafı, kutu dışında ve şarjlı olduğu sürece kendi Bluetooth sinyalini yayar. Diğer tarafı kutuya koyup kapağı kapatın ki sinyali karıştırmasın; ardından Bluetooth Finder ile çevrenizi tarayın ve sıcak–soğuk yönlendirmesini izleyin – kaybolan tarafa çok yaklaştığınızda yakınlık yüzdesi hızla yükselir.",
+  "sections": [
+    {
+      "title": "Bul uygulaması tek kulaklık için ne yapabilir",
+      "paragraphs": [
+        "Bul uygulamasında sesi yalnızca sol ya da yalnızca sağ kulaklıkta çalabilirsiniz – AirPods Apple Hesabınıza bağlıysa ve o kulaklığın pili varsa iyi bir ilk adımdır.",
+        "Ancak ses kısıktır ve tek bir kulaklık koltuk arasına, mont cebine ya da yatak örtüsüne kolayca saklanır; orada sesi duymazsınız. Harita en fazla binayı gösterir. İşte burada, ses olmasa bile kulaklığın yaymaya devam ettiği Bluetooth sinyali devreye girer."
+      ]
+    },
+    {
+      "title": "Diğer taraf neden kutuda olmalı",
+      "paragraphs": [
+        "İki taraf da aynı adla yayın yapar. Diğeri yanınızdaysa uygulama, aradığınız yerine onun güçlü sinyalini gösterebilir.",
+        "Elinizdeki tarafı kutuya koyup kapağı kapatın – kapalı kutudaki AirPods yayını durdurur. Böylece listede yalnızca kaybolan taraf kalır ve yüzdedeki her değişiklik ona aittir."
+      ]
+    }
+  ],
+  "steps_title": "Bluetooth Finder ile AirPods'un tek tarafını bulma",
+  "steps": [
+    {
+      "title": "Diğer tarafı kutuya koyun",
+      "description": "Elinizdeki AirPods'u kutuya koyup kapağı kapatın; listede yalnızca kaybolanın sinyali kalsın."
+    },
+    {
+      "title": "Bluetooth Finder'ı açın",
+      "description": "Uygulamayı App Store'dan indirin (ücretsiz, 24,2 MB, iOS 17.1+) ve kulaklığı en son kullandığınız yerde taramayı başlatın."
+    },
+    {
+      "title": "Listeden AirPods'u seçin",
+      "description": "Kaybolan taraf AirPods'unuzun adıyla ya da üretici olarak Apple ile görünür."
+    },
+    {
+      "title": "Alanı adım adım daraltın",
+      "description": "Birkaç adımda bir durarak yavaşça yürüyün. Göstergenin ılıktan sıcağa döndüğü yöne gidin."
+    },
+    {
+      "title": "„Çok sıcak”ta alçakta arayın",
+      "description": "%90'ın üzerinde kulaklık elinizin altındadır – koltuk aralarına, yatağın altına, ceplere ve mont kapüşonuna bakın."
+    }
+  ],
+  "tips": [
+    "Yerde veya koltukta duran kulaklığın sinyali daha zayıftır – yüzde artmayı bıraktığında iPhone'u aşağı indirin.",
+    "Hemen arayın: tek bir kulaklığın pili küçüktür ve birkaç saat sonra yayını durdurur.",
+    "Şapka, atkı veya sweatshirt çıkardığınız yerlere de bakın – kulaklıklar en çok o anda düşer.",
+    "Bulamazsanız Apple, tek bir AirPods kulaklığını ücretli olarak değiştirir."
+  ],
+  "faq": [
+    {
+      "question": "AirPods'un tek tarafı sinyal yayar mı?",
+      "answer": "Evet. Her kulaklığın kendi Bluetooth modülü vardır ve kutu dışında, şarjlıyken yayın yapar – bu yüzden tarayıcı onu ayrıca algılayabilir."
+    },
+    {
+      "question": "Uygulamada sol ve sağ taraf nasıl ayırt edilir?",
+      "answer": "İki taraf da aynı adla yayın yapar. En kolayı elinizdeki tarafı kapalı kutuya koymaktır – o zaman listedeki tek AirPods sinyali kaybolan tarafa aittir."
+    },
+    {
+      "question": "Kulaklığın şarjı bittiyse ne olur?",
+      "answer": "Şarjı bitmiş bir kulaklık yayın yapmaz ve canlı olarak bulunamaz. Bul uygulamasındaki son bilinen konumun çevresinde arayın ve ara ara yeniden tarayın."
+    }
+  ],
+  "cta_title": "Küçük kulaklık, güçlü ipucu",
+  "cta_text": "Çevrenizi tarayın ve yakınlık yüzdesinin sizi kaybolan tarafa götürmesine izin verin. Ücretsiz, kurulum yok.",
+  "related": [
+    {
+      "url": "/tr/rehberler/kaybolan-airpods-nasil-bulunur/",
+      "title": "Kaybolan AirPods nasıl bulunur"
+    },
+    {
+      "url": "/tr/rehberler/sarji-biten-airpods-bulma/",
+      "title": "Şarjı biten veya kapalı AirPods"
+    },
+    {
+      "url": "/tr/rehberler/airpods-kutusu-bulma/",
+      "title": "AirPods kutusu kayboldu"
+    }
+  ]
+}

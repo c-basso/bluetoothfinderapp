@@ -77,6 +77,42 @@
     ]
   },
   "guides": {
+    "lang": "pt-BR",
+    "og_locale": "pt_BR",
+    "date_locale": "pt-BR",
+    "home_url": "/pt/",
+    "guides_url": "/pt/guias/",
+    "guides_path": "pt/guias",
+    "site_name": "Bluetooth Finder",
+    "nav_name": "Localizar Bluetooth Perdido",
+    "labels": {
+      "home": "Início",
+      "guides": "Guias",
+      "logo_alt": "Ícone do app Localizar Bluetooth Perdido",
+      "nav_cta": "Baixar o app",
+      "quick_answer": "Resposta rápida",
+      "tips_title": "Dicas para aumentar as chances",
+      "faq_title": "Perguntas frequentes",
+      "related_title": "Guias relacionados",
+      "read_label": "Ler o guia →",
+      "updated": "Última atualização",
+      "cta_button": "Baixar na App Store",
+      "cta_aria": "Baixar Localizar Bluetooth Perdido na App Store"
+    },
+    "footer": {
+      "copyright": "© {year} Bluetooth Finder. Todos os direitos reservados.",
+      "privacy_link": "Política de Privacidade",
+      "terms_link": "Termos de Uso"
+    },
+    "hub": {
+      "h1": "Guias: como encontrar aparelhos perdidos",
+      "meta_title": "Guias: como encontrar fone Bluetooth, AirPods e smartwatch perdidos",
+      "meta_description": "Guias passo a passo para achar com o iPhone AirPods, fones sem fio, headphones, smartwatches e caixas de som perdidos – inclusive aparelhos fora do app Buscar.",
+      "intro_label": "O que você encontra aqui",
+      "intro": "Guias práticos e honestos para cada situação: AirPods com ou sem o app Buscar, um lado do fone perdido, fones JBL, Sony e QCY, smartwatches, caixas de som e bateria descarregada. Cada guia explica o que funciona de verdade e mostra como localizar o aparelho com o app Localizar Bluetooth Perdido no iPhone.",
+      "cta_title": "Um app para todos os guias desta página",
+      "cta_text": "O Localizar Bluetooth Perdido faz a varredura dos sinais Bluetooth próximos e leva você até qualquer aparelho ligado com a indicação quente e frio e a porcentagem de proximidade. Grátis, 24,2 MB, iOS 17.1+."
+    },
     "title": "Guias: como achar o seu aparelho",
     "subtitle": "Guias passo a passo para as situações mais comuns: o que funciona, o que não funciona e como recuperar o seu aparelho.",
     "read_label": "Ler o guia →",

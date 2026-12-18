@@ -1,0 +1,84 @@
+{
+  "priority": 3,
+  "en_slug": "find-one-lost-airpod",
+  "breadcrumb": "Eén AirPod kwijt",
+  "meta_title": "Eén AirPod kwijt? Zo vind je je linker of rechter oortje",
+  "meta_description": "Eén AirPod kwijt? Elk oortje zendt zijn eigen bluetooth-signaal uit. Zo spoor je je linker of rechter AirPod op met je iPhone – stap voor stap.",
+  "keywords": "één airpod kwijt, een airpod kwijt, airpod oortje kwijt, linker airpod kwijt, rechter airpod kwijt, losse airpod vinden, airpod pro oortje kwijt",
+  "h1": "Eén AirPod kwijt? Zo vind je het losse oortje terug",
+  "quick_answer": "Een losse AirPod vind je het snelst door zijn eigen bluetooth-signaal te volgen. Leg het oortje dat je nog hebt in de case en sluit het deksel, zodat alleen het verloren oortje uitzendt. Scan dan met een bluetooth finder-app en volg de warm-koudindicator: buiten de case en met batterij zendt elke AirPod los uit, ook als de andere al in de case zit. In Zoek mijn kun je bovendien een geluid afspelen op alleen de linker of rechter AirPod.",
+  "sections": [
+    {
+      "title": "Waarom één oortje lastiger is",
+      "paragraphs": [
+        "Een losse AirPod is klein, wit en stil. Hij rolt onder de bank, verdwijnt in een capuchon of glijdt tussen de autostoelen. Het geluid van Zoek mijn is bij één oortje nog zachter, en op de kaart zie je vaak alleen dat het ‘ergens bij je huis’ ligt.",
+        "Het goede nieuws: elke AirPod heeft een eigen bluetooth-chip en zendt zelfstandig uit. Ook als je het andere oortje nog hebt, is het verloren exemplaar gewoon in de lucht – zolang het batterij heeft."
+      ]
+    },
+    {
+      "title": "De truc: zet het andere oortje stil",
+      "paragraphs": [
+        "Leg de AirPod die je nog hebt in de case en sluit het deksel. Dan zendt alleen nog het verloren oortje uit, en alles wat de app als je AirPods ziet, komt van het oortje dat je zoekt.",
+        "Werk daarna rustig: één kamer tegelijk, iPhone laag bij de grond in de buurt van banken, bedden en tassen. Een AirPod op de vloer geeft een duidelijk sterker signaal als je iPhone ook laag is."
+      ]
+    }
+  ],
+  "steps_title": "Zo vind je één AirPod met Bluetooth Apparaat Zoeker",
+  "steps": [
+    {
+      "title": "Leg het andere oortje in de case",
+      "description": "Sluit het deksel, zodat alleen de verloren AirPod nog uitzendt."
+    },
+    {
+      "title": "Start een scan",
+      "description": "Open Bluetooth Apparaat Zoeker en start een scan. Zoek je AirPods in de lijst, of een Apple-apparaat met een duidelijk signaal."
+    },
+    {
+      "title": "Kies het apparaat",
+      "description": "Tik erop om het nabijheidspercentage en de warm-koudindicator te openen."
+    },
+    {
+      "title": "Loop laag en langzaam",
+      "description": "Houd je iPhone laag bij banken, bedden en de vloer. Het signaal van een AirPod op de grond wordt veel sterker als je iPhone dichtbij komt."
+    },
+    {
+      "title": "Zoek binnen een meter",
+      "description": "Bij Extra heet en meer dan 90 % ligt het oortje binnen handbereik: in kussens, kieren, zakken of tussen de autostoelen."
+    }
+  ],
+  "tips": [
+    "Gebruik in Zoek mijn Speel geluid af en zet dan alleen de linker of rechter AirPod aan – dat is in een stille kamer soms net genoeg.",
+    "Kijk ook in je capuchon, je kraag en je jaszak: een AirPod valt vaak bij het uittrekken van een jas.",
+    "Vind je het oortje niet, dan kun je bij Apple een losse vervangende AirPod kopen."
+  ],
+  "faq": [
+    {
+      "question": "Zendt een losse AirPod uit als de andere in de case zit?",
+      "answer": "Ja. Elke AirPod zendt zelfstandig uit zolang hij buiten de case is en batterij heeft. Zit het andere oortje in de gesloten case, dan komt het signaal dat je ziet alleen van het verloren oortje."
+    },
+    {
+      "question": "Kan ik in Zoek mijn alleen de linker of rechter AirPod laten piepen?",
+      "answer": "Ja. Bij Speel geluid af kun je één kant dempen, zodat alleen de verloren AirPod geluid maakt. Het geluid is wel zacht en werkt niet als de batterij leeg is."
+    },
+    {
+      "question": "Hoe lang blijft een losse AirPod uitzenden?",
+      "answer": "Buiten de case houdt een AirPod het in rust doorgaans een paar uur vol, afhankelijk van model en batterijconditie. Zoek dus zo snel mogelijk."
+    }
+  ],
+  "cta_title": "Je oortje zendt nog uit. Volg het signaal.",
+  "cta_text": "Scan, kies je AirPod en volg de warm-koudindicator tot hij binnen handbereik ligt. Gratis, zonder instellen.",
+  "related": [
+    {
+      "url": "/nl/gidsen/airpods-kwijt-terugvinden/",
+      "title": "AirPods kwijt? Zo vind je ze terug"
+    },
+    {
+      "url": "/nl/gidsen/airpods-case-kwijt/",
+      "title": "AirPods-case kwijt"
+    },
+    {
+      "url": "/nl/gidsen/lege-airpods-vinden/",
+      "title": "Lege of uitgeschakelde AirPods vinden"
+    }
+  ]
+}

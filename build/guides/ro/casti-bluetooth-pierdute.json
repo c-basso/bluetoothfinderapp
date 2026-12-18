@@ -1,0 +1,85 @@
+{
+  "priority": 5,
+  "en_slug": "find-lost-bluetooth-headphones",
+  "breadcrumb": "Căști Bluetooth pierdute",
+  "meta_title": "Cum găsești căștile Bluetooth pierdute (Sony, JBL, Bose)",
+  "meta_description": "Am pierdut căștile: iată cum găsești cu iPhone-ul căști Bluetooth Sony, JBL, Bose sau Beats după semnalul Bluetooth – chiar dacă nu sunt în Găsire.",
+  "keywords": "cum găsesc căștile bluetooth pierdute, am pierdut căștile, căști bluetooth pierdute, cum găsești căștile pierdute, căști sony pierdute, căști jbl pierdute, căști over-ear pierdute, aplicație găsire căști",
+  "h1": "Cum găsești căștile Bluetooth pierdute",
+  "quick_answer": "Dacă sunt pornite și în rază, le găsești după semnalul Bluetooth. Orice căști pornite – Sony, JBL, Bose, Beats, Sennheiser – emit un semnal care crește pe măsură ce te apropii. Scanează zona cu Bluetooth Finder, alege căștile din listă și urmează indicațiile cald–rece până când procentul de apropiere trece de 90%.",
+  "sections": [
+    {
+      "title": "De ce majoritatea căștilor nu sunt în aplicația Găsire",
+      "paragraphs": [
+        "Aplicația Găsire de la Apple funcționează cu AirPods, unele căști Beats și puține accesorii certificate pentru rețeaua Găsire. Căștile Sony, JBL, Bose sau Sennheiser de obicei nu apar acolo, iar aplicațiile producătorilor arată cel mult locul ultimei conectări la telefon.",
+        "De aceea, când cauți „am pierdut căștile”, dai mai ales de sfaturi care se opresc la aplicația Găsire. Dacă ale tale nu sunt acolo, ai nevoie de o metodă care funcționează cu orice marcă: semnalul Bluetooth."
+      ]
+    },
+    {
+      "title": "Cum te duce semnalul la căști",
+      "paragraphs": [
+        "Căștile Bluetooth pornite emit regulat semnal – mai ales când nu sunt conectate la telefon și caută o conexiune. În interior, acesta ajunge la 10–30 de metri.",
+        "Bluetooth Finder îți arată acest semnal cu nume, producător și model, apoi îi transformă puterea în procent de apropiere și în treptele rece, călduț, cald, foarte cald. Căștile over-ear au antene mai mari decât cele in-ear, așa că le detectezi de obicei de la o distanță mai mare."
+      ]
+    }
+  ],
+  "steps_title": "Cum găsești căștile cu Bluetooth Finder",
+  "steps": [
+    {
+      "title": "Deconectează căștile de la telefon",
+      "description": "În Configurări → Bluetooth, deconectează căștile (fără să le ștergi). Căștile neconectate emit mai des și sunt mai ușor de detectat."
+    },
+    {
+      "title": "Deschide Bluetooth Finder",
+      "description": "Descarcă aplicația din App Store (gratuit, 24,2 MB, iOS 17.1+) și pornește scanarea."
+    },
+    {
+      "title": "Găsește căștile în listă",
+      "description": "Caută numele modelului (de ex. WH-1000XM5, Tune 510BT, QC45) sau producătorul – Sony, JBL, Bose."
+    },
+    {
+      "title": "Urmează indicațiile cald–rece",
+      "description": "Treci dintr-o cameră în alta. Acolo unde indicatorul trece de la rece la cald, ești mai aproape."
+    },
+    {
+      "title": "Caută în jur la „foarte cald”",
+      "description": "Peste 90%, căștile sunt chiar lângă tine – verifică sub perne, după canapea, în rucsac și în dulap."
+    }
+  ],
+  "tips": [
+    "Dacă au oprire automată, caută repede – după câteva minute fără conexiune se pot opri.",
+    "Verifică aplicația producătorului (de ex. Sony Headphones Connect): uneori arată locul ultimei conectări.",
+    "Căștile over-ear pornite, aflate în husă sau rucsac, emit în continuare – materialul slăbește semnalul doar puțin.",
+    "Când procentul nu mai crește, schimbă înălțimea iPhone-ului și rotește-te încet pe loc."
+  ],
+  "faq": [
+    {
+      "question": "Pot găsi căști care nu sunt în aplicația Găsire?",
+      "answer": "Da, dacă sunt pornite și în rază. Bluetooth Finder citește semnalul Bluetooth al oricărei mărci – nu are nevoie de înregistrare în Găsire sau de un cont la producător."
+    },
+    {
+      "question": "Trebuie să fie căștile asociate cu iPhone-ul meu?",
+      "answer": "Nu. Scannerul vede orice dispozitiv Bluetooth pornit din rază. Deconectarea căștilor de la telefon chiar ajută adesea, pentru că încep să emită mai des."
+    },
+    {
+      "question": "Cum găsesc căștile oprite?",
+      "answer": "Căștile oprite nu emit, așa că nu pot fi găsite în timp real. Verifică ultimul loc de conectare în aplicația producătorului și caută acolo metodic."
+    }
+  ],
+  "cta_title": "Găsește-ți căștile – de orice marcă",
+  "cta_text": "Scanează zona și urmează semnalul până la căștile Sony, JBL, Bose sau Beats. Gratuit, fără configurare.",
+  "related": [
+    {
+      "url": "/ro/ghiduri/casti-wireless-pierdute/",
+      "title": "Căști wireless pierdute"
+    },
+    {
+      "url": "/ro/ghiduri/airpods-descarcate-cum-le-gasesti/",
+      "title": "Căști descărcate sau oprite"
+    },
+    {
+      "url": "/ro/ghiduri/scanner-bluetooth-iphone/",
+      "title": "Scanner Bluetooth pentru iPhone"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "priority": 4,
+  "en_slug": "find-dead-airpods",
+  "breadcrumb": "Lege AirPods vinden",
+  "meta_title": "Lege of uitgeschakelde AirPods vinden: wat werkt nog?",
+  "meta_description": "AirPods of oortjes kwijt met een lege batterij? Eerlijk antwoord: live opsporen kan niet. Dit helpt wél – laatste locatie, opnieuw scannen en slim zoeken.",
+  "keywords": "lege airpods vinden, airpods kwijt batterij leeg, airpods offline vinden, uitgeschakelde oortjes vinden, uitgeschakelde koptelefoon vinden, uitgeschakeld bluetooth apparaat vinden",
+  "h1": "Lege of uitgeschakelde AirPods en oortjes vinden",
+  "quick_answer": "Uitgeschakelde oortjes of AirPods met een helemaal lege batterij kun je niet live opsporen: ze zenden geen bluetooth meer uit, dus geen enkele app – ook Zoek mijn niet – kan ze zien. Wat wel helpt: de laatst bekende locatie in Zoek mijn of de app van de fabrikant bekijken en daar zoeken; regelmatig opnieuw scannen met een bluetooth-finder, omdat apparaten met een restje batterij even wakker worden; en de bekende verstopplekken systematisch doorzoeken. Deze gids legt alle drie uit.",
+  "sections": [
+    {
+      "title": "De eerlijke natuurkunde van een uitgeschakeld apparaat",
+      "paragraphs": [
+        "Elke zoekmethode – Zoek mijn, Nauwkeurig zoeken, geluid afspelen, bluetooth-scan – gaat ervan uit dat het apparaat een radiosignaal uitzendt. Geen stroom, geen signaal; geen signaal, niets te zien. Elke app die belooft een helemaal lege AirPod live te vinden, belooft te veel.",
+        "Zoeken is daarom niet zinloos. De strategie verandert alleen: van het signaal volgen naar het zoekgebied verkleinen – en het signaal meteen oppikken zodra het terugkomt."
+      ]
+    },
+    {
+      "title": "Leeg, uit of alleen buiten bereik?",
+      "paragraphs": [
+        "Controleer eerst of de batterij echt het probleem is. Lege AirPods geven duidelijke signalen: Zoek mijn toont Offline of Geen locatie gevonden met een oudere tijd, Speel geluid af lukt niet, ze ontbreken in de bluetooth-lijst en in de batterijwidget van je iPhone, en een bluetooth-scan vindt ze niet.",
+        "Toont Zoek mijn een live locatie of een recente tijd als ‘Nu’ of ‘2 minuten geleden’, dan is de batterij niet leeg: speel een geluid af en scan meteen. Ligt de laatste tijd uren terug, ga er dan van uit dat de batterij toen leeg raakte – die plek en tijd zijn je zoekgebied. Koptelefoons van Sony, Bose of JBL schakelen meestal na 5–30 minuten zonder muziek automatisch uit en liggen dan bijna altijd binnen een of twee kamers van waar je ze het laatst gebruikte."
+      ]
+    },
+    {
+      "title": "Drie dingen die echt werken",
+      "paragraphs": [
+        "Eén: de laatst bekende locatie. Stond Zoek mijn aan, dan heeft het opgeslagen waar de AirPods het laatst verbonden waren; veel fabrikant-apps (Sony, Bose, JBL) slaan minstens het tijdstip van de laatste verbinding op. Die plek is je zoekgebied.",
+        "Twee: het restje batterij. ‘Lege’ batterijen herstellen na een pauze vaak een beetje, en AirPods die even in een opgeladen case komen, zenden weer uit. Het gebied om de paar uur scannen met een bluetooth-finder kost niets en werkt vaak.",
+        "Drie: de kans. Lege oortjes duiken steeds op dezelfde plekken op: in de was (check de trommel van de wasmachine!), in kieren van bank en auto, in jas- en tasvakken, onder het bed en in schoenen. Zoek daar eerst."
+      ]
+    }
+  ],
+  "steps_title": "Zo zoek je lege of uitgeschakelde oortjes met Bluetooth Apparaat Zoeker",
+  "steps": [
+    {
+      "title": "Noteer de laatste locatie",
+      "description": "Open Zoek mijn → Apparaten → je AirPods (of de app van je koptelefoon). Noteer tijd en plek van de laatste verbinding, ook als er Offline staat."
+    },
+    {
+      "title": "Scan daar met de app",
+      "description": "Start op de laatst bekende plek een bluetooth-scan. Heeft het apparaat nog wat batterij en staat het aan, dan verschijnt het in de lijst – volg meteen de warm-koudindicator."
+    },
+    {
+      "title": "Zoek systematisch",
+      "description": "Geen signaal? Check de meest waarschijnlijke plekken: kussens, tassen, de was, onder meubels, de rails van autostoelen en tasvoering."
+    },
+    {
+      "title": "Scan regelmatig opnieuw",
+      "description": "Herhaal de scan een paar dagen ’s ochtends en ’s avonds. Een kort batterijherstel of iemand die de oortjes verplaatst of aanzet, brengt het signaal terug."
+    },
+    {
+      "title": "Wees voorbereid op de volgende keer",
+      "description": "Houd een bluetooth-finder geïnstalleerd en zet in Zoek mijn meldingen bij achterlaten aan. Apparaten die nog uitzenden, vind je in minuten in plaats van dagen."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Toont Zoek mijn mijn AirPods als de batterij leeg is?",
+      "answer": "Het toont waar ze het laatst verbonden waren, met tijd – niet waar ze nu zijn. Lege AirPods kunnen geen geluid afspelen en hun locatie niet bijwerken. Zoek dus rond de laatst bekende locatie en scan opnieuw met een bluetooth-finder voor het geval ze wakker worden."
+    },
+    {
+      "question": "Kun je een uitgeschakeld bluetooth-apparaat opsporen?",
+      "answer": "Niet live. Een uitgeschakeld apparaat zendt geen signaal uit, dus live opsporen is voor elke app natuurkundig onmogelijk. Wat wel kan: de laatst bekende locatie, en opnieuw scannen zodra het apparaat weer aangaat – bijvoorbeeld als iemand het vindt of het aan een oplader komt."
+    },
+    {
+      "question": "Hoe lang gaat de batterij van verloren AirPods mee?",
+      "answer": "Een oortje buiten de case houdt het in rust, afhankelijk van model en batterijconditie, zo’n 5–7 uur. In een opgeladen case blijven ze wekenlang geladen – maar een gesloten case zendt niet uit, dus zoek die via de locatie, niet via het signaal."
+    },
+    {
+      "question": "Heeft scannen nog zin als het apparaat al dagen uit staat?",
+      "answer": "Ja, af en toe. Komen de oortjes terug in een opgeladen case, zet iemand de koptelefoon aan of maakt de restspanning een apparaat even wakker, dan ziet de scan het. 30 seconden scannen kost niets."
+    }
+  ],
+  "cta_title": "Klaar voor het moment dat het signaal terugkomt",
+  "cta_text": "Installeer Bluetooth Apparaat Zoeker nu, zodat je het apparaat ziet zodra het weer uitzendt. Gratis, zonder instellen.",
+  "related": [
+    {
+      "url": "/nl/gidsen/airpods-kwijt-terugvinden/",
+      "title": "AirPods kwijt? Zo vind je ze terug"
+    },
+    {
+      "url": "/nl/gidsen/bluetooth-koptelefoon-kwijt/",
+      "title": "Bluetooth-koptelefoon kwijt"
+    },
+    {
+      "url": "/nl/gidsen/airpods-case-kwijt/",
+      "title": "AirPods-case kwijt"
+    }
+  ]
+}

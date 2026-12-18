@@ -1,0 +1,93 @@
+{
+  "priority": 5,
+  "en_slug": "find-lost-bluetooth-headphones",
+  "breadcrumb": "Encontrar auriculares Bluetooth perdidos",
+  "meta_title": "¿Perdiste tus audífonos? Encuentra JBL, Sony o Bose, aun apagados",
+  "meta_description": "¿Los auriculares JBL, Sony o Bose se pueden rastrear? No salen en Buscar, pero encendidos tu iPhone sigue su señal Bluetooth. ¿Apagados? Mira aquí primero.",
+  "keywords": "encontrar auriculares bluetooth perdidos, cómo encontrar auriculares bluetooth apagados, encontrar audífonos bluetooth perdidos, app para encontrar audífonos bluetooth, rastrear auriculares bose, auriculares sony perdidos, encontrar auriculares beats",
+  "h1": "Cómo encontrar auriculares Bluetooth perdidos",
+  "quick_answer": "La mayoría de los auriculares (o audífonos) Bluetooth, como Sony, Bose, JBL, Sennheiser y muchos Beats, no están en la red Buscar de Apple, así que no hay mapa que consultar. Pero mientras están encendidos emiten una señal Bluetooth con un alcance de 10–30 metros en interiores. Una app buscadora Bluetooth en tu iPhone rastrea la intensidad de esa señal y te guía hasta los auriculares con indicaciones de frío y calor.",
+  "sections": [
+    {
+      "title": "Por qué la mayoría de los auriculares no tienen «Buscar»",
+      "paragraphs": [
+        "La red Buscar de Apple cubre los dispositivos de audio de Apple y una lista corta de accesorios certificados. Casi todo lo demás, incluidos la mayoría de los auriculares de gama alta de Sony, Bose y Sennheiser, no tiene ningún rastreo en red. Algunas apps de las marcas muestran la hora de la última conexión, pero nada que te guíe hasta el dispositivo.",
+        "Lo que sí tienen todos los auriculares Bluetooth es la radio. Unos auriculares encendidos emiten por Bluetooth de forma continua (así los encuentra tu móvil para conectarse), y muchos siguen encendidos horas después de dejarlos: los temporizadores de apagado automático suelen ir de 15 minutos a varias horas, y muchos modelos vienen configurados para no apagarse."
+      ]
+    },
+    {
+      "title": "Los auriculares son fáciles de rastrear por la señal",
+      "paragraphs": [
+        "Comparados con un solo auricular in-ear, los de diadema son el mejor caso: antenas más grandes, más potencia de emisión y baterías de 30–60 horas. Si estaban encendidos cuando los perdiste, es muy probable que sigan emitiendo ahora mismo.",
+        "La señal también lleva datos de identidad útiles, como el nombre (a menudo «WH-1000XM5» o «Bose QC»), el fabricante y el modelo, así que puedes confirmar que rastreas tus auriculares y no el altavoz del vecino."
+      ]
+    },
+    {
+      "title": "Cómo encontrar auriculares apagados",
+      "paragraphs": [
+        "Primero, la respuesta honesta: unos auriculares apagados no transmiten nada, así que ninguna app puede detectarlos en directo, ni un escáner Bluetooth ni Buscar. Lo que sí puedes hacer es reducir la zona de búsqueda y detectarlos en cuanto se enciendan.",
+        "Empieza por el momento y el lugar. Tu iPhone y la mayoría de las apps de las marcas (Bose, Sony, JBL) saben cuándo se conectaron por última vez: relaciona ese momento con dónde estabas. El apagado automático suele activarse entre 5 y 30 minutos después de que pare la música, así que los auriculares casi siempre están a una o dos habitaciones de donde los usaste por última vez, o adonde fuiste justo después.",
+        "Después, revisa los sitios habituales: bolsillos de bolsos y mochilas, asientos y bolsillos de las puertas del coche, debajo de la cama, el sofá, los cajones del escritorio, las taquillas del gimnasio y los percheros. Los auriculares que se están cargando suelen seguir siendo detectables, así que mira también cerca de los cargadores.",
+        "Por último, sigue escaneando. Si alguien los mueve, pulsa un botón o los enchufa, se encienden y vuelven a emitir. Un escaneo de 30 segundos con Buscador Bluetooth Perdido en cada habitación sospechosa los mostrará en la lista en cuanto eso ocurra."
+      ]
+    }
+  ],
+  "steps_title": "Encuentra tus auriculares con la app",
+  "steps": [
+    {
+      "title": "Instala y escanea",
+      "description": "Descarga Buscador Bluetooth Perdido desde App Store (gratis, iOS 17.1+), ábrelo e inicia un escaneo donde crees que dejaste los auriculares."
+    },
+    {
+      "title": "Localiza tu modelo en la lista",
+      "description": "Los auriculares suelen aparecer con el nombre del modelo. Si el nombre es genérico, mira el fabricante y el modelo en los detalles del dispositivo."
+    },
+    {
+      "title": "Selecciónalos y sigue el frío y calor",
+      "description": "Recorre la zona despacio. El indicador se calienta a medida que la señal se hace más fuerte; el porcentaje de proximidad confirma que vas bien."
+    },
+    {
+      "title": "Localiza el punto exacto",
+      "description": "Con Muy caliente / 90 %+, los tienes al alcance de la mano. Revisa bolsos, cajones del escritorio, los asientos traseros del coche, taquillas del gimnasio y percheros."
+    }
+  ],
+  "tips": [
+    "Si no aparece nada, puede que los auriculares se hayan apagado solos. Busca donde los usaste por última vez y, la próxima vez, encuéntralos antes de que salte el temporizador.",
+    "Muchos auriculares también emiten mientras se cargan: no descartes el cable de carga detrás del escritorio.",
+    "En una oficina llena de dispositivos Bluetooth, usa el campo del fabricante para descartar monitores, ratones y aparatos de otras personas."
+  ],
+  "faq": [
+    {
+      "question": "¿Se pueden rastrear unos auriculares Bose perdidos?",
+      "answer": "En un mapa, no. Los auriculares Bose no forman parte de la red Buscar de Apple y la app de Bose no ofrece localización en directo. Mientras estén encendidos y a unos 10–30 metros, puedes rastrear su señal Bluetooth con una app buscadora y llegar hasta ellos."
+    },
+    {
+      "question": "¿Puedo usar Buscar de Apple para auriculares Sony o Bose?",
+      "answer": "No. Los auriculares que no son de Apple no forman parte de la red Buscar (Beats es la principal excepción). Para todos los demás, rastrear la señal Bluetooth en directo es la forma de localizarlos físicamente."
+    },
+    {
+      "question": "¿Y si mis auriculares se apagaron solos?",
+      "answer": "Unos auriculares apagados no emiten y ninguna app puede detectarlos. Mira cuándo se conectaron por última vez a tu iPhone, busca a una o dos habitaciones de ese punto y vuelve a escanear con regularidad: si alguien los mueve o los enchufa, se encenderán y aparecerán en la lista."
+    },
+    {
+      "question": "¿A qué distancia tengo que estar para detectarlos?",
+      "answer": "Normalmente a 10–30 metros en interiores, más o menos el tamaño de un piso o de una zona de oficina. Pasa de una habitación a otra mientras escaneas; en cuanto estén a tu alcance, aparecerán en la lista."
+    }
+  ],
+  "cta_title": "Con baterías de 30–60 horas, seguramente siguen encendidos",
+  "cta_text": "Escanea ahora, elige tus auriculares en la lista y sigue la señal hasta donde los dejaste.",
+  "related": [
+    {
+      "url": "/es/guias/encontrar-auriculares-inalambricos-perdidos/",
+      "title": "Encontrar auriculares inalámbricos perdidos"
+    },
+    {
+      "url": "/es/guias/escaner-bluetooth-iphone/",
+      "title": "Escáner Bluetooth para iPhone"
+    },
+    {
+      "url": "/es/guias/como-encontrar-airpods-perdidos/",
+      "title": "Cómo encontrar AirPods perdidos"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "priority": 10,
+  "en_slug": "find-lost-airpods-case",
+  "breadcrumb": "Estojo do AirPods perdido",
+  "meta_title": "Estojo do AirPods perdido: como encontrar? Resposta honesta",
+  "meta_description": "Perdeu o estojo do AirPods? Quando dá para localizar, quando não dá e o que fazer – com o app Buscar e um scanner Bluetooth no iPhone.",
+  "keywords": "estojo do airpods perdido, como encontrar estojo do airpods, case do airpods perdido, perdi o estojo do airpods, estojo airpods pro perdido, estojo de carregamento airpods",
+  "h1": "Estojo do AirPods perdido – como encontrar",
+  "quick_answer": "Depende do modelo e do que está dentro. O estojo dos AirPods Pro 2 e mais novos tem alto-falante próprio e pode ser localizado no app Buscar. Um estojo fechado com os fones dentro normalmente não transmite nada, e um estojo padrão vazio não tem transmissor ativo. Se a tampa estiver aberta ou os fones estiverem perto, o Localizar Bluetooth Perdido detecta os AirPods e leva você até o estojo.",
+  "sections": [
+    {
+      "title": "Quais estojos dá para localizar",
+      "paragraphs": [
+        "O estojo de carregamento dos AirPods Pro 2, AirPods 4 com cancelamento de ruído e modelos mais novos tem módulo próprio da rede Buscar e alto-falante: no app Buscar você vê ele separado no mapa e pode reproduzir um som. É o melhor caminho se você tem um desses modelos.",
+        "Estojos mais antigos (AirPods 1–3, AirPods Pro de 1ª geração) não transmitem sozinhos. Só dá para descobrir onde estão de forma indireta – pelos fones, quando estão dentro com a tampa aberta, ou pela última localização, quando o estojo se conectou ao iPhone pela última vez."
+      ]
+    },
+    {
+      "title": "Quando o scanner Bluetooth ajuda",
+      "paragraphs": [
+        "Com o estojo aberto, os AirPods acordam e transmitem sinal Bluetooth – aí o Localizar Bluetooth Perdido detecta eles, e você chega ao estojo com a indicação quente e frio. O mesmo vale se os fones caíram do estojo e estão por perto.",
+        "Sendo honesto: um estojo fechado com os fones dentro ou um estojo antigo vazio é invisível para qualquer scanner. Nesse caso, ajudam a última localização no app Buscar e uma busca com método no lugar."
+      ]
+    }
+  ],
+  "steps_title": "Como procurar o estojo do AirPods com o Localizar Bluetooth Perdido",
+  "steps": [
+    {
+      "title": "Confira o app Buscar",
+      "description": "Buscar > Dispositivos: nos AirPods Pro 2 e mais novos, o estojo aparece separado – reproduza um som nele."
+    },
+    {
+      "title": "Instale o Localizar Bluetooth Perdido",
+      "description": "Baixe o app na App Store (grátis, 24,2 MB, iOS 17.1+)."
+    },
+    {
+      "title": "Inicie a varredura",
+      "description": "Se os AirPods estiverem no estojo aberto ou perto dele, aparecem na lista com a Apple como fabricante."
+    },
+    {
+      "title": "Siga a indicação quente e frio",
+      "description": "Escolha os AirPods e vá para onde o indicador muda de frio para quente."
+    },
+    {
+      "title": "Se nada aparecer, procure com método",
+      "description": "Comece pela última localização: bolsas, bolsos de casacos, carro, frestas do sofá – e repita a varredura de vez em quando."
+    }
+  ],
+  "tips": [
+    "O estojo costuma sumir junto com o casaco ou a bolsa – confira todos os bolsos, inclusive os internos.",
+    "Se você tem os fones e perdeu só o estojo, a Apple oferece a troca paga apenas do estojo.",
+    "Depois de achar, ative no app Buscar o aviso de item deixado para trás, se o seu modelo tiver.",
+    "No carro, o estojo gosta de cair embaixo dos bancos e nos porta-objetos das portas."
+  ],
+  "faq": [
+    {
+      "question": "O estojo fechado do AirPods transmite sinal?",
+      "answer": "Os estojos antigos, não. Um estojo fechado com os fones dentro normalmente coloca os fones em repouso. A exceção são os estojos dos AirPods Pro 2 e modelos mais novos, que podem ser localizados no app Buscar."
+    },
+    {
+      "question": "Dá para encontrar um estojo do AirPods vazio?",
+      "answer": "Um estojo vazio de modelos antigos não tem transmissor ativo, então o scanner não detecta. Ajudam a última localização no app Buscar e uma busca com método."
+    },
+    {
+      "question": "Dá para comprar só o estojo do AirPods?",
+      "answer": "Sim, a Apple oferece a troca paga do estojo de carregamento perdido para a maioria dos modelos de AirPods."
+    }
+  ],
+  "cta_title": "Fones perto do estojo? Você acha",
+  "cta_text": "Faça a varredura – se os AirPods estiverem transmitindo, eles levam você até o estojo. Grátis, sem configurar.",
+  "related": [
+    {
+      "url": "/pt/guias/como-encontrar-airpods-perdidos/",
+      "title": "Como encontrar AirPods perdidos"
+    },
+    {
+      "url": "/pt/guias/encontrar-airpods-descarregado/",
+      "title": "AirPods descarregado ou desligado"
+    },
+    {
+      "url": "/pt/guias/perdi-um-lado-do-airpods/",
+      "title": "Perdi um lado do AirPods"
+    }
+  ]
+}

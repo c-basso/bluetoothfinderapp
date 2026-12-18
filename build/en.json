@@ -131,6 +131,42 @@
     ]
   },
   "guides": {
+    "lang": "en",
+    "og_locale": "en_US",
+    "date_locale": "en-US",
+    "home_url": "/",
+    "guides_url": "/guides/",
+    "guides_path": "guides",
+    "site_name": "Bluetooth Finder",
+    "nav_name": "Bluetooth Finder",
+    "labels": {
+      "home": "Home",
+      "guides": "Guides",
+      "logo_alt": "Find Bluetooth Device app icon",
+      "nav_cta": "Get the App",
+      "quick_answer": "Quick answer",
+      "tips_title": "Tips That Improve Your Odds",
+      "faq_title": "Frequently Asked Questions",
+      "related_title": "Related Guides",
+      "read_label": "Read the guide →",
+      "updated": "Last updated",
+      "cta_button": "Download on App Store",
+      "cta_aria": "Download Find Bluetooth Device from the App Store"
+    },
+    "footer": {
+      "copyright": "© {year} Bluetooth Finder. All rights reserved.",
+      "privacy_link": "Privacy Policy",
+      "terms_link": "Terms of Service"
+    },
+    "hub": {
+      "h1": "Lost Device Guides",
+      "meta_title": "Lost Bluetooth Device Guides – AirPods, Earbuds, Headphones",
+      "meta_description": "Step-by-step guides for finding lost AirPods, earbuds, headphones, smartwatches and speakers with your iPhone — including devices that aren't in Find My.",
+      "intro_label": "What's here",
+      "intro": "Practical, honest guides for every lost-device situation: AirPods with or without Find My, a single missing earbud, non-Apple headphones and earbuds, smartwatches, speakers, and dead batteries. Each guide explains what actually works and walks you through finding the device with the Find Bluetooth Device app on iPhone.",
+      "cta_title": "One app for every guide on this page",
+      "cta_text": "Find Bluetooth Device scans nearby Bluetooth signals and guides you to any powered-on device with hot–cold feedback and a proximity percentage. Free, 24.2 MB, iOS 17.1+."
+    },
     "title": "Guides: Find Your Exact Device",
     "subtitle": "Step-by-step guides for the most common lost-device situations — what works, what doesn't, and how to get your gear back.",
     "read_label": "Read the guide →",

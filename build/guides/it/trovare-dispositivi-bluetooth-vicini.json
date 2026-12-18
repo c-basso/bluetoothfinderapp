@@ -1,0 +1,81 @@
+{
+  "priority": 9,
+  "en_slug": "bluetooth-scanner-iphone",
+  "breadcrumb": "Trovare dispositivi Bluetooth vicini",
+  "meta_title": "Come trovare un dispositivo Bluetooth vicino con l'iPhone",
+  "meta_description": "Come cercare un dispositivo Bluetooth con l'iPhone: vedi tutti i dispositivi vicini con nome, produttore, modello e intensità del segnale.",
+  "keywords": "come trovare un dispositivo bluetooth, come cercare un dispositivo bluetooth, ricerca dispositivi bluetooth, dispositivi bluetooth vicini, scanner bluetooth iphone, trova dispositivo bluetooth, rilevare dispositivi bluetooth nascosti, localizzatore bluetooth",
+  "h1": "Come trovare un dispositivo Bluetooth vicino con l'iPhone",
+  "quick_answer": "In Impostazioni → Bluetooth l'iPhone mostra solo i dispositivi abbinati e quelli in modalità abbinamento – non il quadro completo. Un'app scanner Bluetooth come Trovare Cuffie Bluetooth mostra tutti i dispositivi che trasmettono nelle vicinanze, con nome, produttore, modello e intensità del segnale in tempo reale. Così puoi trovare un dispositivo Bluetooth perso, riconoscere dispositivi sconosciuti e vedere cosa trasmette davvero intorno a te.",
+  "sections": [
+    {
+      "title": "Cosa non ti mostrano le Impostazioni dell'iPhone",
+      "paragraphs": [
+        "iOS mantiene volutamente corto l'elenco Bluetooth delle Impostazioni: i tuoi dispositivi abbinati e gli accessori in modalità abbinamento. Intorno a te però trasmettono molti altri dispositivi: auricolari in stop, smartwatch, TV, fitness tracker, casse e dispositivi di altre persone. Niente di tutto questo compare nelle Impostazioni.",
+        "Un'app scanner ascolta gli stessi segnali Bluetooth Low Energy che il tuo iPhone riceve comunque e li mostra tutti: ogni dispositivo, l'intensità del suo segnale e le informazioni identificative quando il dispositivo le trasmette."
+      ]
+    },
+    {
+      "title": "Cosa puoi fare con una scansione completa",
+      "paragraphs": [
+        "L'elenco della scansione è utile in molte situazioni quotidiane:"
+      ],
+      "list": [
+        "Trovare un dispositivo perso: individuare auricolari o orologio nell'elenco e localizzarli grazie all'intensità del segnale",
+        "Riconoscere un dispositivo sconosciuto: produttore e modello rivelano cosa si nasconde dietro un segnale senza nome",
+        "Controllare una stanza: vedere cosa trasmette in una casa vacanze, una camera d'albergo o una sala riunioni – inclusi dispositivi Bluetooth nascosti",
+        "Confermare che un dispositivo è attivo: se trasmette, è acceso e nel raggio d'azione – e la ricerca si restringe subito",
+        "Osservare il segnale: se l'intensità aumenta mentre cammini, ti stai avvicinando alla fonte"
+      ]
+    }
+  ],
+  "steps_title": "Cercare i dispositivi vicini con Trovare Cuffie Bluetooth",
+  "steps": [
+    {
+      "title": "Apri l'app e scansiona",
+      "description": "Trovare Cuffie Bluetooth rileva subito: tutti i dispositivi che trasmettono nel raggio d'azione compaiono in un elenco in tempo reale."
+    },
+    {
+      "title": "Leggi in base all'intensità del segnale",
+      "description": "I segnali più forti sono fisicamente i più vicini. I dispositivi nella tua tasca sono in alto, quelli lontani in basso."
+    },
+    {
+      "title": "Guarda i dettagli del dispositivo",
+      "description": "Tocca una voce per vedere nome, produttore e modello quando disponibili – di solito basta per capire esattamente di cosa si tratta."
+    },
+    {
+      "title": "Localizza il dispositivo che cerchi",
+      "description": "Seleziona un dispositivo e usa la guida caldo-freddo e la percentuale di prossimità per andare dritto dove si trova."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Perché il mio iPhone non mostra tutti i dispositivi Bluetooth nelle Impostazioni?",
+      "answer": "È voluto: le Impostazioni di iOS mostrano solo i dispositivi abbinati e gli accessori in modalità abbinamento. Per vedere tutti i segnali vicini serve un'app scanner che legga direttamente i segnali Bluetooth Low Energy."
+    },
+    {
+      "question": "Uno scanner Bluetooth vede i dispositivi che non sono in modalità abbinamento?",
+      "answer": "Sì, è proprio il suo compito. La maggior parte dei dispositivi Bluetooth si annuncia di continuo quando è accesa, non solo durante l'abbinamento. Uno scanner mostra questi segnali con la loro intensità e i dettagli del dispositivo."
+    },
+    {
+      "question": "Scansionare i dispositivi Bluetooth è legale e rispetta la privacy?",
+      "answer": "Sì. La scansione riceve passivamente segnali pubblici che i dispositivi trasmettono volontariamente a tutti – gli stessi che il tuo telefono elabora di continuo. L'app non si collega ai dispositivi altrui e non modifica nulla. La scansione avviene sul tuo iPhone."
+    }
+  ],
+  "cta_title": "Vedi tutto ciò che trasmette intorno a te",
+  "cta_text": "Scansiona, riconosci e localizza qualsiasi dispositivo Bluetooth vicino. Gratis su App Store.",
+  "related": [
+    {
+      "url": "/it/guide/come-ritrovare-airpods-persi/",
+      "title": "Come ritrovare gli AirPods persi"
+    },
+    {
+      "url": "/it/guide/trovare-smartwatch-perso/",
+      "title": "Trovare uno smartwatch perso"
+    },
+    {
+      "url": "/it/guide/trovare-cuffie-bluetooth-perse/",
+      "title": "Come trovare cuffie Bluetooth perse"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "priority": 3,
+  "breadcrumb": "Find One Lost AirPod",
+  "meta_title": "Lost One AirPod? How to Find a Single Missing Earbud",
+  "meta_description": "One AirPod missing? Each earbud broadcasts its own Bluetooth signal while charged. Track it with your iPhone using hot–cold signal guidance — step-by-step guide.",
+  "keywords": "find one lost airpod, lost one airpod, find single airpod, lost left airpod, lost right airpod, find missing earbud",
+  "h1": "How to Find One Lost AirPod",
+  "quick_answer": "A single AirPod can be found because each earbud broadcasts its own Bluetooth signal while it's out of the case and charged. Use Find My's Play Sound if the AirPods were registered (it can chirp the missing bud individually), and use a Bluetooth finder app to follow the earbud's signal strength when the sound is too quiet, muffled by a cushion, or Find My isn't an option.",
+  "sections": [
+    {
+      "title": "The Single-Earbud Problem",
+      "paragraphs": [
+        "Losing one AirPod is the most common AirPods loss — a bud falls out on the couch, slips into a jacket pocket, or rolls under the car seat. It's also the hardest to find by ear: a lone earbud is tiny, usually lands somewhere padded, and its speaker faces a random direction. The Play Sound chirp gets absorbed by exactly the fabrics it tends to fall into.",
+        "The good news: each AirPod is an independent Bluetooth transmitter. The left and right buds advertise separately, so the missing one keeps announcing itself as long as it has charge — typically several hours of standby after falling out."
+      ]
+    },
+    {
+      "title": "Sound First, Signal Second",
+      "paragraphs": [
+        "If your AirPods are in Find My, try Play Sound first and mute the earbud you still have so only the lost one chirps. Walk the area in silence and listen.",
+        "If you can't hear it — or Find My isn't available — switch to signal tracking. Signal strength doesn't care about cushions: it rises as you get physically closer, whether the bud is inside a sofa, a shoe, or a coat pocket."
+      ]
+    }
+  ],
+  "steps_title": "Track the Missing Earbud by Signal",
+  "steps": [
+    {
+      "title": "Keep the found earbud in its case",
+      "description": "Close the case with the remaining bud inside. It stops broadcasting, so the only AirPods signal left in the room is the lost one."
+    },
+    {
+      "title": "Scan with Find Bluetooth Device",
+      "description": "Open the app and scan. Your lost AirPod appears in the device list with its live signal strength."
+    },
+    {
+      "title": "Select it and start moving",
+      "description": "Walk a slow loop of the room. Watch the hot–cold indicator: Cold means wrong direction, Hot means keep going."
+    },
+    {
+      "title": "Zero in with the percentage",
+      "description": "The proximity percentage climbs as you approach. At 90%+, the earbud is within about an arm's reach of where you're standing."
+    },
+    {
+      "title": "Search low and soft",
+      "description": "Single earbuds end up low: between cushions, under furniture edges, in shoes, in the car seat rails. Sweep the hotspot with your hand."
+    }
+  ],
+  "tips": [
+    "Search the room where it disconnected first — your iPhone kept a connection until the bud went out of range.",
+    "A lone AirPod on standby can broadcast for hours, but not days. Search the same day if you can.",
+    "If the signal is strong everywhere in a small room, check pockets of clothes you wore — the bud may be moving with you."
+  ],
+  "faq": [
+    {
+      "question": "Can Find My locate just one AirPod?",
+      "answer": "Yes, if the AirPods were registered before the loss. Put the found earbud in the case, and Find My will show and chirp only the missing one. Without Find My, Bluetooth signal tracking is the alternative."
+    },
+    {
+      "question": "Does one AirPod broadcast a different signal than the pair?",
+      "answer": "Each earbud advertises independently over Bluetooth Low Energy. A finder app sees the missing bud as its own signal source, so you can track it even while the other bud is put away."
+    },
+    {
+      "question": "What if I lost one AirPod outside?",
+      "answer": "Retrace your route while scanning. Bluetooth reaches farther outdoors — often 30+ meters with a clear line of sight — so walk the path slowly and watch for the signal to appear, then follow the hot–cold guidance."
+    }
+  ],
+  "cta_title": "That earbud is still broadcasting",
+  "cta_text": "Put the found bud in its case, scan, and follow the signal to the missing one.",
+  "related": [
+    {
+      "url": "/guides/how-to-find-lost-airpods/",
+      "title": "How to Find Lost AirPods"
+    },
+    {
+      "url": "/guides/find-airpods-without-find-my/",
+      "title": "Find AirPods Without Find My"
+    },
+    {
+      "url": "/guides/find-dead-airpods/",
+      "title": "Find Dead AirPods"
+    }
+  ],
+  "es_slug": "encontrar-un-airpod-perdido"
+}

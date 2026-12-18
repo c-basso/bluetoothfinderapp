@@ -1,0 +1,85 @@
+{
+  "priority": 6,
+  "en_slug": "find-lost-earbuds",
+  "breadcrumb": "Tai nghe không dây",
+  "meta_title": "Tai nghe không dây bị mất: tìm Galaxy Buds, Xiaomi, JBL",
+  "meta_description": "Mất tai nghe không dây Galaxy Buds, Xiaomi, JBL hay AirPods? Đây là cách tìm bằng iPhone qua tín hiệu Bluetooth – một cách cho mọi hãng.",
+  "keywords": "tai nghe không dây bị mất, tìm tai nghe không dây, tai nghe tws bị mất, galaxy buds bị mất, tai nghe xiaomi bị mất, mất 1 bên tai nghe không dây",
+  "h1": "Cách tìm tai nghe không dây bị mất",
+  "quick_answer": "Tai nghe không dây đang bật và ở ngoài hộp sẽ phát tín hiệu Bluetooth khi còn pin – bất kể hãng nào. Quét xung quanh bằng Bluetooth Finder, chọn tai nghe theo tên hoặc nhà sản xuất và đi theo chỉ dẫn nóng–lạnh. Khi phần trăm khoảng cách gần vượt 90%, tai nghe nằm trong tầm tay.",
+  "sections": [
+    {
+      "title": "Một cách cho mọi hãng",
+      "paragraphs": [
+        "Galaxy Buds có thể tìm bằng SmartThings Find, AirPods bằng ứng dụng Tìm, nhiều hãng khác cũng có ứng dụng riêng – nhưng chỉ khi bạn dùng điện thoại cùng hãng và đã thiết lập từ trước. Dùng iPhone với tai nghe Samsung, Xiaomi hay JBL thì thường không có công cụ nào.",
+        "Tín hiệu Bluetooth là điểm chung của tất cả. Mọi tai nghe không dây đều phát theo cùng một cách, nên Bluetooth Finder hoạt động như nhau với Galaxy Buds, Redmi Buds, JBL Tune, Sony WF, Soundcore và AirPods."
+      ]
+    },
+    {
+      "title": "Tai nghe không dây hay bị mất ở đâu",
+      "paragraphs": [
+        "Tai nghe không dây nhỏ và nhẹ: rơi ra khi bạn cởi mũ áo, mũ bảo hiểm hay áo hoodie, lọt vào khe sofa và giữa các ghế xe, bị bỏ quên trong túi áo khoác hay túi tập gym.",
+        "Phần lớn trường hợp, chúng nằm cách nơi bạn dùng lần cuối chỉ vài mét. Đó chính là phạm vi lý tưởng để tìm qua tín hiệu Bluetooth."
+      ]
+    }
+  ],
+  "steps_title": "Cách tìm tai nghe không dây bằng Bluetooth Finder",
+  "steps": [
+    {
+      "title": "Tải Bluetooth Finder",
+      "description": "Cài ứng dụng từ App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên) và cho phép truy cập Bluetooth."
+    },
+    {
+      "title": "Bắt đầu quét",
+      "description": "Mọi thiết bị Bluetooth đang bật ở gần hiện ra kèm cường độ tín hiệu. Tìm tên mẫu hoặc nhà sản xuất: Samsung, Xiaomi, JBL."
+    },
+    {
+      "title": "Chọn tai nghe của bạn",
+      "description": "Nếu chỉ mất một bên, hãy cất bên còn lại vào hộp đóng nắp để không làm nhiễu kết quả."
+    },
+    {
+      "title": "Đi theo chỉ dẫn nóng–lạnh",
+      "description": "Di chuyển chậm. Chỉ báo chuyển từ lạnh sang ấm rồi nóng, và phần trăm khoảng cách gần tăng lên."
+    },
+    {
+      "title": "Tìm quanh khi hiện „rất nóng”",
+      "description": "Trên 90%, hãy xem khe sofa, túi áo, mũ áo, sàn xe và túi xách."
+    }
+  ],
+  "tips": [
+    "Ngắt kết nối tai nghe khỏi điện thoại trong Cài đặt > Bluetooth – khi không kết nối, tai nghe phát tín hiệu dày hơn.",
+    "Trên ô tô, hãy quét lần lượt từ từng ghế: thân xe bằng kim loại làm tín hiệu thay đổi nhiều.",
+    "Tai nghe trong hộp đóng nắp thường không phát tín hiệu – nếu mất cả hộp, hãy tìm ở nơi dùng lần cuối.",
+    "Tìm ngay: pin tai nghe không dây ở chế độ chờ chỉ kéo dài vài giờ."
+  ],
+  "faq": [
+    {
+      "question": "Có tìm được Galaxy Buds bằng iPhone không?",
+      "answer": "Được, nếu đang bật và ở ngoài hộp. Galaxy Buds phát Bluetooth như mọi tai nghe khác, và Bluetooth Finder phát hiện được mà không cần ứng dụng của Samsung."
+    },
+    {
+      "question": "Có phát hiện được tai nghe trong hộp không?",
+      "answer": "Thường là không. Phần lớn tai nghe không dây tắt Bluetooth khi ở trong hộp đóng nắp. Khi mở nắp hộp, tai nghe thức dậy và có thể được phát hiện."
+    },
+    {
+      "question": "Cần ở gần đến đâu để thấy tai nghe trong danh sách?",
+      "answer": "Thường là 10–30 mét trong nhà. Tai nghe nhét tai có ăng-ten yếu hơn tai nghe chụp tai, nên hãy bắt đầu quét gần nơi bạn dùng lần cuối."
+    }
+  ],
+  "cta_title": "Mọi hãng, một ứng dụng",
+  "cta_text": "Quét xung quanh và đi theo tín hiệu tới tai nghe không dây của bạn. Miễn phí, không cần cài đặt.",
+  "related": [
+    {
+      "url": "/vi/huong-dan/cach-tim-tai-nghe-bluetooth-bi-mat/",
+      "title": "Cách tìm tai nghe Bluetooth bị mất"
+    },
+    {
+      "url": "/vi/huong-dan/mat-mot-ben-tai-nghe-airpods/",
+      "title": "Mất 1 bên tai nghe AirPods"
+    },
+    {
+      "url": "/vi/huong-dan/cach-tim-airpods-bi-mat/",
+      "title": "Cách tìm AirPods bị mất"
+    }
+  ]
+}

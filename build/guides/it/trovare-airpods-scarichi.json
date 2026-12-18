@@ -1,0 +1,91 @@
+{
+  "priority": 4,
+  "en_slug": "find-dead-airpods",
+  "breadcrumb": "Trovare AirPods scarichi",
+  "meta_title": "AirPods scarichi o cuffie spente: come trovarli?",
+  "meta_description": "AirPods scarichi o cuffie spente? Cosa funziona davvero: ultima posizione nota, scansioni regolari e ricerca mirata. La risposta onesta.",
+  "keywords": "trovare airpods scarichi, localizzare airpods scarichi, airpods scarichi persi, trovare cuffie spente, airpods offline dov'è, localizzare cuffie bluetooth spente, dispositivo bluetooth spento",
+  "h1": "Trovare AirPods scarichi o cuffie spente",
+  "quick_answer": "Cuffie spente o AirPods completamente scarichi non si possono localizzare in tempo reale: non trasmettono più in Bluetooth, quindi nessuna app – nemmeno Dov'è – può rilevarli. Cosa aiuta: controllare l'ultima posizione nota in Dov'è o nell'app del produttore e cercare in quel punto; ripetere regolarmente la scansione con un'app localizzatore Bluetooth, perché i dispositivi con un residuo di batteria si risvegliano brevemente; e perlustrare con metodo i nascondigli più comuni. Questa guida spiega i tre passaggi.",
+  "sections": [
+    {
+      "title": "La fisica onesta di un dispositivo spento",
+      "paragraphs": [
+        "Tutti i metodi di ricerca – Dov'è, ricerca di precisione, riproduci suono, scansione Bluetooth – presuppongono che il dispositivo trasmetta un segnale radio. Senza energia niente segnale; senza segnale niente da rilevare. Qualsiasi app che promette di localizzare in tempo reale un AirPod completamente scarico promette troppo.",
+        "La ricerca però non è inutile. Cambia solo la strategia: si passa dal seguire il segnale al restringere la zona di ricerca – e a essere pronti a captare il segnale appena torna."
+      ]
+    },
+    {
+      "title": "Spento, scarico o solo fuori portata?",
+      "paragraphs": [
+        "Prima verifica se si tratta davvero della batteria. Gli AirPods scarichi danno segnali chiari: Dov'è indica \"Offline\" o \"Nessuna posizione trovata\" con un orario vecchio, \"Riproduci suono\" non funziona, non compaiono né nell'elenco Bluetooth né nel widget Batterie dell'iPhone, e una scansione Bluetooth non li trova.",
+        "Se Dov'è mostra una posizione in tempo reale o un orario recente come \"Adesso\" o \"2 minuti fa\", la batteria non è a zero: riproduci un suono e scansiona subito. Se l'ultimo orario risale a diverse ore prima, considera che la batteria si sia esaurita in quel momento – quel luogo e quell'ora definiscono la tua zona di ricerca. Le cuffie Sony, Bose o JBL, invece, di solito si spengono automaticamente 5–30 minuti dopo la fine della musica e si trovano quasi sempre a una o due stanze da dove le hai usate."
+      ]
+    },
+    {
+      "title": "Tre cose che funzionano davvero",
+      "paragraphs": [
+        "Uno: l'ultima posizione nota. Se Dov'è era configurato, ha registrato il punto in cui gli AirPods erano collegati l'ultima volta; molte app dei produttori (Sony, Bose, JBL) registrano almeno l'orario dell'ultima connessione. Quel luogo è la tua zona di ricerca.",
+        "Due: il residuo di batteria. Una batteria \"scarica\" spesso recupera un po' dopo una pausa, e gli AirPods rimessi brevemente in una custodia carica tornano a trasmettere. Scansionare la zona ogni poche ore con un'app localizzatore Bluetooth non costa nulla e spesso funziona.",
+        "Tre: le probabilità. Gli auricolari scarichi ricompaiono sempre negli stessi posti: nel bucato (controlla il cestello della lavatrice!), nelle fessure del divano e dell'auto, nelle tasche di giacche e borse, sotto il letto e nelle scarpe. Cerca lì per primo."
+      ]
+    }
+  ],
+  "steps_title": "Come procedere con Trovare Cuffie Bluetooth",
+  "steps": [
+    {
+      "title": "Annota l'ultima posizione",
+      "description": "Apri Dov'è → Dispositivi → i tuoi AirPods (o l'app del produttore delle tue cuffie). Annota orario e luogo dell'ultima connessione, anche se compare \"Offline\"."
+    },
+    {
+      "title": "Scansiona sul posto con l'app",
+      "description": "Avvia una scansione Bluetooth nell'ultima posizione nota. Se il dispositivo ha ancora un po' di batteria ed è acceso, compare nell'elenco – segui subito la guida caldo-freddo."
+    },
+    {
+      "title": "Perlustra con metodo",
+      "description": "Nessun segnale? Controlla i posti più probabili: cuscini, borse, bucato, sotto i mobili, guide dei sedili dell'auto e fodere delle borse."
+    },
+    {
+      "title": "Ripeti la scansione regolarmente",
+      "description": "Ripeti la scansione mattina e sera per qualche giorno. Un breve recupero della batteria, o qualcuno che sposta o riaccende gli auricolari, fa tornare il segnale."
+    },
+    {
+      "title": "Preparati per la prossima volta",
+      "description": "Tieni installata un'app localizzatore Bluetooth e attiva gli avvisi \"Avvisa se dimenticato\" in Dov'è. Un dispositivo che trasmette ancora si ritrova in pochi minuti invece che in giorni."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Si possono localizzare AirPods con lo 0% di batteria?",
+      "answer": "Non in tempo reale. Allo 0% gli AirPods non trasmettono più alcun segnale. Dov'è può solo mostrare l'ultima posizione registrata prima dello spegnimento; è lì che devi cercare."
+    },
+    {
+      "question": "Dov'è indica \"Offline\": i miei AirPods sono scarichi?",
+      "answer": "Il più delle volte sì – oppure sono in una custodia chiusa, o lontani da qualsiasi dispositivo Apple. Guarda l'orario dell'ultima posizione: se risale a diverse ore fa, probabilmente la batteria si è esaurita in quel momento."
+    },
+    {
+      "question": "Si possono rilevare delle cuffie Bluetooth spente?",
+      "answer": "No. Cuffie spente (spesso per lo spegnimento automatico dopo pochi minuti senza musica) non trasmettono nulla. Cerca vicino al luogo dell'ultimo utilizzo e ripeti la scansione se qualcuno potrebbe averle riaccese."
+    },
+    {
+      "question": "I miei AirPods sono finiti in lavatrice?",
+      "answer": "È uno dei nascondigli più frequenti. Controlla il cestello, il filtro e le tasche del bucato. Gli AirPods lavati a volte tornano a trasmettere una volta asciutti e ricaricati – ma il loro funzionamento non è più garantito."
+    }
+  ],
+  "cta_title": "Sii pronto appena il segnale torna",
+  "cta_text": "Tieni Trovare Cuffie Bluetooth sul tuo iPhone: appena i tuoi auricolari si risvegliano, una scansione li trova. Gratis su App Store.",
+  "related": [
+    {
+      "url": "/it/guide/come-ritrovare-airpods-persi/",
+      "title": "Come ritrovare gli AirPods persi"
+    },
+    {
+      "url": "/it/guide/trovare-cuffie-bluetooth-perse/",
+      "title": "Come trovare cuffie Bluetooth perse"
+    },
+    {
+      "url": "/it/guide/trovare-un-airpod-perso/",
+      "title": "Trovare un solo AirPod perso"
+    }
+  ]
+}

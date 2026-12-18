@@ -1,0 +1,86 @@
+{
+  "priority": 8,
+  "en_slug": "find-lost-bluetooth-speaker",
+  "breadcrumb": "Retrouver une enceinte Bluetooth",
+  "meta_title": "Enceinte Bluetooth perdue : localiser une enceinte JBL",
+  "meta_description": "Peut-on localiser une enceinte JBL, Bose ou Sony perdue ? Oui, tant qu'elle est allumée et à portée : suivez son signal Bluetooth avec l'iPhone.",
+  "keywords": "enceinte bluetooth perdue, localiser enceinte jbl, retrouver enceinte jbl, retrouver enceinte bluetooth, peut-on localiser une enceinte jbl, enceinte bose perdue, localiser enceinte bluetooth",
+  "h1": "Enceinte Bluetooth perdue : comment la retrouver",
+  "quick_answer": "Oui, vous pouvez localiser une enceinte JBL perdue (ou une enceinte Bose, Anker, Sony) tant qu'elle est allumée et à portée Bluetooth – environ 30 mètres. La plupart des enceintes n'ont ni GPS ni localisation sur carte, mais émettent en permanence un signal Bluetooth puissant. Scannez avec une app de localisation Bluetooth, choisissez l'enceinte et suivez le guidage chaud-froid. Si elle est éteinte, rien ne peut la détecter : cherchez au dernier lieu d'utilisation et relancez un scan plus tard.",
+  "sections": [
+    {
+      "title": "Peut-on localiser une enceinte JBL ?",
+      "paragraphs": [
+        "Oui, à une condition : qu'elle soit allumée. La plupart des enceintes JBL (Flip, Charge, Clip, Go, Xtreme) n'ont pas de GPS et ne sont ni dans « Localiser » d'Apple ni dans « Localiser mon appareil » de Google : aucune carte ne montre où elles sont. L'app JBL règle le son et les paramètres – ce n'est pas un outil de localisation.",
+        "Ce que toutes les enceintes JBL ont, c'est un module Bluetooth qui émet quand elles sont allumées. Une app de localisation Bluetooth lit l'intensité de ce signal et vous dit si vous vous rapprochez ou vous éloignez – vous arrivez ainsi jusqu'à l'enceinte, même si aucune app ne peut la placer sur une carte. C'est pareil pour les Bose SoundLink, Anker Soundcore, Sony, UE et Marshall."
+      ]
+    },
+    {
+      "title": "Les enceintes : le cas le plus favorable",
+      "paragraphs": [
+        "Les enceintes Bluetooth sont conçues pour être jointes depuis n'importe où dans la pièce et à travers les meubles – leur signal est puissant et stable. Là où le signal d'un écouteur vacille à 20 mètres, celui d'une enceinte reste souvent lisible sur tout un étage. La recherche chaud-froid est donc rapide et sans ambiguïté.",
+        "Elles sont aussi faciles à identifier : les enceintes émettent presque toujours le nom du produit (« JBL Flip 6 », « Bose SoundLink »), vous n'avez donc pas à deviner quelle entrée est la vôtre."
+      ]
+    },
+    {
+      "title": "Le seul piège : l'extinction automatique",
+      "paragraphs": [
+        "Beaucoup d'enceintes s'éteignent après 10 à 20 minutes sans lecture pour économiser la batterie – c'est typique chez JBL et Anker. Si le scan ne trouve rien, l'enceinte est probablement éteinte, pas partie. Cherchez là où elle a joué en dernier ; et si quelqu'un la trouve et l'allume, votre prochain scan la détectera aussitôt.",
+        "Astuce bonus : si l'enceinte est allumée et encore jumelée à votre téléphone, lancez n'importe quel son. Une enceinte qui joue de la musique à fond dans un placard se trahit toute seule."
+      ]
+    }
+  ],
+  "steps_title": "Retrouver votre enceinte avec « Retrouver appareil Bluetooth »",
+  "steps": [
+    {
+      "title": "Essayez d'abord l'astuce du jumelage",
+      "description": "Si votre iPhone affiche encore l'enceinte comme connectée, lancez de l'audio dessus et tendez l'oreille. Souvent, la recherche s'arrête là."
+    },
+    {
+      "title": "Scannez avec l'app",
+      "description": "Pas de son ? Scannez la zone. Une enceinte allumée apparaît avec un signal fort et généralement son nom de produit complet."
+    },
+    {
+      "title": "Suivez la piste chaud-froid",
+      "description": "Sélectionnez l'enceinte et avancez. Le signal fort rend la direction évidente – le pourcentage grimpe vite à mesure que vous approchez."
+    },
+    {
+      "title": "Ouvrez ce qui est fermé au point chaud",
+      "description": "Les enceintes finissent sur des étagères et dans des sacs : placards, meubles, coffre de voiture, sacs de pique-nique ou sous des serviettes. À Très chaud, ouvrez tout ce qui est à proximité."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Peut-on localiser une enceinte JBL par GPS ?",
+      "answer": "Non. Les enceintes JBL n'ont pas de GPS et la plupart ne sont pas compatibles « Localiser » : on ne peut pas les trouver sur une carte. Tant qu'une enceinte JBL est allumée et à environ 30 mètres, une app de localisation Bluetooth peut suivre son signal jusqu'à l'endroit exact."
+    },
+    {
+      "question": "Peut-on retrouver une enceinte Bluetooth éteinte ?",
+      "answer": "Non : une enceinte éteinte n'émet pas et n'est pas détectable. Cherchez au dernier lieu d'utilisation et relancez un scan plus tard ; dès que quelqu'un l'allume dans un rayon d'environ 30 mètres, le scan la détecte."
+    },
+    {
+      "question": "À quelle distance détecte-t-on une enceinte ?",
+      "answer": "De plus loin que la plupart des appareils : souvent les 30 mètres complets en intérieur, davantage en extérieur, grâce à des émetteurs Bluetooth plus puissants. Un seul scan peut couvrir toute la maison."
+    },
+    {
+      "question": "On m'a volé mon enceinte – puis-je la localiser avec ça ?",
+      "answer": "Seulement si elle est à portée Bluetooth (environ 30 mètres). Les apps de localisation Bluetooth sont faites pour les appareils égarés, pas pour la localisation à distance. En cas de vol, vérifiez si la marque propose une localisation réseau et portez plainte."
+    }
+  ],
+  "cta_title": "Le signal de votre enceinte est le plus facile à suivre",
+  "cta_text": "Scannez, sélectionnez votre enceinte et suivez le guidage chaud-froid. Gratuit dans l'App Store.",
+  "related": [
+    {
+      "url": "/fr/guides/retrouver-casque-bluetooth-perdu/",
+      "title": "Retrouver un casque ou des écouteurs Bluetooth"
+    },
+    {
+      "url": "/fr/guides/detecter-appareils-bluetooth-a-proximite/",
+      "title": "Détecter les appareils Bluetooth à proximité"
+    },
+    {
+      "url": "/fr/guides/retrouver-ecouteurs-eteints/",
+      "title": "Retrouver des écouteurs éteints ou déchargés"
+    }
+  ]
+}

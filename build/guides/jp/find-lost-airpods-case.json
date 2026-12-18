@@ -1,0 +1,84 @@
+{
+  "priority": 10,
+  "en_slug": "find-lost-airpods-case",
+  "breadcrumb": "AirPodsケースの探し方",
+  "meta_title": "AirPodsのケースをなくした時の探し方｜充電ケースは探せる？",
+  "meta_description": "AirPodsの充電ケースだけなくした？ふたを閉じたケースは信号を出しません。探せる場合・探せない場合と、どちらでもできることを正直に解説します。",
+  "keywords": "airpods ケース なくした, airpods ケース 探す, airpods 充電ケース 紛失, airpods ケースだけ なくした, airpods pro ケース 探す",
+  "h1": "AirPodsのケースをなくした時の探し方",
+  "quick_answer": "状況によります。AirPodsを入れたままふたを閉じたケースはスリープ状態で信号を出さず、通常の空のケースには自分で信号を出す送信機がありません。ふたが開いていればAirPodsが起動して信号を出すので、Bluetoothスキャンで見つかります。AirPods Pro 2以降とAirPods 4（アクティブノイズキャンセリング搭載モデル）のケースは「探す」に対応しており、スピーカーで音も鳴らせます。",
+  "sections": [
+    {
+      "title": "ケースが探しにくい理由",
+      "paragraphs": [
+        "AirPodsのケースは、中のAirPodsを充電するための箱です。旧モデルのケース自体にはBluetooth送信機がなく、ふたを閉じると中のAirPodsもスリープするため、外から検出できる信号はほとんど出ません。",
+        "AirPods Pro 2以降と一部の新しいモデルでは、ケース自体に「探す」用の機能とスピーカーが内蔵されています。自分のケースがどのモデルかを確認しましょう。"
+      ]
+    },
+    {
+      "title": "ケースを探すために使える手がかり",
+      "paragraphs": [
+        "「探す」に対応したケースなら、地図で最後の位置を確認し、近くにあれば「サウンドを再生」でケースを鳴らしましょう。",
+        "AirPodsがケースに入っていてふたが開いている、または誰かがふたを開けた場合は、AirPodsが信号を出すので、Bluetooth Finderで検出できます。そうでない場合は、最後にケースを使った場所、バッグやポケット、洗濯物を順に確認するのが現実的です。"
+      ],
+      "list": [
+        "ふたが閉じていてAirPodsが中にある → 信号なし。最後の場所と定番の場所を物理的に探す",
+        "ふたが開いている、またはAirPodsがケースの外 → Bluetoothスキャンで検出できる",
+        "AirPods Pro 2以降のケース → 「探す」で位置確認とサウンド再生が可能"
+      ]
+    }
+  ],
+  "steps_title": "AirPodsのケースを探す手順",
+  "steps": [
+    {
+      "title": "「探す」を確認",
+      "description": "「探す」→「デバイス」で、ケースまたはAirPodsの最後の位置を確認します。対応ケースならサウンドを再生しましょう。"
+    },
+    {
+      "title": "Bluetooth Finderでスキャン",
+      "description": "最後の位置の周辺でスキャンし、AirPodsが一覧に出るか確認します。出たら、ふたが開いているかケースの外にある可能性があります。"
+    },
+    {
+      "title": "ホット・コールドに従う",
+      "description": "一覧に出た場合は、AirPodsを選んで「ベリーホット」になる場所まで進みます。"
+    },
+    {
+      "title": "定番の場所を探す",
+      "description": "信号がなければ、バッグ、上着のポケット、ソファ、車内、洗濯物を順に確認します。"
+    },
+    {
+      "title": "交換を検討",
+      "description": "見つからない場合、Appleでケースだけの交換品を購入できます。"
+    }
+  ],
+  "faq": [
+    {
+      "question": "空のAirPodsケースは探せますか？",
+      "answer": "旧モデルの空のケースは信号を出さないため、Bluetoothスキャンでは探せません。AirPods Pro 2以降のケースは「探す」で探せます。"
+    },
+    {
+      "question": "ケースの中のAirPodsは検出できますか？",
+      "answer": "ふたが閉じているとAirPodsはスリープし、信号を出しません。ふたが開いていれば検出できます。"
+    },
+    {
+      "question": "ケースだけ購入できますか？",
+      "answer": "はい、Appleで交換用の充電ケースを購入できます。"
+    }
+  ],
+  "cta_title": "ケースの外にあるAirPodsなら、すぐに見つかります。",
+  "cta_text": "スキャンしてAirPodsを選び、ホット・コールドに従うだけ。App Storeで無料。",
+  "related": [
+    {
+      "url": "/jp/guides/how-to-find-lost-airpods/",
+      "title": "なくしたAirPodsの探し方"
+    },
+    {
+      "url": "/jp/guides/find-dead-airpods/",
+      "title": "電池切れのAirPods・イヤホンを探す方法"
+    },
+    {
+      "url": "/jp/guides/find-one-lost-airpod/",
+      "title": "AirPodsを片方だけなくしたときの探し方"
+    }
+  ]
+}

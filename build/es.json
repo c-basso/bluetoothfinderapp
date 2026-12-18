@@ -131,6 +131,42 @@
     ]
   },
   "guides": {
+    "lang": "es",
+    "og_locale": "es_ES",
+    "date_locale": "es-ES",
+    "home_url": "/es/",
+    "guides_url": "/es/guias/",
+    "guides_path": "es/guias",
+    "site_name": "Bluetooth Finder",
+    "nav_name": "Buscador Bluetooth Perdido",
+    "labels": {
+      "home": "Inicio",
+      "guides": "Guías",
+      "logo_alt": "Icono de la app Buscador Bluetooth Perdido",
+      "nav_cta": "Descargar la app",
+      "quick_answer": "Respuesta rápida",
+      "tips_title": "Consejos para aumentar tus probabilidades",
+      "faq_title": "Preguntas frecuentes",
+      "related_title": "Guías relacionadas",
+      "read_label": "Leer la guía →",
+      "updated": "Última actualización",
+      "cta_button": "Descargar en App Store",
+      "cta_aria": "Descargar Buscador Bluetooth Perdido desde App Store"
+    },
+    "footer": {
+      "copyright": "© {year} Bluetooth Finder. Todos los derechos reservados.",
+      "privacy_link": "Política de privacidad",
+      "terms_link": "Condiciones de uso"
+    },
+    "hub": {
+      "h1": "Guías para encontrar dispositivos perdidos",
+      "meta_title": "Guías para encontrar dispositivos Bluetooth perdidos – AirPods y auriculares",
+      "meta_description": "Guías paso a paso para encontrar AirPods, auriculares, relojes inteligentes y altavoces perdidos con tu iPhone, incluidos los dispositivos que no están en Buscar.",
+      "intro_label": "Qué encontrarás aquí",
+      "intro": "Guías prácticas y honestas para cada situación: AirPods con o sin Buscar, un solo auricular perdido, auriculares (audífonos) de otras marcas, relojes inteligentes, altavoces y baterías agotadas. Cada guía explica qué funciona de verdad y te enseña a encontrar el dispositivo con la app Buscador Bluetooth Perdido en el iPhone.",
+      "cta_title": "Una app para todas las guías de esta página",
+      "cta_text": "Buscador Bluetooth Perdido escanea las señales Bluetooth cercanas y te guía hasta cualquier dispositivo encendido con indicaciones de frío y calor y un porcentaje de proximidad. Gratis, 24,2 MB, iOS 17.1+."
+    },
     "title": "Guías: encuentra tu dispositivo",
     "subtitle": "Guías paso a paso para las situaciones más habituales: qué funciona, qué no y cómo recuperar tus dispositivos.",
     "read_label": "Leer la guía →",

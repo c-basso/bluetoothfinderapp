@@ -1,0 +1,84 @@
+{
+  "priority": 5,
+  "en_slug": "find-lost-bluetooth-headphones",
+  "breadcrumb": "Bluetooth-koptelefoon kwijt",
+  "meta_title": "Koptelefoon kwijt? Sony, Bose of JBL opsporen via bluetooth",
+  "meta_description": "Bluetooth-koptelefoon kwijt? Sony, Bose, JBL en Beats staan meestal niet in Zoek mijn. Zo spoor je je koptelefoon op via zijn signaalsterkte met je iPhone.",
+  "keywords": "bluetooth koptelefoon kwijt, koptelefoon kwijt, koptelefoon opsporen, bluetooth koptelefoon terugvinden, sony koptelefoon kwijt, bose koptelefoon kwijt, jbl koptelefoon kwijt, hoofdtelefoon kwijt",
+  "h1": "Bluetooth-koptelefoon kwijt? Zo vind je hem terug",
+  "quick_answer": "Een ingeschakelde bluetooth-koptelefoon kun je opsporen door zijn signaal te volgen. Elke koptelefoon – Sony, Bose, JBL, Beats, Sennheiser – zendt bluetooth uit zolang hij aan staat, ook als hij niet met je telefoon verbonden is. Een bluetooth finder-app op je iPhone toont dat signaal met zijn sterkte en brengt je met warm en koud naar de koptelefoon. Staat hij uit, kijk dan eerst in de app van de fabrikant naar de laatste verbinding.",
+  "sections": [
+    {
+      "title": "Waarom de meeste koptelefoons niet in Zoek mijn staan",
+      "paragraphs": [
+        "Zoek mijn is gemaakt voor Apple-apparaten en een kleine groep gecertificeerde accessoires. Je Sony WH-1000XM, Bose QuietComfort of JBL Tune staat er meestal niet in. De apps van de fabrikanten tonen soms de laatste verbindingsplek, maar geen live begeleiding naar de koptelefoon.",
+        "Daardoor heb je bij een kwijte koptelefoon vaak alleen je geheugen. Maar zolang de koptelefoon aan staat, zendt hij een bluetooth-signaal uit dat je wél kunt volgen – onafhankelijk van merk of account."
+      ]
+    },
+    {
+      "title": "Let op automatisch uitschakelen",
+      "paragraphs": [
+        "Veel koptelefoons schakelen na 5–30 minuten zonder geluid automatisch uit om batterij te sparen. Ben je hem net kwijt, zoek dan meteen: de kans dat hij nog uitzendt is het grootst in het eerste halfuur.",
+        "Is hij al uit, dan ligt een koptelefoon bijna altijd binnen een of twee kamers van waar je hem het laatst gebruikte. Zoek daar, en scan opnieuw zodra iemand hem misschien heeft aangezet of opgeladen."
+      ]
+    }
+  ],
+  "steps_title": "Zo vind je je koptelefoon met Bluetooth Apparaat Zoeker",
+  "steps": [
+    {
+      "title": "Open de app en scan",
+      "description": "Start een scan in Bluetooth Apparaat Zoeker. Ingeschakelde koptelefoons binnen bereik verschijnen met hun naam en signaalsterkte."
+    },
+    {
+      "title": "Herken je koptelefoon",
+      "description": "Zoek op naam (bijv. WH-1000XM5, QC Ultra, Tune 770NC) of op de fabrikant in de apparaatgegevens."
+    },
+    {
+      "title": "Volg de warm-koudindicator",
+      "description": "Kies je koptelefoon en loop rond. De indicator wordt warmer en het nabijheidspercentage stijgt naarmate je dichterbij komt."
+    },
+    {
+      "title": "Wissel van kamer als het koud blijft",
+      "description": "Blijft het percentage laag, loop dan naar de volgende kamer en scan opnieuw. Muren dempen het signaal flink."
+    },
+    {
+      "title": "Zoek rond de hete plek",
+      "description": "Bij Extra heet ligt de koptelefoon binnen een paar meter: op kasten, achter de bank, in een tas of onder jassen."
+    }
+  ],
+  "tips": [
+    "Zet je koptelefoon los van je telefoon als je weet dat hij verbonden is: sommige modellen zenden dan duidelijker uit.",
+    "Bekijk in de app van de fabrikant (Sony | Sound Connect, Bose, JBL Headphones) het tijdstip van de laatste verbinding.",
+    "Probeer muziek naar de koptelefoon te sturen: is hij verbonden, dan hoor je misschien zacht geluid."
+  ],
+  "faq": [
+    {
+      "question": "Kan ik een koptelefoon vinden die niet met mijn iPhone gekoppeld is?",
+      "answer": "Ja. De app leest het bluetooth-signaal dat de koptelefoon uitzendt als hij aan staat – koppelen is niet nodig. Zo vind je ook de koptelefoon van je kind of partner."
+    },
+    {
+      "question": "Werkt dit met Sony, Bose, JBL en Beats?",
+      "answer": "Ja. Elke bluetooth-koptelefoon die aan staat, verschijnt in de scan, ongeacht het merk. Beats-koptelefoons kun je daarnaast vaak ook in Zoek mijn vinden."
+    },
+    {
+      "question": "Kan ik een koptelefoon op de kaart zien?",
+      "answer": "Niet met bluetooth alleen: dat geeft afstand, geen gps-positie. Een kaart is alleen mogelijk bij modellen met Zoek mijn of een locatiefunctie van de fabrikant. Voor de laatste meters is signaalsterkte juist het handigst."
+    }
+  ],
+  "cta_title": "Je koptelefoon zendt nog uit. Ga erachteraan.",
+  "cta_text": "Scan, kies je koptelefoon en volg de warm-koudindicator. Werkt met elk merk, gratis.",
+  "related": [
+    {
+      "url": "/nl/gidsen/bluetooth-oortjes-kwijt/",
+      "title": "Bluetooth-oortjes kwijt"
+    },
+    {
+      "url": "/nl/gidsen/lege-airpods-vinden/",
+      "title": "Lege of uitgeschakelde AirPods vinden"
+    },
+    {
+      "url": "/nl/gidsen/bluetooth-apparaten-in-de-buurt-zoeken/",
+      "title": "Bluetooth-apparaten in de buurt zoeken"
+    }
+  ]
+}

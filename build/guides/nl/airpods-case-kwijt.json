@@ -1,0 +1,83 @@
+{
+  "priority": 10,
+  "en_slug": "find-lost-airpods-case",
+  "breadcrumb": "AirPods-case kwijt",
+  "meta_title": "AirPods-case kwijt? Zo vind je je oplaadcase terug",
+  "meta_description": "AirPods-case of hoesje kwijt? Eerlijk antwoord: wanneer je de oplaadcase kunt opsporen (Zoek mijn, deksel open) en wanneer niet – en wat je dan doet.",
+  "keywords": "airpods case kwijt, airpod case kwijt, airpods hoesje kwijt, airpods oplaadcase kwijt, airpods case terugvinden, airpods case zoeken, airpods case zonder oortjes vinden",
+  "h1": "AirPods-case kwijt? Zo vind je je oplaadcase terug",
+  "quick_answer": "Of je een verloren AirPods-case kunt opsporen, hangt af van het model. De case van de AirPods Pro 2 heeft een eigen speaker en is op te sporen in Zoek mijn – gebruik Zoek mijn en speel een geluid af. Standaardcases hebben geen zoekelektronica, en een gesloten case laat de AirPods erin slapen, dus er wordt niets uitgezonden. Je opties: momenten met het deksel open (dan zenden de AirPods kort uit), zoeken via de oortjes als die buiten de case zijn, en slim fysiek zoeken.",
+  "sections": [
+    {
+      "title": "Waarom de case het lastigste is om kwijt te raken",
+      "paragraphs": [
+        "De oplaadcase is eigenlijk een batterij met een deksel. Bij alle modellen behalve de case van de AirPods Pro 2 (en nieuwer) heeft hij geen speaker en geen eigen plek in Zoek mijn – Apple spoort de oortjes op, niet het doosje. Liggen de oortjes erin met het deksel dicht, dan gaan ze in slaapstand en zetten ze daarmee de enige zenders van de set stil.",
+        "Daarom is ‘case met AirPods erin kwijt’ het lastigste geval, en telt eerlijk advies: geen bluetooth-finder kan een volledig gesloten, slapende case zien. Je kunt wel de momenten benutten waarop de set wél uitzendt."
+      ]
+    },
+    {
+      "title": "Wanneer een verloren case WEL te vinden is",
+      "paragraphs": [
+        "Drie situaties brengen weer een signaal in de lucht:"
+      ],
+      "list": [
+        "Case van de AirPods Pro 2 of nieuwer: rechtstreeks in Zoek mijn – speel een geluid af en volg het piepen",
+        "Deksel open: staat het deksel open (of in een tas op een kier), dan worden de oortjes erin wakker en zenden ze bluetooth uit – een scanner kan ze zien",
+        "Lege case, oortjes bij jou: er is niets op te sporen, maar de case ligt waar je hem het laatst oplaadde of in je zak stak – dat verkleint de zoektocht flink"
+      ]
+    }
+  ],
+  "steps_title": "Zo zoek je je AirPods-case met Bluetooth Apparaat Zoeker",
+  "steps": [
+    {
+      "title": "Kijk eerst in Zoek mijn",
+      "description": "Bij AirPods Pro 2 en nieuwer kies je de case en speel je een geluid af. Bij andere modellen noteer je de laatst bekende locatie van de oortjes – de case ligt meestal bij ze."
+    },
+    {
+      "title": "Scan met de app",
+      "description": "Scan het zoekgebied. Staat het deksel open of op een kier, dan zenden de oortjes erin misschien uit – verschijnen ze, volg dan de warm-koudindicator."
+    },
+    {
+      "title": "Check oplaadplekken en zakken",
+      "description": "Geen signaal? Cases belanden op voorspelbare plekken: opladers, bureaurandjes, jas- en broekzakken, zijvakken van tassen, bekerhouders in de auto en kieren in de bank."
+    },
+    {
+      "title": "Scan opnieuw na het opruimen",
+      "description": "Een geschudde tas of verschoven kussens kunnen een deksel openen. Scan na elk doorzocht gebied opnieuw."
+    },
+    {
+      "title": "Voorkom de volgende keer",
+      "description": "Houd een bluetooth-finder geïnstalleerd en overweeg een case met Zoek mijn-ondersteuning – bij het terugvinden een groot verschil."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Kan ik een lege AirPods-case opsporen?",
+      "answer": "Standaardcases (AirPods 2/3, eerste AirPods Pro) niet: een lege, gesloten case heeft geen actieve zender. De uitzondering is de case van de AirPods Pro 2 en nieuwer: die werkt met Zoek mijn en heeft een ingebouwde speaker voor geluiden."
+    },
+    {
+      "question": "Zendt de case bluetooth uit als de AirPods erin zitten?",
+      "answer": "Alleen met het deksel open: dan worden de oortjes wakker en zenden ze kort uit. Met het deksel dicht slaapt alles en is niets te zien. Daarom kan een scan werken bij een case in een tas met het deksel open, maar niet bij een gesloten case."
+    },
+    {
+      "question": "Ik heb de case gevonden, maar er ontbreekt een oortje – wat nu?",
+      "answer": "Dat is de makkelijke variant: het ontbrekende oortje zendt zelf uit zolang het batterij heeft. Lees onze gids over één AirPod kwijt: leg het gevonden oortje in de case en spoor het ontbrekende op via zijn signaal."
+    }
+  ],
+  "cta_title": "Benut elk moment dat je case uitzendt",
+  "cta_text": "Scan het zoekgebied en zie meteen of je AirPods signaal geven. Gratis, zonder instellen.",
+  "related": [
+    {
+      "url": "/nl/gidsen/een-airpod-kwijt/",
+      "title": "Eén AirPod kwijt"
+    },
+    {
+      "url": "/nl/gidsen/lege-airpods-vinden/",
+      "title": "Lege of uitgeschakelde AirPods vinden"
+    },
+    {
+      "url": "/nl/gidsen/airpods-kwijt-terugvinden/",
+      "title": "AirPods kwijt? Zo vind je ze terug"
+    }
+  ]
+}

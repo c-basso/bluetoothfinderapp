@@ -1,0 +1,85 @@
+{
+  "priority": 7,
+  "en_slug": "find-lost-smartwatch",
+  "breadcrumb": "Smartwatch pierdut",
+  "meta_title": "Smartwatch sau brățară Mi Band pierdută – cum le găsești",
+  "meta_description": "Ai pierdut smartwatch-ul, brățara Mi Band, ceasul Garmin sau Fitbit? Iată cum le găsești cu iPhone-ul acasă, în mașină sau în geanta de sală.",
+  "keywords": "smartwatch pierdut, cum găsesc smartwatch-ul, brățară mi band pierdută, cum găsesc brățara xiaomi, ceas garmin pierdut, fitbit pierdut, ceas bluetooth pierdut",
+  "h1": "Smartwatch sau brățară fitness pierdută – cum le găsești",
+  "quick_answer": "Smartwatch-urile și brățările fitness emit Bluetooth aproape continuu ca să se sincronizeze cu telefonul – de aceea sunt ușor de detectat. Scanează zona cu Bluetooth Finder, alege ceasul după nume sau producător (Xiaomi, Garmin, Fitbit, Huawei) și urmează indicațiile cald–rece spre semnalul cel mai puternic.",
+  "sections": [
+    {
+      "title": "Ce oferă aplicațiile producătorilor",
+      "paragraphs": [
+        "Apple Watch îl găsești în aplicația Găsire, Galaxy Watch în SmartThings Find. Brățările Mi Band, Garmin, Fitbit sau Amazfit oferă de obicei cel mult o funcție „găsește brățara” care o face să vibreze – dar doar dacă e conectată la telefon, iar vibrația se aude greu sub o pernă.",
+        "Dacă brățara a pierdut conexiunea, aplicația producătorului nu mai ajută. Semnalul Bluetooth pe care ceasul îl emite în continuare poate fi însă citit."
+      ]
+    },
+    {
+      "title": "De ce ceasurile se găsesc ușor după semnal",
+      "paragraphs": [
+        "Dispozitivele purtabile emit des și regulat, pentru că încearcă mereu să trimită pașii, pulsul și notificările. În Bluetooth Finder apar de obicei cu numele complet, de exemplu „Mi Smart Band 8” sau „Forerunner 255”.",
+        "Bateria lor ține mai multe zile, așa că și un ceas pierdut ieri emite de obicei în continuare. Asta îți dă mai mult timp decât în cazul căștilor."
+      ]
+    }
+  ],
+  "steps_title": "Cum găsești smartwatch-ul cu Bluetooth Finder",
+  "steps": [
+    {
+      "title": "Instalează Bluetooth Finder",
+      "description": "Descarcă aplicația din App Store (gratuit, 24,2 MB, iOS 17.1+)."
+    },
+    {
+      "title": "Deconectează aplicația ceasului",
+      "description": "Oprește pentru moment sincronizarea sau Bluetooth în aplicația ceasului – neconectat, ceasul emite mai des și e mai ușor de detectat."
+    },
+    {
+      "title": "Pornește scanarea",
+      "description": "Caută numele modelului sau producătorul: Xiaomi, Garmin, Fitbit, Huawei, Amazfit."
+    },
+    {
+      "title": "Urmează indicațiile cald–rece",
+      "description": "Treci dintr-o cameră în alta urmărind procentul de apropiere. Alege camera cu valoarea cea mai mare."
+    },
+    {
+      "title": "Caută în jur la „foarte cald”",
+      "description": "Verifică geanta de sală, buzunarele, așternutul, baia și locurile unde îți scoți ceasul la încărcat."
+    }
+  ],
+  "tips": [
+    "Ceasurile se pierd des în baie, lângă chiuvetă și pe noptieră – începe cu ele.",
+    "Dacă e un Apple Watch, folosește mai întâi Găsire → Dispozitive → Redare sunet.",
+    "În vestiarul sălii mulți poartă ceasuri – verifică numele și modelul ca să-l urmărești pe cel corect.",
+    "Un ceas sub saltea sau în sertar are semnal mai slab – coboară iPhone-ul."
+  ],
+  "faq": [
+    {
+      "question": "Pot găsi o brățară Mi Band cu iPhone-ul?",
+      "answer": "Da, dacă e încărcată și în rază. Mi Band emite Bluetooth ca orice brățară, iar Bluetooth Finder o detectează fără aplicația Xiaomi."
+    },
+    {
+      "question": "Pot găsi un ceas Garmin sau Fitbit fără aplicația producătorului?",
+      "answer": "Da. O aplicație de căutare Bluetooth citește direct semnalul ceasului, așa că nu ai nevoie de conexiune cu Garmin Connect sau Fitbit."
+    },
+    {
+      "question": "Cât timp mai emite un smartwatch pierdut?",
+      "answer": "De obicei cât ține bateria – de la o zi la câteva săptămâni, în funcție de model. Brățările fitness rezistă de regulă mai mult decât smartwatch-urile cu ecran mare."
+    }
+  ],
+  "cta_title": "Ceasul tău încă emite",
+  "cta_text": "Scanează zona și urmează semnalul până la smartwatch sau brățară. Gratuit, fără configurare.",
+  "related": [
+    {
+      "url": "/ro/ghiduri/scanner-bluetooth-iphone/",
+      "title": "Scanner Bluetooth pentru iPhone"
+    },
+    {
+      "url": "/ro/ghiduri/casti-wireless-pierdute/",
+      "title": "Căști wireless pierdute"
+    },
+    {
+      "url": "/ro/ghiduri/boxa-bluetooth-pierduta/",
+      "title": "Boxă Bluetooth pierdută"
+    }
+  ]
+}

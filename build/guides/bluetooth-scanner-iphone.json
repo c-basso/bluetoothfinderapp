@@ -1,0 +1,81 @@
+{
+  "priority": 9,
+  "breadcrumb": "Bluetooth Scanner for iPhone",
+  "meta_title": "Bluetooth Scanner for iPhone – See All Devices Near You",
+  "meta_description": "iPhone Settings only shows paired devices. A Bluetooth scanner app reveals every device around you with signal strength, manufacturer and model — here's how to use one.",
+  "keywords": "bluetooth scanner iphone, see all bluetooth devices near me, bluetooth scanner app, detect bluetooth devices, nearby bluetooth devices iphone, BLE scanner",
+  "h1": "Bluetooth Scanner for iPhone: See Every Device Around You",
+  "quick_answer": "The iPhone's Settings → Bluetooth screen only shows devices that are paired or in pairing mode — not the full picture. A Bluetooth scanner app like Find Bluetooth Device reveals every device broadcasting nearby: name, manufacturer, model and live signal strength. People use it to find lost gadgets, identify unknown devices, and see what's actually transmitting in their space.",
+  "sections": [
+    {
+      "title": "What iPhone Settings Doesn't Show You",
+      "paragraphs": [
+        "iOS deliberately keeps the Bluetooth settings list short: your paired devices, plus accessories currently in pairing mode. Meanwhile the airwaves around you are full of other transmissions — earbuds in standby, smartwatches, TVs, fitness trackers, speakers, and devices belonging to people nearby. None of that appears in Settings.",
+        "A scanner app listens to the same Bluetooth Low Energy advertisements your iPhone already receives and shows them all: every device, its signal strength, and identifying details when the device broadcasts them."
+      ]
+    },
+    {
+      "title": "What You Can Do With a Full Scan",
+      "paragraphs": [
+        "The scan list turns out to be useful in a lot of everyday situations:"
+      ],
+      "list": [
+        "Find lost gear — spot your earbuds or watch in the list, then track them by signal strength",
+        "Identify mystery devices — the manufacturer and model fields tell you what that unnamed signal actually is",
+        "Check a space — see what's transmitting in a rental, hotel room or meeting room",
+        "Confirm a device is alive — if it broadcasts, it's powered on and in range, which instantly narrows any search",
+        "Watch signal behavior — signal strength rising as you move tells you you're getting closer to the source"
+      ]
+    }
+  ],
+  "steps_title": "Scan and Read the Results",
+  "steps": [
+    {
+      "title": "Open the app and scan",
+      "description": "Find Bluetooth Device starts detecting immediately — every advertising device in range appears in a live list."
+    },
+    {
+      "title": "Sort by signal strength",
+      "description": "The strongest signals are physically closest to you. Your own pocket devices top the list; distant gear sits near the bottom."
+    },
+    {
+      "title": "Inspect device details",
+      "description": "Tap any entry to see its name, manufacturer and model when available — usually enough to know exactly what it is."
+    },
+    {
+      "title": "Track anything that matters",
+      "description": "Select a device and use hot–cold guidance with the proximity percentage to walk straight to its physical location."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why doesn't my iPhone show all Bluetooth devices in Settings?",
+      "answer": "iOS Settings only lists paired devices and accessories in pairing mode, by design. Seeing all nearby broadcasts requires a scanner app that reads Bluetooth Low Energy advertisements directly."
+    },
+    {
+      "question": "Can a Bluetooth scanner see devices that aren't in pairing mode?",
+      "answer": "Yes — that's the point. Most Bluetooth devices advertise their presence continuously while powered on, not just during pairing. A scanner shows those advertisements with signal strength and device details."
+    },
+    {
+      "question": "Is scanning for Bluetooth devices legal and private?",
+      "answer": "Yes. Scanning passively receives public advertisements that devices broadcast to everyone by design — the same signals your phone processes constantly. The app doesn't connect to or alter other devices."
+    }
+  ],
+  "cta_title": "See what's really around you",
+  "cta_text": "Every powered-on Bluetooth device, with signal strength and details — one scan away.",
+  "related": [
+    {
+      "url": "/guides/find-lost-bluetooth-headphones/",
+      "title": "Find Lost Bluetooth Headphones"
+    },
+    {
+      "url": "/guides/find-lost-smartwatch/",
+      "title": "Find a Lost Smartwatch"
+    },
+    {
+      "url": "/guides/how-to-find-lost-airpods/",
+      "title": "How to Find Lost AirPods"
+    }
+  ],
+  "es_slug": "escaner-bluetooth-iphone"
+}

@@ -131,6 +131,42 @@
     ]
   },
   "guides": {
+    "lang": "pl",
+    "og_locale": "pl_PL",
+    "date_locale": "pl-PL",
+    "home_url": "/pl/",
+    "guides_url": "/pl/poradniki/",
+    "guides_path": "pl/poradniki",
+    "site_name": "Bluetooth Finder",
+    "nav_name": "Bluetooth Finder",
+    "labels": {
+      "home": "Strona główna",
+      "guides": "Poradniki",
+      "logo_alt": "Ikona aplikacji Bluetooth Finder",
+      "nav_cta": "Pobierz aplikację",
+      "quick_answer": "Krótka odpowiedź",
+      "tips_title": "Wskazówki, które zwiększają szanse",
+      "faq_title": "Najczęściej zadawane pytania",
+      "related_title": "Powiązane poradniki",
+      "read_label": "Czytaj poradnik →",
+      "updated": "Ostatnia aktualizacja",
+      "cta_button": "Pobierz w App Store",
+      "cta_aria": "Pobierz Bluetooth Finder w App Store"
+    },
+    "footer": {
+      "copyright": "© {year} Bluetooth Finder. Wszelkie prawa zastrzeżone.",
+      "privacy_link": "Polityka prywatności",
+      "terms_link": "Warunki korzystania"
+    },
+    "hub": {
+      "h1": "Poradniki: jak odnaleźć zgubione urządzenia",
+      "meta_title": "Poradniki: jak znaleźć zgubione słuchawki, AirPods i smartwatch",
+      "meta_description": "Poradniki krok po kroku: jak iPhone’em znaleźć zgubione AirPods, słuchawki douszne i nauszne, smartwatch lub głośnik – także sprzęt spoza aplikacji Znajdź.",
+      "intro_label": "Co tu znajdziesz",
+      "intro": "Praktyczne i uczciwe poradniki na każdą sytuację: AirPods z aplikacją Znajdź i bez niej, jedna zgubiona słuchawka, słuchawki Sony, JBL i Bose, smartwatche, głośniki i rozładowane baterie. Każdy poradnik wyjaśnia, co naprawdę działa, i pokazuje, jak namierzyć urządzenie aplikacją Bluetooth Finder na iPhonie.",
+      "cta_title": "Jedna aplikacja do wszystkich poradników na tej stronie",
+      "cta_text": "Bluetooth Finder skanuje sygnały Bluetooth w pobliżu i prowadzi cię do każdego włączonego urządzenia wskazówkami gorąco–zimno i procentem bliskości. Za darmo, 24,2 MB, iOS 17.1+."
+    },
     "title": "Poradniki: jak odnaleźć zgubione urządzenie",
     "subtitle": "Poradniki krok po kroku na najczęstsze sytuacje: co działa, co nie i jak odzyskać swój sprzęt.",
     "read_label": "Czytaj poradnik →",

@@ -1,0 +1,81 @@
+{
+  "priority": 9,
+  "en_slug": "bluetooth-scanner-iphone",
+  "breadcrumb": "Escáner Bluetooth para iPhone",
+  "meta_title": "Escáner Bluetooth para iPhone: ve los dispositivos cercanos",
+  "meta_description": "Ajustes del iPhone solo muestra lo emparejado. Un escáner Bluetooth revela todos los dispositivos cercanos con su señal, fabricante y modelo.",
+  "keywords": "escáner bluetooth iphone, ver dispositivos bluetooth cercanos, app escáner bluetooth, detectar dispositivos bluetooth, dispositivos bluetooth cerca de mí, escáner BLE iphone",
+  "h1": "Escáner Bluetooth para iPhone: ve todos los dispositivos a tu alrededor",
+  "quick_answer": "La pantalla Ajustes → Bluetooth del iPhone solo muestra los dispositivos emparejados o en modo de emparejamiento, no la imagen completa. Una app de escáner Bluetooth como Buscador Bluetooth Perdido muestra todos los dispositivos que emiten cerca: nombre, fabricante, modelo e intensidad de señal en directo. Se usa para encontrar aparatos perdidos, identificar dispositivos desconocidos y ver qué emite realmente en tu espacio.",
+  "sections": [
+    {
+      "title": "Lo que no te enseñan los Ajustes del iPhone",
+      "paragraphs": [
+        "iOS mantiene corta a propósito la lista de Bluetooth en Ajustes: tus dispositivos emparejados y los accesorios que están en modo de emparejamiento. Mientras tanto, a tu alrededor hay muchas otras emisiones: auriculares en reposo, relojes inteligentes, televisores, pulseras de actividad, altavoces y dispositivos de las personas cercanas. Nada de eso aparece en Ajustes.",
+        "Una app de escáner escucha los mismos anuncios Bluetooth de baja energía que tu iPhone ya recibe y los muestra todos: cada dispositivo, su intensidad de señal y los datos que lo identifican cuando el dispositivo los emite."
+      ]
+    },
+    {
+      "title": "Qué puedes hacer con un escaneo completo",
+      "paragraphs": [
+        "La lista del escaneo resulta útil en muchas situaciones cotidianas:"
+      ],
+      "list": [
+        "Encontrar dispositivos perdidos: localiza tus auriculares o tu reloj en la lista y rastréalos por la intensidad de señal",
+        "Identificar dispositivos misteriosos: los campos de fabricante y modelo te dicen qué es esa señal sin nombre",
+        "Revisar un espacio: mira qué emite en un piso de alquiler, una habitación de hotel o una sala de reuniones",
+        "Confirmar que un dispositivo está activo: si emite, está encendido y a tu alcance, lo que reduce cualquier búsqueda al instante",
+        "Observar la señal: si la intensidad sube al moverte, te estás acercando a la fuente"
+      ]
+    }
+  ],
+  "steps_title": "Escanea e interpreta los resultados",
+  "steps": [
+    {
+      "title": "Abre la app y escanea",
+      "description": "Buscador Bluetooth Perdido empieza a detectar al instante: todos los dispositivos que emiten a tu alcance aparecen en una lista en directo."
+    },
+    {
+      "title": "Ordena por intensidad de señal",
+      "description": "Las señales más fuertes son las que están físicamente más cerca. Tus dispositivos de bolsillo encabezan la lista; los lejanos quedan al final."
+    },
+    {
+      "title": "Consulta los detalles del dispositivo",
+      "description": "Toca cualquier elemento para ver su nombre, fabricante y modelo cuando estén disponibles: normalmente basta para saber exactamente qué es."
+    },
+    {
+      "title": "Rastrea lo que te importe",
+      "description": "Selecciona un dispositivo y usa la guía de frío y calor con el porcentaje de proximidad para ir directo a su ubicación física."
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Por qué mi iPhone no muestra todos los dispositivos Bluetooth en Ajustes?",
+      "answer": "Por diseño, los Ajustes de iOS solo muestran los dispositivos emparejados y los accesorios en modo de emparejamiento. Para ver todas las emisiones cercanas necesitas una app de escáner que lea directamente los anuncios Bluetooth de baja energía."
+    },
+    {
+      "question": "¿Un escáner Bluetooth puede ver dispositivos que no están en modo de emparejamiento?",
+      "answer": "Sí, para eso sirve. La mayoría de los dispositivos Bluetooth anuncian su presencia continuamente mientras están encendidos, no solo al emparejarse. Un escáner muestra esos anuncios con la intensidad de señal y los detalles del dispositivo."
+    },
+    {
+      "question": "¿Escanear dispositivos Bluetooth es legal y privado?",
+      "answer": "Sí. El escaneo recibe de forma pasiva anuncios públicos que los dispositivos emiten para todos por diseño, las mismas señales que tu móvil procesa constantemente. La app no se conecta a otros dispositivos ni los modifica."
+    }
+  ],
+  "cta_title": "Descubre lo que de verdad hay a tu alrededor",
+  "cta_text": "Todos los dispositivos Bluetooth encendidos, con su señal y sus detalles, a un escaneo de distancia.",
+  "related": [
+    {
+      "url": "/es/guias/encontrar-auriculares-bluetooth-perdidos/",
+      "title": "Encontrar auriculares Bluetooth perdidos"
+    },
+    {
+      "url": "/es/guias/encontrar-reloj-inteligente-perdido/",
+      "title": "Encontrar reloj inteligente perdido"
+    },
+    {
+      "url": "/es/guias/como-encontrar-airpods-perdidos/",
+      "title": "Cómo encontrar AirPods perdidos"
+    }
+  ]
+}

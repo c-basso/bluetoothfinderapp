@@ -1,0 +1,85 @@
+{
+  "priority": 9,
+  "en_slug": "bluetooth-scanner-iphone",
+  "breadcrumb": "Bluetooth tarayıcı",
+  "meta_title": "iPhone için Bluetooth tarayıcı: yakındaki cihazları görün",
+  "meta_description": "iPhone için Bluetooth tarayıcı: yakındaki tüm Bluetooth cihazlarını sinyal gücü, üretici ve modelle görün ve aradığınızı bulun.",
+  "keywords": "bluetooth tarayıcı iphone, bluetooth tarayıcı, yakındaki bluetooth cihazları, bluetooth cihaz bulucu, bluetooth unutulan aygıtı bulma, bluetooth cihaz bulma uygulaması",
+  "h1": "iPhone için Bluetooth tarayıcı: yakınınızdaki cihazları görün",
+  "quick_answer": "iPhone, Ayarlar > Bluetooth'ta yalnızca eşlenmiş veya eşleme modundaki cihazları gösterir. Yakındaki açık tüm Bluetooth cihazlarını – sinyal gücü, ad, üretici ve modelle – görmek için Bluetooth Finder gibi bir tarayıcı uygulamasına ihtiyacınız var. Listeden herhangi bir cihazı seçin, sıcak–soğuk yönlendirmesi sizi ona götürür.",
+  "sections": [
+    {
+      "title": "iPhone ayarlarının göstermedikleri",
+      "paragraphs": [
+        "Ayarlar > Bluetooth'taki liste bir bağlantı listesidir, tarayıcı değil. Orada eşlenmiş cihazlarınızı ve o anda eşleme modunda olanları görürsünüz – ama komşunun kulaklığını, çekmecede unutulan saati ya da sinyal gücünü görmezsiniz.",
+        "Bir tarayıcı uygulaması menzildeki tüm Bluetooth Low Energy paketlerini okur. Böylece çevrenizde gerçekte neyin yayın yaptığını görür ve ne kadar yakın olduğunu ölçebilirsiniz."
+      ]
+    },
+    {
+      "title": "Sinyal gücü nasıl okunur",
+      "paragraphs": [
+        "Sinyal gücü (RSSI) mesafeyle azalır, ama duvarlar, vücut ve metal de etkiler. Bluetooth Finder bunu anlaşılır bir yakınlık yüzdesine ve soğuk, ılık, sıcak, çok sıcak seviyelerine çevirir; dBm değerlerini yorumlamanıza gerek kalmaz.",
+        "En önemlisi eğilimdir: bir yöne yürürken yüzde artıyorsa yaklaşıyorsunuz. %90'ın üzerinde cihaz genellikle elinizin altındadır."
+      ]
+    }
+  ],
+  "steps_title": "Bluetooth Finder ile Bluetooth cihazlarını tarama",
+  "steps": [
+    {
+      "title": "Bluetooth Finder'ı yükleyin",
+      "description": "Uygulamayı App Store'dan indirin (ücretsiz, 24,2 MB, iOS 17.1+) ve Bluetooth erişimine izin verin."
+    },
+    {
+      "title": "Taramayı başlatın",
+      "description": "Birkaç saniye içinde menzildeki açık tüm Bluetooth cihazlarının listesini canlı sinyal güçleriyle görürsünüz."
+    },
+    {
+      "title": "Cihaz bilgilerine bakın",
+      "description": "Ad, üretici ve modeli görmek için bir cihaza dokunun – böylece kulaklıkları, saatleri, hoparlörleri ve diğer cihazları tanırsınız."
+    },
+    {
+      "title": "Bulunacak cihazı seçin",
+      "description": "Aradığınızı bulduğunuzda sıcak–soğuk yönlendirmeli arama moduna geçin."
+    },
+    {
+      "title": "Yakınlık yüzdesini izleyin",
+      "description": "Gösterge „çok sıcak” olana kadar yüzdenin arttığı yöne ilerleyin."
+    }
+  ],
+  "tips": [
+    "Adı olmayan cihazlar çoğunlukla enerji tasarrufu modundaki aksesuarlardır – cihaz bilgilerinde üreticiye bakın.",
+    "Birkaç adım atın ve hangi sinyallerin değiştiğine bakın – kendi cihazınızı komşularınkinden ayırmaya yardımcı olur.",
+    "Tarayıcı yalnızca kapalı alanda 10–30 metre içindeki açık cihazları görür.",
+    "Bluetooth Finder başkalarının cihazlarına bağlanmaz – yalnızca herkese açık yayınlanan sinyalleri okur."
+  ],
+  "faq": [
+    {
+      "question": "iPhone'da yakındaki tüm Bluetooth cihazları nasıl görülür?",
+      "answer": "Bluetooth Finder gibi bir Bluetooth tarayıcı uygulaması kullanın. iPhone ayarları yalnızca eşlenmiş veya eşleme modundaki cihazları gösterir; tarayıcı ise menzildeki açık tüm cihazları gösterir."
+    },
+    {
+      "question": "Bluetooth tarayıcı mesafeyi metre olarak gösterir mi?",
+      "answer": "Kesin olarak hayır. Sinyal gücü engellere bağlıdır; bu yüzden uygulama metre yerine yakınlık yüzdesi ve sıcak–soğuk seviyeleri gösterir. Cihaza ulaşmak için bu yeterlidir."
+    },
+    {
+      "question": "Bluetooth tarayıcı yasal ve güvenli mi?",
+      "answer": "Evet. Uygulama yalnızca cihazların kendilerinin herkese açık yayınladığı sinyalleri alır ve onlara bağlanmaz. Hesap veya eşleme gerektirmez."
+    }
+  ],
+  "cta_title": "Çevrenizde neyin yayın yaptığını görün",
+  "cta_text": "Yakındaki Bluetooth cihazlarını tarayın ve aradığınızı bulun. Ücretsiz, kurulum yok.",
+  "related": [
+    {
+      "url": "/tr/rehberler/kaybolan-bluetooth-kulaklik-bulma/",
+      "title": "Kaybolan Bluetooth kulaklık nasıl bulunur"
+    },
+    {
+      "url": "/tr/rehberler/akilli-saat-bulma/",
+      "title": "Akıllı saat veya Mi Band kayboldu"
+    },
+    {
+      "url": "/tr/rehberler/bul-olmadan-airpods-bulma/",
+      "title": "Bul uygulaması olmadan AirPods bulma"
+    }
+  ]
+}

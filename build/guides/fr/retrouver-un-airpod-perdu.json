@@ -1,0 +1,84 @@
+{
+  "priority": 3,
+  "en_slug": "find-one-lost-airpod",
+  "breadcrumb": "Retrouver un seul AirPod",
+  "meta_title": "Un seul AirPod perdu ? Retrouver l'écouteur gauche ou droit",
+  "meta_description": "Un seul AirPod perdu ? Chaque écouteur émet son propre signal Bluetooth. Faites-le sonner avec « Localiser » ou suivez son signal avec l'iPhone.",
+  "keywords": "retrouver un seul airpod, un airpod perdu, airpod perdu, retrouver airpod gauche, retrouver airpod droit, écouteur airpod perdu, comment retrouver un seul airpod",
+  "h1": "Un seul AirPod perdu ? Voici comment le retrouver",
+  "quick_answer": "On peut retrouver un AirPod seul, car chaque écouteur émet son propre signal Bluetooth tant qu'il est hors du boîtier et chargé. Utilisez « Émettre un son » dans « Localiser » si les AirPods étaient enregistrés (le son peut ne faire sonner que l'écouteur manquant), et une app de localisation Bluetooth pour suivre l'intensité de son signal si le son est trop faible, étouffé par un coussin ou si « Localiser » n'est pas une option.",
+  "sections": [
+    {
+      "title": "Le problème de l'écouteur seul",
+      "paragraphs": [
+        "Perdre un seul AirPod est le cas le plus fréquent : il tombe dans le canapé, glisse dans une poche de veste ou roule sous le siège de la voiture. C'est aussi le plus difficile à retrouver à l'oreille : minuscule, il atterrit généralement sur quelque chose de mou, haut-parleur tourné n'importe où. Le son de « Émettre un son » est absorbé par les tissus mêmes dans lesquels il tombe.",
+        "La bonne nouvelle : chaque AirPod est un émetteur Bluetooth indépendant. Gauche et droit émettent séparément, donc l'écouteur perdu continue de se signaler tant qu'il a de l'énergie – en veille, généralement plusieurs heures après sa chute."
+      ]
+    },
+    {
+      "title": "D'abord le son, ensuite le signal",
+      "paragraphs": [
+        "Si vos AirPods sont dans « Localiser », essayez d'abord « Émettre un son » en coupant l'écouteur que vous avez encore, pour que seul l'écouteur perdu sonne. Parcourez la zone en silence et tendez l'oreille.",
+        "Si vous n'entendez rien ou si « Localiser » n'est pas disponible, passez à la localisation par le signal. Les coussins ne faussent pas l'intensité du signal : elle augmente à mesure que vous vous rapprochez physiquement – que l'écouteur soit dans le canapé, dans une chaussure ou dans une poche de manteau."
+      ]
+    }
+  ],
+  "steps_title": "Retrouver un seul AirPod avec « Retrouver appareil Bluetooth »",
+  "steps": [
+    {
+      "title": "Rangez l'écouteur que vous avez",
+      "description": "Mettez l'AirPod restant dans le boîtier et fermez le couvercle : il se met en veille et seul l'écouteur perdu continue d'émettre."
+    },
+    {
+      "title": "Lancez un scan",
+      "description": "Ouvrez « Retrouver appareil Bluetooth » et scannez dans la pièce où vous pensez l'avoir perdu. Vos AirPods apparaissent dans la liste avec l'intensité de leur signal."
+    },
+    {
+      "title": "Sélectionnez vos AirPods",
+      "description": "Touchez l'entrée de vos AirPods. Le signal que vous suivez provient désormais uniquement de l'écouteur perdu."
+    },
+    {
+      "title": "Suivez le guidage chaud-froid",
+      "description": "Avancez lentement, en tenant l'iPhone devant vous. Le pourcentage de proximité augmente nettement quand vous approchez de l'écouteur."
+    },
+    {
+      "title": "Cherchez dans un rayon d'un mètre",
+      "description": "À Très chaud, fouillez en profondeur autour de vous : entre les coussins, dans les plis des vêtements, sous les meubles bas et entre les sièges."
+    }
+  ],
+  "tips": [
+    "Un AirPod perdu tombe rarement loin : commencez là où vous l'avez porté pour la dernière fois.",
+    "Accroupissez-vous en approchant du point chaud – un écouteur au sol se repère mieux à hauteur de genou.",
+    "Si rien n'apparaît, l'écouteur est peut-être déchargé : consultez sa dernière position dans « Localiser » et relancez un scan plus tard."
+  ],
+  "faq": [
+    {
+      "question": "Peut-on faire sonner un seul AirPod ?",
+      "answer": "Oui, si vos AirPods sont dans « Localiser » : dans « Émettre un son », vous pouvez couper l'écouteur gauche ou droit pour ne faire sonner que celui qui manque. Le son reste faible et peut être étouffé par un tissu."
+    },
+    {
+      "question": "Combien de temps un AirPod perdu continue-t-il d'émettre ?",
+      "answer": "Tant que sa batterie tient. En veille hors du boîtier, un AirPod émet généralement encore plusieurs heures. Cherchez donc le plus tôt possible."
+    },
+    {
+      "question": "Peut-on acheter un seul AirPod de remplacement ?",
+      "answer": "Oui, Apple vend des écouteurs de remplacement à l'unité. Mais avant de payer, scannez la zone : la plupart des écouteurs « perdus » sont à moins de quelques mètres de l'endroit où on les a portés en dernier."
+    }
+  ],
+  "cta_title": "Votre AirPod émet encore. Allez le chercher.",
+  "cta_text": "Scannez, sélectionnez vos AirPods et suivez le guidage chaud-froid jusqu'à l'écouteur. Gratuit dans l'App Store.",
+  "related": [
+    {
+      "url": "/fr/guides/retrouver-airpods-perdus/",
+      "title": "Retrouver des AirPods perdus"
+    },
+    {
+      "url": "/fr/guides/retrouver-boitier-airpods-perdu/",
+      "title": "Retrouver un boîtier AirPods perdu"
+    },
+    {
+      "url": "/fr/guides/retrouver-ecouteurs-eteints/",
+      "title": "Retrouver des écouteurs éteints ou déchargés"
+    }
+  ]
+}

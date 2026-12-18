@@ -1,0 +1,79 @@
+{
+  "priority": 6,
+  "en_slug": "find-lost-earbuds",
+  "breadcrumb": "Kabellose In-Ear-Kopfhörer finden",
+  "meta_title": "Kabellose In-Ear-Kopfhörer finden: Galaxy Buds, JBL & Co.",
+  "meta_description": "In-Ear-Kopfhörer verloren? Galaxy Buds, Xiaomi, JBL, Jabra oder Soundcore findest du mit dem iPhone über ihr Bluetooth-Signal – ohne Hersteller-App und ohne Konto.",
+  "keywords": "kabellose kopfhörer finden, in-ear kopfhörer verloren, in-ear kopfhörer finden, earbuds finden, galaxy buds finden, galaxy buds mit iphone finden, jbl in-ear finden, kopfhörer wiederfinden",
+  "h1": "Kabellose In-Ear-Kopfhörer finden",
+  "quick_answer": "Verlorene kabellose In-Ear-Kopfhörer lassen sich finden, solange sie außerhalb des Case sind und Akku haben: Alle senden Bluetooth-Low-Energy-Signale, deren Stärke eine Finder-App verfolgen kann. Das klappt mit Galaxy Buds, Xiaomi, JBL, Jabra, Anker Soundcore, Nothing Ear und jeder anderen Marke – vom iPhone aus, ohne Hersteller-App und ohne Konto.",
+  "sections": [
+    {
+      "title": "Das Problem mit den vielen Marken",
+      "paragraphs": [
+        "Jede Marke sucht anders: Samsungs SmartThings Find funktioniert vor allem mit Galaxy-Handys, die Jabra-App zeigt einen Kartenpunkt mit dem letzten Standort, und viele günstige Marken bieten gar nichts. Nutzt du ein iPhone mit Kopfhörern einer anderen Marke – eine sehr häufige Kombination –, hast du oft keine Option: kein „Wo ist?“, und die Suchfunktion der Marke ist für Android gedacht oder fehlt.",
+        "Der gemeinsame Nenner ist Bluetooth selbst. Alle kabellosen Kopfhörer nutzen es, und alle eingeschalteten melden sich mehrmals pro Sekunde. Eine einzige Methode zur Signalortung funktioniert für alle Marken."
+      ]
+    },
+    {
+      "title": "Was du vor der Suche wissen solltest",
+      "paragraphs": [
+        "In-Ear-Kopfhörer senden, wenn sie außerhalb des Case sind und Akku haben; im geschlossenen Case schlafen sie. Ein herausgefallener einzelner Ohrhörer sendet im Ruhezustand meist noch mehrere Stunden.",
+        "Die Reichweite liegt in Innenräumen bei 10–30 Metern. Kurz genug, um Raum für Raum zu suchen, und groß genug, dass ein Scan meist die ganze Wohnung oder deinen Büroabschnitt abdeckt."
+      ]
+    }
+  ],
+  "steps_title": "In-Ear-Kopfhörer mit „Verlorenes Gerät finden“ aufspüren",
+  "steps": [
+    {
+      "title": "Den wahrscheinlichen Bereich scannen",
+      "description": "Öffne die App in dem Raum, in dem du die Kopfhörer zuletzt hattest, und starte einen Scan. Alle eingeschalteten Bluetooth-Geräte in Reichweite erscheinen mit Signalstärke."
+    },
+    {
+      "title": "Deine Kopfhörer erkennen",
+      "description": "Achte auf den Produktnamen (z. B. „Galaxy Buds3 Pro“, „Redmi Buds“ oder „Jabra Elite“) oder prüf den Hersteller in den Gerätedetails."
+    },
+    {
+      "title": "Störsignale reduzieren",
+      "description": "Ist die Liste voll, bring deine anderen verbundenen Geräte in einen anderen Raum: Was stabil in der Liste bleibt, ist dein Ziel."
+    },
+    {
+      "title": "Heiß-Kalt bis zur Quelle folgen",
+      "description": "Wähle die Kopfhörer und beweg dich langsam. Die Anzeige wird heißer und der Prozentwert steigt, je näher du kommst."
+    },
+    {
+      "title": "Den heißen Punkt absuchen",
+      "description": "Bei Sehr heiß such tief und weich in Griffweite: Ohrhörer versinken in Kissen, Taschen, Rucksäcken und Autoritzen."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Brauche ich die App des Herstellers?",
+      "answer": "Nein. Das Bluetooth-Signal gehört zum Standard, den alle Kopfhörer nutzen. Eine Bluetooth-Finder-App liest es direkt – egal welche Marke und mit welchem Handy sie gekoppelt sind."
+    },
+    {
+      "question": "Kann ich Galaxy Buds mit dem iPhone finden?",
+      "answer": "Ja. Die Kopplung spielt keine Rolle: Die App erkennt das Signal, das die Kopfhörer senden, nicht ihre Verbindung. Ein iPhone mit Finder-App hilft also auch bei Kopfhörern, die mit einem Android-Handy gekoppelt sind – etwa denen deiner Familie."
+    },
+    {
+      "question": "Und wenn die Kopfhörer im Case sind?",
+      "answer": "Im geschlossenen Case schlafen die Ohrhörer und erscheinen nicht im Scan. Such das Case mit den Augen an den typischen Stellen und scanne erneut, falls das Case offen sein könnte oder ein Ohrhörer separat herausgefallen ist."
+    }
+  ],
+  "cta_title": "Eine App für jede Kopfhörer-Marke",
+  "cta_text": "Galaxy Buds, JBL, Jabra oder Soundcore: Scanne und folge dem Signal. Kostenlos im App Store.",
+  "related": [
+    {
+      "url": "/de/ratgeber/einzelnen-airpod-finden/",
+      "title": "Einzelnen AirPod finden"
+    },
+    {
+      "url": "/de/ratgeber/bluetooth-kopfhoerer-finden/",
+      "title": "Verlorene Bluetooth-Kopfhörer finden"
+    },
+    {
+      "url": "/de/ratgeber/airpods-finden-ohne-wo-ist/",
+      "title": "AirPods finden ohne „Wo ist?“"
+    }
+  ]
+}

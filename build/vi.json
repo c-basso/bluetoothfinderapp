@@ -131,6 +131,42 @@
     ]
   },
   "guides": {
+    "lang": "vi",
+    "og_locale": "vi_VN",
+    "date_locale": "vi-VN",
+    "home_url": "/vi/",
+    "guides_url": "/vi/huong-dan/",
+    "guides_path": "vi/huong-dan",
+    "site_name": "Bluetooth Finder",
+    "nav_name": "Bluetooth Finder",
+    "labels": {
+      "home": "Trang chủ",
+      "guides": "Hướng dẫn",
+      "logo_alt": "Biểu tượng ứng dụng Bluetooth Finder",
+      "nav_cta": "Tải ứng dụng",
+      "quick_answer": "Trả lời nhanh",
+      "tips_title": "Mẹo tăng khả năng tìm thấy",
+      "faq_title": "Câu hỏi thường gặp",
+      "related_title": "Hướng dẫn liên quan",
+      "read_label": "Đọc hướng dẫn →",
+      "updated": "Cập nhật lần cuối",
+      "cta_button": "Tải về trên App Store",
+      "cta_aria": "Tải Bluetooth Finder về trên App Store"
+    },
+    "footer": {
+      "copyright": "© {year} Bluetooth Finder. Bảo lưu mọi quyền.",
+      "privacy_link": "Chính sách quyền riêng tư",
+      "terms_link": "Điều khoản sử dụng"
+    },
+    "hub": {
+      "h1": "Hướng dẫn: cách tìm thiết bị bị mất",
+      "meta_title": "Hướng dẫn tìm tai nghe Bluetooth, AirPods và đồng hồ bị mất",
+      "meta_description": "Hướng dẫn từng bước tìm AirPods, tai nghe không dây và chụp tai, đồng hồ thông minh và loa bị mất bằng iPhone – kể cả thiết bị không có trong ứng dụng Tìm.",
+      "intro_label": "Bạn sẽ thấy gì ở đây",
+      "intro": "Những hướng dẫn thực tế và trung thực cho mọi tình huống: AirPods có hoặc không có ứng dụng Tìm, mất 1 bên tai nghe, tai nghe Sony, JBL và Xiaomi, đồng hồ thông minh, loa và tình trạng hết pin. Mỗi hướng dẫn giải thích cách nào thực sự hiệu quả và chỉ cách tìm thiết bị bằng ứng dụng Bluetooth Finder trên iPhone.",
+      "cta_title": "Một ứng dụng cho mọi hướng dẫn trên trang này",
+      "cta_text": "Bluetooth Finder quét tín hiệu Bluetooth xung quanh và dẫn bạn tới mọi thiết bị đang bật bằng chỉ dẫn nóng–lạnh và phần trăm khoảng cách gần. Miễn phí, 24,2 MB, iOS 17.1 trở lên."
+    },
     "title": "Hướng dẫn: cách tìm lại thiết bị",
     "subtitle": "Hướng dẫn từng bước cho các tình huống thường gặp: cách nào hiệu quả, cách nào không và làm sao lấy lại thiết bị.",
     "read_label": "Đọc hướng dẫn →",

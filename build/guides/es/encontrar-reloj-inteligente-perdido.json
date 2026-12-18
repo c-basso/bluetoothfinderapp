@@ -1,0 +1,74 @@
+{
+  "priority": 7,
+  "en_slug": "find-lost-smartwatch",
+  "breadcrumb": "Encontrar reloj inteligente perdido",
+  "meta_title": "Cómo encontrar un reloj inteligente o pulsera perdidos",
+  "meta_description": "Fitbit, Garmin, Xiaomi Band y la mayoría de pulseras no pueden reproducir un sonido ni mostrar un mapa. Rastrea su señal Bluetooth con tu iPhone. Guía paso a paso.",
+  "keywords": "encontrar reloj inteligente perdido, encontrar smartwatch perdido, buscar mi fitbit, reloj garmin perdido, encontrar pulsera de actividad, xiaomi band perdida, apple watch perdido en casa",
+  "h1": "Cómo encontrar un reloj inteligente o una pulsera de actividad perdidos",
+  "quick_answer": "Los relojes inteligentes y las pulseras de actividad están entre los dispositivos perdidos más fáciles de encontrar por Bluetooth: emiten casi sin parar y sus baterías duran días o semanas. Escanea con una app buscadora Bluetooth, elige tu reloj en la lista y sigue la guía de frío y calor. Con un Apple Watch, prueba primero Buscar; con Fitbit, Garmin, Xiaomi, Amazfit y la mayoría de los demás, rastrear la señal es la opción principal.",
+  "sections": [
+    {
+      "title": "Los relojes no dejan de emitir",
+      "paragraphs": [
+        "A diferencia de los auriculares, que reposan en un estuche, la función de un reloj inteligente es mantenerse conectado, así que emite por Bluetooth casi de forma continua, esté en la mesilla, en la bolsa del gimnasio o entre los cojines del sofá. Con una batería de varios días (a menudo 5–14 días en las pulseras de actividad), un reloj extraviado suele poder encontrarse durante mucho tiempo.",
+        "Las herramientas de cada marca varían mucho: el Apple Watch es totalmente compatible con Buscar, con sonido y mapa; la app de Fitbit puede mostrar una ubicación aproximada de la última sincronización; muchos Garmin, Xiaomi, Amazfit y pulseras económicas ofrecen poco más que la hora de la última conexión. El rastreo de la señal funciona igual para todos."
+      ]
+    },
+    {
+      "title": "Dónde se esconden de verdad los relojes",
+      "paragraphs": [
+        "Los relojes se quitan en momentos previsibles: para cargarlos, para ducharse, al fregar, al dormir y al hacer deporte. Por eso los sospechosos habituales son los cargadores (también detrás de los muebles), las estanterías del baño, la encimera de la cocina, la mesilla, la bolsa del gimnasio y las mangas de las chaquetas. Escanea primero para confirmar que el reloj está a tu alcance y deja que la guía de frío y calor elija la habitación por ti."
+      ]
+    }
+  ],
+  "steps_title": "Localiza tu reloj con Buscador Bluetooth Perdido",
+  "steps": [
+    {
+      "title": "Escanea tu casa o la bolsa del gimnasio",
+      "description": "Abre la app y escanea. Los relojes aparecen de forma fiable porque emiten con frecuencia: busca el nombre del modelo o el fabricante."
+    },
+    {
+      "title": "Selecciona tu reloj",
+      "description": "Confirma que es el tuyo con los detalles del dispositivo (nombre, fabricante y modelo), algo útil en casas con varios wearables."
+    },
+    {
+      "title": "Recorre las habitaciones",
+      "description": "Pasa de una habitación a otra mirando el indicador. La habitación donde salta de Templado a Caliente es la tuya."
+    },
+    {
+      "title": "Localízalo y revisa los sitios habituales",
+      "description": "Con Muy caliente / 90 %+, revisa cargadores, estanterías, bolsillos, compartimentos de bolsos y debajo de la cama al alcance de la mano."
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Puedo hacer que mi Fitbit o Garmin emita un sonido?",
+      "answer": "La mayoría de los modelos de Fitbit y Garmin no tienen sonido remoto (algunos relojes Garmin pueden emitir un aviso desde su app si siguen conectados). Cuando no hay sonido, seguir la intensidad de la señal es la forma práctica de encontrar el reloj."
+    },
+    {
+      "question": "¿Cuánto tiempo sigue emitiendo una pulsera perdida?",
+      "answer": "Mientras dure la batería: normalmente 5–14 días en las pulseras de actividad y 1–3 días en los relojes inteligentes completos. Busca pronto los relojes inteligentes; las pulseras te dan más margen."
+    },
+    {
+      "question": "¿Debo usar Buscar para un Apple Watch perdido?",
+      "answer": "Sí, empieza por ahí: Buscar muestra un mapa y reproduce un sonido. Si el reloj está sin conexión, en silencio o el aviso no se oye, un escaneo Bluetooth puede detectar y rastrear su señal mientras esté encendido y a tu alcance."
+    }
+  ],
+  "cta_title": "Tu reloj está emitiendo ahora mismo",
+  "cta_text": "Con días de batería, un reloj perdido sigue siendo localizable. Escanea y sigue la señal.",
+  "related": [
+    {
+      "url": "/es/guias/escaner-bluetooth-iphone/",
+      "title": "Escáner Bluetooth para iPhone"
+    },
+    {
+      "url": "/es/guias/encontrar-auriculares-bluetooth-perdidos/",
+      "title": "Encontrar auriculares Bluetooth perdidos"
+    },
+    {
+      "url": "/es/guias/encontrar-altavoz-bluetooth-perdido/",
+      "title": "Encontrar altavoz Bluetooth perdido"
+    }
+  ]
+}

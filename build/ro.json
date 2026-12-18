@@ -76,6 +76,42 @@
     ]
   },
   "guides": {
+    "lang": "ro",
+    "og_locale": "ro_RO",
+    "date_locale": "ro-RO",
+    "home_url": "/ro/",
+    "guides_url": "/ro/ghiduri/",
+    "guides_path": "ro/ghiduri",
+    "site_name": "Bluetooth Finder",
+    "nav_name": "Bluetooth Finder",
+    "labels": {
+      "home": "Acasă",
+      "guides": "Ghiduri",
+      "logo_alt": "Pictograma aplicației Bluetooth Finder",
+      "nav_cta": "Descarcă aplicația",
+      "quick_answer": "Răspuns scurt",
+      "tips_title": "Sfaturi care cresc șansele",
+      "faq_title": "Întrebări frecvente",
+      "related_title": "Ghiduri similare",
+      "read_label": "Citește ghidul →",
+      "updated": "Ultima actualizare",
+      "cta_button": "Descarcă din App Store",
+      "cta_aria": "Descarcă Bluetooth Finder din App Store"
+    },
+    "footer": {
+      "copyright": "© {year} Bluetooth Finder. Toate drepturile rezervate.",
+      "privacy_link": "Politica de confidențialitate",
+      "terms_link": "Termeni de utilizare"
+    },
+    "hub": {
+      "h1": "Ghiduri: cum găsești dispozitivele pierdute",
+      "meta_title": "Ghiduri: cum găsești căștile, AirPods și smartwatch-ul pierdute",
+      "meta_description": "Ghiduri pas cu pas pentru a găsi cu iPhone-ul AirPods, căști wireless și over-ear, smartwatch-uri și boxe pierdute – inclusiv dispozitive care nu sunt în Găsire.",
+      "intro_label": "Ce găsești aici",
+      "intro": "Ghiduri practice și sincere pentru fiecare situație: AirPods cu sau fără aplicația Găsire, o singură cască pierdută, căști Sony, JBL și Bose, smartwatch-uri, boxe și baterii descărcate. Fiecare ghid explică ce funcționează cu adevărat și arată cum găsești dispozitivul cu aplicația Bluetooth Finder pe iPhone.",
+      "cta_title": "O singură aplicație pentru toate ghidurile de pe această pagină",
+      "cta_text": "Bluetooth Finder scanează semnalele Bluetooth din apropiere și te duce la orice dispozitiv pornit cu indicațiile cald–rece și procentul de apropiere. Gratuit, 24,2 MB, iOS 17.1+."
+    },
     "title": "Ghiduri: cum îți găsești dispozitivul",
     "subtitle": "Ghiduri pas cu pas pentru cele mai frecvente situații: ce funcționează, ce nu și cum îți recuperezi dispozitivul.",
     "read_label": "Citește ghidul →",

@@ -1,3 +1,6 @@
+const fs = require('fs');
+const path = require('path');
+
 const SITE_URL = "https://bluetoothfinderapp.com/";
 const DEFAULT_LANGUAGE = 'en';
 
@@ -58,38 +61,60 @@ const ADDITIONAL_URLS = [
 ];
 
 /**
- * Guide locales: each has its own data file and URL path.
+ * Guide locales: each has its own URL path. Guide content: build/guides/<slug>.json (en) and
+ * build/guides/<code>/<slug>.json (the file name is the slug of the page); the labels of the guide pages
+ * and the hub are in the `guides` block of build/<code>.json.
  * EN guides live at /guides/<slug>/, ES at /es/guias/<slug>/, DE at /de/ratgeber/<slug>/, FR at /fr/guides/<slug>/, IT at /it/guide/<slug>/, JP at /jp/guides/<slug>/, KO at /ko/guides/<slug>/, NL at /nl/gidsen/<slug>/, PL at /pl/poradniki/<slug>/, PT (pt-BR) at /pt/guias/<slug>/, RO at /ro/ghiduri/<slug>/, RU at /ru/instrukcii/<slug>/, TH at /th/guides/<slug>/, TR at /tr/rehberler/<slug>/, UK at /uk/instrukciyi/<slug>/, VI at /vi/huong-dan/<slug>/.
  * Every non-EN guide carries `en_slug` so the versions can be linked with hreflang.
  */
 const GUIDE_LOCALES = [
-    { code: 'en', hreflang: 'en', dataFile: 'guides-en.json', path: 'guides' },
-    { code: 'es', hreflang: 'es', dataFile: 'guides-es.json', path: 'es/guias' },
-    { code: 'de', hreflang: 'de', dataFile: 'guides-de.json', path: 'de/ratgeber' },
-    { code: 'fr', hreflang: 'fr', dataFile: 'guides-fr.json', path: 'fr/guides' },
-    { code: 'it', hreflang: 'it', dataFile: 'guides-it.json', path: 'it/guide' },
-    { code: 'jp', hreflang: 'ja', dataFile: 'guides-jp.json', path: 'jp/guides' },
-    { code: 'ko', hreflang: 'ko', dataFile: 'guides-ko.json', path: 'ko/guides' },
-    { code: 'nl', hreflang: 'nl', dataFile: 'guides-nl.json', path: 'nl/gidsen' },
-    { code: 'pl', hreflang: 'pl', dataFile: 'guides-pl.json', path: 'pl/poradniki' },
-    { code: 'pt', hreflang: 'pt', dataFile: 'guides-pt.json', path: 'pt/guias' },
-    { code: 'ro', hreflang: 'ro', dataFile: 'guides-ro.json', path: 'ro/ghiduri' },
-    { code: 'ru', hreflang: 'ru', dataFile: 'guides-ru.json', path: 'ru/instrukcii' },
-    { code: 'th', hreflang: 'th', dataFile: 'guides-th.json', path: 'th/guides' },
-    { code: 'tr', hreflang: 'tr', dataFile: 'guides-tr.json', path: 'tr/rehberler' },
-    { code: 'uk', hreflang: 'uk', dataFile: 'guides-uk.json', path: 'uk/instrukciyi' },
-    { code: 'vi', hreflang: 'vi', dataFile: 'guides-vi.json', path: 'vi/huong-dan' },
+    { code: 'en', hreflang: 'en', path: 'guides' },
+    { code: 'es', hreflang: 'es', path: 'es/guias' },
+    { code: 'de', hreflang: 'de', path: 'de/ratgeber' },
+    { code: 'fr', hreflang: 'fr', path: 'fr/guides' },
+    { code: 'it', hreflang: 'it', path: 'it/guide' },
+    { code: 'jp', hreflang: 'ja', path: 'jp/guides' },
+    { code: 'ko', hreflang: 'ko', path: 'ko/guides' },
+    { code: 'nl', hreflang: 'nl', path: 'nl/gidsen' },
+    { code: 'pl', hreflang: 'pl', path: 'pl/poradniki' },
+    { code: 'pt', hreflang: 'pt', path: 'pt/guias' },
+    { code: 'ro', hreflang: 'ro', path: 'ro/ghiduri' },
+    { code: 'ru', hreflang: 'ru', path: 'ru/instrukcii' },
+    { code: 'th', hreflang: 'th', path: 'th/guides' },
+    { code: 'tr', hreflang: 'tr', path: 'tr/rehberler' },
+    { code: 'uk', hreflang: 'uk', path: 'uk/instrukciyi' },
+    { code: 'vi', hreflang: 'vi', path: 'vi/huong-dan' },
 ];
 
+const GUIDES_DIR = path.join(__dirname, 'guides');
+const guideFilesCache = new Map();
+
+/** Guides of a language from its folder, in display order (`priority` in the guide JSON); `slug` = file name. */
+function readGuideFiles(code = DEFAULT_LANGUAGE) {
+    if (!guideFilesCache.has(code)) {
+        const dir = code === DEFAULT_LANGUAGE ? GUIDES_DIR : path.join(GUIDES_DIR, code);
+        const guides = fs.readdirSync(dir)
+            .filter((file) => file.endsWith('.json'))
+            .map((file) => ({ slug: file.slice(0, -'.json'.length), ...JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8')) }))
+            .sort((a, b) => (a.priority ?? 100) - (b.priority ?? 100) || a.slug.localeCompare(b.slug));
+        guideFilesCache.set(code, guides);
+    }
+    return guideFilesCache.get(code);
+}
+
+function getGuideSlugs(code = DEFAULT_LANGUAGE) {
+    return readGuideFiles(code).map(({ slug }) => slug);
+}
+
 /** English guide slugs (kept for backwards compatibility). */
-const GUIDE_SLUGS = require('./guides-en.json').guides.map(({ slug }) => slug);
+const GUIDE_SLUGS = getGuideSlugs(DEFAULT_LANGUAGE);
 
 /**
  * Hreflang groups for guide pages: one entry per EN guide (plus the hubs),
  * each listing the URL of every locale version. Used by sitemap.js.
  */
 const GUIDE_GROUPS = (() => {
-    const en = require('./guides-en.json').guides;
+    const en = readGuideFiles(DEFAULT_LANGUAGE);
     const hubs = {};
     for (const loc of GUIDE_LOCALES) {
         hubs[loc.code] = `${SITE_URL}${loc.path}/`;
@@ -97,7 +122,7 @@ const GUIDE_GROUPS = (() => {
     // en_slug → { localeCode: localizedSlug } for every non-EN locale.
     const bySlug = {};
     for (const loc of GUIDE_LOCALES.filter((l) => l.code !== 'en')) {
-        for (const g of require(`./${loc.dataFile}`).guides) {
+        for (const g of readGuideFiles(loc.code)) {
             if (g.en_slug) {
                 (bySlug[g.en_slug] = bySlug[g.en_slug] || {})[loc.code] = g.slug;
             }
@@ -117,8 +142,63 @@ const GUIDE_GROUPS = (() => {
     return groups;
 })();
 
-/** All guide URLs, every locale (sitemap, IndexNow, urls.txt). */
-const GUIDE_URLS = GUIDE_GROUPS.flatMap((group) => Object.values(group));
+/*
+ * Guide API of the shared generator and the default sitemap / validator page list (website-deploy):
+ * every guide language, its hub, each guide's URL, output file and hreflang alternates.
+ */
+const ROOT_DIR = path.join(__dirname, '..');
+const GUIDE_LANGUAGES = GUIDE_LOCALES.map(({ code }) => code);
+
+function guideLocale(code) {
+    const loc = GUIDE_LOCALES.find((l) => l.code === code);
+    if (!loc) {
+        throw new Error(`Unknown guide locale "${code}"`);
+    }
+    return loc;
+}
+
+function guideHubUrl(code = DEFAULT_LANGUAGE) {
+    return `${SITE_URL}${guideLocale(code).path}/`;
+}
+
+function guideUrlForSlug(slug, code = DEFAULT_LANGUAGE) {
+    return `${guideHubUrl(code)}${slug}/`;
+}
+
+function guideHubOutputPath(code = DEFAULT_LANGUAGE) {
+    return path.join(ROOT_DIR, guideLocale(code).path, 'index.html');
+}
+
+function guideOutputPathFor(slug, code = DEFAULT_LANGUAGE) {
+    return path.join(ROOT_DIR, guideLocale(code).path, slug, 'index.html');
+}
+
+const GUIDES_HUB_URL = guideHubUrl(DEFAULT_LANGUAGE);
+
+/** [{ lang, hreflang, url }] of a hreflang group, in GUIDE_LOCALES order. */
+function groupAlternates(group) {
+    return GUIDE_LOCALES.filter(({ code }) => group[code]).map(({ code, hreflang }) => ({ lang: code, hreflang, url: group[code] }));
+}
+
+function getGuideHubAlternates() {
+    return groupAlternates(GUIDE_GROUPS[0]);
+}
+
+function getGuideAlternates(slug, code = DEFAULT_LANGUAGE) {
+    const url = guideUrlForSlug(slug, code);
+    return groupAlternates(GUIDE_GROUPS.find((group) => Object.values(group).includes(url)) || { [code]: url });
+}
+
+/** Guide hubs, one per guide language: [{ lang, url, outputPath }]. */
+const GUIDE_HUBS = GUIDE_LANGUAGES.map((code) => ({ lang: code, url: guideHubUrl(code), outputPath: guideHubOutputPath(code) }));
+
+/** Every guide page of every language, grouped by the English guide: [{ slug, lang, url, outputPath }]. */
+const GUIDE_URLS = GUIDE_GROUPS.slice(1).flatMap((group) =>
+    groupAlternates(group).map(({ lang, url }) => {
+        const slug = url.slice(guideHubUrl(lang).length, -1);
+        return { slug, lang, url, outputPath: guideOutputPathFor(slug, lang) };
+    })
+);
 
 // Expected JSON-LD types that should be present on each generated page.
 // Keep this list in sync with `build/template.html` structured data scripts.
@@ -132,18 +212,11 @@ const EXPECTED_JSON_LD_TYPES = [
     'BreadcrumbList'
 ];
 
-const INDEX_NOW_KEY = 'ss4jhZbfts8Rc6oerEe3DdIo';
+// JSON-LD types of a guide page and of a guides hub (build/guide-template.html, build/guides-hub-template.html).
+const EXPECTED_GUIDE_JSON_LD_TYPES = ['Article', 'HowTo', 'FAQPage', 'BreadcrumbList'];
+const EXPECTED_GUIDES_HUB_JSON_LD_TYPES = ['CollectionPage', 'BreadcrumbList'];
 
-// https://www.indexnow.org/searchengines.json
-const INDEX_NOW_ENGINES = [
-    'indexnow.yep.com',
-    'search.seznam.cz',
-    'searchadvisor.naver.com',
-    'indexnow.amazonbot.amazon',
-    'api.indexnow.org',
-    'yandex.com',
-    'bing.com'
-];
+const INDEX_NOW_KEY = 'ss4jhZbfts8Rc6oerEe3DdIo';
 
 module.exports = {
     SITE_URL,
@@ -152,12 +225,25 @@ module.exports = {
     LANGUAGES,
     EXPECTED_JSON_LD_TYPES,
     INDEX_NOW_KEY,
-    INDEX_NOW_ENGINES,
     ADDITIONAL_URLS,
     GUIDE_SLUGS,
+    GUIDES_DIR,
+    readGuideFiles,
+    getGuideSlugs,
+    EXPECTED_GUIDE_JSON_LD_TYPES,
+    EXPECTED_GUIDES_HUB_JSON_LD_TYPES,
     GUIDE_URLS,
     GUIDE_LOCALES,
     GUIDE_GROUPS,
+    GUIDE_LANGUAGES,
+    GUIDE_HUBS,
+    GUIDES_HUB_URL,
+    guideHubUrl,
+    guideUrlForSlug,
+    guideHubOutputPath,
+    guideOutputPathFor,
+    getGuideAlternates,
+    getGuideHubAlternates,
     APP_ID,
     APP_STORE_URL,
     APP_STORE_PROVIDER_TOKEN,

@@ -1,0 +1,85 @@
+{
+  "priority": 1,
+  "en_slug": "how-to-find-lost-airpods",
+  "breadcrumb": "Kaybolan AirPods",
+  "meta_title": "Kaybolan AirPods nasıl bulunur? (Bul ile ve Bul olmadan)",
+  "meta_description": "AirPods'unuzu mu kaybettiniz? Konumu Bul uygulamasında görün, sonra canlı Bluetooth sinyalini elinize alana kadar takip edin – Bul hiç olmasa bile.",
+  "keywords": "kaybolan airpods nasıl bulunur, airpods bulma, airpods kayboldu, evde kaybolan airpods, iphone ile airpods bulma",
+  "h1": "Kaybolan AirPods nasıl hızlıca bulunur",
+  "quick_answer": "Bul açıksa önce Bul uygulamasını açın: AirPods kutu dışında ve şarjlı olduğu sürece haritada gösterir ve ses çalabilir. Bul kullanılamıyorsa, yalnızca eski bir konum gösteriyorsa veya ses çok kısıksa bir Bluetooth bulucu uygulaması kullanın: açık AirPods bir Bluetooth sinyali yayar ve bu sinyalin gücünü takip ettiğinizde tam yanlarına varırsınız.",
+  "sections": [
+    {
+      "title": "Bul uygulamasıyla başlayın – ve sınırlarını bilin",
+      "paragraphs": [
+        "iPhone'unuzla eşlenmiş AirPods için ilk adım Apple'ın Bul uygulamasıdır: Bul > Aygıtlar > AirPods'unuz; haritaya bakın ve yakındaysa Ses Çal'a dokunun. AirPods Pro 2 ve daha yeni modellerde yön oku gösteren Yakındakini Bul da vardır.",
+        "Üç yaygın durumda Bul işe yaramaz. Haritadaki konum genellikle yalnızca bina düzeyinde doğrudur – hangi yastığın altında olduğunu söylemez. Ses kısıktır ve AirPods kutudayken çalışmaz. AirPods Bul'a hiç eklenmemişse, başka bir Apple Hesabı'na bağlıysa (ikinci el) ya da Çevrimdışı görünüyorsa uygulama hiçbir şey yapamaz."
+      ]
+    },
+    {
+      "title": "Bluetooth sinyali neden Bul'un göremediğini bulur",
+      "paragraphs": [
+        "AirPods kutu dışında ve şarjlı olduğu sürece her kulaklık Bluetooth Low Energy sinyalleri yayar. Kapalı alanda bu sinyaller yaklaşık 10–30 metreye ulaşır ve yaklaştıkça belirgin şekilde güçlenir.",
+        "Bir Bluetooth bulucu uygulaması bu sinyali doğrudan okur – Apple Hesabı, kurulum ve Bul ağı gerekmeden. Bu yüzden son 30 metre için ideal araçtır: Bul sizi doğru odaya, sinyal doğru yastığa götürür."
+      ]
+    }
+  ],
+  "steps_title": "Bluetooth Finder ile AirPods nasıl bulunur",
+  "steps": [
+    {
+      "title": "Uygulamayı indirip açın",
+      "description": "Bluetooth Finder'ı App Store'dan yükleyin (ücretsiz, 24,2 MB, iOS 17.1+) ve uygulama istediğinde Bluetooth erişimine izin verin."
+    },
+    {
+      "title": "Yakındaki cihazları tarayın",
+      "description": "Taramayı başlatın. Menzildeki açık tüm Bluetooth cihazları canlı sinyal güçleriyle listelenir – AirPods'unuzu adından bulun."
+    },
+    {
+      "title": "AirPods'unuzu seçin",
+      "description": "Listede AirPods'a dokunun. Ad görünmüyorsa cihaz bilgilerinde üretici olarak Apple yazıp yazmadığına bakın."
+    },
+    {
+      "title": "Odada yavaşça dolaşın",
+      "description": "AirPods'u en son kullandığınız odaları gezin. Sinyal güçlendikçe gösterge soğuktan ılığa ve sıcağa döner."
+    },
+    {
+      "title": "„Çok sıcak”ta alın",
+      "description": "Uygulama „çok sıcak” gösterdiğinde ve yakınlık yüzdesi %90'ı geçtiğinde AirPods elinizin altındadır: yastıkların altına, ceplere, çantalara ve mobilyaların altına bakın."
+    }
+  ],
+  "tips": [
+    "Oda oda arayın, her odadaki en yüksek yüzdeyi aklınızda tutun ve en iyisine odaklanın.",
+    "iPhone'u farklı yüksekliklerde tutun: aranızda engel olmadığında sinyal en güçlüdür.",
+    "Kapalı kutudaki AirPods uykudadır. Kutuda olduklarını düşünüyorsanız Bul'daki son konuma bakın.",
+    "Mümkün olduğunca hızlı arayın: kutu dışındaki bir kulaklık yalnızca pili bitene kadar sinyal yayar."
+  ],
+  "faq": [
+    {
+      "question": "Kaybolan AirPods, Bul uygulaması olmadan bulunabilir mi?",
+      "answer": "Evet, kutu dışında ve şarjlıysa. AirPods, bir bulucu uygulamanın gücünü takip edebileceği Bluetooth sinyalleri yayar – Bul ayarı ve iCloud hesabı olmadan."
+    },
+    {
+      "question": "Kaybolan AirPods ne kadar uzaktan görünür?",
+      "answer": "Kapalı alanda Bluetooth menzili genellikle 10–30 metredir; duvarlara ve parazite bağlıdır. Engelsiz açık alanda daha fazla olabilir. Hiçbir şey görünmüyorsa sonraki odaya geçip yeniden tarayın."
+    },
+    {
+      "question": "AirPods'u bulmak için şarjlı olması gerekir mi?",
+      "answer": "Evet. Pili tamamen bitmiş bir AirPods artık hiçbir şey yaymaz ve hiçbir uygulama – Bul dahil – onu canlı olarak göremez. Pil bitmiş olabilirse Bul'daki son bilinen konumun çevresinde arayın ve ara ara yeniden tarayın."
+    }
+  ],
+  "cta_title": "AirPods'unuz büyük ihtimalle şu an menzilde",
+  "cta_text": "Tarayın ve sıcak–soğuk yönlendirmesini onları görene kadar izleyin. Ücretsiz, kurulum yok.",
+  "related": [
+    {
+      "url": "/tr/rehberler/bul-olmadan-airpods-bulma/",
+      "title": "Bul uygulaması olmadan AirPods bulma"
+    },
+    {
+      "url": "/tr/rehberler/airpods-tek-tarafi-kayboldu/",
+      "title": "AirPods'un tek tarafı kayboldu"
+    },
+    {
+      "url": "/tr/rehberler/sarji-biten-airpods-bulma/",
+      "title": "Şarjı biten veya kapalı AirPods"
+    }
+  ]
+}

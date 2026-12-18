@@ -1,0 +1,85 @@
+{
+  "priority": 1,
+  "en_slug": "how-to-find-lost-airpods",
+  "breadcrumb": "Cómo encontrar AirPods perdidos",
+  "meta_title": "Cómo encontrar AirPods perdidos (con o sin Buscar) – 2026",
+  "meta_description": "¿Has perdido tus AirPods? Usa Buscar para ver la ubicación en el mapa y sigue su señal Bluetooth en directo para dar con ellos. Guía paso a paso que funciona incluso sin Buscar.",
+  "keywords": "cómo encontrar airpods perdidos, buscar mis airpods, encontrar airpods perdidos, airpods perdidos en casa, rastrear airpods perdidos iphone, localizar airpods",
+  "h1": "Cómo encontrar AirPods perdidos",
+  "quick_answer": "Si tenías Buscar activado, abre primero la app Buscar: muestra tus AirPods en un mapa y puede reproducir un sonido mientras estén fuera del estuche y con batería. Si Buscar no está disponible, muestra una ubicación antigua o el sonido es demasiado bajo, usa una app buscadora Bluetooth: los AirPods emiten una señal Bluetooth siempre que están encendidos, y seguir la intensidad de esa señal te lleva hasta tenerlos al alcance de la mano.",
+  "sections": [
+    {
+      "title": "Empieza por Buscar y conoce sus límites",
+      "paragraphs": [
+        "La app Buscar de Apple es el primer paso para unos AirPods vinculados a tu iPhone: abre Buscar → Dispositivos → tus AirPods, mira el mapa y toca Reproducir sonido si están cerca. Los AirPods Pro 2 y posteriores incluso ofrecen indicaciones de dirección.",
+        "Pero Buscar falla en tres situaciones habituales. La ubicación del mapa suele ser precisa solo a nivel de edificio: no te dice en qué cojín están. El sonido es flojo y no suena si los AirPods están en el estuche. Y si los AirPods nunca se configuraron con Buscar, pertenecen a otra Cuenta de Apple (unos de segunda mano) o aparecen «Sin conexión», la app no puede hacer nada."
+      ]
+    },
+    {
+      "title": "Por qué la señal Bluetooth encuentra lo que Buscar no puede",
+      "paragraphs": [
+        "Siempre que los AirPods están fuera del estuche y tienen batería, cada auricular emite señales Bluetooth de baja energía. Esas señales llegan a unos 10–30 metros en interiores, y su intensidad aumenta claramente a medida que te acercas.",
+        "Una app buscadora Bluetooth lee esa señal directamente: sin Cuenta de Apple, sin configuración previa y sin la red Buscar. Por eso es la herramienta práctica para los últimos 30 metros: Buscar te lleva a la habitación correcta y el rastreo de la señal, al cojín correcto."
+      ]
+    }
+  ],
+  "steps_title": "Encuentra tus AirPods con Buscador Bluetooth Perdido",
+  "steps": [
+    {
+      "title": "Descarga y abre la app",
+      "description": "Instala Buscador Bluetooth Perdido desde App Store (gratis, 24,2 MB, iOS 17.1+) y permite el acceso a Bluetooth cuando te lo pida."
+    },
+    {
+      "title": "Escanea los dispositivos cercanos",
+      "description": "Inicia un escaneo. Todos los dispositivos Bluetooth encendidos a tu alcance aparecen en una lista con su intensidad de señal en directo: busca tus AirPods por su nombre."
+    },
+    {
+      "title": "Selecciona tus AirPods",
+      "description": "Toca tus AirPods en la lista. Si no muestran nombre, comprueba en los detalles que el fabricante sea Apple."
+    },
+    {
+      "title": "Recorre la zona despacio",
+      "description": "Pasa por las habitaciones donde los tuviste por última vez. El indicador cambia de Frío a Templado y a Caliente a medida que la señal se hace más fuerte."
+    },
+    {
+      "title": "Localízalos con Muy caliente",
+      "description": "Cuando la app indique Muy caliente y el porcentaje de proximidad supere el 90 %, tus AirPods están al alcance de la mano: revisa cojines, bolsillos, bolsos y debajo de los muebles."
+    }
+  ],
+  "tips": [
+    "Busca habitación por habitación; anota el porcentaje más alto que veas en cada una y céntrate en la mejor.",
+    "Sostén el iPhone a distintas alturas: la señal es más fuerte cuando hay vía libre hasta el dispositivo.",
+    "Los AirPods se quedan en reposo dentro del estuche cerrado. Si crees que están en el estuche, consulta en Buscar la última ubicación conocida.",
+    "Busca cuanto antes: un AirPod fuera del estuche sigue emitiendo hasta que se le agota la batería."
+  ],
+  "faq": [
+    {
+      "question": "¿Puedo encontrar mis AirPods perdidos sin la app Buscar?",
+      "answer": "Sí, mientras estén fuera del estuche y con batería. Los AirPods emiten señales Bluetooth que una app buscadora puede rastrear por su intensidad, sin configurar Buscar ni tener cuenta de iCloud."
+    },
+    {
+      "question": "¿A qué distancia se pueden detectar unos AirPods perdidos?",
+      "answer": "El alcance Bluetooth suele ser de 10–30 metros en interiores, según las paredes y las interferencias. Al aire libre y sin obstáculos puede ser mayor. Si no aparece nada, pasa a la siguiente habitación y vuelve a escanear."
+    },
+    {
+      "question": "¿Tienen que tener batería los AirPods para encontrarlos?",
+      "answer": "Sí. Un AirPod totalmente descargado deja de emitir y ninguna app, ni siquiera Buscar, puede detectarlo en directo. Si pueden estar sin batería, busca en la última ubicación conocida en Buscar y vuelve a escanear de vez en cuando."
+    }
+  ],
+  "cta_title": "Lo más probable es que tus AirPods estén a tu alcance ahora mismo",
+  "cta_text": "Escanéalos y sigue la guía de frío y calor hasta tenerlos delante. Descarga gratis, sin configuración.",
+  "related": [
+    {
+      "url": "/es/guias/encontrar-airpods-sin-buscar/",
+      "title": "Encontrar AirPods sin Buscar"
+    },
+    {
+      "url": "/es/guias/encontrar-un-airpod-perdido/",
+      "title": "Encontrar un AirPod perdido"
+    },
+    {
+      "url": "/es/guias/encontrar-airpods-sin-bateria/",
+      "title": "Encontrar AirPods sin batería"
+    }
+  ]
+}

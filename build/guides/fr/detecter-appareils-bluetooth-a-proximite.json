@@ -1,0 +1,81 @@
+{
+  "priority": 9,
+  "en_slug": "bluetooth-scanner-iphone",
+  "breadcrumb": "Détecter les appareils Bluetooth à proximité",
+  "meta_title": "Détecter les appareils Bluetooth à proximité sur iPhone",
+  "meta_description": "Voyez tous les appareils Bluetooth autour de vous sur iPhone : nom, fabricant, modèle et intensité du signal. Retrouvez ou identifiez un appareil.",
+  "keywords": "détecter appareils bluetooth à proximité, scanner bluetooth iphone, appareils bluetooth à proximité, voir appareils bluetooth autour de moi, détecter appareil bluetooth caché, application scanner bluetooth, localiser appareil bluetooth",
+  "h1": "Détecter les appareils Bluetooth à proximité avec l'iPhone",
+  "quick_answer": "Dans Réglages → Bluetooth, l'iPhone n'affiche que les appareils jumelés et ceux en mode jumelage – pas la vue d'ensemble. Une app de scanner Bluetooth comme « Retrouver appareil Bluetooth » affiche tous les appareils qui émettent à proximité, avec leur nom, fabricant, modèle et l'intensité du signal en direct. Vous pouvez ainsi retrouver des appareils perdus, identifier des appareils inconnus et voir ce qui émet réellement autour de vous.",
+  "sections": [
+    {
+      "title": "Ce que les Réglages de l'iPhone ne vous montrent pas",
+      "paragraphs": [
+        "iOS garde volontairement la liste Bluetooth des Réglages courte : vos appareils jumelés et les accessoires en mode jumelage. Autour de vous, beaucoup d'autres appareils émettent pourtant : écouteurs en veille, montres connectées, téléviseurs, bracelets d'activité, enceintes et appareils d'autres personnes. Rien de tout cela n'apparaît dans les Réglages.",
+        "Une app de scanner écoute les mêmes signaux Bluetooth Low Energy que votre iPhone reçoit de toute façon et les affiche tous : chaque appareil, l'intensité de son signal et ses informations d'identification lorsque l'appareil les transmet."
+      ]
+    },
+    {
+      "title": "Ce que vous pouvez faire avec un scan complet",
+      "paragraphs": [
+        "La liste du scan est utile dans de nombreuses situations du quotidien :"
+      ],
+      "list": [
+        "Retrouver un appareil perdu : repérer vos écouteurs ou votre montre dans la liste et les localiser grâce à l'intensité du signal",
+        "Identifier un appareil inconnu : le fabricant et le modèle révèlent ce qui se cache derrière un signal sans nom",
+        "Vérifier une pièce : voir ce qui émet dans une location de vacances, une chambre d'hôtel ou une salle de réunion – y compris des appareils Bluetooth cachés",
+        "Confirmer qu'un appareil est actif : s'il émet, il est allumé et à portée – cela réduit immédiatement toute recherche",
+        "Observer le signal : si l'intensité augmente quand vous marchez, vous vous rapprochez de la source"
+      ]
+    }
+  ],
+  "steps_title": "Scanner les appareils à proximité avec « Retrouver appareil Bluetooth »",
+  "steps": [
+    {
+      "title": "Ouvrez l'app et scannez",
+      "description": "« Retrouver appareil Bluetooth » détecte immédiatement : tous les appareils qui émettent à portée apparaissent dans une liste en direct."
+    },
+    {
+      "title": "Lisez selon l'intensité du signal",
+      "description": "Les signaux les plus forts sont physiquement les plus proches. Les appareils dans votre poche sont en haut, les appareils éloignés en bas."
+    },
+    {
+      "title": "Consultez les détails de l'appareil",
+      "description": "Touchez une entrée pour voir le nom, le fabricant et le modèle quand ils sont disponibles – en général suffisant pour savoir exactement de quoi il s'agit."
+    },
+    {
+      "title": "Localisez l'appareil recherché",
+      "description": "Sélectionnez un appareil et utilisez le guidage chaud-froid et le pourcentage de proximité pour aller droit à son emplacement."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Pourquoi mon iPhone n'affiche-t-il pas tous les appareils Bluetooth dans les Réglages ?",
+      "answer": "C'est voulu : les Réglages d'iOS n'affichent que les appareils jumelés et les accessoires en mode jumelage. Pour voir tous les signaux à proximité, il faut une app de scanner qui lit directement les signaux Bluetooth Low Energy."
+    },
+    {
+      "question": "Un scanner Bluetooth voit-il les appareils qui ne sont pas en mode jumelage ?",
+      "answer": "Oui, c'est précisément son rôle. La plupart des appareils Bluetooth se signalent en continu quand ils sont allumés, pas seulement lors du jumelage. Un scanner affiche ces signaux avec leur intensité et les détails de l'appareil."
+    },
+    {
+      "question": "Scanner les appareils Bluetooth est-il légal et respectueux de la vie privée ?",
+      "answer": "Oui. Le scan reçoit passivement des signaux publics que les appareils émettent volontairement pour tous – les mêmes que votre téléphone traite en permanence. L'app ne se connecte pas aux appareils des autres et ne modifie rien. Le scan s'effectue sur votre iPhone."
+    }
+  ],
+  "cta_title": "Voyez tout ce qui émet autour de vous",
+  "cta_text": "Scannez, identifiez et localisez n'importe quel appareil Bluetooth à proximité. Gratuit dans l'App Store.",
+  "related": [
+    {
+      "url": "/fr/guides/retrouver-airpods-perdus/",
+      "title": "Retrouver des AirPods perdus"
+    },
+    {
+      "url": "/fr/guides/retrouver-montre-connectee-perdue/",
+      "title": "Retrouver une montre connectée perdue"
+    },
+    {
+      "url": "/fr/guides/retrouver-casque-bluetooth-perdu/",
+      "title": "Retrouver un casque ou des écouteurs Bluetooth"
+    }
+  ]
+}

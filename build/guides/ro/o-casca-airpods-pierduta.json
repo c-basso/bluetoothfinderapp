@@ -1,0 +1,85 @@
+{
+  "priority": 3,
+  "en_slug": "find-one-lost-airpod",
+  "breadcrumb": "O cască AirPods",
+  "meta_title": "Ai pierdut o cască AirPods? Cum o găsești",
+  "meta_description": "Ai pierdut o cască AirPods? Fiecare cască emite propriul semnal Bluetooth. Iată cum găsești casca stângă sau dreaptă cu iPhone-ul – pas cu pas.",
+  "keywords": "am pierdut o cască airpods, cum găsesc o cască airpods, cască airpods stângă pierdută, cască airpods dreaptă pierdută, o singură cască airpods",
+  "h1": "Ai pierdut o cască AirPods – cum o găsești",
+  "quick_answer": "Fiecare cască AirPods emite propriul semnal Bluetooth cât timp e în afara carcasei și are baterie. Pune cealaltă cască în carcasă și închide capacul, ca să nu încurce semnalul, apoi scanează zona cu Bluetooth Finder și urmează indicațiile cald–rece – procentul de apropiere crește brusc când ești chiar lângă casca pierdută.",
+  "sections": [
+    {
+      "title": "Ce poate face aplicația Găsire pentru o singură cască",
+      "paragraphs": [
+        "În aplicația Găsire poți reda un sunet separat pe casca stângă sau pe cea dreaptă – e un prim pas bun dacă AirPods sunt asociate cu Contul tău Apple și casca are baterie.",
+        "Sunetul e însă slab, iar o singură cască se ascunde ușor în canapea, în buzunarul gecii sau în așternut, unde nu-l auzi. Harta arată cel mult clădirea. Aici intervine semnalul Bluetooth, pe care casca îl emite chiar dacă nu se aude nimic."
+      ]
+    },
+    {
+      "title": "De ce cealaltă cască trebuie să stea în carcasă",
+      "paragraphs": [
+        "Ambele căști emit sub același nume. Dacă cealaltă e lângă tine, aplicația poate afișa semnalul ei puternic în locul celui pe care îl cauți.",
+        "Pune casca pe care o ai în carcasă și închide capacul – AirPods din carcasa închisă nu mai emit. Așa, în listă rămâne doar casca pierdută, iar orice schimbare a procentului îi aparține ei."
+      ]
+    }
+  ],
+  "steps_title": "Cum găsești o cască AirPods cu Bluetooth Finder",
+  "steps": [
+    {
+      "title": "Pune cealaltă cască în carcasă",
+      "description": "Introdu casca pe care o ai în carcasă și închide capacul, ca în listă să rămână doar semnalul celei pierdute."
+    },
+    {
+      "title": "Deschide Bluetooth Finder",
+      "description": "Descarcă aplicația din App Store (gratuit, 24,2 MB, iOS 17.1+) și pornește scanarea acolo unde ai avut casca ultima dată."
+    },
+    {
+      "title": "Alege AirPods din listă",
+      "description": "Casca pierdută apare sub numele AirPods tale sau cu Apple ca producător."
+    },
+    {
+      "title": "Restrânge zona pas cu pas",
+      "description": "Mergi încet, oprindu-te la fiecare câțiva pași. Du-te acolo unde indicatorul trece de la călduț la cald."
+    },
+    {
+      "title": "Caută jos la „foarte cald”",
+      "description": "Peste 90%, casca e la îndemână – verifică spațiile din canapea, sub pat, buzunarele și gluga gecii."
+    }
+  ],
+  "tips": [
+    "O cască pe podea sau în canapea are semnal mai slab – coboară iPhone-ul când procentul nu mai crește.",
+    "Caută imediat: o singură cască are baterie mică și nu mai emite după câteva ore.",
+    "Verifică și locurile unde ți-ai scos căciula, fularul sau hanoracul – atunci cad cel mai des căștile.",
+    "Dacă nu reușești s-o găsești, Apple oferă înlocuirea contra cost a unei singure căști."
+  ],
+  "faq": [
+    {
+      "question": "O singură cască AirPods emite semnal?",
+      "answer": "Da. Fiecare cască are propriul modul Bluetooth și emite cât timp e în afara carcasei și are baterie – de aceea scannerul o poate detecta separat."
+    },
+    {
+      "question": "Cum deosebesc casca stângă de cea dreaptă în aplicație?",
+      "answer": "Ambele emit sub același nume. Cel mai simplu e să pui casca pe care o ai în carcasa închisă – atunci singurul semnal AirPods din listă aparține căștii pierdute."
+    },
+    {
+      "question": "Ce fac dacă casca e descărcată?",
+      "answer": "O cască descărcată nu emite și nu poate fi găsită în timp real. Caută în jurul ultimei locații cunoscute din aplicația Găsire și scanează din nou din când în când."
+    }
+  ],
+  "cta_title": "Cască mică, indiciu puternic",
+  "cta_text": "Scanează zona și lasă procentul de apropiere să te ducă la casca pierdută. Gratuit, fără configurare.",
+  "related": [
+    {
+      "url": "/ro/ghiduri/cum-gasesti-airpods-pierdute/",
+      "title": "Cum găsești AirPods pierdute"
+    },
+    {
+      "url": "/ro/ghiduri/airpods-descarcate-cum-le-gasesti/",
+      "title": "AirPods descărcate sau oprite"
+    },
+    {
+      "url": "/ro/ghiduri/carcasa-airpods-pierduta/",
+      "title": "Carcasa AirPods pierdută"
+    }
+  ]
+}

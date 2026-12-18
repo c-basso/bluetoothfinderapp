@@ -1,0 +1,86 @@
+{
+  "priority": 8,
+  "breadcrumb": "Find Lost Bluetooth Speaker",
+  "meta_title": "Can You Track a Lost JBL Speaker? How to Find Any Bluetooth Speaker",
+  "meta_description": "Yes — if your JBL, Bose or Anker speaker is powered on and within ~30 m, you can track its Bluetooth signal with your iPhone and walk straight to it. Here's how, plus what to do if it's off.",
+  "keywords": "can you track a jbl speaker, find lost jbl speaker, find my speaker, find lost bluetooth speaker, track bluetooth speaker, lost speaker, bluetooth speaker finder",
+  "h1": "How to Find a Lost Bluetooth Speaker",
+  "quick_answer": "Yes, you can track a lost JBL (or Bose, Anker, Sony) speaker — as long as it's powered on and within Bluetooth range, roughly 30 meters. Most speakers have no GPS and no map tracking, but they constantly broadcast a strong Bluetooth signal. Scan with a Bluetooth finder app, select the speaker and follow the hot–cold guidance. If it's powered off, nothing can detect it: search where it was last used and re-scan later.",
+  "sections": [
+    {
+      "title": "Can You Track a JBL Speaker?",
+      "paragraphs": [
+        "Yes, with one condition: it has to be powered on. Most JBL speakers — Flip, Charge, Clip, Go, Xtreme — have no GPS, and most aren't part of Apple Find My or Google's Find Hub, so there's no map showing where they are. The JBL app controls sound and settings; it isn't a tracker.",
+        "What every JBL speaker does have is a Bluetooth radio that keeps advertising while it's on. A Bluetooth finder app reads that signal's strength and tells you whether you're getting warmer or colder, so you can walk to the speaker even though no app can pin it on a map. The same works for Bose SoundLink, Anker Soundcore, Sony, UE and Marshall speakers."
+      ]
+    },
+    {
+      "title": "Speakers: The Best-Case Search",
+      "paragraphs": [
+        "Bluetooth speakers are built to be discoverable across a room and through furniture, so their advertising signal is strong and steady. Where an earbud's signal flickers at 20 meters, a speaker often reads clearly across an entire floor — which makes hot–cold tracking fast and unambiguous.",
+        "They're also identifiable: speakers almost always broadcast their product name (\"JBL Flip 6\", \"Bose SoundLink\"), so there's no guessing which list entry is yours."
+      ]
+    },
+    {
+      "title": "The One Catch: Auto-Off",
+      "paragraphs": [
+        "Many speakers power down after 10–20 idle minutes to save battery — JBL and Anker models commonly do. If your scan finds nothing, the speaker is probably off, not gone. Search the last place it played, and remember: if someone finds and turns it on, your next scan will catch it instantly.",
+        "A bonus trick: if the speaker is on and still paired to your phone, tap play on any audio. A speaker blasting music in a closet finds itself."
+      ]
+    }
+  ],
+  "steps_title": "Track the Speaker's Signal",
+  "steps": [
+    {
+      "title": "Try the pairing trick first",
+      "description": "If your iPhone still shows the speaker as connected, play audio through it and listen. This alone often ends the search."
+    },
+    {
+      "title": "Scan with Find Bluetooth Device",
+      "description": "No sound? Scan the area. A powered-on speaker appears with a strong signal and usually its full product name."
+    },
+    {
+      "title": "Follow the hot–cold trail",
+      "description": "Select the speaker and walk. Strong speaker signals make the gradient clear — the percentage climbs quickly as you close in."
+    },
+    {
+      "title": "Check enclosed spots at the hotspot",
+      "description": "Speakers get shelved and bagged: closets, cabinets, car trunks, picnic bags, under towels. At Very Hot, open things near you."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can you track a JBL speaker?",
+      "answer": "Only nearby. JBL speakers don't have GPS and most don't support Find My, so they can't be tracked on a map. While a JBL speaker is powered on and within about 30 meters, a Bluetooth finder app can follow its signal to the exact spot."
+    },
+    {
+      "question": "Can I find a Bluetooth speaker that's turned off?",
+      "answer": "No — a powered-off speaker doesn't broadcast, so it can't be detected. Search where it was last used and re-scan later; the moment anyone powers it on within ~30 meters, a scan will catch it."
+    },
+    {
+      "question": "How far away can a speaker be detected?",
+      "answer": "Farther than most devices: often the full 30 meters indoors and beyond outdoors, thanks to speakers' stronger Bluetooth transmitters. One scan can cover a whole house."
+    },
+    {
+      "question": "My speaker was stolen — can this track it?",
+      "answer": "Only while it's within Bluetooth range (roughly 30 meters). Bluetooth finders are for misplaced devices, not remote tracking; for theft, check whether the brand offers network tracking and file a report."
+    }
+  ],
+  "cta_title": "If it's on, you'll find it in minutes",
+  "cta_text": "Speakers have the strongest signals of any Bluetooth gadget. Scan and follow the trail.",
+  "related": [
+    {
+      "url": "/guides/find-lost-bluetooth-headphones/",
+      "title": "Find Lost Bluetooth Headphones"
+    },
+    {
+      "url": "/guides/bluetooth-scanner-iphone/",
+      "title": "Bluetooth Scanner for iPhone"
+    },
+    {
+      "url": "/guides/find-lost-smartwatch/",
+      "title": "Find a Lost Smartwatch"
+    }
+  ],
+  "es_slug": "encontrar-altavoz-bluetooth-perdido"
+}

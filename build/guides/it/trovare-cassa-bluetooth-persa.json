@@ -1,0 +1,86 @@
+{
+  "priority": 8,
+  "en_slug": "find-lost-bluetooth-speaker",
+  "breadcrumb": "Trovare una cassa Bluetooth",
+  "meta_title": "Cassa Bluetooth persa: si può localizzare una cassa JBL?",
+  "meta_description": "Si può localizzare una cassa JBL, Bose o Sony persa? Sì, finché è accesa e nel raggio d'azione: segui il suo segnale Bluetooth con l'iPhone.",
+  "keywords": "cassa bluetooth persa, localizzare cassa jbl, trovare cassa jbl, trovare cassa bluetooth, si può localizzare una cassa jbl, speaker bluetooth perso, cassa bose persa, localizzare speaker bluetooth",
+  "h1": "Cassa Bluetooth persa: come ritrovarla",
+  "quick_answer": "Sì, puoi localizzare una cassa JBL persa (o una cassa Bose, Anker, Sony) finché è accesa e nel raggio Bluetooth – circa 30 metri. La maggior parte delle casse non ha GPS né localizzazione su mappa, ma trasmette di continuo un segnale Bluetooth potente. Scansiona con un'app localizzatore Bluetooth, scegli la cassa e segui la guida caldo-freddo. Se è spenta, nulla può rilevarla: cerca nel luogo dell'ultimo utilizzo e ripeti la scansione più tardi.",
+  "sections": [
+    {
+      "title": "Si può localizzare una cassa JBL?",
+      "paragraphs": [
+        "Sì, a una condizione: che sia accesa. La maggior parte delle casse JBL (Flip, Charge, Clip, Go, Xtreme) non ha GPS e non è né in Dov'è di Apple né in Trova il mio dispositivo di Google: nessuna mappa mostra dove si trovano. L'app JBL regola audio e impostazioni – non è uno strumento di localizzazione.",
+        "Quello che tutte le casse JBL hanno è un modulo Bluetooth che trasmette quando sono accese. Un'app localizzatore Bluetooth legge l'intensità di quel segnale e ti dice se ti stai avvicinando o allontanando – così arrivi fino alla cassa, anche se nessuna app può metterla su una mappa. Lo stesso vale per Bose SoundLink, Anker Soundcore, Sony, UE e Marshall."
+      ]
+    },
+    {
+      "title": "Le casse: il caso più favorevole",
+      "paragraphs": [
+        "Le casse Bluetooth sono progettate per essere raggiunte da qualsiasi punto della stanza e attraverso i mobili – il loro segnale è potente e stabile. Dove il segnale di un auricolare oscilla a 20 metri, quello di una cassa resta spesso leggibile su un intero piano. La ricerca caldo-freddo è quindi rapida e senza ambiguità.",
+        "Sono anche facili da riconoscere: le casse trasmettono quasi sempre il nome del prodotto (\"JBL Flip 6\", \"Bose SoundLink\"), quindi non devi indovinare quale voce sia la tua."
+      ]
+    },
+    {
+      "title": "L'unica trappola: lo spegnimento automatico",
+      "paragraphs": [
+        "Molte casse si spengono dopo 10–20 minuti senza riproduzione per risparmiare batteria – tipico di JBL e Anker. Se la scansione non trova nulla, probabilmente la cassa è spenta, non sparita. Cerca dove ha suonato l'ultima volta; e se qualcuno la trova e la accende, la tua prossima scansione la rileverà subito.",
+        "Trucco extra: se la cassa è accesa e ancora abbinata al tuo telefono, riproduci un qualsiasi audio. Una cassa che suona musica a tutto volume dentro un armadio si tradisce da sola."
+      ]
+    }
+  ],
+  "steps_title": "Trovare la tua cassa con Trovare Cuffie Bluetooth",
+  "steps": [
+    {
+      "title": "Prova prima il trucco dell'abbinamento",
+      "description": "Se il tuo iPhone mostra ancora la cassa come collegata, riproduci un audio e tendi l'orecchio. Spesso la ricerca finisce qui."
+    },
+    {
+      "title": "Scansiona con l'app",
+      "description": "Nessun suono? Scansiona la zona. Una cassa accesa compare con un segnale forte e di solito con il nome completo del prodotto."
+    },
+    {
+      "title": "Segui la pista caldo-freddo",
+      "description": "Seleziona la cassa e avanza. Il segnale forte rende evidente la direzione – la percentuale sale rapidamente man mano che ti avvicini."
+    },
+    {
+      "title": "Apri ciò che è chiuso nel punto caldo",
+      "description": "Le casse finiscono su mensole e dentro le borse: armadi, mobili, bagagliaio dell'auto, borse da picnic o sotto gli asciugamani. Con Molto caldo, apri tutto ciò che hai vicino."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Si può localizzare una cassa JBL tramite GPS?",
+      "answer": "No. Le casse JBL non hanno GPS e la maggior parte non è compatibile con Dov'è: non si possono trovare su una mappa. Finché una cassa JBL è accesa e a circa 30 metri, un'app localizzatore Bluetooth può seguirne il segnale fino al punto esatto."
+    },
+    {
+      "question": "Si può ritrovare una cassa Bluetooth spenta?",
+      "answer": "No: una cassa spenta non trasmette e non è rilevabile. Cerca nel luogo dell'ultimo utilizzo e ripeti la scansione più tardi; appena qualcuno la accende entro circa 30 metri, la scansione la rileva."
+    },
+    {
+      "question": "Da quale distanza si rileva una cassa?",
+      "answer": "Da più lontano rispetto alla maggior parte dei dispositivi: spesso tutti i 30 metri al chiuso, di più all'aperto, grazie a trasmettitori Bluetooth più potenti. Una sola scansione può coprire tutta la casa."
+    },
+    {
+      "question": "Mi hanno rubato la cassa – posso localizzarla così?",
+      "answer": "Solo se è nel raggio Bluetooth (circa 30 metri). Le app localizzatore Bluetooth sono pensate per dispositivi smarriti, non per la localizzazione a distanza. In caso di furto, verifica se la marca offre una localizzazione di rete e sporgi denuncia."
+    }
+  ],
+  "cta_title": "Il segnale della tua cassa è il più facile da seguire",
+  "cta_text": "Scansiona, seleziona la tua cassa e segui la guida caldo-freddo. Gratis su App Store.",
+  "related": [
+    {
+      "url": "/it/guide/trovare-cuffie-bluetooth-perse/",
+      "title": "Come trovare cuffie Bluetooth perse"
+    },
+    {
+      "url": "/it/guide/trovare-dispositivi-bluetooth-vicini/",
+      "title": "Come trovare un dispositivo Bluetooth vicino"
+    },
+    {
+      "url": "/it/guide/trovare-airpods-scarichi/",
+      "title": "Trovare AirPods scarichi o cuffie spente"
+    }
+  ]
+}

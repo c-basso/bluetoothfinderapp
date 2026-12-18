@@ -1,0 +1,91 @@
+{
+  "priority": 5,
+  "en_slug": "find-lost-bluetooth-headphones",
+  "breadcrumb": "Verlorene Bluetooth-Kopfhörer finden",
+  "meta_title": "Kopfhörer verloren? JBL, Sony & Bose finden – auch ausgeschaltet",
+  "meta_description": "JBL-, Sony- oder Bose-Kopfhörer orten? Nicht per „Wo ist?“ – doch eingeschaltet führt dein iPhone dich per Bluetooth hin. Sind sie aus: hier zuerst suchen.",
+  "keywords": "verlorene bluetooth kopfhörer finden, bluetooth kopfhörer finden, kann man bluetooth kopfhörer orten, bluetooth kopfhörer orten, bluetooth kopfhörer wiederfinden, jbl kopfhörer orten, sony kopfhörer orten, bose kopfhörer finden",
+  "h1": "Verlorene Bluetooth-Kopfhörer finden und orten",
+  "quick_answer": "Die meisten Bluetooth-Kopfhörer – Sony, Bose, JBL, Sennheiser und viele Beats – sind nicht in Apples „Wo ist?“-Netzwerk, also gibt es keine Karte. Solange sie eingeschaltet sind, senden sie aber ein Bluetooth-Signal mit 10–30 Metern Reichweite in Innenräumen. Eine Bluetooth-Finder-App auf dem iPhone verfolgt die Stärke dieses Signals und führt dich mit Heiß und Kalt zu den Kopfhörern.",
+  "sections": [
+    {
+      "title": "Kann man Bluetooth-Kopfhörer orten?",
+      "paragraphs": [
+        "Auf einer Karte meist nicht: Apples „Wo ist?“ deckt Apple-Audiogeräte und eine kurze Liste zertifizierten Zubehörs ab. Fast alles andere, darunter die meisten Premium-Kopfhörer von Sony, Bose und Sennheiser, hat keine Netzwerk-Ortung. Manche Hersteller-Apps zeigen die Zeit der letzten Verbindung, aber nichts, das dich hinführt.",
+        "In der Nähe dagegen ja: Jeder Bluetooth-Kopfhörer hat ein Funkmodul. Eingeschaltet sendet er ständig – so findet ihn dein Handy zum Verbinden –, und viele bleiben noch Stunden nach dem Ablegen an: Auto-Aus-Timer reichen von 15 Minuten bis zu mehreren Stunden, manche Modelle schalten sich ab Werk gar nicht ab."
+      ]
+    },
+    {
+      "title": "Kopfhörer sind über ihr Signal leicht zu finden",
+      "paragraphs": [
+        "Verglichen mit einem einzelnen In-Ear-Ohrhörer sind Over-Ear-Kopfhörer der Idealfall: größere Antennen, mehr Sendeleistung und Akkus mit 30–60 Stunden Laufzeit. Waren sie beim Verlieren eingeschaltet, senden sie sehr wahrscheinlich genau jetzt.",
+        "Das Signal enthält außerdem nützliche Erkennungsdaten wie Namen (oft „WH-1000XM5“, „Bose QC“ oder „JBL Tune“), Hersteller und Modell. So weißt du sicher, dass du deinen Kopfhörern folgst und nicht dem Lautsprecher der Nachbarn."
+      ]
+    },
+    {
+      "title": "Und wenn die Kopfhörer ausgeschaltet sind?",
+      "paragraphs": [
+        "Ehrlich gesagt: Ausgeschaltete Kopfhörer senden nichts, also kann keine App sie live erkennen. Du kannst aber den Suchbereich eingrenzen und sie erwischen, sobald sie wieder angehen.",
+        "Fang bei Zeit und Ort an: Dein iPhone und die meisten Hersteller-Apps wissen, wann die Kopfhörer zuletzt verbunden waren. Das Auto-Aus greift meist 5–30 Minuten nach Musikende, die Kopfhörer liegen also fast immer ein, zwei Räume vom letzten Nutzungsort entfernt. Sieh in Taschen, Rucksäcken, im Auto, unter dem Bett, im Sofa und an Ladegeräten nach – und scanne regelmäßig neu."
+      ]
+    }
+  ],
+  "steps_title": "Bluetooth-Kopfhörer mit „Verlorenes Gerät finden“ orten",
+  "steps": [
+    {
+      "title": "App installieren und scannen",
+      "description": "Lade „Verlorenes Gerät finden“ aus dem App Store (kostenlos, iOS 17.1+), öffne die App und starte einen Scan dort, wo du die Kopfhörer vermutest."
+    },
+    {
+      "title": "Dein Modell in der Liste finden",
+      "description": "Kopfhörer erscheinen meist mit Modellnamen. Ist der Name allgemein, prüf Hersteller und Modell in den Gerätedetails."
+    },
+    {
+      "title": "Auswählen und Heiß-Kalt folgen",
+      "description": "Geh langsam durch den Bereich. Die Anzeige wird heißer, je stärker das Signal wird; die Nähe in Prozent bestätigt die Richtung."
+    },
+    {
+      "title": "Den genauen Ort aufspüren",
+      "description": "Bei Sehr heiß / über 90 % sind sie in Griffweite. Prüf Taschen, Schreibtischschubladen, Rücksitze, Spinde im Fitnessstudio und Garderoben."
+    }
+  ],
+  "tips": [
+    "Erscheint nichts, haben sich die Kopfhörer vielleicht automatisch abgeschaltet. Such am letzten Nutzungsort und scanne später erneut.",
+    "Viele Kopfhörer senden auch beim Laden – vergiss das Ladekabel hinter dem Schreibtisch nicht.",
+    "In einem Büro voller Bluetooth-Geräte hilft das Herstellerfeld, Monitore, Mäuse und fremde Geräte auszusortieren."
+  ],
+  "faq": [
+    {
+      "question": "Kann man verlorene Bose-Kopfhörer orten?",
+      "answer": "Auf einer Karte nicht: Bose-Kopfhörer sind nicht in Apples „Wo ist?“, und die Bose-App bietet keine Live-Ortung. Solange sie eingeschaltet und etwa 10–30 Meter entfernt sind, kannst du ihr Bluetooth-Signal mit einer Finder-App bis zu ihnen verfolgen."
+    },
+    {
+      "question": "Kann ich „Wo ist?“ für Sony- oder JBL-Kopfhörer nutzen?",
+      "answer": "Nein. Kopfhörer anderer Marken sind nicht im „Wo ist?“-Netzwerk (Beats ist die wichtigste Ausnahme). Für alle anderen ist das Live-Bluetooth-Signal der Weg, sie physisch wiederzufinden."
+    },
+    {
+      "question": "Gibt es Bluetooth-Kopfhörer mit GPS-Ortung?",
+      "answer": "Kopfhörer haben kein eigenes GPS. Eine Kartenortung bieten nur Modelle, die in ein Netzwerk wie „Wo ist?“ (AirPods, Beats) oder ein Hersteller-Netzwerk eingebunden sind. Für alle anderen funktioniert die Suche über die Bluetooth-Signalstärke in der Nähe."
+    },
+    {
+      "question": "Wie nah muss ich sein, um sie zu erkennen?",
+      "answer": "Meist 10–30 Meter in Innenräumen – ungefähr eine Wohnung oder ein Büroabschnitt. Geh beim Scannen von Raum zu Raum; sobald sie in Reichweite sind, erscheinen sie in der Liste."
+    }
+  ],
+  "cta_title": "Deine Kopfhörer senden vermutlich gerade",
+  "cta_text": "Scanne jetzt und folge der Heiß-Kalt-Anzeige – egal ob Sony, Bose, JBL oder Beats. Kostenlos im App Store.",
+  "related": [
+    {
+      "url": "/de/ratgeber/in-ear-kopfhoerer-finden/",
+      "title": "Kabellose In-Ear-Kopfhörer finden"
+    },
+    {
+      "url": "/de/ratgeber/ausgeschaltete-kopfhoerer-finden/",
+      "title": "Ausgeschaltete Kopfhörer finden"
+    },
+    {
+      "url": "/de/ratgeber/bluetooth-geraete-in-der-naehe-finden/",
+      "title": "Bluetooth-Geräte in der Nähe finden"
+    }
+  ]
+}

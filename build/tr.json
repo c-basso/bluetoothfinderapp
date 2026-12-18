@@ -76,6 +76,42 @@
     ]
   },
   "guides": {
+    "lang": "tr",
+    "og_locale": "tr_TR",
+    "date_locale": "tr-TR",
+    "home_url": "/tr/",
+    "guides_url": "/tr/rehberler/",
+    "guides_path": "tr/rehberler",
+    "site_name": "Bluetooth Finder",
+    "nav_name": "Bluetooth Finder",
+    "labels": {
+      "home": "Ana sayfa",
+      "guides": "Rehberler",
+      "logo_alt": "Bluetooth Finder uygulama simgesi",
+      "nav_cta": "Uygulamayı indirin",
+      "quick_answer": "Kısa cevap",
+      "tips_title": "Şansınızı artıran ipuçları",
+      "faq_title": "Sık sorulan sorular",
+      "related_title": "İlgili rehberler",
+      "read_label": "Rehberi okuyun →",
+      "updated": "Son güncelleme",
+      "cta_button": "App Store'dan İndirin",
+      "cta_aria": "Bluetooth Finder'ı App Store'dan indirin"
+    },
+    "footer": {
+      "copyright": "© {year} Bluetooth Finder. Tüm hakları saklıdır.",
+      "privacy_link": "Gizlilik Politikası",
+      "terms_link": "Kullanım Koşulları"
+    },
+    "hub": {
+      "h1": "Rehberler: kaybolan cihazlar nasıl bulunur",
+      "meta_title": "Rehberler: kaybolan kulaklık, AirPods ve akıllı saat nasıl bulunur",
+      "meta_description": "iPhone ile kaybolan AirPods, kablosuz ve kulak üstü kulaklık, akıllı saat ve hoparlörü bulmak için adım adım rehberler – Bul uygulamasında olmayan cihazlar dahil.",
+      "intro_label": "Burada neler var",
+      "intro": "Her duruma uygun pratik ve dürüst rehberler: Bul uygulamasıyla veya onsuz AirPods, tek tarafı kaybolan kulaklık, Sony, JBL ve Samsung kulaklıklar, akıllı saatler, hoparlörler ve biten piller. Her rehber gerçekte neyin işe yaradığını açıklar ve cihazı iPhone'da Bluetooth Finder uygulamasıyla nasıl bulacağınızı gösterir.",
+      "cta_title": "Bu sayfadaki tüm rehberler için tek uygulama",
+      "cta_text": "Bluetooth Finder yakındaki Bluetooth sinyallerini tarar ve sıcak–soğuk yönlendirmesi ile yakınlık yüzdesiyle sizi açık her cihaza götürür. Ücretsiz, 24,2 MB, iOS 17.1+."
+    },
     "title": "Rehberler: cihazınızı nasıl bulursunuz",
     "subtitle": "En sık yaşanan durumlar için adım adım rehberler: ne işe yarar, ne yaramaz ve cihazınızı nasıl geri alırsınız.",
     "read_label": "Rehberi okuyun →",

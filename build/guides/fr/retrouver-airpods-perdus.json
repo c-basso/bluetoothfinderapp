@@ -1,0 +1,85 @@
+{
+  "priority": 1,
+  "en_slug": "how-to-find-lost-airpods",
+  "breadcrumb": "Retrouver des AirPods perdus",
+  "meta_title": "Retrouver des AirPods perdus (avec ou sans Localiser)",
+  "meta_description": "AirPods perdus ? Vérifiez leur position dans « Localiser », puis suivez leur signal Bluetooth en direct jusqu'à portée de main – même sans « Localiser ».",
+  "keywords": "retrouver airpods perdus, localiser airpods, airpods perdus, comment retrouver ses airpods, airpods perdus maison, retrouver airpods avec iphone, chercher airpods",
+  "h1": "Retrouver des AirPods perdus : la méthode qui marche",
+  "quick_answer": "Si « Localiser » était activé, ouvrez d'abord l'app « Localiser » : elle affiche vos AirPods sur une carte et peut émettre un son, tant qu'ils sont hors du boîtier et chargés. Si « Localiser » n'est pas disponible, n'affiche qu'une ancienne position ou si le son est trop faible, utilisez une app de localisation Bluetooth : allumés, les AirPods émettent un signal Bluetooth, et en suivant son intensité vous arrivez droit sur eux.",
+  "sections": [
+    {
+      "title": "Commencez par « Localiser » – et connaissez ses limites",
+      "paragraphs": [
+        "Pour des AirPods associés à votre iPhone, « Localiser » d'Apple est le premier réflexe : « Localiser » → Appareils → vos AirPods, consultez la carte et touchez « Émettre un son » s'ils sont à proximité. Les AirPods Pro 2 et plus récents proposent même une localisation précise avec flèche de direction.",
+        "Dans trois situations courantes, « Localiser » ne suffit pourtant pas. La position sur la carte n'est généralement précise qu'à l'échelle du bâtiment – elle ne dit pas sous quel coussin. Le son est faible et ne fonctionne pas quand les AirPods sont dans le boîtier. Et si les AirPods n'ont jamais été ajoutés à « Localiser », appartiennent à un autre compte Apple (achetés d'occasion) ou apparaissent « Hors ligne », l'app ne peut rien faire."
+      ]
+    },
+    {
+      "title": "Pourquoi le signal Bluetooth trouve ce que « Localiser » ne trouve pas",
+      "paragraphs": [
+        "Tant que les AirPods sont hors du boîtier et ont de la batterie, chaque écouteur émet des signaux Bluetooth Low Energy. Leur portée est d'environ 10 à 30 mètres en intérieur, et leur intensité augmente nettement à mesure que vous vous rapprochez.",
+        "Une app de localisation Bluetooth lit ce signal directement – sans compte Apple, sans configuration et sans réseau « Localiser ». C'est donc l'outil idéal pour les 30 derniers mètres : « Localiser » vous mène dans la bonne pièce, le signal sous le bon coussin."
+      ]
+    }
+  ],
+  "steps_title": "Comment retrouver vos AirPods avec « Retrouver appareil Bluetooth »",
+  "steps": [
+    {
+      "title": "Téléchargez et ouvrez l'app",
+      "description": "Installez « Retrouver appareil Bluetooth » depuis l'App Store (gratuit, 24,2 Mo, iOS 17.1+) et autorisez l'accès au Bluetooth lorsque l'app le demande."
+    },
+    {
+      "title": "Scannez les appareils à proximité",
+      "description": "Lancez un scan. Tous les appareils Bluetooth allumés à portée apparaissent dans une liste avec l'intensité de leur signal en direct – cherchez vos AirPods par leur nom."
+    },
+    {
+      "title": "Sélectionnez vos AirPods",
+      "description": "Touchez vos AirPods dans la liste. S'ils n'affichent pas de nom, vérifiez dans les détails que le fabricant indiqué est Apple."
+    },
+    {
+      "title": "Parcourez lentement la zone",
+      "description": "Traversez les pièces où vous les aviez en dernier. L'indicateur passe de Froid à Tiède puis à Chaud à mesure que le signal se renforce."
+    },
+    {
+      "title": "À Très chaud, cherchez autour de vous",
+      "description": "Quand l'app affiche Très chaud et que le pourcentage de proximité dépasse 90 %, vos AirPods sont à portée de main : regardez sous les coussins, dans les poches, les sacs, les sacs à dos et sous les meubles."
+    }
+  ],
+  "tips": [
+    "Cherchez pièce par pièce, notez le pourcentage le plus élevé dans chacune et concentrez-vous sur la meilleure.",
+    "Tenez l'iPhone à différentes hauteurs : le signal est le plus fort quand rien ne se trouve entre vous et l'appareil.",
+    "Dans un boîtier fermé, les AirPods sont en veille. Si vous pensez qu'ils sont dans le boîtier, consultez la dernière position connue dans « Localiser ».",
+    "Cherchez le plus tôt possible : un AirPod hors du boîtier émet jusqu'à ce que sa batterie soit vide."
+  ],
+  "faq": [
+    {
+      "question": "Peut-on retrouver des AirPods perdus sans l'app « Localiser » ?",
+      "answer": "Oui, tant qu'ils sont hors du boîtier et chargés. Les AirPods émettent des signaux Bluetooth dont une app de localisation peut suivre l'intensité – sans configuration de « Localiser » et sans compte iCloud."
+    },
+    {
+      "question": "À quelle distance peut-on détecter des AirPods perdus ?",
+      "answer": "La portée Bluetooth est généralement de 10 à 30 mètres en intérieur, selon les murs et les interférences. En extérieur, sans obstacle, elle peut être plus grande. Si rien n'apparaît, passez dans la pièce suivante et relancez un scan."
+    },
+    {
+      "question": "Les AirPods doivent-ils avoir de la batterie pour être retrouvés ?",
+      "answer": "Oui. Un AirPod complètement déchargé n'émet plus rien, et aucune app – pas même « Localiser » – ne peut le détecter en direct. Si la batterie est peut-être vide, cherchez à la dernière position connue dans « Localiser » et relancez un scan de temps en temps."
+    }
+  ],
+  "cta_title": "Vos AirPods sont très probablement à portée en ce moment",
+  "cta_text": "Scannez-les et suivez le guidage chaud-froid jusqu'à les avoir sous les yeux. Gratuit, sans configuration.",
+  "related": [
+    {
+      "url": "/fr/guides/retrouver-airpods-sans-localiser/",
+      "title": "Retrouver des AirPods sans « Localiser »"
+    },
+    {
+      "url": "/fr/guides/retrouver-un-airpod-perdu/",
+      "title": "Retrouver un seul AirPod perdu"
+    },
+    {
+      "url": "/fr/guides/retrouver-ecouteurs-eteints/",
+      "title": "Retrouver des écouteurs éteints ou déchargés"
+    }
+  ]
+}

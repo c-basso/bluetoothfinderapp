@@ -1,0 +1,85 @@
+{
+  "priority": 5,
+  "en_slug": "find-lost-bluetooth-headphones",
+  "breadcrumb": "Kaybolan Bluetooth kulaklık",
+  "meta_title": "Kaybolan JBL, Sony, Bose kulaklık nasıl bulunur? Kapalıyken de",
+  "meta_description": "JBL, Sony veya Bose kulaklığınız Bul uygulamasında yok mu? Açıksa iPhone Bluetooth sinyalini takip eder. Kapalıysa önce nerede arayacağınızı anlatıyoruz.",
+  "keywords": "kaybolan kulaklık nasıl bulunur, kaybolan bluetooth kulaklık nasıl bulunur, kulaklık bul, bluetooth kulaklık bulma, kulaklık bulma uygulaması, jbl kulaklık kayboldu, sony kulaklık kayboldu",
+  "h1": "Kaybolan Bluetooth kulaklık nasıl bulunur",
+  "quick_answer": "Kulaklık açık ve menzildeyse Bluetooth sinyaliyle bulunabilir. Açık her kulaklık – Sony, JBL, Bose, Beats, Sennheiser – yaklaştıkça güçlenen bir sinyal yayar. Bluetooth Finder ile çevrenizi tarayın, kulaklığı listeden seçin ve yakınlık yüzdesi %90'ı geçene kadar sıcak–soğuk yönlendirmesini izleyin.",
+  "sections": [
+    {
+      "title": "Kulaklıkların çoğu neden Bul uygulamasında yok",
+      "paragraphs": [
+        "Apple'ın Bul uygulaması AirPods, bazı Beats modelleri ve Bul ağı sertifikalı az sayıda aksesuarla çalışır. Sony, JBL, Bose veya Sennheiser kulaklıklar genellikle orada yoktur ve üreticilerin uygulamaları en fazla telefona son bağlandıkları yeri gösterir.",
+        "Bu yüzden „kaybolan kulaklık nasıl bulunur” diye aradığınızda çoğunlukla Bul uygulamasında biten önerilere ulaşırsınız. Kulaklığınız orada değilse her markayla çalışan bir yönteme ihtiyacınız var: Bluetooth sinyali."
+      ]
+    },
+    {
+      "title": "Sinyal sizi kulaklığa nasıl götürür",
+      "paragraphs": [
+        "Açık Bluetooth kulaklıklar düzenli olarak sinyal yayar – özellikle telefona bağlı değilken ve bağlantı ararken. Kapalı alanda bu sinyal 10–30 metreye ulaşır.",
+        "Bluetooth Finder bu sinyali ad, üretici ve modelle gösterir; gücünü yakınlık yüzdesine ve soğuk, ılık, sıcak, çok sıcak seviyelerine çevirir. Kulak üstü kulaklıkların antenleri kulak içilerden büyüktür, bu yüzden genellikle daha uzaktan algılanırlar."
+      ]
+    }
+  ],
+  "steps_title": "Bluetooth Finder ile kulaklık nasıl bulunur",
+  "steps": [
+    {
+      "title": "Kulaklığın telefonla bağlantısını kesin",
+      "description": "Ayarlar > Bluetooth'ta kulaklığın bağlantısını kesin (silmeyin). Bağlı olmayan kulaklıklar daha sık yayın yapar ve daha kolay algılanır."
+    },
+    {
+      "title": "Bluetooth Finder'ı açın",
+      "description": "Uygulamayı App Store'dan indirin (ücretsiz, 24,2 MB, iOS 17.1+) ve taramayı başlatın."
+    },
+    {
+      "title": "Kulaklığı listede bulun",
+      "description": "Model adını (ör. WH-1000XM5, Tune 510BT, QC45) veya üreticiyi arayın – Sony, JBL, Bose."
+    },
+    {
+      "title": "Sıcak–soğuk yönlendirmesini izleyin",
+      "description": "Odadan odaya geçin. Göstergenin soğuktan sıcağa döndüğü yerde daha yakınsınız."
+    },
+    {
+      "title": "„Çok sıcak”ta çevreyi arayın",
+      "description": "%90'ın üzerinde kulaklık hemen yanınızdadır – yastıkların altına, koltuğun arkasına, sırt çantasına ve dolaba bakın."
+    }
+  ],
+  "tips": [
+    "Kulaklık kendiliğinden kapanıyorsa hızlı arayın – bağlantısız birkaç dakika sonra kapanabilir.",
+    "Üreticinin uygulamasına bakın (ör. Sony Headphones Connect): bazen son bağlantı yerini gösterir.",
+    "Kılıfta veya çantadaki açık kulak üstü kulaklık yayın yapmaya devam eder – kumaş sinyali yalnızca biraz zayıflatır.",
+    "Yüzde artmayı bıraktığında iPhone'un yüksekliğini değiştirin ve olduğunuz yerde yavaşça dönün."
+  ],
+  "faq": [
+    {
+      "question": "Bul uygulamasında olmayan bir kulaklık bulunabilir mi?",
+      "answer": "Evet, açık ve menzildeyse. Bluetooth Finder her markanın Bluetooth sinyalini okur – Bul kaydı ya da üretici hesabı gerekmez."
+    },
+    {
+      "question": "Kulaklığın iPhone'umla eşli olması gerekir mi?",
+      "answer": "Hayır. Tarayıcı menzildeki açık her Bluetooth cihazını görür. Kulaklığın telefonla bağlantısını kesmek çoğu zaman yardımcı da olur, çünkü daha sık yayın yapmaya başlar."
+    },
+    {
+      "question": "Kapalı bir kulaklık nasıl bulunur?",
+      "answer": "Kapalı kulaklık yayın yapmaz, bu yüzden canlı olarak bulunamaz. Üreticinin uygulamasında son bağlantı yerine bakın ve orayı düzenli olarak arayın."
+    }
+  ],
+  "cta_title": "Kulaklığınızı bulun – her marka",
+  "cta_text": "Çevrenizi tarayın ve sinyali Sony, JBL, Bose veya Beats kulaklığınıza kadar takip edin. Ücretsiz, kurulum yok.",
+  "related": [
+    {
+      "url": "/tr/rehberler/kablosuz-kulaklik-bulma/",
+      "title": "Kablosuz kulaklık kayboldu"
+    },
+    {
+      "url": "/tr/rehberler/sarji-biten-airpods-bulma/",
+      "title": "Şarjı biten veya kapalı AirPods"
+    },
+    {
+      "url": "/tr/rehberler/bluetooth-tarayici-iphone/",
+      "title": "iPhone için Bluetooth tarayıcı"
+    }
+  ]
+}

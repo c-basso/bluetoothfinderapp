@@ -132,6 +132,42 @@
     ]
   },
   "guides": {
+    "lang": "ja",
+    "og_locale": "ja_JP",
+    "date_locale": "ja-JP",
+    "home_url": "/jp/",
+    "guides_url": "/jp/guides/",
+    "guides_path": "jp/guides",
+    "site_name": "Bluetooth Finder",
+    "nav_name": "Bluetooth Finder",
+    "labels": {
+      "home": "ホーム",
+      "guides": "ガイド",
+      "logo_alt": "Bluetooth Finderのアプリアイコン",
+      "nav_cta": "ダウンロード",
+      "quick_answer": "結論",
+      "tips_title": "見つかる確率を上げるコツ",
+      "faq_title": "よくある質問",
+      "related_title": "関連ガイド",
+      "read_label": "ガイドを読む →",
+      "updated": "最終更新日",
+      "cta_button": "App Storeでダウンロード",
+      "cta_aria": "Bluetooth FinderをApp Storeでダウンロード"
+    },
+    "footer": {
+      "copyright": "© {year} Bluetooth Finder. All rights reserved.",
+      "privacy_link": "プライバシーポリシー",
+      "terms_link": "利用規約"
+    },
+    "hub": {
+      "h1": "ガイド：なくしたBluetooth機器の探し方",
+      "meta_title": "なくしたBluetooth機器の探し方ガイド｜AirPods・イヤホン・スマートウォッチ",
+      "meta_description": "なくしたAirPods、ワイヤレスイヤホン（片方だけも）、ヘッドホン、スマートウォッチ、Bluetoothスピーカーの探し方を状況別に解説。「探す」がなくてもiPhoneで探せます。",
+      "intro_label": "このページについて",
+      "intro": "状況ごとの実践的で正直なガイドです。「探す」の有無にかかわらずAirPodsを探す方法、片方だけなくしたイヤホン、ソニーやAnker、JBLのイヤホン・ヘッドホン、スマートウォッチ、スピーカー、電池切れの機器まで。それぞれのガイドで、実際に効果のある方法と、iPhoneのBluetooth Finderアプリで機器を見つける手順を説明します。",
+      "cta_title": "このページのすべてのガイドに使えるアプリ",
+      "cta_text": "Bluetooth Finderは近くのBluetooth信号をスキャンし、電源の入った機器までホット・コールドと距離パーセンテージで案内します。無料、24.2 MB、iOS 17.1以降。App Storeでは「device finder 探す ヘッドフォン」の名前で配信中です。"
+    },
     "title": "ガイド：なくした機器の探し方",
     "subtitle": "よくある状況ごとの手順ガイド。できること、できないこと、そして機器を取り戻す方法を解説します。",
     "read_label": "ガイドを読む →",

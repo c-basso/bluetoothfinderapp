@@ -1,0 +1,85 @@
+{
+  "priority": 8,
+  "en_slug": "find-lost-bluetooth-speaker",
+  "breadcrumb": "Boxă Bluetooth pierdută",
+  "meta_title": "Boxă Bluetooth sau JBL pierdută – cum o găsești",
+  "meta_description": "Poți găsi o boxă JBL? Da, dacă e pornită. Iată cum găsești cu iPhone-ul o boxă Bluetooth pierdută după puterea semnalului – pas cu pas.",
+  "keywords": "boxă bluetooth pierdută, cum găsesc boxa jbl, boxă jbl pierdută, cum găsesc o boxă bluetooth, boxă portabilă pierdută, boxă sony pierdută",
+  "h1": "Boxă Bluetooth pierdută – cum o găsești",
+  "quick_answer": "Dacă boxa e pornită, o poți găsi. Boxele JBL, Sony, Bose sau Anker au emițătoare Bluetooth puternice și apar adesea în listă din orice colț al casei sau al curții. Scanează zona cu Bluetooth Finder, alege boxa și urmează indicațiile cald–rece până când procentul de apropiere atinge valoarea maximă.",
+  "sections": [
+    {
+      "title": "Încearcă mai întâi sunetul",
+      "paragraphs": [
+        "Dacă boxa e în rază și încă asociată cu telefonul tău, conectează-te la ea și pornește muzica – e cea mai rapidă cale. Aplicațiile JBL Portable sau Sony Music Center ajută și ele, dar doar cu o conexiune activă.",
+        "Când boxa nu se conectează, are volumul la zero sau altcineva e conectat la ea, ai nevoie de altă metodă: urmărirea semnalului ei Bluetooth."
+      ]
+    },
+    {
+      "title": "De ce boxele sunt ușor de detectat",
+      "paragraphs": [
+        "Boxele portabile au baterii mai mari și antene mai puternice decât căștile, așa că semnalul lor ajunge mai departe – în casă adesea prin mai mulți pereți, în curte chiar zeci de metri.",
+        "Asta înseamnă că boxa apare repede în listă, dar puterea semnalului se schimbă mai lin. De aceea, la boxe e mai bine să compari procentul de apropiere între camere, nu pas cu pas."
+      ]
+    }
+  ],
+  "steps_title": "Cum găsești boxa cu Bluetooth Finder",
+  "steps": [
+    {
+      "title": "Descarcă Bluetooth Finder",
+      "description": "Instalează aplicația din App Store (gratuit, 24,2 MB, iOS 17.1+)."
+    },
+    {
+      "title": "Pornește scanarea",
+      "description": "Caută numele modelului (de ex. JBL Flip 6, JBL Charge 5, JBL Go 3, SRS-XB) sau producătorul."
+    },
+    {
+      "title": "Compară camerele",
+      "description": "Oprește-te în fiecare cameră și notează procentul de apropiere. Alege camera cu valoarea cea mai mare."
+    },
+    {
+      "title": "Restrânge zona cu indicațiile cald–rece",
+      "description": "În camera cea mai bună, mergi încet până când indicatorul arată „foarte cald”."
+    },
+    {
+      "title": "Verifică ascunzătorile",
+      "description": "Boxele ajung des în dulapuri, sub pat, în portbagaj, în geanta de plajă sau în magazia de la curte."
+    }
+  ],
+  "tips": [
+    "Multe boxe se opresc singure după câteva minute de inactivitate – caută repede cât încă emite.",
+    "Afară raza e mai mare, așa că începe prin a ocoli terenul și urmărește unde crește procentul.",
+    "Dacă vecinii au același model, verifică numele pe care i l-ai dat dispozitivului.",
+    "O boxă pornită în portbagajul închis are semnal mult mai slab – apropie-te."
+  ],
+  "faq": [
+    {
+      "question": "Pot găsi o boxă JBL?",
+      "answer": "Da, dacă e pornită și în raza Bluetooth. Bluetooth Finder îi arată semnalul și te duce la ea cu indicațiile cald–rece. O boxă oprită nu poate fi găsită în timp real."
+    },
+    {
+      "question": "De la ce distanță se vede o boxă Bluetooth?",
+      "answer": "În casă, de obicei 15–30 de metri; afară, fără obstacole, adesea mai mult. Boxele au antene mai puternice decât căștile."
+    },
+    {
+      "question": "Îmi arată aplicația JBL unde e boxa?",
+      "answer": "Aplicațiile producătorilor funcționează în principal cu o conexiune activă și de obicei nu arată locația pe hartă. Scannerul Bluetooth funcționează fără conexiune."
+    }
+  ],
+  "cta_title": "Boxa e tot acolo – doar că tace",
+  "cta_text": "Scanează zona și urmează-i semnalul puternic. Gratuit, fără configurare.",
+  "related": [
+    {
+      "url": "/ro/ghiduri/scanner-bluetooth-iphone/",
+      "title": "Scanner Bluetooth pentru iPhone"
+    },
+    {
+      "url": "/ro/ghiduri/casti-bluetooth-pierdute/",
+      "title": "Căști Bluetooth pierdute"
+    },
+    {
+      "url": "/ro/ghiduri/smartwatch-pierdut/",
+      "title": "Smartwatch sau brățară pierdută"
+    }
+  ]
+}

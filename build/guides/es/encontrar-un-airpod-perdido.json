@@ -1,0 +1,84 @@
+{
+  "priority": 3,
+  "en_slug": "find-one-lost-airpod",
+  "breadcrumb": "Encontrar un AirPod perdido",
+  "meta_title": "¿Has perdido un AirPod? Cómo encontrar un solo auricular",
+  "meta_description": "¿Te falta un AirPod? Cada auricular emite su propia señal Bluetooth mientras tiene batería. Rastréalo con tu iPhone con la guía de frío y calor. Guía paso a paso.",
+  "keywords": "encontrar un airpod perdido, perdí un airpod, buscar un solo airpod, perdí el airpod izquierdo, perdí el airpod derecho, encontrar auricular perdido",
+  "h1": "Cómo encontrar un AirPod perdido",
+  "quick_answer": "Un solo AirPod se puede encontrar porque cada auricular emite su propia señal Bluetooth mientras está fuera del estuche y con batería. Usa Reproducir sonido en Buscar si los AirPods estaban registrados (puede hacer sonar solo el auricular perdido), y usa una app buscadora Bluetooth para seguir la intensidad de su señal cuando el sonido sea demasiado bajo, quede amortiguado por un cojín o Buscar no sea una opción.",
+  "sections": [
+    {
+      "title": "El problema del auricular suelto",
+      "paragraphs": [
+        "Perder un solo AirPod es la pérdida más habitual: se cae en el sofá, se cuela en el bolsillo de una chaqueta o rueda bajo el asiento del coche. También es la más difícil de encontrar de oído: un auricular suelto es diminuto, suele caer en un sitio mullido y su altavoz apunta en cualquier dirección. El aviso de Reproducir sonido lo absorben justo los tejidos donde suele caer.",
+        "La buena noticia: cada AirPod es un transmisor Bluetooth independiente. El izquierdo y el derecho emiten por separado, así que el perdido sigue anunciándose mientras tenga carga, normalmente varias horas en reposo después de caerse."
+      ]
+    },
+    {
+      "title": "Primero el sonido, luego la señal",
+      "paragraphs": [
+        "Si tus AirPods están en Buscar, prueba primero Reproducir sonido y silencia el auricular que conservas para que solo suene el perdido. Recorre la zona en silencio y escucha.",
+        "Si no lo oyes, o Buscar no está disponible, pasa al rastreo de la señal. A la intensidad de la señal no le afectan los cojines: aumenta a medida que te acercas físicamente, esté el auricular en el sofá, en un zapato o en el bolsillo de un abrigo."
+      ]
+    }
+  ],
+  "steps_title": "Rastrea el auricular perdido por su señal",
+  "steps": [
+    {
+      "title": "Guarda en el estuche el auricular que tienes",
+      "description": "Cierra el estuche con el auricular que te queda dentro. Deja de emitir, así que la única señal de AirPods en la habitación es la del perdido."
+    },
+    {
+      "title": "Escanea con Buscador Bluetooth Perdido",
+      "description": "Abre la app y escanea. Tu AirPod perdido aparece en la lista de dispositivos con su intensidad de señal en directo."
+    },
+    {
+      "title": "Selecciónalo y empieza a moverte",
+      "description": "Da una vuelta lenta por la habitación. Mira el indicador de frío y calor: Frío es la dirección equivocada; Caliente, sigue así."
+    },
+    {
+      "title": "Afina con el porcentaje",
+      "description": "El porcentaje de proximidad sube al acercarte. Con más del 90 %, el auricular está a un brazo de distancia de donde estás."
+    },
+    {
+      "title": "Busca abajo y en lo blando",
+      "description": "Los auriculares sueltos acaban abajo: entre cojines, bajo el borde de los muebles, en zapatos o en las guías de los asientos del coche. Pasa la mano por el punto caliente."
+    }
+  ],
+  "tips": [
+    "Busca primero en la habitación donde se desconectó: tu iPhone mantuvo la conexión hasta que el auricular quedó fuera de alcance.",
+    "Un AirPod suelto en reposo puede emitir durante horas, pero no días. Si puedes, búscalo el mismo día.",
+    "Si la señal es fuerte en toda una habitación pequeña, revisa los bolsillos de la ropa que llevabas: el auricular puede estar moviéndose contigo."
+  ],
+  "faq": [
+    {
+      "question": "¿Puede Buscar localizar un solo AirPod?",
+      "answer": "Sí, si los AirPods estaban registrados antes de la pérdida. Guarda en el estuche el auricular encontrado y Buscar mostrará y hará sonar solo el que falta. Sin Buscar, la alternativa es rastrear la señal Bluetooth."
+    },
+    {
+      "question": "¿Un solo AirPod emite una señal distinta a la del par?",
+      "answer": "Cada auricular emite de forma independiente por Bluetooth de baja energía. Una app buscadora ve el auricular perdido como su propia fuente de señal, así que puedes rastrearlo aunque el otro esté guardado."
+    },
+    {
+      "question": "¿Y si perdí un AirPod en la calle?",
+      "answer": "Repite tu recorrido mientras escaneas. Bluetooth llega más lejos al aire libre, a menudo más de 30 metros sin obstáculos, así que camina despacio, espera a que aparezca la señal y sigue la guía de frío y calor."
+    }
+  ],
+  "cta_title": "Ese auricular sigue emitiendo",
+  "cta_text": "Guarda en el estuche el que encontraste, escanea y sigue la señal hasta el que falta.",
+  "related": [
+    {
+      "url": "/es/guias/como-encontrar-airpods-perdidos/",
+      "title": "Cómo encontrar AirPods perdidos"
+    },
+    {
+      "url": "/es/guias/encontrar-airpods-sin-buscar/",
+      "title": "Encontrar AirPods sin Buscar"
+    },
+    {
+      "url": "/es/guias/encontrar-auriculares-inalambricos-perdidos/",
+      "title": "Encontrar auriculares inalámbricos perdidos"
+    }
+  ]
+}

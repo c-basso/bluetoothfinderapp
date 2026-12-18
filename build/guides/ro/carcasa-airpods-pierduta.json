@@ -1,0 +1,85 @@
+{
+  "priority": 10,
+  "en_slug": "find-lost-airpods-case",
+  "breadcrumb": "Carcasa AirPods pierdută",
+  "meta_title": "Carcasa AirPods pierdută – cum o găsești? Răspunsul sincer",
+  "meta_description": "Ai pierdut carcasa AirPods? Când o poți găsi, când nu și ce faci atunci – cu aplicația Găsire și un scanner Bluetooth pe iPhone.",
+  "keywords": "carcasă airpods pierdută, cum găsesc carcasa airpods, cutia airpods pierdută, am pierdut carcasa airpods, carcasă airpods pro pierdută, carcasa de încărcare airpods",
+  "h1": "Carcasa AirPods pierdută – cum o găsești",
+  "quick_answer": "Depinde de model și de ce e înăuntru. Carcasa AirPods Pro 2 și a modelelor mai noi are difuzor propriu și poate fi găsită în aplicația Găsire. O carcasă închisă cu căștile înăuntru de obicei nu emite nimic, iar o carcasă standard goală nu are emițător activ. Dacă capacul e deschis sau căștile sunt aproape, Bluetooth Finder detectează AirPods și te duce la carcasă.",
+  "sections": [
+    {
+      "title": "Ce carcase pot fi găsite",
+      "paragraphs": [
+        "Carcasa de încărcare a AirPods Pro 2, AirPods 4 cu anulare activă a zgomotului și a modelelor mai noi are modul propriu pentru rețeaua Găsire și difuzor: în aplicația Găsire o vezi separat pe hartă și poți reda un sunet. E cea mai bună cale dacă ai un astfel de model.",
+        "Carcasele mai vechi (AirPods 1–3, AirPods Pro de prima generație) nu emit singure. Locul lor poate fi aflat doar indirect – prin căști, când sunt înăuntru și capacul e deschis, sau prin ultima locație, când carcasa s-a conectat ultima dată la iPhone."
+      ]
+    },
+    {
+      "title": "Când ajută scannerul Bluetooth",
+      "paragraphs": [
+        "Cu carcasa deschisă, AirPods se trezesc și emit semnal Bluetooth – atunci Bluetooth Finder le detectează, iar tu ajungi la carcasă cu indicațiile cald–rece. La fel și dacă AirPods au căzut din carcasă și stau lângă ea.",
+        "Sincer: o carcasă închisă cu căștile înăuntru sau o carcasă veche goală e invizibilă pentru orice scanner. Atunci ajută ultima locație din aplicația Găsire și o căutare metodică la fața locului."
+      ]
+    }
+  ],
+  "steps_title": "Cum cauți carcasa AirPods cu Bluetooth Finder",
+  "steps": [
+    {
+      "title": "Verifică aplicația Găsire",
+      "description": "Găsire → Dispozitive: la AirPods Pro 2 și modelele mai noi, carcasa apare separat – redă un sunet pe ea."
+    },
+    {
+      "title": "Instalează Bluetooth Finder",
+      "description": "Descarcă aplicația din App Store (gratuit, 24,2 MB, iOS 17.1+)."
+    },
+    {
+      "title": "Pornește scanarea",
+      "description": "Dacă AirPods sunt în carcasa deschisă sau lângă ea, apar în listă cu Apple ca producător."
+    },
+    {
+      "title": "Urmează indicațiile cald–rece",
+      "description": "Alege AirPods și mergi acolo unde indicatorul trece de la rece la cald."
+    },
+    {
+      "title": "Dacă nu apare nimic, caută metodic",
+      "description": "Începe cu ultima locație: genți, buzunarele gecilor, mașina, spațiile din canapea – și scanează din nou din când în când."
+    }
+  ],
+  "tips": [
+    "Carcasa se pierde des odată cu geaca sau geanta – verifică toate buzunarele, inclusiv pe cele interioare.",
+    "Dacă ai căștile și ai pierdut doar carcasa, Apple oferă înlocuirea contra cost doar a carcasei.",
+    "După ce o găsești, activează Notificare la separare în aplicația Găsire, dacă modelul tău o permite.",
+    "În mașină, carcasa alunecă des sub scaune și în buzunarele din uși."
+  ],
+  "faq": [
+    {
+      "question": "Emite semnal carcasa AirPods închisă?",
+      "answer": "Carcasele mai vechi – nu. O carcasă închisă cu căștile înăuntru le pune de obicei în repaus. Excepție fac carcasele AirPods Pro 2 și ale modelelor mai noi, care pot fi găsite în aplicația Găsire."
+    },
+    {
+      "question": "Pot găsi o carcasă AirPods goală?",
+      "answer": "O carcasă goală de model mai vechi nu are emițător activ, așa că scannerul n-o detectează. Ajută ultima locație din aplicația Găsire și căutarea metodică."
+    },
+    {
+      "question": "Pot cumpăra doar carcasa AirPods?",
+      "answer": "Da, Apple oferă înlocuirea contra cost a carcasei de încărcare pierdute pentru majoritatea modelelor AirPods."
+    }
+  ],
+  "cta_title": "Căștile lângă carcasă? O găsești",
+  "cta_text": "Scanează zona – dacă AirPods emit, te duc la carcasă. Gratuit, fără configurare.",
+  "related": [
+    {
+      "url": "/ro/ghiduri/cum-gasesti-airpods-pierdute/",
+      "title": "Cum găsești AirPods pierdute"
+    },
+    {
+      "url": "/ro/ghiduri/airpods-descarcate-cum-le-gasesti/",
+      "title": "AirPods descărcate sau oprite"
+    },
+    {
+      "url": "/ro/ghiduri/o-casca-airpods-pierduta/",
+      "title": "Ai pierdut o cască AirPods"
+    }
+  ]
+}

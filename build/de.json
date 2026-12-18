@@ -131,6 +131,42 @@
     ]
   },
   "guides": {
+    "lang": "de",
+    "og_locale": "de_DE",
+    "date_locale": "de-DE",
+    "home_url": "/de/",
+    "guides_url": "/de/ratgeber/",
+    "guides_path": "de/ratgeber",
+    "site_name": "Bluetooth Finder",
+    "nav_name": "Verlorenes Gerät finden",
+    "labels": {
+      "home": "Startseite",
+      "guides": "Ratgeber",
+      "logo_alt": "App-Symbol von „Verlorenes Gerät finden“",
+      "nav_cta": "App laden",
+      "quick_answer": "Kurze Antwort",
+      "tips_title": "Tipps für bessere Chancen",
+      "faq_title": "Häufige Fragen",
+      "related_title": "Passende Ratgeber",
+      "read_label": "Ratgeber lesen →",
+      "updated": "Zuletzt aktualisiert",
+      "cta_button": "Laden im App Store",
+      "cta_aria": "Verlorenes Gerät finden im App Store laden"
+    },
+    "footer": {
+      "copyright": "© {year} Bluetooth Finder. Alle Rechte vorbehalten.",
+      "privacy_link": "Datenschutz",
+      "terms_link": "Nutzungsbedingungen"
+    },
+    "hub": {
+      "h1": "Ratgeber: Verlorene Geräte finden",
+      "meta_title": "Ratgeber: Verlorene Bluetooth-Geräte finden – AirPods & Kopfhörer",
+      "meta_description": "Schritt-für-Schritt-Ratgeber, um verlorene AirPods, Bluetooth-Kopfhörer, Smartwatches und Lautsprecher mit dem iPhone zu finden – auch Geräte, die nicht in „Wo ist?“ sind.",
+      "intro_label": "Was dich hier erwartet",
+      "intro": "Praktische, ehrliche Ratgeber für jede Situation: AirPods mit oder ohne „Wo ist?“, ein einzelner verlorener Ohrhörer, Kopfhörer von Sony, Bose und JBL, Smartwatches, Lautsprecher und leere Akkus. Jeder Ratgeber erklärt, was wirklich funktioniert, und zeigt dir, wie du dein Gerät mit der App „Verlorenes Gerät finden“ auf dem iPhone aufspürst.",
+      "cta_title": "Eine App für alle Ratgeber auf dieser Seite",
+      "cta_text": "„Verlorenes Gerät finden“ scannt Bluetooth-Signale in der Nähe und führt dich mit Heiß-Kalt-Anzeige und Nähe in Prozent zu jedem eingeschalteten Gerät. Kostenlos, 24,2 MB, iOS 17.1+."
+    },
     "title": "Ratgeber: So findest du dein Gerät",
     "subtitle": "Schritt-für-Schritt-Anleitungen für die häufigsten Situationen: was funktioniert, was nicht und wie du dein Gerät zurückbekommst.",
     "read_label": "Ratgeber lesen →",

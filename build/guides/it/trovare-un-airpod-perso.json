@@ -1,0 +1,84 @@
+{
+  "priority": 3,
+  "en_slug": "find-one-lost-airpod",
+  "breadcrumb": "Trovare un solo AirPod",
+  "meta_title": "Un solo AirPod perso? Trovare l'auricolare sinistro o destro",
+  "meta_description": "Hai perso un solo AirPod? Ogni auricolare trasmette il proprio segnale Bluetooth. Fallo suonare con Dov'è o segui il suo segnale con l'iPhone.",
+  "keywords": "trovare un airpod perso, un solo airpod perso, airpod perso, trovare airpod sinistro, trovare airpod destro, auricolare airpod perso, come trovare un solo airpod",
+  "h1": "Hai perso un solo AirPod? Ecco come ritrovarlo",
+  "quick_answer": "Un AirPod da solo si può ritrovare, perché ogni auricolare trasmette il proprio segnale Bluetooth finché è fuori dalla custodia e carico. Usa \"Riproduci suono\" in Dov'è se gli AirPods erano registrati (puoi far suonare solo l'auricolare mancante), e un'app localizzatore Bluetooth per seguire l'intensità del suo segnale se il suono è troppo debole, soffocato da un cuscino o se Dov'è non è un'opzione.",
+  "sections": [
+    {
+      "title": "Il problema dell'auricolare singolo",
+      "paragraphs": [
+        "Perdere un solo AirPod è il caso più frequente: cade nel divano, scivola in una tasca della giacca o rotola sotto il sedile dell'auto. Ed è anche il più difficile da ritrovare a orecchio: minuscolo, di solito finisce su qualcosa di morbido, con l'altoparlante girato chissà dove. Il suono di \"Riproduci suono\" viene assorbito proprio dai tessuti in cui cade.",
+        "La buona notizia: ogni AirPod è un trasmettitore Bluetooth indipendente. Sinistro e destro trasmettono separatamente, quindi l'auricolare perso continua ad annunciarsi finché ha energia – in stop, di solito per diverse ore dopo la caduta."
+      ]
+    },
+    {
+      "title": "Prima il suono, poi il segnale",
+      "paragraphs": [
+        "Se i tuoi AirPods sono in Dov'è, prova prima \"Riproduci suono\" disattivando l'auricolare che hai ancora, così suona solo quello perso. Percorri la zona in silenzio e tendi l'orecchio.",
+        "Se non senti nulla o Dov'è non è disponibile, passa alla localizzazione tramite segnale. I cuscini non falsano l'intensità del segnale: aumenta man mano che ti avvicini fisicamente – che l'auricolare sia nel divano, in una scarpa o nella tasca di un cappotto."
+      ]
+    }
+  ],
+  "steps_title": "Trovare un solo AirPod con Trovare Cuffie Bluetooth",
+  "steps": [
+    {
+      "title": "Metti via l'auricolare che hai",
+      "description": "Inserisci l'AirPod rimasto nella custodia e chiudi il coperchio: va in stop e solo l'auricolare perso continua a trasmettere."
+    },
+    {
+      "title": "Avvia una scansione",
+      "description": "Apri Trovare Cuffie Bluetooth e scansiona nella stanza in cui pensi di averlo perso. I tuoi AirPods compaiono nell'elenco con l'intensità del loro segnale."
+    },
+    {
+      "title": "Seleziona i tuoi AirPods",
+      "description": "Tocca la voce dei tuoi AirPods. Il segnale che segui ora proviene solo dall'auricolare perso."
+    },
+    {
+      "title": "Segui la guida caldo-freddo",
+      "description": "Avanza lentamente tenendo l'iPhone davanti a te. La percentuale di prossimità sale nettamente quando ti avvicini all'auricolare."
+    },
+    {
+      "title": "Cerca entro un metro",
+      "description": "Con Molto caldo, cerca a fondo intorno a te: tra i cuscini, nelle pieghe dei vestiti, sotto i mobili bassi e tra i sedili."
+    }
+  ],
+  "tips": [
+    "Un AirPod perso raramente finisce lontano: inizia da dove l'hai indossato l'ultima volta.",
+    "Accovacciati quando sei vicino al punto caldo – un auricolare sul pavimento si individua meglio all'altezza delle ginocchia.",
+    "Se non compare nulla, l'auricolare potrebbe essere scarico: controlla la sua ultima posizione in Dov'è e ripeti la scansione più tardi."
+  ],
+  "faq": [
+    {
+      "question": "Si può far suonare un solo AirPod?",
+      "answer": "Sì, se i tuoi AirPods sono in Dov'è: in \"Riproduci suono\" puoi disattivare l'auricolare sinistro o destro per far suonare solo quello mancante. Il suono resta debole e può essere soffocato da un tessuto."
+    },
+    {
+      "question": "Per quanto tempo un AirPod perso continua a trasmettere?",
+      "answer": "Finché dura la batteria. In stop fuori dalla custodia, un AirPod di solito trasmette ancora per diverse ore. Cerca quindi il prima possibile."
+    },
+    {
+      "question": "Si può comprare un solo AirPod di ricambio?",
+      "answer": "Sì, Apple vende auricolari singoli di ricambio. Ma prima di pagare, scansiona la zona: la maggior parte degli auricolari \"persi\" si trova a pochi metri dal punto in cui li hai indossati l'ultima volta."
+    }
+  ],
+  "cta_title": "Il tuo AirPod trasmette ancora. Vai a prenderlo.",
+  "cta_text": "Scansiona, seleziona i tuoi AirPods e segui la guida caldo-freddo fino all'auricolare. Gratis su App Store.",
+  "related": [
+    {
+      "url": "/it/guide/come-ritrovare-airpods-persi/",
+      "title": "Come ritrovare gli AirPods persi"
+    },
+    {
+      "url": "/it/guide/trovare-custodia-airpods-persa/",
+      "title": "Trovare la custodia degli AirPods persa"
+    },
+    {
+      "url": "/it/guide/trovare-airpods-scarichi/",
+      "title": "Trovare AirPods scarichi o cuffie spente"
+    }
+  ]
+}

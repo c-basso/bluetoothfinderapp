@@ -131,6 +131,42 @@
     ]
   },
   "guides": {
+    "lang": "nl",
+    "og_locale": "nl_NL",
+    "date_locale": "nl-NL",
+    "home_url": "/nl/",
+    "guides_url": "/nl/gidsen/",
+    "guides_path": "nl/gidsen",
+    "site_name": "Bluetooth Finder",
+    "nav_name": "Bluetooth Apparaat Zoeker",
+    "labels": {
+      "home": "Home",
+      "guides": "Gidsen",
+      "logo_alt": "App-icoon van Bluetooth Apparaat Zoeker",
+      "nav_cta": "Download de app",
+      "quick_answer": "Kort antwoord",
+      "tips_title": "Tips voor een grotere kans",
+      "faq_title": "Veelgestelde vragen",
+      "related_title": "Gerelateerde gidsen",
+      "read_label": "Lees de gids →",
+      "updated": "Laatst bijgewerkt",
+      "cta_button": "Download in de App Store",
+      "cta_aria": "Download Bluetooth Apparaat Zoeker in de App Store"
+    },
+    "footer": {
+      "copyright": "© {year} Bluetooth Finder. Alle rechten voorbehouden.",
+      "privacy_link": "Privacyverklaring",
+      "terms_link": "Gebruiksvoorwaarden"
+    },
+    "hub": {
+      "h1": "Gidsen: verloren apparaten terugvinden",
+      "meta_title": "Gidsen: verloren bluetooth-apparaten terugvinden – AirPods & oortjes",
+      "meta_description": "Stap-voor-stapgidsen om verloren AirPods, bluetooth-oortjes, koptelefoons, smartwatches en speakers terug te vinden met je iPhone – ook apparaten die niet in Zoek mijn staan.",
+      "intro_label": "Wat je hier vindt",
+      "intro": "Praktische, eerlijke gidsen voor elke situatie: AirPods met of zonder Zoek mijn, één los oortje, koptelefoons van Sony, Bose en JBL, smartwatches, speakers en lege batterijen. Elke gids legt uit wat echt werkt en laat zien hoe je je apparaat opspoort met de app Bluetooth Apparaat Zoeker op je iPhone.",
+      "cta_title": "Eén app voor alle gidsen op deze pagina",
+      "cta_text": "Bluetooth Apparaat Zoeker scant bluetooth-signalen in de buurt en brengt je met de warm-koudindicator en het nabijheidspercentage naar elk ingeschakeld apparaat. Gratis, 24,2 MB, iOS 17.1+."
+    },
     "title": "Gidsen: zo vind je je apparaat terug",
     "subtitle": "Stap-voor-stapgidsen voor de meest voorkomende situaties: wat werkt, wat niet en hoe je je apparaat terugkrijgt.",
     "read_label": "Lees de gids →",

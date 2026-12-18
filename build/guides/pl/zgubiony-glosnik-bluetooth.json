@@ -1,0 +1,85 @@
+{
+  "priority": 8,
+  "en_slug": "find-lost-bluetooth-speaker",
+  "breadcrumb": "Zgubiony głośnik Bluetooth",
+  "meta_title": "Zgubiony głośnik Bluetooth lub JBL – jak go znaleźć",
+  "meta_description": "Czy da się namierzyć głośnik JBL? Tak, jeśli jest włączony. Tak znajdziesz zgubiony głośnik Bluetooth iPhone’em po sile sygnału – krok po kroku.",
+  "keywords": "zgubiony głośnik bluetooth, jak znaleźć głośnik jbl, zgubiony głośnik jbl, jak namierzyć głośnik bluetooth, zgubiony głośnik sony, zgubiony głośnik przenośny",
+  "h1": "Zgubiony głośnik Bluetooth – jak go znaleźć",
+  "quick_answer": "Jeśli głośnik jest włączony, możesz go namierzyć. Głośniki JBL, Sony, Bose czy Anker mają mocne nadajniki Bluetooth i często widać je na liście z każdego miejsca w domu lub na działce. Zeskanuj okolicę aplikacją Bluetooth Finder, wybierz głośnik i idź za wskazówkami gorąco–zimno, aż procent bliskości osiągnie najwyższą wartość.",
+  "sections": [
+    {
+      "title": "Najpierw spróbuj dźwięku",
+      "paragraphs": [
+        "Jeśli głośnik jest w zasięgu i nadal sparowany z twoim telefonem, połącz się z nim i włącz muzykę – to najszybszy sposób. Aplikacje JBL Portable czy Sony Music Center też pomagają, ale tylko przy aktywnym połączeniu.",
+        "Gdy głośnik nie chce się połączyć, ma wyciszony dźwięk albo ktoś inny jest z nim połączony, potrzebny jest inny sposób: śledzenie jego sygnału Bluetooth."
+      ]
+    },
+    {
+      "title": "Dlaczego głośniki łatwo wykryć",
+      "paragraphs": [
+        "Głośniki przenośne mają większe baterie i mocniejsze anteny niż słuchawki, więc ich sygnał sięga dalej – w domu często przez kilka ścian, w ogrodzie nawet kilkadziesiąt metrów.",
+        "To znaczy, że głośnik pojawi się na liście szybko, ale siła sygnału zmienia się łagodniej. Dlatego przy głośnikach najlepiej porównywać procent bliskości między pomieszczeniami, a nie z kroku na krok."
+      ]
+    }
+  ],
+  "steps_title": "Jak znaleźć głośnik w aplikacji Bluetooth Finder",
+  "steps": [
+    {
+      "title": "Pobierz Bluetooth Finder",
+      "description": "Zainstaluj aplikację z App Store (za darmo, 24,2 MB, iOS 17.1+)."
+    },
+    {
+      "title": "Rozpocznij skanowanie",
+      "description": "Szukaj nazwy modelu (np. JBL Flip 6, JBL Charge 5, SRS-XB) lub producenta."
+    },
+    {
+      "title": "Porównaj pomieszczenia",
+      "description": "Zatrzymaj się w każdym pokoju i zanotuj procent bliskości. Wybierz ten z najwyższą wartością."
+    },
+    {
+      "title": "Zawęź obszar wskazówkami gorąco–zimno",
+      "description": "W najlepszym pomieszczeniu chodź powoli, aż wskaźnik pokaże „bardzo gorąco”."
+    },
+    {
+      "title": "Sprawdź schowki",
+      "description": "Głośniki często lądują w szafkach, pod łóżkiem, w bagażniku, w torbie plażowej lub w szopie na działce."
+    }
+  ],
+  "tips": [
+    "Wiele głośników wyłącza się po kilkunastu minutach bezczynności – szukaj szybko, póki nadaje.",
+    "Na zewnątrz zasięg jest większy, więc zacznij od obejścia terenu, obserwując, gdzie procent rośnie.",
+    "Jeśli sąsiedzi mają ten sam model, sprawdzaj nazwę urządzenia, którą sam nadałeś.",
+    "Włączony głośnik w zamkniętym bagażniku samochodu ma wyraźnie słabszy sygnał – podejdź bliżej."
+  ],
+  "faq": [
+    {
+      "question": "Czy da się namierzyć głośnik JBL?",
+      "answer": "Tak, jeśli jest włączony i w zasięgu Bluetooth. Bluetooth Finder pokazuje jego sygnał i prowadzi do niego wskazówkami gorąco–zimno. Wyłączonego głośnika nie da się namierzyć na żywo."
+    },
+    {
+      "question": "Jak daleko widać głośnik Bluetooth?",
+      "answer": "W domu zwykle 15–30 metrów, na zewnątrz bez przeszkód często więcej. Głośniki mają mocniejsze anteny niż słuchawki."
+    },
+    {
+      "question": "Czy aplikacja JBL pokaże lokalizację głośnika?",
+      "answer": "Aplikacje producentów działają głównie przy aktywnym połączeniu i zwykle nie pokazują lokalizacji na mapie. Skaner Bluetooth działa bez połączenia."
+    }
+  ],
+  "cta_title": "Głośnik gra dalej – po cichu",
+  "cta_text": "Zeskanuj okolicę i idź za jego silnym sygnałem. Za darmo, bez konfiguracji.",
+  "related": [
+    {
+      "url": "/pl/poradniki/skaner-bluetooth-iphone/",
+      "title": "Skaner Bluetooth na iPhone’a"
+    },
+    {
+      "url": "/pl/poradniki/zgubione-sluchawki-bluetooth/",
+      "title": "Zgubione słuchawki Bluetooth"
+    },
+    {
+      "url": "/pl/poradniki/zgubiony-smartwatch/",
+      "title": "Zgubiony smartwatch lub opaska"
+    }
+  ]
+}

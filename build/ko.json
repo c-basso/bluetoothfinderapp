@@ -132,6 +132,42 @@
     ]
   },
   "guides": {
+    "lang": "ko",
+    "og_locale": "ko_KR",
+    "date_locale": "ko-KR",
+    "home_url": "/ko/",
+    "guides_url": "/ko/guides/",
+    "guides_path": "ko/guides",
+    "site_name": "Bluetooth Finder",
+    "nav_name": "Bluetooth Finder",
+    "labels": {
+      "home": "홈",
+      "guides": "가이드",
+      "logo_alt": "Bluetooth Finder 앱 아이콘",
+      "nav_cta": "다운로드",
+      "quick_answer": "결론부터",
+      "tips_title": "찾을 확률을 높이는 팁",
+      "faq_title": "자주 묻는 질문",
+      "related_title": "관련 가이드",
+      "read_label": "가이드 읽기 →",
+      "updated": "최종 업데이트",
+      "cta_button": "App Store에서 다운로드",
+      "cta_aria": "App Store에서 Bluetooth Finder 다운로드"
+    },
+    "footer": {
+      "copyright": "© {year} Bluetooth Finder. All rights reserved.",
+      "privacy_link": "개인정보 처리방침",
+      "terms_link": "이용 약관"
+    },
+    "hub": {
+      "h1": "가이드: 잃어버린 블루투스 기기 찾는법",
+      "meta_title": "잃어버린 블루투스 기기 찾는법 가이드｜에어팟·무선 이어폰·스마트워치",
+      "meta_description": "잃어버린 에어팟, 무선 이어폰(한쪽만이라도), 헤드폰, 스마트워치, 블루투스 스피커를 찾는 방법을 상황별로 정리했습니다. 나의 찾기가 없어도 iPhone으로 찾을 수 있습니다.",
+      "intro_label": "이 페이지에 대해",
+      "intro": "상황별로 실용적이고 솔직한 가이드입니다. 나의 찾기 유무와 상관없이 에어팟을 찾는 방법, 한쪽만 잃어버린 이어폰, 갤럭시 버즈·소니·JBL 이어폰과 헤드폰, 스마트워치, 스피커, 방전된 기기까지. 각 가이드에서 실제로 효과가 있는 방법과 iPhone의 Bluetooth Finder 앱으로 기기를 찾는 순서를 설명합니다.",
+      "cta_title": "이 페이지의 모든 가이드에 쓰는 앱",
+      "cta_text": "Bluetooth Finder는 주변 블루투스 신호를 스캔하고, 전원이 켜진 기기까지 핫·콜드 안내와 거리 퍼센트로 안내합니다. 무료, 24.2 MB, iOS 17.1 이상. App Store에서는 ‘분실 블루투스 기기 찾기’라는 이름으로 제공됩니다."
+    },
     "title": "가이드: 잃어버린 기기 찾는법",
     "subtitle": "자주 겪는 상황별 단계 가이드. 되는 것과 안 되는 것, 그리고 기기를 되찾는 방법을 정리했습니다.",
     "read_label": "가이드 읽기 →",

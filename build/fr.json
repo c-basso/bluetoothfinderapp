@@ -131,6 +131,42 @@
     ]
   },
   "guides": {
+    "lang": "fr",
+    "og_locale": "fr_FR",
+    "date_locale": "fr-FR",
+    "home_url": "/fr/",
+    "guides_url": "/fr/guides/",
+    "guides_path": "fr/guides",
+    "site_name": "Bluetooth Finder",
+    "nav_name": "Retrouver appareil Bluetooth",
+    "labels": {
+      "home": "Accueil",
+      "guides": "Guides",
+      "logo_alt": "Icône de l'app « Retrouver appareil Bluetooth »",
+      "nav_cta": "Télécharger",
+      "quick_answer": "Réponse rapide",
+      "tips_title": "Astuces pour mettre toutes les chances de votre côté",
+      "faq_title": "Questions fréquentes",
+      "related_title": "Guides associés",
+      "read_label": "Lire le guide →",
+      "updated": "Dernière mise à jour",
+      "cta_button": "Télécharger dans l'App Store",
+      "cta_aria": "Télécharger Retrouver appareil Bluetooth dans l'App Store"
+    },
+    "footer": {
+      "copyright": "© {year} Bluetooth Finder. Tous droits réservés.",
+      "privacy_link": "Politique de confidentialité",
+      "terms_link": "Conditions d'utilisation"
+    },
+    "hub": {
+      "h1": "Guides : retrouver vos appareils perdus",
+      "meta_title": "Guides : retrouver un appareil Bluetooth perdu",
+      "meta_description": "Guides pas à pas pour retrouver AirPods, écouteurs, casque, montre connectée ou enceinte perdus avec l'iPhone – même hors de « Localiser ».",
+      "intro_label": "Ce que vous trouverez ici",
+      "intro": "Des guides pratiques et honnêtes pour chaque situation : AirPods avec ou sans « Localiser », un seul écouteur perdu, casques Sony, Bose et JBL, montres connectées, enceintes et batteries vides. Chaque guide explique ce qui marche vraiment et vous montre comment retrouver votre appareil avec l'app « Retrouver appareil Bluetooth » sur iPhone.",
+      "cta_title": "Une seule app pour tous les guides de cette page",
+      "cta_text": "« Retrouver appareil Bluetooth » scanne les signaux Bluetooth à proximité et vous guide vers tout appareil allumé grâce au guidage chaud-froid et au pourcentage de proximité. Gratuit, 24,2 Mo, iOS 17.1+."
+    },
     "title": "Guides : retrouvez votre appareil",
     "subtitle": "Des guides pas à pas pour les situations les plus fréquentes : ce qui marche, ce qui ne marche pas, et comment récupérer votre appareil.",
     "read_label": "Lire le guide →",

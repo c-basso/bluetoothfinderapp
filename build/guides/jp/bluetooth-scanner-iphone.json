@@ -1,0 +1,84 @@
+{
+  "priority": 9,
+  "en_slug": "bluetooth-scanner-iphone",
+  "breadcrumb": "近くのBluetooth機器を探す",
+  "meta_title": "Bluetoothの探し方｜iPhoneで近くのBluetooth機器を探す・検索する方法",
+  "meta_description": "iPhoneで近くのBluetooth機器を探す方法。設定アプリでは分からない機器の場所を、Bluetoothスキャナーアプリで信号強度・メーカー・モデルつきで一覧表示し、近づいて探せます。",
+  "keywords": "bluetooth 探し方, ブルートゥース 探し方, bluetooth 検索, bluetooth スキャナー iphone, bluetooth 探す iphone, 近くのbluetooth機器, bluetooth デバイスを探す, bluetooth検知アプリ",
+  "h1": "iPhoneで近くのBluetooth機器を探す方法",
+  "quick_answer": "iPhoneの設定アプリのBluetooth画面は、ペアリング可能な機器の名前を表示するだけで、どこにあるかは分かりません。近くのBluetooth機器を探すには、Bluetoothスキャナーアプリを使います。Bluetooth Finderは電波の届く範囲にある電源の入った機器を、信号強度・名前・メーカー・モデルつきで一覧表示し、選んだ機器までホット・コールドと距離パーセンテージで案内します。",
+  "sections": [
+    {
+      "title": "設定アプリのBluetooth画面でできること・できないこと",
+      "paragraphs": [
+        "「設定」→「Bluetooth」では、ペアリング済みの機器と、近くでペアリング待ちの機器の名前が表示されます。接続はできますが、信号の強さや距離は表示されず、すでに別の機器に接続中のものや、ペアリングモードでない機器は表示されないこともあります。",
+        "Bluetoothスキャナーアプリは、機器が周囲に向けて出しているアドバタイズ信号を受信します。ペアリングしていない機器も含めて一覧にでき、信号強度（RSSI）から相対的な距離を判断できます。"
+      ]
+    },
+    {
+      "title": "信号強度で距離を判断する仕組み",
+      "paragraphs": [
+        "Bluetooth信号は発信源から離れるほど弱くなります。アプリはリアルタイムの信号強度を距離パーセンテージとホット・コールドの段階に変換するので、専門知識がなくても近づいているかどうかが分かります。",
+        "壁や人体、金属は信号を弱めるため、数値は多少揺れます。一歩ずつゆっくり動き、数値の傾向を見るのがコツです。BluetoothはGPSではないので地図上の点は示せませんが、屋内の10〜30メートルの範囲なら手の届く距離まで絞り込めます。"
+      ]
+    }
+  ],
+  "steps_title": "Bluetooth Finderで近くのBluetooth機器を探す手順",
+  "steps": [
+    {
+      "title": "アプリを開いてBluetoothを許可",
+      "description": "Bluetooth Finderをインストールし、初回起動時にBluetoothへのアクセスを許可します。"
+    },
+    {
+      "title": "スキャンを開始",
+      "description": "スキャンボタンをタップすると、近くの電源の入ったBluetooth機器が信号強度順に表示されます。"
+    },
+    {
+      "title": "機器の詳細を確認",
+      "description": "機器をタップすると、名前・メーカー・モデル（取得できる場合）が表示され、どの機器か見分けられます。"
+    },
+    {
+      "title": "機器に近づく",
+      "description": "ホット・コールドと距離パーセンテージを見ながら動き、数値が上がる方向に進みます。"
+    },
+    {
+      "title": "場所を特定",
+      "description": "「ベリーホット」で90%を超えたら、機器は手の届く範囲にあります。"
+    }
+  ],
+  "tips": [
+    "名前のない機器は、部屋を移動したときに数値がどう変わるかで見分けられます。",
+    "周囲に機器が多い場所では、メーカーやモデルで絞り込みましょう。",
+    "iPhoneを体の正面に持つと、体による信号の遮りが減ります。"
+  ],
+  "faq": [
+    {
+      "question": "iPhoneの標準機能でBluetooth機器の場所は分かりますか？",
+      "answer": "Apple製品と「探す」対応アクセサリ以外は分かりません。設定アプリは名前を表示するだけです。場所を探すにはBluetoothスキャナーアプリが必要です。"
+    },
+    {
+      "question": "Bluetoothの検出範囲はどれくらいですか？",
+      "answer": "屋内では一般的に10〜30メートル、見通しのよい屋外ではそれ以上です。壁や家具、電波干渉で短くなることがあります。"
+    },
+    {
+      "question": "名前のない機器が多く表示されるのはなぜですか？",
+      "answer": "多くの機器はプライバシーのために名前を出さずにアドバタイズしています。メーカー表示や、移動したときの数値の変化で見分けましょう。"
+    }
+  ],
+  "cta_title": "iPhoneを、Bluetooth探知機に。",
+  "cta_text": "近くのBluetooth機器を一覧表示し、選んだ機器まで案内。App Storeで無料。",
+  "related": [
+    {
+      "url": "/jp/guides/find-lost-earbuds/",
+      "title": "ワイヤレスイヤホンを無くしたときの見つけ方"
+    },
+    {
+      "url": "/jp/guides/find-airpods-without-find-my/",
+      "title": "「探す」なしでAirPodsを探す方法"
+    },
+    {
+      "url": "/jp/guides/find-lost-smartwatch/",
+      "title": "なくしたスマートウォッチの探し方"
+    }
+  ]
+}

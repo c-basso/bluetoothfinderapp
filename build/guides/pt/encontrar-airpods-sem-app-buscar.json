@@ -1,0 +1,85 @@
+{
+  "priority": 2,
+  "en_slug": "find-airpods-without-find-my",
+  "breadcrumb": "AirPods sem o app Buscar",
+  "meta_title": "Como encontrar AirPods sem o app Buscar e sem iCloud",
+  "meta_description": "Nunca ativou o Buscar, comprou AirPods usados ou está sem acesso ao iCloud? Veja como localizar AirPods pelo sinal Bluetooth com o iPhone, passo a passo.",
+  "keywords": "encontrar airpods sem o app buscar, airpods sem icloud, achar airpods sem buscar, airpods usado perdido, airpods não aparece no buscar, localizar airpods sem conta apple",
+  "h1": "Como encontrar AirPods sem o app Buscar",
+  "quick_answer": "Dá, sim. O app Buscar só funciona com AirPods vinculados à sua Conta Apple, mas qualquer AirPods ligado e fora do estojo transmite um sinal Bluetooth. Um app localizador Bluetooth, como o Localizar Bluetooth Perdido, lê esse sinal diretamente e leva você até os fones com a indicação quente e frio – sem iCloud, sem conta e sem configurar nada antes.",
+  "sections": [
+    {
+      "title": "Quando o app Buscar não ajuda",
+      "paragraphs": [
+        "O Buscar só mostra AirPods que foram vinculados antes à sua Conta Apple. Eles não aparecem lá se você comprou usados e continuam no nome do dono anterior, se nunca ativou o Buscar, se está usando o iPhone de outra pessoa ou se não lembra a senha da Conta Apple.",
+        "Mesmo quando estão no Buscar, muitas vezes aparecem sem localização ou com a posição de horas atrás. Em todos esses casos, sobra uma coisa que funciona independentemente de conta: o sinal Bluetooth que os próprios fones transmitem."
+      ]
+    },
+    {
+      "title": "Como funciona a busca pelo sinal Bluetooth",
+      "paragraphs": [
+        "Fora do estojo e com bateria, os AirPods enviam pequenos pacotes Bluetooth Low Energy o tempo todo. Qualquer celular por perto consegue captar – não é preciso ser o dono nem estar pareado.",
+        "O Localizar Bluetooth Perdido mede a força desse sinal ao vivo e transforma em uma porcentagem de proximidade e nos níveis frio, morno, quente e muito quente. Você não vê um ponto no mapa, mas num raio de 10–30 metros chega aos fones bem mais rápido do que revirando a casa."
+      ]
+    }
+  ],
+  "steps_title": "Como encontrar AirPods sem o Buscar com o Localizar Bluetooth Perdido",
+  "steps": [
+    {
+      "title": "Instale o Localizar Bluetooth Perdido",
+      "description": "Baixe o app na App Store (grátis, 24,2 MB, iOS 17.1+). Você não precisa da Conta Apple vinculada aos AirPods nem de iCloud."
+    },
+    {
+      "title": "Volte para onde perdeu",
+      "description": "Vá até o último lugar onde estava com os AirPods – casa, escritório, carro. O sinal Bluetooth alcança só 10–30 metros."
+    },
+    {
+      "title": "Inicie a varredura",
+      "description": "Todos os dispositivos Bluetooth ligados por perto aparecem na lista. AirPods normalmente têm nome e mostram a Apple como fabricante."
+    },
+    {
+      "title": "Siga a indicação quente e frio",
+      "description": "Escolha os AirPods e ande devagar. Se o indicador vai de frio para quente e a porcentagem sobe, você está no caminho certo."
+    },
+    {
+      "title": "Procure em volta no “muito quente”",
+      "description": "Acima de 90%, os fones estão bem do seu lado – confira as frestas do sofá, bolsos, bolsas e embaixo dos móveis."
+    }
+  ],
+  "tips": [
+    "Se os AirPods estão no estojo fechado, eles não transmitem – aí ajudam a última localização e uma busca com calma onde você estava com o estojo.",
+    "AirPods usados vinculados à conta do dono anterior continuam transmitindo Bluetooth – o scanner vê eles.",
+    "Desligue por um momento outros fones por perto para reconhecer mais fácil o aparelho certo na lista.",
+    "Depois de achar, ative o Buscar na sua Conta Apple – na próxima vez você também vê a última localização."
+  ],
+  "faq": [
+    {
+      "question": "Dá para localizar AirPods sem Conta Apple?",
+      "answer": "Sim, por perto. O sinal Bluetooth é transmitido independentemente da conta, então um app localizador detecta AirPods ligados fora do estojo sem login e sem iCloud."
+    },
+    {
+      "question": "Dá para encontrar AirPods comprados usados?",
+      "answer": "Sim, se estiverem ligados e no alcance. O vínculo com a conta do dono anterior bloqueia só o app Buscar – não o sinal Bluetooth que o Localizar Bluetooth Perdido lê."
+    },
+    {
+      "question": "Funciona se os AirPods estiverem longe?",
+      "answer": "Não. O Bluetooth funciona num raio de cerca de 10–30 metros em ambientes internos. Para localizar AirPods perdidos longe, é preciso a rede Buscar e o vínculo prévio com a Conta Apple."
+    }
+  ],
+  "cta_title": "Sem conta, sem iCloud – só o sinal",
+  "cta_text": "Faça a varredura e siga a indicação quente e frio até os seus AirPods. Grátis, sem configurar.",
+  "related": [
+    {
+      "url": "/pt/guias/como-encontrar-airpods-perdidos/",
+      "title": "Como encontrar AirPods perdidos"
+    },
+    {
+      "url": "/pt/guias/perdi-um-lado-do-airpods/",
+      "title": "Perdi um lado do AirPods"
+    },
+    {
+      "url": "/pt/guias/scanner-bluetooth-iphone/",
+      "title": "Scanner Bluetooth para iPhone"
+    }
+  ]
+}
