@@ -10,16 +10,12 @@
     "og_description": "Vind AirPods, oortjes, je koptelefoon en elk ingeschakeld bluetooth-apparaat met je iPhone. Scan, volg de warm-koudindicator – zonder instellen.",
     "og_image": "https://bluetoothfinderapp.com/site_preview.png",
     "og_image_alt": "Bluetooth Apparaat Zoeker: bluetooth-apparaten in de buurt scannen en verloren AirPods en oortjes terugvinden",
-    "og_image_width": "1140",
-    "og_image_height": "599",
     "og_locale": "nl_NL",
     "twitter_url": "https://bluetoothfinderapp.com/nl/",
     "twitter_title": "Bluetooth Apparaat Zoeker – verloren bluetooth-apparaten terugvinden",
     "twitter_description": "Vind AirPods, oortjes, je koptelefoon en elk ingeschakeld bluetooth-apparaat met je iPhone. Warm-koudindicator en signaalsterkte, zonder instellen.",
     "twitter_image": "https://bluetoothfinderapp.com/site_preview.png",
     "twitter_image_alt": "Bluetooth Apparaat Zoeker: bluetooth-apparaten in de buurt scannen en verloren AirPods en oortjes terugvinden",
-    "twitter_image_width": "1140",
-    "twitter_image_height": "599",
     "canonical": "https://bluetoothfinderapp.com/nl/",
     "og_type": "website",
     "twitter_card": "summary_large_image",
@@ -131,13 +127,9 @@
     ]
   },
   "guides": {
-    "lang": "nl",
-    "og_locale": "nl_NL",
-    "date_locale": "nl-NL",
-    "home_url": "/nl/",
-    "guides_url": "/nl/gidsen/",
-    "guides_path": "nl/gidsen",
-    "site_name": "Bluetooth Finder",
+    "title": "Gidsen: zo vind je je apparaat terug",
+    "subtitle": "Stap-voor-stapgidsen voor de meest voorkomende situaties: wat werkt, wat niet en hoe je je apparaat terugkrijgt.",
+    "read_label": "Lees de gids →",
     "nav_name": "Bluetooth Apparaat Zoeker",
     "labels": {
       "home": "Home",
@@ -153,75 +145,15 @@
       "cta_button": "Download in de App Store",
       "cta_aria": "Download Bluetooth Apparaat Zoeker in de App Store"
     },
-    "footer": {
-      "copyright": "© {year} Bluetooth Finder. Alle rechten voorbehouden.",
-      "privacy_link": "Privacyverklaring",
-      "terms_link": "Gebruiksvoorwaarden"
-    },
     "hub": {
+      "title": "Gidsen: verloren bluetooth-apparaten terugvinden – AirPods & oortjes",
+      "description": "Stap-voor-stapgidsen om verloren AirPods, bluetooth-oortjes, koptelefoons, smartwatches en speakers terug te vinden met je iPhone – ook apparaten die niet in Zoek mijn staan.",
       "h1": "Gidsen: verloren apparaten terugvinden",
-      "meta_title": "Gidsen: verloren bluetooth-apparaten terugvinden – AirPods & oortjes",
-      "meta_description": "Stap-voor-stapgidsen om verloren AirPods, bluetooth-oortjes, koptelefoons, smartwatches en speakers terug te vinden met je iPhone – ook apparaten die niet in Zoek mijn staan.",
       "intro_label": "Wat je hier vindt",
       "intro": "Praktische, eerlijke gidsen voor elke situatie: AirPods met of zonder Zoek mijn, één los oortje, koptelefoons van Sony, Bose en JBL, smartwatches, speakers en lege batterijen. Elke gids legt uit wat echt werkt en laat zien hoe je je apparaat opspoort met de app Bluetooth Apparaat Zoeker op je iPhone.",
       "cta_title": "Eén app voor alle gidsen op deze pagina",
       "cta_text": "Bluetooth Apparaat Zoeker scant bluetooth-signalen in de buurt en brengt je met de warm-koudindicator en het nabijheidspercentage naar elk ingeschakeld apparaat. Gratis, 24,2 MB, iOS 17.1+."
-    },
-    "title": "Gidsen: zo vind je je apparaat terug",
-    "subtitle": "Stap-voor-stapgidsen voor de meest voorkomende situaties: wat werkt, wat niet en hoe je je apparaat terugkrijgt.",
-    "read_label": "Lees de gids →",
-    "items": [
-      {
-        "url": "/nl/gidsen/airpods-kwijt-terugvinden/",
-        "title": "AirPods kwijt? Zo vind je ze terug",
-        "teaser": "Alle methodes die echt werken: Zoek mijn, geluid afspelen en het bluetooth-signaal volgen als Zoek mijn niet genoeg is."
-      },
-      {
-        "url": "/nl/gidsen/airpods-vinden-zonder-zoek-mijn/",
-        "title": "AirPods vinden zonder Zoek mijn",
-        "teaser": "Geen iCloud, tweedehands AirPods of Zoek mijn nooit aangezet? Je kunt ze toch opsporen via hun bluetooth-signaal."
-      },
-      {
-        "url": "/nl/gidsen/een-airpod-kwijt/",
-        "title": "Eén AirPod kwijt",
-        "teaser": "Een los oortje is piepklein en stil – maar het zendt nog steeds bluetooth uit. Zo spoor je het op."
-      },
-      {
-        "url": "/nl/gidsen/lege-airpods-vinden/",
-        "title": "Lege of uitgeschakelde AirPods vinden",
-        "teaser": "Batterij leeg of apparaat uit? Wat dan nog écht helpt – en hoe je de volgende keer voorbereid bent."
-      },
-      {
-        "url": "/nl/gidsen/bluetooth-koptelefoon-kwijt/",
-        "title": "Bluetooth-koptelefoon kwijt",
-        "teaser": "Sony, Bose, JBL of Beats: de meeste koptelefoons staan niet in Zoek mijn. Spoor ze op via hun signaalsterkte."
-      },
-      {
-        "url": "/nl/gidsen/bluetooth-oortjes-kwijt/",
-        "title": "Bluetooth-oortjes kwijt",
-        "teaser": "Galaxy Buds, Xiaomi, JBL of elk ander merk: één methode vindt ze allemaal, zolang ze aan staan."
-      },
-      {
-        "url": "/nl/gidsen/smartwatch-kwijt/",
-        "title": "Smartwatch of fitnesstracker kwijt",
-        "teaser": "Fitbit, Garmin, Xiaomi Band of Apple Watch: vind ze in huis of in je sporttas via hun bluetooth-signaal."
-      },
-      {
-        "url": "/nl/gidsen/bluetooth-speaker-kwijt/",
-        "title": "Bluetooth-speaker kwijt",
-        "teaser": "Kun je een JBL-speaker opsporen? Ja, zolang hij aan staat. Volg zijn sterke signaal tot je hem vindt."
-      },
-      {
-        "url": "/nl/gidsen/bluetooth-apparaten-in-de-buurt-zoeken/",
-        "title": "Bluetooth-apparaten in de buurt zoeken",
-        "teaser": "Zie alle bluetooth-apparaten om je heen met signaalsterkte, fabrikant en model – en ontdek wat wat is."
-      },
-      {
-        "url": "/nl/gidsen/airpods-case-kwijt/",
-        "title": "AirPods-case kwijt",
-        "teaser": "Het eerlijke antwoord over de oplaadcase: wanneer je hem kunt opsporen, wanneer niet en wat je dan doet."
-      }
-    ]
+    }
   },
   "final_cta": {
     "title": "Je apparaat is nog dichtbij. Haal het terug.",
@@ -459,8 +391,40 @@
         "@context": "https://schema.org",
         "@type": "HowTo",
         "name": "Zo vind je een verloren bluetooth-apparaat terug met Bluetooth Apparaat Zoeker",
-        "description": "Stap voor stap: met de app Bluetooth Apparaat Zoeker op de iPhone verloren AirPods, oortjes, koptelefoons, smartwatches en speakers opsporen via de warm-koudindicator en de signaalsterkte in procenten."
+        "description": "Stap voor stap: met de app Bluetooth Apparaat Zoeker op de iPhone verloren AirPods, oortjes, koptelefoons, smartwatches en speakers opsporen via de warm-koudindicator en de signaalsterkte in procenten.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Download de app",
+            "text": "Download Bluetooth Apparaat Zoeker gratis in de App Store. De app vraagt iOS 17.1 of nieuwer en is maar 24,2 MB – via wifi in een paar seconden geïnstalleerd."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Scan apparaten in de buurt",
+            "text": "Open de app en start een scan. Alle ingeschakelde bluetooth-apparaten binnen bereik verschijnen in een lijst met hun signaalsterkte."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Kies je verloren apparaat",
+            "text": "Herken het aan naam, fabrikant of model. Twijfel je? Meestal is het het sterkste signaal zonder naam dat verandert als je van kamer naar kamer loopt."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Volg de warm-koudindicator",
+            "text": "Loop rustig door de ruimte. De indicator gaat van Koud via Warm naar Heet naarmate het signaal sterker wordt, en het nabijheidspercentage stijgt terwijl je dichterbij komt."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Vind en pak je apparaat",
+            "text": "Bij Extra heet en boven de 90 % ligt je apparaat binnen handbereik. Kijk onder kussens, in jaszakken, tassen en lades om je heen."
+          }
+        ]
       }
     }
+  },
+  "cta": {
+    "qr_title": "Op je computer?",
+    "qr_text": "Scan de code met de camera van je iPhone om de app in de App Store te openen.",
+    "android_note": "De app is alleen beschikbaar voor iPhone – er is geen Android-versie."
   }
 }

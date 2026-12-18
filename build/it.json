@@ -10,16 +10,12 @@
     "og_description": "Ritrova AirPods, cuffie, auricolari e ogni dispositivo Bluetooth acceso con il tuo iPhone. Scansiona il segnale e segui la guida caldo-freddo.",
     "og_image": "https://bluetoothfinderapp.com/it/site_preview.png",
     "og_image_alt": "App Trovare Cuffie Bluetooth: scansiona, localizza e ritrova AirPods e cuffie persi",
-    "og_image_width": "1140",
-    "og_image_height": "599",
     "og_locale": "it_IT",
     "twitter_url": "https://bluetoothfinderapp.com/it/",
     "twitter_title": "Trovare Cuffie Bluetooth – ritrova i tuoi dispositivi persi con iPhone",
     "twitter_description": "Ritrova AirPods, cuffie, auricolari e ogni dispositivo Bluetooth acceso con il tuo iPhone. Guida caldo-freddo, senza configurazione.",
     "twitter_image": "https://bluetoothfinderapp.com/it/site_preview.png",
     "twitter_image_alt": "App Trovare Cuffie Bluetooth: scansiona, localizza e ritrova AirPods e cuffie persi",
-    "twitter_image_width": "1140",
-    "twitter_image_height": "599",
     "canonical": "https://bluetoothfinderapp.com/it/",
     "og_type": "website",
     "twitter_card": "summary_large_image",
@@ -131,13 +127,9 @@
     ]
   },
   "guides": {
-    "lang": "it",
-    "og_locale": "it_IT",
-    "date_locale": "it-IT",
-    "home_url": "/it/",
-    "guides_url": "/it/guide/",
-    "guides_path": "it/guide",
-    "site_name": "Bluetooth Finder",
+    "title": "Guide: ritrova il tuo dispositivo",
+    "subtitle": "Guide passo passo per le situazioni più comuni: cosa funziona, cosa no, e come recuperare il tuo dispositivo.",
+    "read_label": "Leggi la guida →",
     "nav_name": "Trovare Cuffie Bluetooth",
     "labels": {
       "home": "Home",
@@ -153,75 +145,15 @@
       "cta_button": "Scarica su App Store",
       "cta_aria": "Scarica Trovare Cuffie Bluetooth su App Store"
     },
-    "footer": {
-      "copyright": "© {year} Bluetooth Finder. Tutti i diritti riservati.",
-      "privacy_link": "Informativa sulla privacy",
-      "terms_link": "Termini di utilizzo"
-    },
     "hub": {
+      "title": "Guide: come trovare un dispositivo Bluetooth perso",
+      "description": "Guide passo passo per ritrovare AirPods, auricolari, cuffie, smartwatch o casse Bluetooth persi con l'iPhone – anche senza Dov'è.",
       "h1": "Guide: come ritrovare i tuoi dispositivi persi",
-      "meta_title": "Guide: come trovare un dispositivo Bluetooth perso",
-      "meta_description": "Guide passo passo per ritrovare AirPods, auricolari, cuffie, smartwatch o casse Bluetooth persi con l'iPhone – anche senza Dov'è.",
       "intro_label": "Cosa trovi qui",
       "intro": "Guide pratiche e oneste per ogni situazione: AirPods con o senza Dov'è, un solo auricolare perso, cuffie Sony, Bose e JBL, smartwatch, casse e batterie scariche. Ogni guida spiega cosa funziona davvero e ti mostra come ritrovare il tuo dispositivo con l'app Trovare Cuffie Bluetooth su iPhone.",
       "cta_title": "Un'unica app per tutte le guide di questa pagina",
       "cta_text": "Trovare Cuffie Bluetooth scansiona i segnali Bluetooth vicini e ti guida verso qualsiasi dispositivo acceso con la guida caldo-freddo e la percentuale di prossimità. Gratis, 24,2 MB, iOS 17.1+."
-    },
-    "title": "Guide: ritrova il tuo dispositivo",
-    "subtitle": "Guide passo passo per le situazioni più comuni: cosa funziona, cosa no, e come recuperare il tuo dispositivo.",
-    "read_label": "Leggi la guida →",
-    "items": [
-      {
-        "url": "/it/guide/come-ritrovare-airpods-persi/",
-        "title": "Come ritrovare gli AirPods persi",
-        "teaser": "Tutti i metodi che funzionano davvero: Dov'è, riprodurre un suono e seguire il segnale Bluetooth quando Dov'è non basta."
-      },
-      {
-        "url": "/it/guide/trovare-airpods-senza-dov-e/",
-        "title": "Trovare gli AirPods senza Dov'è",
-        "teaser": "Niente iCloud, AirPods usati o Dov'è mai attivato? Puoi comunque individuarli grazie al loro segnale Bluetooth."
-      },
-      {
-        "url": "/it/guide/trovare-un-airpod-perso/",
-        "title": "Trovare un solo AirPod perso",
-        "teaser": "Un auricolare da solo è minuscolo e silenzioso – ma continua a trasmettere in Bluetooth. Ecco come stanarlo."
-      },
-      {
-        "url": "/it/guide/trovare-airpods-scarichi/",
-        "title": "Trovare AirPods scarichi o cuffie spente",
-        "teaser": "Batteria a zero o dispositivo spento? Cosa può ancora aiutarti – e come essere pronto la prossima volta."
-      },
-      {
-        "url": "/it/guide/trovare-cuffie-bluetooth-perse/",
-        "title": "Come trovare cuffie Bluetooth perse",
-        "teaser": "Sony, Bose, JBL o Beats: quasi nessuna cuffia è in Dov'è. Individuale grazie all'intensità del segnale."
-      },
-      {
-        "url": "/it/guide/trovare-auricolari-wireless-persi/",
-        "title": "Trovare auricolari wireless persi",
-        "teaser": "Galaxy Buds, Xiaomi, JBL, Soundcore o qualsiasi altra marca: un solo metodo li ritrova tutti, purché siano accesi."
-      },
-      {
-        "url": "/it/guide/trovare-smartwatch-perso/",
-        "title": "Trovare uno smartwatch perso",
-        "teaser": "Fitbit, Garmin, Xiaomi Smart Band o Apple Watch: ritrovalo in casa o nella borsa della palestra grazie al segnale Bluetooth."
-      },
-      {
-        "url": "/it/guide/trovare-cassa-bluetooth-persa/",
-        "title": "Trovare una cassa Bluetooth persa",
-        "teaser": "Si può localizzare una cassa JBL? Sì, finché è accesa. Segui il suo segnale potente fino a lei."
-      },
-      {
-        "url": "/it/guide/trovare-dispositivi-bluetooth-vicini/",
-        "title": "Come trovare un dispositivo Bluetooth vicino",
-        "teaser": "Vedi tutti i dispositivi Bluetooth intorno a te con intensità del segnale, produttore e modello – e riconosci ognuno."
-      },
-      {
-        "url": "/it/guide/trovare-custodia-airpods-persa/",
-        "title": "Trovare la custodia degli AirPods persa",
-        "teaser": "La risposta onesta sulla custodia di ricarica: quando si può localizzare, quando no, e cosa fare in ogni caso."
-      }
-    ]
+    }
   },
   "final_cta": {
     "title": "Il tuo dispositivo è ancora qui vicino. Recuperalo.",
@@ -459,8 +391,40 @@
         "@context": "https://schema.org",
         "@type": "HowTo",
         "name": "Come trovare un dispositivo Bluetooth perso con Trovare Cuffie Bluetooth",
-        "description": "Passo passo: localizzare AirPods, cuffie, auricolari, smartwatch e casse persi su iPhone con la guida caldo-freddo e la percentuale di prossimità dell'app Trovare Cuffie Bluetooth."
+        "description": "Passo passo: localizzare AirPods, cuffie, auricolari, smartwatch e casse persi su iPhone con la guida caldo-freddo e la percentuale di prossimità dell'app Trovare Cuffie Bluetooth.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Scarica l'app",
+            "text": "Scarica gratis Trovare Cuffie Bluetooth da App Store. Richiede iOS 17.1 o successivo e pesa solo 24,2 MB – si installa in pochi secondi con il Wi-Fi."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Scansiona i dispositivi vicini",
+            "text": "Apri l'app e avvia una scansione. Tutti i dispositivi Bluetooth accesi nel raggio d'azione compaiono in un elenco con l'intensità del loro segnale."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Scegli il dispositivo perso",
+            "text": "Riconoscilo da nome, produttore o modello. Hai un dubbio? Di solito è il segnale senza nome che cambia quando passi da una stanza all'altra."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Segui la guida caldo-freddo",
+            "text": "Percorri lentamente la zona. L'indicatore passa da Freddo a Tiepido e poi a Caldo man mano che il segnale si rafforza, e la percentuale di prossimità sale mentre ti avvicini."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Recupera il tuo dispositivo",
+            "text": "Con Molto caldo e oltre il 90% il dispositivo è a portata di mano. Controlla sotto i cuscini, nelle tasche delle giacche, nelle borse e nei cassetti intorno a te."
+          }
+        ]
       }
     }
+  },
+  "cta": {
+    "qr_title": "Sei al computer?",
+    "qr_text": "Inquadra il codice con la fotocamera dell’iPhone per aprire l’app nell’App Store.",
+    "android_note": "L’app è disponibile solo per iPhone: non esiste una versione per Android."
   }
 }

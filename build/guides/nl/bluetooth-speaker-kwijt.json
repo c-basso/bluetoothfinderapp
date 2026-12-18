@@ -1,51 +1,56 @@
 {
   "priority": 8,
+  "ct": "g-speaker",
   "en_slug": "find-lost-bluetooth-speaker",
-  "breadcrumb": "Bluetooth-speaker kwijt",
-  "meta_title": "Bluetooth-speaker kwijt? Zo spoor je je JBL-speaker op",
-  "meta_description": "JBL-speaker of andere bluetooth-speaker kwijt? Zolang hij aan staat, zendt hij een sterk signaal uit. Zo vind je hem terug met je iPhone.",
+  "title": "Bluetooth-speaker kwijt? Zo spoor je je JBL-speaker op",
+  "description": "JBL-speaker of andere bluetooth-speaker kwijt? Zolang hij aan staat, zendt hij een sterk signaal uit. Zo vind je hem terug met je iPhone.",
   "keywords": "bluetooth speaker kwijt, jbl speaker kwijt, jbl speaker terugvinden, speaker opsporen, bluetooth box kwijt, jbl flip kwijt, bose speaker kwijt",
   "h1": "Bluetooth-speaker kwijt? Zo vind je hem terug",
+  "nav_label": "Bluetooth-speaker kwijt",
+  "card_title": "Bluetooth-speaker kwijt",
+  "card_summary": "Kun je een JBL-speaker opsporen? Ja, zolang hij aan staat. Volg zijn sterke signaal tot je hem vindt.",
   "quick_answer": "Een ingeschakelde bluetooth-speaker is een van de makkelijkste apparaten om op te sporen: speakers van JBL, Bose, Sony, Marshall of Anker hebben een sterke bluetooth-zender en verschijnen vaak vanuit het hele huis of de hele tuin in de scan. Kies je speaker in een bluetooth finder-app en volg de warm-koudindicator kamer voor kamer. Staat hij uit, dan kan geen app hem live zien – zoek dan waar je hem het laatst gebruikte.",
   "sections": [
     {
-      "title": "Kun je een JBL-speaker opsporen?",
+      "heading": "Kun je een JBL-speaker opsporen?",
       "paragraphs": [
         "Ja, zolang hij aan staat. JBL, Bose en de meeste andere merken hebben geen eigen zoekfunctie op een kaart, maar een ingeschakelde speaker zendt bluetooth uit, ook als hij niet met je telefoon verbonden is. Dat signaal kun je volgen.",
         "Omdat een speaker een sterkere zender heeft dan oortjes, kan hij al op grotere afstand in de lijst staan. Dat is handig in een tuin, op de camping of in een groot huis: je weet meteen of hij binnen bereik is."
       ]
     },
     {
-      "title": "Wanneer het lastig wordt",
+      "heading": "Wanneer het lastig wordt",
       "paragraphs": [
         "Veel speakers schakelen na een tijd zonder geluid automatisch uit. Een uitgeschakelde speaker zendt niets uit. Probeer dan of iemand hem nog verbonden heeft, of zoek op de laatste plek waar muziek speelde.",
         "Is hij nog verbonden met jouw telefoon, speel dan gewoon muziek af: vaak de snelste manier. Lukt dat niet, dan is de scan je volgende stap."
       ]
     }
   ],
-  "steps_title": "Zo vind je je speaker met Bluetooth Apparaat Zoeker",
-  "steps": [
-    {
-      "title": "Start een scan",
-      "description": "Open Bluetooth Apparaat Zoeker en scan. Speakers verschijnen vaak met een duidelijke naam, zoals JBL Flip 6 of Charge 5."
-    },
-    {
-      "title": "Kies je speaker",
-      "description": "Tik op je speaker om de warm-koudindicator en het nabijheidspercentage te openen."
-    },
-    {
-      "title": "Loop van kamer naar kamer",
-      "description": "Het signaal is sterk, dus het percentage verandert duidelijk per kamer. Ga naar waar het het hoogst is."
-    },
-    {
-      "title": "Volg tot Extra heet",
-      "description": "Loop langzaam verder tot de indicator Extra heet toont."
-    },
-    {
-      "title": "Kijk achter en onder",
-      "description": "Speakers liggen vaak achter de bank, onder kussens, in kasten of in een tas bij de deur."
-    }
-  ],
+  "steps": {
+    "heading": "Zo vind je je speaker met Bluetooth Apparaat Zoeker",
+    "items": [
+      {
+        "name": "Start een scan",
+        "text": "Open Bluetooth Apparaat Zoeker en scan. Speakers verschijnen vaak met een duidelijke naam, zoals JBL Flip 6 of Charge 5."
+      },
+      {
+        "name": "Kies je speaker",
+        "text": "Tik op je speaker om de warm-koudindicator en het nabijheidspercentage te openen."
+      },
+      {
+        "name": "Loop van kamer naar kamer",
+        "text": "Het signaal is sterk, dus het percentage verandert duidelijk per kamer. Ga naar waar het het hoogst is."
+      },
+      {
+        "name": "Volg tot Extra heet",
+        "text": "Loop langzaam verder tot de indicator Extra heet toont."
+      },
+      {
+        "name": "Kijk achter en onder",
+        "text": "Speakers liggen vaak achter de bank, onder kussens, in kasten of in een tas bij de deur."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Kan ik een JBL-speaker vinden die niet met mijn telefoon verbonden is?",
@@ -60,20 +65,13 @@
       "answer": "Niet live. Zonder stroom geen signaal. Zoek waar hij het laatst speelde en scan opnieuw zodra iemand hem aanzet."
     }
   ],
-  "cta_title": "Een speaker die aan staat, vind je snel",
-  "cta_text": "Scan, kies je speaker en volg het signaal. Gratis, zonder instellen.",
+  "cta": {
+    "title": "Een speaker die aan staat, vind je snel",
+    "text": "Scan, kies je speaker en volg het signaal. Gratis, zonder instellen."
+  },
   "related": [
-    {
-      "url": "/nl/gidsen/bluetooth-koptelefoon-kwijt/",
-      "title": "Bluetooth-koptelefoon kwijt"
-    },
-    {
-      "url": "/nl/gidsen/bluetooth-apparaten-in-de-buurt-zoeken/",
-      "title": "Bluetooth-apparaten in de buurt zoeken"
-    },
-    {
-      "url": "/nl/gidsen/smartwatch-kwijt/",
-      "title": "Smartwatch of fitnesstracker kwijt"
-    }
+    "bluetooth-koptelefoon-kwijt",
+    "bluetooth-apparaten-in-de-buurt-zoeken",
+    "smartwatch-kwijt"
   ]
 }

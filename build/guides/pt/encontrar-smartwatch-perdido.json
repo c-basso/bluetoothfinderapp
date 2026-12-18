@@ -1,51 +1,56 @@
 {
   "priority": 7,
+  "ct": "g-watch",
   "en_slug": "find-lost-smartwatch",
-  "breadcrumb": "Smartwatch perdido",
-  "meta_title": "Smartwatch ou Mi Band perdido: como encontrar",
-  "meta_description": "Perdeu o smartwatch, a Mi Band, o Amazfit ou o Galaxy Watch? Veja como achar com o iPhone em casa, no carro ou na mochila da academia pelo sinal Bluetooth.",
+  "title": "Smartwatch ou Mi Band perdido: como encontrar",
+  "description": "Perdeu o smartwatch, a Mi Band, o Amazfit ou o Galaxy Watch? Veja como achar com o iPhone em casa, no carro ou na mochila da academia pelo sinal Bluetooth.",
   "keywords": "smartwatch perdido, como encontrar smartwatch, mi band perdida, como achar mi band, amazfit perdido, relógio bluetooth perdido, pulseira inteligente perdida",
   "h1": "Smartwatch ou pulseira inteligente perdida – como encontrar",
+  "nav_label": "Smartwatch perdido",
+  "card_title": "Smartwatch ou Mi Band perdido",
+  "card_summary": "Mi Band, Amazfit, Galaxy Watch ou Apple Watch: encontre em casa ou na mochila da academia pelo sinal Bluetooth.",
   "quick_answer": "Smartwatches e pulseiras inteligentes transmitem Bluetooth quase o tempo todo para sincronizar com o celular – por isso são fáceis de detectar. Faça a varredura com o Localizar Bluetooth Perdido, escolha o relógio pelo nome ou fabricante (Xiaomi, Amazfit, Samsung, Garmin) e siga a indicação quente e frio até o sinal mais forte.",
   "sections": [
     {
-      "title": "O que os apps dos fabricantes oferecem",
+      "heading": "O que os apps dos fabricantes oferecem",
       "paragraphs": [
         "O Apple Watch aparece no app Buscar, o Galaxy Watch no SmartThings Find. Mi Band, Amazfit, Garmin ou Fitbit normalmente oferecem no máximo uma função “encontrar pulseira”, que faz ela vibrar – mas só se estiver conectada ao celular, e a vibração é difícil de ouvir embaixo de uma almofada.",
         "Se a pulseira perdeu a conexão, o app do fabricante não ajuda mais. Mas o sinal Bluetooth que o relógio continua transmitindo ainda pode ser lido."
       ]
     },
     {
-      "title": "Por que relógios são fáceis de achar pelo sinal",
+      "heading": "Por que relógios são fáceis de achar pelo sinal",
       "paragraphs": [
         "Dispositivos vestíveis transmitem com frequência porque estão sempre tentando enviar passos, batimentos e notificações. No Localizar Bluetooth Perdido, costumam aparecer com o nome completo, como “Xiaomi Smart Band 8” ou “Amazfit Bip”.",
         "A bateria deles dura vários dias, então até um relógio perdido ontem normalmente continua transmitindo. Isso dá a você mais tempo do que com fones."
       ]
     }
   ],
-  "steps_title": "Como encontrar o smartwatch com o Localizar Bluetooth Perdido",
-  "steps": [
-    {
-      "title": "Instale o Localizar Bluetooth Perdido",
-      "description": "Baixe o app na App Store (grátis, 24,2 MB, iOS 17.1+)."
-    },
-    {
-      "title": "Desconecte o app do relógio",
-      "description": "Desative por um momento a sincronização ou o Bluetooth no app do relógio – desconectado, ele transmite com mais frequência e é mais fácil de detectar."
-    },
-    {
-      "title": "Inicie a varredura",
-      "description": "Procure o nome do modelo ou o fabricante: Xiaomi, Amazfit, Samsung, Garmin, Huawei."
-    },
-    {
-      "title": "Siga a indicação quente e frio",
-      "description": "Passe de um cômodo para outro observando a porcentagem de proximidade. Escolha o cômodo com o valor mais alto."
-    },
-    {
-      "title": "Procure em volta no “muito quente”",
-      "description": "Confira a mochila da academia, bolsos, roupa de cama, banheiro e os lugares onde você tira o relógio para carregar."
-    }
-  ],
+  "steps": {
+    "heading": "Como encontrar o smartwatch com o Localizar Bluetooth Perdido",
+    "items": [
+      {
+        "name": "Instale o Localizar Bluetooth Perdido",
+        "text": "Baixe o app na App Store (grátis, 24,2 MB, iOS 17.1+)."
+      },
+      {
+        "name": "Desconecte o app do relógio",
+        "text": "Desative por um momento a sincronização ou o Bluetooth no app do relógio – desconectado, ele transmite com mais frequência e é mais fácil de detectar."
+      },
+      {
+        "name": "Inicie a varredura",
+        "text": "Procure o nome do modelo ou o fabricante: Xiaomi, Amazfit, Samsung, Garmin, Huawei."
+      },
+      {
+        "name": "Siga a indicação quente e frio",
+        "text": "Passe de um cômodo para outro observando a porcentagem de proximidade. Escolha o cômodo com o valor mais alto."
+      },
+      {
+        "name": "Procure em volta no “muito quente”",
+        "text": "Confira a mochila da academia, bolsos, roupa de cama, banheiro e os lugares onde você tira o relógio para carregar."
+      }
+    ]
+  },
   "tips": [
     "Relógios costumam sumir no banheiro, perto da pia e no criado-mudo – comece por lá.",
     "Se for um Apple Watch, use primeiro Buscar > Dispositivos > Reproduzir Som.",
@@ -66,20 +71,13 @@
       "answer": "Normalmente enquanto durar a bateria – de um dia a algumas semanas, conforme o modelo. Pulseiras inteligentes costumam durar mais que smartwatches de tela grande."
     }
   ],
-  "cta_title": "Seu relógio continua transmitindo",
-  "cta_text": "Faça a varredura e siga o sinal até o seu smartwatch ou pulseira. Grátis, sem configurar.",
+  "cta": {
+    "title": "Seu relógio continua transmitindo",
+    "text": "Faça a varredura e siga o sinal até o seu smartwatch ou pulseira. Grátis, sem configurar."
+  },
   "related": [
-    {
-      "url": "/pt/guias/scanner-bluetooth-iphone/",
-      "title": "Scanner Bluetooth para iPhone"
-    },
-    {
-      "url": "/pt/guias/encontrar-fone-sem-fio-perdido/",
-      "title": "Fone sem fio perdido"
-    },
-    {
-      "url": "/pt/guias/encontrar-caixa-de-som-bluetooth/",
-      "title": "Caixa de som Bluetooth perdida"
-    }
+    "scanner-bluetooth-iphone",
+    "encontrar-fone-sem-fio-perdido",
+    "encontrar-caixa-de-som-bluetooth"
   ]
 }

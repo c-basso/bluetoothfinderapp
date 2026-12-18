@@ -6,20 +6,16 @@
     "keywords": "retrouver appareil bluetooth, localiser appareil bluetooth, retrouver écouteurs bluetooth perdus, écouteurs perdus, retrouver airpods perdus, localiser airpods, casque bluetooth perdu, application pour retrouver écouteurs, détecter appareils bluetooth à proximité, scanner bluetooth iphone",
     "author": "Bluetooth Finder",
     "og_url": "https://bluetoothfinderapp.com/fr/",
-    "og_title": "Retrouver appareil Bluetooth – localisez vos appareils perdus avec l'iPhone",
+    "og_title": "Retrouver appareil Bluetooth – localisez vos appareils perdus",
     "og_description": "Retrouvez vos AirPods, écouteurs et tout appareil Bluetooth allumé avec votre iPhone. Scannez le signal, suivez le guidage chaud-froid – sans configuration.",
     "og_image": "https://bluetoothfinderapp.com/fr/site_preview.png",
     "og_image_alt": "App « Retrouver appareil Bluetooth » : scanner, localiser et retrouver des AirPods et écouteurs perdus",
-    "og_image_width": "1140",
-    "og_image_height": "599",
     "og_locale": "fr_FR",
     "twitter_url": "https://bluetoothfinderapp.com/fr/",
-    "twitter_title": "Retrouver appareil Bluetooth – localisez vos appareils perdus avec l'iPhone",
+    "twitter_title": "Retrouver appareil Bluetooth – localisez vos appareils perdus",
     "twitter_description": "Retrouvez vos AirPods, écouteurs et tout appareil Bluetooth allumé avec votre iPhone. Guidage chaud-froid et intensité du signal, sans configuration.",
     "twitter_image": "https://bluetoothfinderapp.com/fr/site_preview.png",
     "twitter_image_alt": "App « Retrouver appareil Bluetooth » : scanner, localiser et retrouver des AirPods et écouteurs perdus",
-    "twitter_image_width": "1140",
-    "twitter_image_height": "599",
     "canonical": "https://bluetoothfinderapp.com/fr/",
     "og_type": "website",
     "twitter_card": "summary_large_image",
@@ -131,13 +127,9 @@
     ]
   },
   "guides": {
-    "lang": "fr",
-    "og_locale": "fr_FR",
-    "date_locale": "fr-FR",
-    "home_url": "/fr/",
-    "guides_url": "/fr/guides/",
-    "guides_path": "fr/guides",
-    "site_name": "Bluetooth Finder",
+    "title": "Guides : retrouvez votre appareil",
+    "subtitle": "Des guides pas à pas pour les situations les plus fréquentes : ce qui marche, ce qui ne marche pas, et comment récupérer votre appareil.",
+    "read_label": "Lire le guide →",
     "nav_name": "Retrouver appareil Bluetooth",
     "labels": {
       "home": "Accueil",
@@ -153,75 +145,15 @@
       "cta_button": "Télécharger dans l'App Store",
       "cta_aria": "Télécharger Retrouver appareil Bluetooth dans l'App Store"
     },
-    "footer": {
-      "copyright": "© {year} Bluetooth Finder. Tous droits réservés.",
-      "privacy_link": "Politique de confidentialité",
-      "terms_link": "Conditions d'utilisation"
-    },
     "hub": {
+      "title": "Guides : retrouver un appareil Bluetooth perdu",
+      "description": "Guides pas à pas pour retrouver AirPods, écouteurs, casque, montre connectée ou enceinte perdus avec l'iPhone – même hors de « Localiser ».",
       "h1": "Guides : retrouver vos appareils perdus",
-      "meta_title": "Guides : retrouver un appareil Bluetooth perdu",
-      "meta_description": "Guides pas à pas pour retrouver AirPods, écouteurs, casque, montre connectée ou enceinte perdus avec l'iPhone – même hors de « Localiser ».",
       "intro_label": "Ce que vous trouverez ici",
       "intro": "Des guides pratiques et honnêtes pour chaque situation : AirPods avec ou sans « Localiser », un seul écouteur perdu, casques Sony, Bose et JBL, montres connectées, enceintes et batteries vides. Chaque guide explique ce qui marche vraiment et vous montre comment retrouver votre appareil avec l'app « Retrouver appareil Bluetooth » sur iPhone.",
       "cta_title": "Une seule app pour tous les guides de cette page",
       "cta_text": "« Retrouver appareil Bluetooth » scanne les signaux Bluetooth à proximité et vous guide vers tout appareil allumé grâce au guidage chaud-froid et au pourcentage de proximité. Gratuit, 24,2 Mo, iOS 17.1+."
-    },
-    "title": "Guides : retrouvez votre appareil",
-    "subtitle": "Des guides pas à pas pour les situations les plus fréquentes : ce qui marche, ce qui ne marche pas, et comment récupérer votre appareil.",
-    "read_label": "Lire le guide →",
-    "items": [
-      {
-        "url": "/fr/guides/retrouver-airpods-perdus/",
-        "title": "Retrouver des AirPods perdus",
-        "teaser": "Toutes les méthodes qui marchent vraiment : « Localiser », émettre un son et suivre le signal Bluetooth quand « Localiser » ne suffit pas."
-      },
-      {
-        "url": "/fr/guides/retrouver-airpods-sans-localiser/",
-        "title": "Retrouver des AirPods sans « Localiser »",
-        "teaser": "Pas d'iCloud, AirPods d'occasion ou « Localiser » jamais activé ? Vous pouvez quand même les repérer grâce à leur signal Bluetooth."
-      },
-      {
-        "url": "/fr/guides/retrouver-un-airpod-perdu/",
-        "title": "Retrouver un seul AirPod perdu",
-        "teaser": "Un écouteur seul est minuscule et silencieux – mais il continue d'émettre en Bluetooth. Voici comment le débusquer."
-      },
-      {
-        "url": "/fr/guides/retrouver-ecouteurs-eteints/",
-        "title": "Retrouver des écouteurs éteints ou déchargés",
-        "teaser": "Batterie vide ou appareil éteint ? Ce qui peut encore vous aider – et comment être prêt la prochaine fois."
-      },
-      {
-        "url": "/fr/guides/retrouver-casque-bluetooth-perdu/",
-        "title": "Retrouver un casque ou des écouteurs Bluetooth",
-        "teaser": "Sony, Bose, JBL ou Beats : la plupart des casques ne sont pas dans « Localiser ». Repérez-les grâce à l'intensité du signal."
-      },
-      {
-        "url": "/fr/guides/retrouver-ecouteurs-sans-fil-perdus/",
-        "title": "Retrouver des écouteurs sans fil perdus",
-        "teaser": "Galaxy Buds, Xiaomi, JBL, JVC ou toute autre marque : une seule méthode les retrouve tous, tant qu'ils sont allumés."
-      },
-      {
-        "url": "/fr/guides/retrouver-montre-connectee-perdue/",
-        "title": "Retrouver une montre connectée perdue",
-        "teaser": "Fitbit, Garmin, Xiaomi Band ou Apple Watch : retrouvez-la dans l'appartement ou le sac de sport grâce à son signal Bluetooth."
-      },
-      {
-        "url": "/fr/guides/retrouver-enceinte-bluetooth-perdue/",
-        "title": "Retrouver une enceinte Bluetooth",
-        "teaser": "Peut-on localiser une enceinte JBL ? Oui, tant qu'elle est allumée. Suivez son signal puissant jusqu'à elle."
-      },
-      {
-        "url": "/fr/guides/detecter-appareils-bluetooth-a-proximite/",
-        "title": "Détecter les appareils Bluetooth à proximité",
-        "teaser": "Voyez tous les appareils Bluetooth autour de vous avec l'intensité du signal, le fabricant et le modèle – et identifiez chacun."
-      },
-      {
-        "url": "/fr/guides/retrouver-boitier-airpods-perdu/",
-        "title": "Retrouver un boîtier AirPods perdu",
-        "teaser": "La réponse honnête sur le boîtier de charge : quand on peut le localiser, quand on ne peut pas, et que faire dans chaque cas."
-      }
-    ]
+    }
   },
   "final_cta": {
     "title": "Votre appareil est encore tout près. Récupérez-le.",
@@ -459,8 +391,40 @@
         "@context": "https://schema.org",
         "@type": "HowTo",
         "name": "Comment retrouver un appareil Bluetooth perdu avec « Retrouver appareil Bluetooth »",
-        "description": "Pas à pas : localiser des AirPods, écouteurs, montres connectées et enceintes perdus sur iPhone avec le guidage chaud-froid et le pourcentage de proximité de l'app « Retrouver appareil Bluetooth »."
+        "description": "Pas à pas : localiser des AirPods, écouteurs, montres connectées et enceintes perdus sur iPhone avec le guidage chaud-froid et le pourcentage de proximité de l'app « Retrouver appareil Bluetooth ».",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Téléchargez l'app",
+            "text": "Téléchargez gratuitement « Retrouver appareil Bluetooth » dans l'App Store. L'app nécessite iOS 17.1 ou ultérieur et ne pèse que 24,2 Mo – installée en quelques secondes en Wi-Fi."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Scannez les appareils à proximité",
+            "text": "Ouvrez l'app et lancez un scan. Tous les appareils Bluetooth allumés à portée apparaissent dans une liste avec l'intensité de leur signal."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Choisissez votre appareil perdu",
+            "text": "Identifiez-le grâce à son nom, son fabricant ou son modèle. Un doute ? C'est généralement le signal sans nom qui varie quand vous passez d'une pièce à l'autre."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Suivez le guidage chaud-froid",
+            "text": "Parcourez lentement la zone. L'indicateur passe de Froid à Tiède puis à Chaud à mesure que le signal se renforce, et le pourcentage de proximité augmente quand vous vous rapprochez."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Récupérez votre appareil",
+            "text": "À Très chaud et au-delà de 90 %, votre appareil est à portée de main. Regardez sous les coussins, dans les poches de veste, les sacs et les tiroirs autour de vous."
+          }
+        ]
       }
     }
+  },
+  "cta": {
+    "qr_title": "Vous êtes sur ordinateur ?",
+    "qr_text": "Scannez le code avec l’appareil photo de votre iPhone pour ouvrir l’app dans l’App Store.",
+    "android_note": "L’app est disponible uniquement sur iPhone : il n’existe pas de version Android."
   }
 }

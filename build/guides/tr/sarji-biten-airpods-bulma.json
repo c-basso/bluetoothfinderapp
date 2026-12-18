@@ -1,51 +1,56 @@
 {
   "priority": 4,
+  "ct": "g-apdead",
   "en_slug": "find-dead-airpods",
-  "breadcrumb": "Şarjı biten AirPods",
-  "meta_title": "Şarjı biten AirPods nasıl bulunur? Dürüst cevap",
-  "meta_description": "Pili bitmiş AirPods veya kulaklık mı kayboldu? Canlı olarak bulunamaz. İşe yarayanlar: son konum, tekrar tarama ve akıllı arama.",
+  "title": "Şarjı biten AirPods nasıl bulunur? Dürüst cevap",
+  "description": "Pili bitmiş AirPods veya kulaklık mı kayboldu? Canlı olarak bulunamaz. İşe yarayanlar: son konum, tekrar tarama ve akıllı arama.",
   "keywords": "şarjı biten airpods nasıl bulunur, kapalı kulaklık nasıl bulunur, şarjı bitmiş bluetooth kulaklık, airpods çevrimdışı, airpods konum bulunamadı",
   "h1": "Şarjı biten veya kapalı AirPods nasıl bulunur",
+  "nav_label": "Şarjı biten AirPods",
+  "card_title": "Şarjı biten veya kapalı AirPods",
+  "card_summary": "Pil bitti ya da cihaz kapalı mı? Hâlâ gerçekten işe yarayanlar – ve bir dahaki sefere nasıl hazırlıklı olursunuz.",
   "quick_answer": "Dürüst olmak gerekirse: şarjı biten ya da kapalı AirPods canlı olarak bulunamaz – Bul dahil hiçbir uygulamanın kullanabileceği bir sinyal yaymazlar. Bul uygulamasında son bilinen konuma bakın, orayı düzenli olarak arayın ve ara ara Bluetooth Finder ile tarayın: biraz pili kalan kulaklıklar çoğu zaman kısa süreliğine uyanır ve o an sinyali yakalarsınız.",
   "sections": [
     {
-      "title": "Pil bittiğinde ne olur",
+      "heading": "Pil bittiğinde ne olur",
       "paragraphs": [
         "AirPods yalnızca enerjisi varken Bluetooth yayar. Pil sıfıra indiğinde kulaklık susar: ses çalmaz, Bul ağında konumunu güncellemez ve hiçbir tarayıcıda görünmez. Bul uygulamasında Çevrimdışı ya da Konum bulunamadı ya da yalnızca son konum görürsünüz.",
         "İyi haber: „şarjı bitti” nadiren tam sıfır demektir. Kulaklıklar genellikle birkaç yüzde kala kapanır ve örneğin hareket ettirildiklerinde kısa süreliğine uyanır. Bu yüzden bir kez değil, birkaç kez taramaya değer."
       ]
     },
     {
-      "title": "Son konum en iyi başlangıç noktasıdır",
+      "heading": "Son konum en iyi başlangıç noktasıdır",
       "paragraphs": [
         "AirPods Bul'da kayıtlıysa uygulama son bağlantının nerede olduğunu gösterir. Bu, aramayı bir eve, arabaya ya da ofise indirir.",
         "Ardından düzenli arayın: oturduğunuz veya üstünüzü değiştirdiğiniz yerlerden başlayın, alçak yerlere ve aralıklara bakın ve birkaç dakikada bir Bluetooth Finder ile yeniden tarayın. Yakınlık yüzdesiyle gelen tek bir sinyal parıltısı doğru odayı göstermeye yeter."
       ]
     }
   ],
-  "steps_title": "Bluetooth Finder ile şarjı biten AirPods'u arama",
-  "steps": [
-    {
-      "title": "Son konuma bakın",
-      "description": "Bul > Aygıtlar > AirPods'u açın ve bilinen son yeri ve saati not edin."
-    },
-    {
-      "title": "Bluetooth Finder'ı yükleyin",
-      "description": "Herhangi bir sinyal parıltısını anında yakalamak için uygulamayı App Store'dan indirin (ücretsiz, 24,2 MB, iOS 17.1+)."
-    },
-    {
-      "title": "Aralıklarla tarayın",
-      "description": "Son konumda taramayı başlatın ve odayı ararken birkaç dakikada bir tekrarlayın."
-    },
-    {
-      "title": "AirPods görünürse sinyali takip edin",
-      "description": "Kulaklıklar bir anlığına uyanırsa seçin ve yeniden sönmeden önce sıcak–soğuk yönlendirmesini izleyin."
-    },
-    {
-      "title": "Bir dahaki sefere hazırlanın",
-      "description": "Bulduktan sonra şarj edin, Bul'u açın ve Bluetooth Finder'ı iPhone'da tutun – sonraki arama iki dakika sürer."
-    }
-  ],
+  "steps": {
+    "heading": "Bluetooth Finder ile şarjı biten AirPods'u arama",
+    "items": [
+      {
+        "name": "Son konuma bakın",
+        "text": "Bul > Aygıtlar > AirPods'u açın ve bilinen son yeri ve saati not edin."
+      },
+      {
+        "name": "Bluetooth Finder'ı yükleyin",
+        "text": "Herhangi bir sinyal parıltısını anında yakalamak için uygulamayı App Store'dan indirin (ücretsiz, 24,2 MB, iOS 17.1+)."
+      },
+      {
+        "name": "Aralıklarla tarayın",
+        "text": "Son konumda taramayı başlatın ve odayı ararken birkaç dakikada bir tekrarlayın."
+      },
+      {
+        "name": "AirPods görünürse sinyali takip edin",
+        "text": "Kulaklıklar bir anlığına uyanırsa seçin ve yeniden sönmeden önce sıcak–soğuk yönlendirmesini izleyin."
+      },
+      {
+        "name": "Bir dahaki sefere hazırlanın",
+        "text": "Bulduktan sonra şarj edin, Bul'u açın ve Bluetooth Finder'ı iPhone'da tutun – sonraki arama iki dakika sürer."
+      }
+    ]
+  },
   "tips": [
     "Pilin bitmiş olabileceği yerlere bakın: uzun bir antrenmanda, yolculukta ya da kulaklıkla uyurken.",
     "İçinde kulaklık olan kapalı kutu da sinyal yaymaz – çantalarda ve ceplerde gözle ve elle arayın.",
@@ -66,20 +71,13 @@
       "answer": "Canlı olarak hayır. Kapalı Sony, JBL veya Samsung kulaklıklar yayın yapmaz. Üreticinin uygulaması sunuyorsa son bağlantı yerine bakın ve kulaklık açıldığında yeniden tarayın."
     }
   ],
-  "cta_title": "Bir dahaki sefere iki dakikada bulursunuz",
-  "cta_text": "Bluetooth Finder'ı şimdi yükleyin – kulaklıklar açıkken sizi sıcak–soğuk yönlendirmesiyle onlara götürür. Ücretsiz.",
+  "cta": {
+    "title": "Bir dahaki sefere iki dakikada bulursunuz",
+    "text": "Bluetooth Finder'ı şimdi yükleyin – kulaklıklar açıkken sizi sıcak–soğuk yönlendirmesiyle onlara götürür. Ücretsiz."
+  },
   "related": [
-    {
-      "url": "/tr/rehberler/kaybolan-airpods-nasil-bulunur/",
-      "title": "Kaybolan AirPods nasıl bulunur"
-    },
-    {
-      "url": "/tr/rehberler/airpods-kutusu-bulma/",
-      "title": "AirPods kutusu kayboldu"
-    },
-    {
-      "url": "/tr/rehberler/kaybolan-bluetooth-kulaklik-bulma/",
-      "title": "Kaybolan Bluetooth kulaklık nasıl bulunur"
-    }
+    "kaybolan-airpods-nasil-bulunur",
+    "airpods-kutusu-bulma",
+    "kaybolan-bluetooth-kulaklik-bulma"
   ]
 }

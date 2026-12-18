@@ -10,16 +10,12 @@
     "og_description": "Găsește AirPods, căști wireless, căști over-ear și orice dispozitiv Bluetooth pornit cu iPhone-ul. Scanează și urmează indicațiile cald–rece – fără configurare.",
     "og_image": "https://bluetoothfinderapp.com/site_preview.png",
     "og_image_alt": "Bluetooth Finder: scanarea dispozitivelor Bluetooth din apropiere pentru a găsi AirPods și căști pierdute",
-    "og_image_width": "1140",
-    "og_image_height": "599",
     "og_locale": "ro_RO",
     "twitter_url": "https://bluetoothfinderapp.com/ro/",
     "twitter_title": "Bluetooth Finder – găsește căștile și dispozitivele Bluetooth pierdute",
     "twitter_description": "Găsește AirPods, căști și orice dispozitiv Bluetooth pornit cu iPhone-ul. Indicații cald–rece și puterea semnalului, fără configurare.",
     "twitter_image": "https://bluetoothfinderapp.com/site_preview.png",
     "twitter_image_alt": "Bluetooth Finder: scanarea dispozitivelor Bluetooth din apropiere pentru a găsi AirPods și căști pierdute",
-    "twitter_image_width": "1140",
-    "twitter_image_height": "599",
     "canonical": "https://bluetoothfinderapp.com/ro/",
     "og_type": "website",
     "twitter_card": "summary_large_image",
@@ -40,10 +36,26 @@
   },
   "screenshots": {
     "items": [
-      { "src": "/img/appstore/screenshot-1-cover.webp", "alt": "Bluetooth Finder pe iPhone: ecranul de start pentru a găsi AirPods și căști pierdute", "caption": "Scanare cu o singură atingere" },
-      { "src": "/img/appstore/screenshot-2-track.webp", "alt": "Ecran de căutare cu indicații cald–rece și procent de apropiere către un dispozitiv Bluetooth pierdut", "caption": "Cald–rece și procent de apropiere" },
-      { "src": "/img/appstore/screenshot-3-scan.webp", "alt": "Scanner Bluetooth pe iPhone: lista dispozitivelor Bluetooth din apropiere cu puterea semnalului", "caption": "Toate dispozitivele din apropiere cu puterea semnalului" },
-      { "src": "/img/appstore/screenshot-4-info.webp", "alt": "Datele unui dispozitiv Bluetooth: nume, producător și model", "caption": "Nume, producător și model" }
+      {
+        "src": "/img/appstore/screenshot-1-cover.webp",
+        "alt": "Bluetooth Finder pe iPhone: ecranul de start pentru a găsi AirPods și căști pierdute",
+        "caption": "Scanare cu o singură atingere"
+      },
+      {
+        "src": "/img/appstore/screenshot-2-track.webp",
+        "alt": "Ecran de căutare cu indicații cald–rece și procent de apropiere către un dispozitiv Bluetooth pierdut",
+        "caption": "Cald–rece și procent de apropiere"
+      },
+      {
+        "src": "/img/appstore/screenshot-3-scan.webp",
+        "alt": "Scanner Bluetooth pe iPhone: lista dispozitivelor Bluetooth din apropiere cu puterea semnalului",
+        "caption": "Toate dispozitivele din apropiere cu puterea semnalului"
+      },
+      {
+        "src": "/img/appstore/screenshot-4-info.webp",
+        "alt": "Datele unui dispozitiv Bluetooth: nume, producător și model",
+        "caption": "Nume, producător și model"
+      }
     ]
   },
   "content": {
@@ -56,33 +68,68 @@
     "title": "Găsește dispozitive Bluetooth: AirPods, căști și smartwatch-uri",
     "subtitle": "Creată pentru o singură sarcină: să-ți găsești rapid dispozitivul Bluetooth pierdut.",
     "items": [
-      { "number": "1", "title": "Scanner Bluetooth în câteva secunde", "description": "O atingere e de ajuns: aplicația găsește toate dispozitivele Bluetooth pornite din apropiere și le afișează cu puterea semnalului în timp real. AirPods, căști wireless și over-ear, smartwatch-uri, brățări fitness, boxe – tot ce emite Bluetooth apare în listă." },
-      { "number": "2", "title": "Indicații cald–rece", "description": "Te miști prin cameră, iar aplicația arată rece, călduț, cald sau foarte cald, în funcție de semnalul în timp real. În loc să răscolești toate sertarele, joci o scurtă „cald sau rece” pe care o câștigi în câteva minute." },
-      { "number": "3", "title": "Procent de apropiere", "description": "Un procent arată exact cât de aproape ești. Îl vezi crescând de la 40% la 95% pe măsură ce te apropii de perna sub care a alunecat casca." },
-      { "number": "4", "title": "Datele dispozitivului, fără confuzii", "description": "Numele, producătorul și modelul fiecărui dispozitiv găsit te asigură că urmărești AirPods Pro ale tale, nu televizorul vecinilor – chiar și în locuri pline de semnale." },
-      { "number": "5", "title": "Fără configurare, fără cont", "description": "Nu trebuie să setezi nimic înainte să pierzi ceva. Aplicația găsește dispozitivele după semnalul Bluetooth în timp real – inclusiv AirPods second-hand, căști Sony, JBL sau Bose și dispozitive care n-au fost niciodată în Găsire." },
-      { "number": "6", "title": "Funcționează acolo unde pierzi lucrurile", "description": "Acasă, la birou, la sală, în mașină, în tren sau la cafenea. În interior, Bluetooth ajunge de obicei la 10–30 de metri – exact raza în care dispar cele mai multe dispozitive." }
+      {
+        "number": "1",
+        "title": "Scanner Bluetooth în câteva secunde",
+        "description": "O atingere e de ajuns: aplicația găsește toate dispozitivele Bluetooth pornite din apropiere și le afișează cu puterea semnalului în timp real. AirPods, căști wireless și over-ear, smartwatch-uri, brățări fitness, boxe – tot ce emite Bluetooth apare în listă."
+      },
+      {
+        "number": "2",
+        "title": "Indicații cald–rece",
+        "description": "Te miști prin cameră, iar aplicația arată rece, călduț, cald sau foarte cald, în funcție de semnalul în timp real. În loc să răscolești toate sertarele, joci o scurtă „cald sau rece” pe care o câștigi în câteva minute."
+      },
+      {
+        "number": "3",
+        "title": "Procent de apropiere",
+        "description": "Un procent arată exact cât de aproape ești. Îl vezi crescând de la 40% la 95% pe măsură ce te apropii de perna sub care a alunecat casca."
+      },
+      {
+        "number": "4",
+        "title": "Datele dispozitivului, fără confuzii",
+        "description": "Numele, producătorul și modelul fiecărui dispozitiv găsit te asigură că urmărești AirPods Pro ale tale, nu televizorul vecinilor – chiar și în locuri pline de semnale."
+      },
+      {
+        "number": "5",
+        "title": "Fără configurare, fără cont",
+        "description": "Nu trebuie să setezi nimic înainte să pierzi ceva. Aplicația găsește dispozitivele după semnalul Bluetooth în timp real – inclusiv AirPods second-hand, căști Sony, JBL sau Bose și dispozitive care n-au fost niciodată în Găsire."
+      },
+      {
+        "number": "6",
+        "title": "Funcționează acolo unde pierzi lucrurile",
+        "description": "Acasă, la birou, la sală, în mașină, în tren sau la cafenea. În interior, Bluetooth ajunge de obicei la 10–30 de metri – exact raza în care dispar cele mai multe dispozitive."
+      }
     ]
   },
   "how_it_works": {
     "title": "Cum funcționează",
     "subtitle": "De la descărcare până la dispozitivul găsit în aproximativ două minute.",
     "steps": [
-      { "title": "Descarcă aplicația", "description": "Descarcă Bluetooth Finder gratuit din App Store. Aplicația necesită iOS 17.1 sau ulterior și are doar 24,2 MB – pe Wi-Fi se instalează în câteva secunde." },
-      { "title": "Scanează dispozitivele din apropiere", "description": "Deschide aplicația și pornește scanarea. Toate dispozitivele Bluetooth pornite din rază apar într-o listă cu puterea semnalului." },
-      { "title": "Alege dispozitivul pierdut", "description": "Îl recunoști după nume, producător sau model. Nu ești sigur? De obicei e semnalul puternic fără nume care se schimbă când treci dintr-o cameră în alta." },
-      { "title": "Urmează indicațiile cald–rece", "description": "Mergi încet prin cameră. Indicatorul trece de la rece la călduț și cald pe măsură ce semnalul se întărește, iar procentul de apropiere crește când te apropii." },
-      { "title": "Găsește și ridică dispozitivul", "description": "La „foarte cald” și peste 90%, dispozitivul e la îndemână. Uită-te sub perne, în buzunarele gecilor, în genți și sertare din jurul tău." }
+      {
+        "title": "Descarcă aplicația",
+        "description": "Descarcă Bluetooth Finder gratuit din App Store. Aplicația necesită iOS 17.1 sau ulterior și are doar 24,2 MB – pe Wi-Fi se instalează în câteva secunde."
+      },
+      {
+        "title": "Scanează dispozitivele din apropiere",
+        "description": "Deschide aplicația și pornește scanarea. Toate dispozitivele Bluetooth pornite din rază apar într-o listă cu puterea semnalului."
+      },
+      {
+        "title": "Alege dispozitivul pierdut",
+        "description": "Îl recunoști după nume, producător sau model. Nu ești sigur? De obicei e semnalul puternic fără nume care se schimbă când treci dintr-o cameră în alta."
+      },
+      {
+        "title": "Urmează indicațiile cald–rece",
+        "description": "Mergi încet prin cameră. Indicatorul trece de la rece la călduț și cald pe măsură ce semnalul se întărește, iar procentul de apropiere crește când te apropii."
+      },
+      {
+        "title": "Găsește și ridică dispozitivul",
+        "description": "La „foarte cald” și peste 90%, dispozitivul e la îndemână. Uită-te sub perne, în buzunarele gecilor, în genți și sertare din jurul tău."
+      }
     ]
   },
   "guides": {
-    "lang": "ro",
-    "og_locale": "ro_RO",
-    "date_locale": "ro-RO",
-    "home_url": "/ro/",
-    "guides_url": "/ro/ghiduri/",
-    "guides_path": "ro/ghiduri",
-    "site_name": "Bluetooth Finder",
+    "title": "Ghiduri: cum îți găsești dispozitivul",
+    "subtitle": "Ghiduri pas cu pas pentru cele mai frecvente situații: ce funcționează, ce nu și cum îți recuperezi dispozitivul.",
+    "read_label": "Citește ghidul →",
     "nav_name": "Bluetooth Finder",
     "labels": {
       "home": "Acasă",
@@ -98,35 +145,15 @@
       "cta_button": "Descarcă din App Store",
       "cta_aria": "Descarcă Bluetooth Finder din App Store"
     },
-    "footer": {
-      "copyright": "© {year} Bluetooth Finder. Toate drepturile rezervate.",
-      "privacy_link": "Politica de confidențialitate",
-      "terms_link": "Termeni de utilizare"
-    },
     "hub": {
+      "title": "Ghiduri: cum găsești căștile, AirPods și smartwatch-ul pierdute",
+      "description": "Ghiduri pas cu pas pentru a găsi cu iPhone-ul AirPods, căști wireless și over-ear, smartwatch-uri și boxe pierdute – inclusiv dispozitive care nu sunt în Găsire.",
       "h1": "Ghiduri: cum găsești dispozitivele pierdute",
-      "meta_title": "Ghiduri: cum găsești căștile, AirPods și smartwatch-ul pierdute",
-      "meta_description": "Ghiduri pas cu pas pentru a găsi cu iPhone-ul AirPods, căști wireless și over-ear, smartwatch-uri și boxe pierdute – inclusiv dispozitive care nu sunt în Găsire.",
       "intro_label": "Ce găsești aici",
       "intro": "Ghiduri practice și sincere pentru fiecare situație: AirPods cu sau fără aplicația Găsire, o singură cască pierdută, căști Sony, JBL și Bose, smartwatch-uri, boxe și baterii descărcate. Fiecare ghid explică ce funcționează cu adevărat și arată cum găsești dispozitivul cu aplicația Bluetooth Finder pe iPhone.",
       "cta_title": "O singură aplicație pentru toate ghidurile de pe această pagină",
       "cta_text": "Bluetooth Finder scanează semnalele Bluetooth din apropiere și te duce la orice dispozitiv pornit cu indicațiile cald–rece și procentul de apropiere. Gratuit, 24,2 MB, iOS 17.1+."
-    },
-    "title": "Ghiduri: cum îți găsești dispozitivul",
-    "subtitle": "Ghiduri pas cu pas pentru cele mai frecvente situații: ce funcționează, ce nu și cum îți recuperezi dispozitivul.",
-    "read_label": "Citește ghidul →",
-    "items": [
-      { "url": "/ro/ghiduri/cum-gasesti-airpods-pierdute/", "title": "Cum găsești AirPods pierdute", "teaser": "Toate metodele care chiar funcționează: aplicația Găsire, redarea unui sunet și urmărirea semnalului Bluetooth când Găsire nu e de ajuns." },
-      { "url": "/ro/ghiduri/airpods-fara-aplicatia-gasire/", "title": "AirPods fără aplicația Găsire", "teaser": "Fără iCloud, AirPods second-hand sau Găsire n-a fost activat niciodată? Tot le poți găsi după semnalul Bluetooth." },
-      { "url": "/ro/ghiduri/o-casca-airpods-pierduta/", "title": "Ai pierdut o cască AirPods", "teaser": "O singură cască e minusculă și silențioasă – dar emite în continuare Bluetooth. Iată cum o găsești." },
-      { "url": "/ro/ghiduri/airpods-descarcate-cum-le-gasesti/", "title": "AirPods descărcate sau oprite", "teaser": "Bateria s-a terminat sau dispozitivul e oprit? Ce te mai ajută cu adevărat – și cum te pregătești pentru data viitoare." },
-      { "url": "/ro/ghiduri/casti-bluetooth-pierdute/", "title": "Căști Bluetooth pierdute", "teaser": "Sony, JBL, Bose sau Beats: cele mai multe căști nu sunt în aplicația Găsire. Le găsești după puterea semnalului." },
-      { "url": "/ro/ghiduri/casti-wireless-pierdute/", "title": "Căști wireless pierdute", "teaser": "Galaxy Buds, Xiaomi, JBL sau orice altă marcă: o singură metodă le găsește pe toate, cât timp sunt pornite." },
-      { "url": "/ro/ghiduri/smartwatch-pierdut/", "title": "Smartwatch sau brățară pierdută", "teaser": "Mi Band, Garmin, Fitbit sau Apple Watch: le găsești acasă sau în geanta de sală după semnalul Bluetooth." },
-      { "url": "/ro/ghiduri/boxa-bluetooth-pierduta/", "title": "Boxă Bluetooth pierdută", "teaser": "Poți găsi o boxă JBL? Da, dacă e pornită. Urmează semnalul ei puternic până dai de ea." },
-      { "url": "/ro/ghiduri/scanner-bluetooth-iphone/", "title": "Scanner Bluetooth pentru iPhone", "teaser": "Vezi toate dispozitivele Bluetooth din jur cu puterea semnalului, producătorul și modelul – și află ce e fiecare." },
-      { "url": "/ro/ghiduri/carcasa-airpods-pierduta/", "title": "Carcasa AirPods pierdută", "teaser": "Răspunsul sincer despre carcasa de încărcare: când o poți găsi, când nu și ce faci atunci." }
-    ]
+    }
   },
   "final_cta": {
     "title": "Dispozitivul tău e încă aproape. Recuperează-l.",
@@ -160,12 +187,30 @@
     "last_updated_label": "Ultima actualizare",
     "key_facts_title": "Bluetooth Finder în cifre",
     "key_facts": [
-      { "value": "Gratuit", "label": "Descărcare, abonament premium opțional" },
-      { "value": "24,2 MB", "label": "Dimensiunea aplicației – instalare în câteva secunde" },
-      { "value": "iOS 17.1+", "label": "Funcționează pe iPhone" },
-      { "value": "10–30 m", "label": "Raza obișnuită a Bluetooth în interior" },
-      { "value": "31 de limbi", "label": "În română și alte 30 de limbi" },
-      { "value": "0 configurare", "label": "Fără cont, fără asociere, fără aplicația Găsire" }
+      {
+        "value": "Gratuit",
+        "label": "Descărcare, abonament premium opțional"
+      },
+      {
+        "value": "24,2 MB",
+        "label": "Dimensiunea aplicației – instalare în câteva secunde"
+      },
+      {
+        "value": "iOS 17.1+",
+        "label": "Funcționează pe iPhone"
+      },
+      {
+        "value": "10–30 m",
+        "label": "Raza obișnuită a Bluetooth în interior"
+      },
+      {
+        "value": "31 de limbi",
+        "label": "În română și alte 30 de limbi"
+      },
+      {
+        "value": "0 configurare",
+        "label": "Fără cont, fără asociere, fără aplicația Găsire"
+      }
     ],
     "comparison_title": "Bluetooth Finder vs. aplicația Găsire de la Apple vs. un scanner Bluetooth obișnuit",
     "comparison_intro": "Trei moduri de a căuta un dispozitiv pierdut – și când îl folosești pe fiecare:",
@@ -174,29 +219,129 @@
     "comparison_col_find_my": "Găsire de la Apple",
     "comparison_col_generic": "Scanner obișnuit",
     "comparison_rows": [
-      { "feature": "Tipuri de dispozitive", "bluetooth_finder": "Orice dispozitiv Bluetooth pornit, de orice marcă", "find_my": "Doar dispozitive Apple și accesorii compatibile cu rețeaua Găsire", "generic": "Orice dispozitiv Bluetooth (doar ca listă)" },
-      { "feature": "Configurare înainte de pierdere", "bluetooth_finder": "Nu e necesară", "find_my": "Trebuie asociat dinainte cu Contul Apple", "generic": "Nu e necesară" },
-      { "feature": "Ghidare spre dispozitiv", "bluetooth_finder": "Indicații cald–rece + procent de apropiere", "find_my": "Hartă, sunet și Găsire în apropiere la unele modele", "generic": "Listă de semnale fără ghidare" },
-      { "feature": "Căști de alte mărci", "bluetooth_finder": "Da", "find_my": "Nu", "generic": "Le vede, dar nu te duce la ele" },
-      { "feature": "Dispozitive departe sau oprite", "bluetooth_finder": "Nu – dispozitivul trebuie să fie pornit și în rază", "find_my": "Da, prin rețeaua Găsire", "generic": "Nu" },
-      { "feature": "Ideal pentru", "bluetooth_finder": "Căutare în apropiere, orice marcă, fără pregătire", "find_my": "Dispozitive Apple înregistrate, pierdute departe", "generic": "Diagnoză tehnică" }
+      {
+        "feature": "Tipuri de dispozitive",
+        "bluetooth_finder": "Orice dispozitiv Bluetooth pornit, de orice marcă",
+        "find_my": "Doar dispozitive Apple și accesorii compatibile cu rețeaua Găsire",
+        "generic": "Orice dispozitiv Bluetooth (doar ca listă)"
+      },
+      {
+        "feature": "Configurare înainte de pierdere",
+        "bluetooth_finder": "Nu e necesară",
+        "find_my": "Trebuie asociat dinainte cu Contul Apple",
+        "generic": "Nu e necesară"
+      },
+      {
+        "feature": "Ghidare spre dispozitiv",
+        "bluetooth_finder": "Indicații cald–rece + procent de apropiere",
+        "find_my": "Hartă, sunet și Găsire în apropiere la unele modele",
+        "generic": "Listă de semnale fără ghidare"
+      },
+      {
+        "feature": "Căști de alte mărci",
+        "bluetooth_finder": "Da",
+        "find_my": "Nu",
+        "generic": "Le vede, dar nu te duce la ele"
+      },
+      {
+        "feature": "Dispozitive departe sau oprite",
+        "bluetooth_finder": "Nu – dispozitivul trebuie să fie pornit și în rază",
+        "find_my": "Da, prin rețeaua Găsire",
+        "generic": "Nu"
+      },
+      {
+        "feature": "Ideal pentru",
+        "bluetooth_finder": "Căutare în apropiere, orice marcă, fără pregătire",
+        "find_my": "Dispozitive Apple înregistrate, pierdute departe",
+        "generic": "Diagnoză tehnică"
+      }
     ],
     "faq_title": "Întrebări frecvente",
     "faq": [
-      { "question": "Ce este aplicația Bluetooth Finder?", "answer": "Bluetooth Finder este o aplicație iOS gratuită care găsește dispozitive Bluetooth pierdute după semnalul lor în timp real. Scanează AirPods, căști wireless și over-ear, smartwatch-uri, brățări fitness și boxe din apropiere și te duce la dispozitivul ales cu indicațiile cald–rece și procentul de apropiere. Necesită iOS 17.1 sau ulterior și are 24,2 MB. În App Store apare sub numele „Find Bluetooth Device”.", "learn_more_url": "/ro/ghiduri/", "learn_more_text": "Află mai multe: toate ghidurile →" },
-      { "question": "Cum caut dispozitive Bluetooth cu iPhone-ul?", "answer": "Cu o aplicație precum Bluetooth Finder: pornește scanarea și toate dispozitivele Bluetooth pornite din rază apar cu puterea semnalului. Alege-l pe al tău și mergi în direcția în care indicatorul trece de la rece la cald. Configurări → Bluetooth pe iPhone arată doar dispozitivele asociate sau aflate în modul de asociere – și nu spune nimic despre locul în care se află.", "learn_more_url": "/ro/ghiduri/scanner-bluetooth-iphone/", "learn_more_text": "Află mai multe: scanner Bluetooth pentru iPhone →" },
-      { "question": "Cum găsesc căștile Bluetooth pierdute?", "answer": "Dacă sunt pornite și în rază – după semnalul Bluetooth. Orice căști pornite – AirPods, Galaxy Buds, JBL, Sony, Jabra – emit un semnal care devine mai puternic pe măsură ce te apropii. Bluetooth Finder citește acest semnal și te duce la ele. Căștile pierdute sunt de obicei aproape: în canapea, în buzunarul gecii sau în rucsac.", "learn_more_url": "/ro/ghiduri/casti-bluetooth-pierdute/", "learn_more_text": "Află mai multe: căști Bluetooth pierdute →" },
-      { "question": "Pot găsi căștile wireless pierdute?", "answer": "Da, cât timp sunt pornite și în rază. Căștile wireless scoase din carcasă emit Bluetooth cât au baterie. Scanează-le, alege-le din listă după nume sau producător și urmează indicațiile cald–rece până când procentul de apropiere trece de 90%.", "learn_more_url": "/ro/ghiduri/casti-wireless-pierdute/", "learn_more_text": "Află mai multe: căști wireless pierdute →" },
-      { "question": "Am pierdut AirPods – cum le găsesc cu iPhone-ul?", "answer": "Dacă Găsire era activat, începe cu el: vezi locația pe hartă și poți reda un sunet. Dacă AirPods nu sunt în Găsire sau harta arată doar clădirea, scanează-le cu Bluetooth Finder: scoase din carcasă și încărcate, emit un semnal Bluetooth pe care îl poți urmări cameră cu cameră.", "learn_more_url": "/ro/ghiduri/cum-gasesti-airpods-pierdute/", "learn_more_text": "Află mai multe: AirPods pierdute →" },
-      { "question": "Pot găsi AirPods fără aplicația Găsire sau fără iCloud?", "answer": "Da. AirPods emit Bluetooth imediat ce sunt scoase din carcasă și pornite, iar aplicația urmărește direct acest semnal – fără rețeaua Găsire, fără iCloud și fără asociere prealabilă. Funcționează și cu AirPods second-hand, încă legate de Contul Apple al fostului proprietar.", "learn_more_url": "/ro/ghiduri/airpods-fara-aplicatia-gasire/", "learn_more_text": "Află mai multe: AirPods fără aplicația Găsire →" },
-      { "question": "Pot găsi o singură cască AirPods pierdută?", "answer": "Da. Fiecare cască AirPods emite propriul semnal Bluetooth, cât timp e în afara carcasei și are baterie. Scanează cu aplicația, alege AirPods din listă și urmează indicațiile cald–rece: procentul de apropiere crește brusc când ești chiar lângă casca pierdută.", "learn_more_url": "/ro/ghiduri/o-casca-airpods-pierduta/", "learn_more_text": "Află mai multe: o cască AirPods pierdută →" },
-      { "question": "Se pot găsi dispozitive Bluetooth oprite sau descărcate?", "answer": "Nu în timp real: un dispozitiv oprit sau cu bateria complet descărcată nu emite niciun semnal pe care să-l poată prinde un căutător Bluetooth – sau aplicația Găsire. Verifică ultima locație cunoscută în Găsire sau în aplicația producătorului, caută acolo metodic și scanează din nou din când în când: multe căști cu un rest de baterie se trezesc pentru câteva momente.", "learn_more_url": "/ro/ghiduri/airpods-descarcate-cum-le-gasesti/", "learn_more_text": "Află mai multe: AirPods descărcate →" },
-      { "question": "Pot găsi un smartwatch sau o brățară fitness pierdută?", "answer": "Da. Smartwatch-urile și brățările precum Mi Band, Garmin sau Fitbit emit Bluetooth aproape continuu, așa că sunt ușor de detectat. Scanează, alege ceasul după nume sau producător și mergi spre semnalul cel mai puternic.", "learn_more_url": "/ro/ghiduri/smartwatch-pierdut/", "learn_more_text": "Află mai multe: smartwatch pierdut →" },
-      { "question": "Pot găsi o boxă JBL sau altă boxă Bluetooth?", "answer": "Da, dacă e pornită. Boxele JBL, Sony, Bose sau Anker au emițătoare Bluetooth mai puternice decât căștile și apar adesea în listă din orice colț al casei. Scanează, alege boxa și urmează indicațiile cald–rece cameră cu cameră până când procentul de apropiere atinge valoarea maximă.", "learn_more_url": "/ro/ghiduri/boxa-bluetooth-pierduta/", "learn_more_text": "Află mai multe: boxă Bluetooth pierdută →" },
-      { "question": "Pot găsi carcasa AirPods?", "answer": "Uneori. O carcasă închisă cu AirPods înăuntru e în repaus și nu emite nimic, iar o carcasă standard goală nu are emițător activ. Cu capacul deschis, AirPods dinăuntru se trezesc și emit – atunci scanarea le găsește. Carcasa AirPods Pro 2 și a modelelor mai noi poate fi găsită și în aplicația Găsire.", "learn_more_url": "/ro/ghiduri/carcasa-airpods-pierduta/", "learn_more_text": "Află mai multe: carcasa AirPods pierdută →" },
-      { "question": "Cât de precisă e căutarea prin Bluetooth?", "answer": "Aplicația transformă puterea semnalului în timp real într-un procent și o treaptă cald–rece. Bluetooth nu e GPS și nu arată un punct exact pe hartă – dar în raza de 10–30 de metri din interior îți restrânge sigur zona de căutare până la îndemână: „foarte cald” cu peste 90% înseamnă că dispozitivul e chiar lângă tine.", "learn_more_url": "/ro/ghiduri/scanner-bluetooth-iphone/", "learn_more_text": "Află mai multe: cum funcționează puterea semnalului →" },
-      { "question": "Bluetooth Finder e gratuit?", "answer": "Da, aplicația se descarcă gratuit din App Store și oferă un abonament premium opțional, cu perioadă de probă gratuită. Necesită iOS 17.1 sau ulterior pe iPhone și are 24,2 MB.", "learn_more_url": "/ro/ghiduri/cum-gasesti-airpods-pierdute/", "learn_more_text": "Află mai multe: începe căutarea acum →" },
-      { "question": "Prin ce diferă de aplicația Găsire de la Apple?", "answer": "Găsire localizează dispozitive Apple care au fost asociate cu Contul Apple înainte să le pierzi și, prin rețeaua sa, le găsește și la distanță. Bluetooth Finder nu are nevoie de înregistrare și funcționează cu orice marcă, dar doar cât timp dispozitivul e pornit și în raza Bluetooth. Pe scurt: Găsire te duce la clădirea potrivită, un căutător Bluetooth – la perna potrivită de pe canapea.", "learn_more_url": "/ro/ghiduri/airpods-fara-aplicatia-gasire/", "learn_more_text": "Află mai multe: căutare fără aplicația Găsire →" }
+      {
+        "question": "Ce este aplicația Bluetooth Finder?",
+        "answer": "Bluetooth Finder este o aplicație iOS gratuită care găsește dispozitive Bluetooth pierdute după semnalul lor în timp real. Scanează AirPods, căști wireless și over-ear, smartwatch-uri, brățări fitness și boxe din apropiere și te duce la dispozitivul ales cu indicațiile cald–rece și procentul de apropiere. Necesită iOS 17.1 sau ulterior și are 24,2 MB. În App Store apare sub numele „Find Bluetooth Device”.",
+        "learn_more_url": "/ro/ghiduri/",
+        "learn_more_text": "Află mai multe: toate ghidurile →"
+      },
+      {
+        "question": "Cum caut dispozitive Bluetooth cu iPhone-ul?",
+        "answer": "Cu o aplicație precum Bluetooth Finder: pornește scanarea și toate dispozitivele Bluetooth pornite din rază apar cu puterea semnalului. Alege-l pe al tău și mergi în direcția în care indicatorul trece de la rece la cald. Configurări → Bluetooth pe iPhone arată doar dispozitivele asociate sau aflate în modul de asociere – și nu spune nimic despre locul în care se află.",
+        "learn_more_url": "/ro/ghiduri/scanner-bluetooth-iphone/",
+        "learn_more_text": "Află mai multe: scanner Bluetooth pentru iPhone →"
+      },
+      {
+        "question": "Cum găsesc căștile Bluetooth pierdute?",
+        "answer": "Dacă sunt pornite și în rază – după semnalul Bluetooth. Orice căști pornite – AirPods, Galaxy Buds, JBL, Sony, Jabra – emit un semnal care devine mai puternic pe măsură ce te apropii. Bluetooth Finder citește acest semnal și te duce la ele. Căștile pierdute sunt de obicei aproape: în canapea, în buzunarul gecii sau în rucsac.",
+        "learn_more_url": "/ro/ghiduri/casti-bluetooth-pierdute/",
+        "learn_more_text": "Află mai multe: căști Bluetooth pierdute →"
+      },
+      {
+        "question": "Pot găsi căștile wireless pierdute?",
+        "answer": "Da, cât timp sunt pornite și în rază. Căștile wireless scoase din carcasă emit Bluetooth cât au baterie. Scanează-le, alege-le din listă după nume sau producător și urmează indicațiile cald–rece până când procentul de apropiere trece de 90%.",
+        "learn_more_url": "/ro/ghiduri/casti-wireless-pierdute/",
+        "learn_more_text": "Află mai multe: căști wireless pierdute →"
+      },
+      {
+        "question": "Am pierdut AirPods – cum le găsesc cu iPhone-ul?",
+        "answer": "Dacă Găsire era activat, începe cu el: vezi locația pe hartă și poți reda un sunet. Dacă AirPods nu sunt în Găsire sau harta arată doar clădirea, scanează-le cu Bluetooth Finder: scoase din carcasă și încărcate, emit un semnal Bluetooth pe care îl poți urmări cameră cu cameră.",
+        "learn_more_url": "/ro/ghiduri/cum-gasesti-airpods-pierdute/",
+        "learn_more_text": "Află mai multe: AirPods pierdute →"
+      },
+      {
+        "question": "Pot găsi AirPods fără aplicația Găsire sau fără iCloud?",
+        "answer": "Da. AirPods emit Bluetooth imediat ce sunt scoase din carcasă și pornite, iar aplicația urmărește direct acest semnal – fără rețeaua Găsire, fără iCloud și fără asociere prealabilă. Funcționează și cu AirPods second-hand, încă legate de Contul Apple al fostului proprietar.",
+        "learn_more_url": "/ro/ghiduri/airpods-fara-aplicatia-gasire/",
+        "learn_more_text": "Află mai multe: AirPods fără aplicația Găsire →"
+      },
+      {
+        "question": "Pot găsi o singură cască AirPods pierdută?",
+        "answer": "Da. Fiecare cască AirPods emite propriul semnal Bluetooth, cât timp e în afara carcasei și are baterie. Scanează cu aplicația, alege AirPods din listă și urmează indicațiile cald–rece: procentul de apropiere crește brusc când ești chiar lângă casca pierdută.",
+        "learn_more_url": "/ro/ghiduri/o-casca-airpods-pierduta/",
+        "learn_more_text": "Află mai multe: o cască AirPods pierdută →"
+      },
+      {
+        "question": "Se pot găsi dispozitive Bluetooth oprite sau descărcate?",
+        "answer": "Nu în timp real: un dispozitiv oprit sau cu bateria complet descărcată nu emite niciun semnal pe care să-l poată prinde un căutător Bluetooth – sau aplicația Găsire. Verifică ultima locație cunoscută în Găsire sau în aplicația producătorului, caută acolo metodic și scanează din nou din când în când: multe căști cu un rest de baterie se trezesc pentru câteva momente.",
+        "learn_more_url": "/ro/ghiduri/airpods-descarcate-cum-le-gasesti/",
+        "learn_more_text": "Află mai multe: AirPods descărcate →"
+      },
+      {
+        "question": "Pot găsi un smartwatch sau o brățară fitness pierdută?",
+        "answer": "Da. Smartwatch-urile și brățările precum Mi Band, Garmin sau Fitbit emit Bluetooth aproape continuu, așa că sunt ușor de detectat. Scanează, alege ceasul după nume sau producător și mergi spre semnalul cel mai puternic.",
+        "learn_more_url": "/ro/ghiduri/smartwatch-pierdut/",
+        "learn_more_text": "Află mai multe: smartwatch pierdut →"
+      },
+      {
+        "question": "Pot găsi o boxă JBL sau altă boxă Bluetooth?",
+        "answer": "Da, dacă e pornită. Boxele JBL, Sony, Bose sau Anker au emițătoare Bluetooth mai puternice decât căștile și apar adesea în listă din orice colț al casei. Scanează, alege boxa și urmează indicațiile cald–rece cameră cu cameră până când procentul de apropiere atinge valoarea maximă.",
+        "learn_more_url": "/ro/ghiduri/boxa-bluetooth-pierduta/",
+        "learn_more_text": "Află mai multe: boxă Bluetooth pierdută →"
+      },
+      {
+        "question": "Pot găsi carcasa AirPods?",
+        "answer": "Uneori. O carcasă închisă cu AirPods înăuntru e în repaus și nu emite nimic, iar o carcasă standard goală nu are emițător activ. Cu capacul deschis, AirPods dinăuntru se trezesc și emit – atunci scanarea le găsește. Carcasa AirPods Pro 2 și a modelelor mai noi poate fi găsită și în aplicația Găsire.",
+        "learn_more_url": "/ro/ghiduri/carcasa-airpods-pierduta/",
+        "learn_more_text": "Află mai multe: carcasa AirPods pierdută →"
+      },
+      {
+        "question": "Cât de precisă e căutarea prin Bluetooth?",
+        "answer": "Aplicația transformă puterea semnalului în timp real într-un procent și o treaptă cald–rece. Bluetooth nu e GPS și nu arată un punct exact pe hartă – dar în raza de 10–30 de metri din interior îți restrânge sigur zona de căutare până la îndemână: „foarte cald” cu peste 90% înseamnă că dispozitivul e chiar lângă tine.",
+        "learn_more_url": "/ro/ghiduri/scanner-bluetooth-iphone/",
+        "learn_more_text": "Află mai multe: cum funcționează puterea semnalului →"
+      },
+      {
+        "question": "Bluetooth Finder e gratuit?",
+        "answer": "Da, aplicația se descarcă gratuit din App Store și oferă un abonament premium opțional, cu perioadă de probă gratuită. Necesită iOS 17.1 sau ulterior pe iPhone și are 24,2 MB.",
+        "learn_more_url": "/ro/ghiduri/cum-gasesti-airpods-pierdute/",
+        "learn_more_text": "Află mai multe: începe căutarea acum →"
+      },
+      {
+        "question": "Prin ce diferă de aplicația Găsire de la Apple?",
+        "answer": "Găsire localizează dispozitive Apple care au fost asociate cu Contul Apple înainte să le pierzi și, prin rețeaua sa, le găsește și la distanță. Bluetooth Finder nu are nevoie de înregistrare și funcționează cu orice marcă, dar doar cât timp dispozitivul e pornit și în raza Bluetooth. Pe scurt: Găsire te duce la clădirea potrivită, un căutător Bluetooth – la perna potrivită de pe canapea.",
+        "learn_more_url": "/ro/ghiduri/airpods-fara-aplicatia-gasire/",
+        "learn_more_text": "Află mai multe: căutare fără aplicația Găsire →"
+      }
     ],
     "structured_data": {
       "software_application": {
@@ -206,13 +351,35 @@
         "alternateName": "Find Bluetooth Device",
         "applicationCategory": "UtilityApplication",
         "operatingSystem": "iOS",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RON", "availability": "https://schema.org/InStock" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "RON",
+          "availability": "https://schema.org/InStock"
+        },
         "description": "Bluetooth Finder este o aplicație iOS gratuită care găsește dispozitive Bluetooth pierdute – AirPods, căști wireless și over-ear, smartwatch-uri, brățări fitness și boxe – după puterea semnalului în timp real. Scanează semnalele Bluetooth din apropiere, afișează dispozitivele cu nume, producător și model și te duce la cel ales cu indicațiile cald–rece și procentul de apropiere. Fără rețeaua Găsire, fără cont iCloud și fără configurare.",
-        "image": { "@type": "ImageObject", "url": "https://bluetoothfinderapp.com/img/appstore/icon-512.webp", "width": 512, "height": 512, "caption": "Pictograma aplicației Bluetooth Finder" },
-        "screenshot": { "@type": "ImageObject", "url": "https://bluetoothfinderapp.com/img/appstore/screenshot-2-track.webp", "width": 640, "height": 1385 },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://bluetoothfinderapp.com/img/appstore/icon-512.webp",
+          "width": 512,
+          "height": 512,
+          "caption": "Pictograma aplicației Bluetooth Finder"
+        },
+        "screenshot": {
+          "@type": "ImageObject",
+          "url": "https://bluetoothfinderapp.com/img/appstore/screenshot-2-track.webp",
+          "width": 640,
+          "height": 1385
+        },
         "url": "https://bluetoothfinderapp.com/ro/",
-        "author": { "@type": "Person", "name": "Vladimir Ivakhnenko" },
-        "publisher": { "@type": "Person", "name": "Vladimir Ivakhnenko" },
+        "author": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko"
+        },
+        "publisher": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko"
+        },
         "keywords": "cum găsesc căștile bluetooth pierdute, am pierdut căștile, găsire dispozitiv bluetooth pierdut, căști wireless pierdute, airpods pierdute, airpods fără aplicația găsire, o cască airpods pierdută, smartwatch pierdut, boxă jbl pierdută, scanner bluetooth iphone",
         "inLanguage": "ro",
         "datePublished": "2025-12-30",
@@ -224,8 +391,40 @@
         "@context": "https://schema.org",
         "@type": "HowTo",
         "name": "Cum găsești un dispozitiv Bluetooth pierdut cu aplicația Bluetooth Finder",
-        "description": "Pas cu pas: cum găsești cu aplicația Bluetooth Finder pe iPhone AirPods, căști, smartwatch-uri și boxe pierdute, cu indicațiile cald–rece și puterea semnalului în procente."
+        "description": "Pas cu pas: cum găsești cu aplicația Bluetooth Finder pe iPhone AirPods, căști, smartwatch-uri și boxe pierdute, cu indicațiile cald–rece și puterea semnalului în procente.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Descarcă aplicația",
+            "text": "Descarcă Bluetooth Finder gratuit din App Store. Aplicația necesită iOS 17.1 sau ulterior și are doar 24,2 MB – pe Wi-Fi se instalează în câteva secunde."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Scanează dispozitivele din apropiere",
+            "text": "Deschide aplicația și pornește scanarea. Toate dispozitivele Bluetooth pornite din rază apar într-o listă cu puterea semnalului."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Alege dispozitivul pierdut",
+            "text": "Îl recunoști după nume, producător sau model. Nu ești sigur? De obicei e semnalul puternic fără nume care se schimbă când treci dintr-o cameră în alta."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Urmează indicațiile cald–rece",
+            "text": "Mergi încet prin cameră. Indicatorul trece de la rece la călduț și cald pe măsură ce semnalul se întărește, iar procentul de apropiere crește când te apropii."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Găsește și ridică dispozitivul",
+            "text": "La „foarte cald” și peste 90%, dispozitivul e la îndemână. Uită-te sub perne, în buzunarele gecilor, în genți și sertare din jurul tău."
+          }
+        ]
       }
     }
+  },
+  "cta": {
+    "qr_title": "Ești la calculator?",
+    "qr_text": "Scanează codul cu camera iPhone-ului ca să deschizi aplicația în App Store.",
+    "android_note": "Aplicația este disponibilă doar pentru iPhone – nu există versiune pentru Android."
   }
 }

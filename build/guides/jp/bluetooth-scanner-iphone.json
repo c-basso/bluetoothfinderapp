@@ -1,51 +1,56 @@
 {
   "priority": 9,
+  "ct": "g-scanner",
   "en_slug": "bluetooth-scanner-iphone",
-  "breadcrumb": "近くのBluetooth機器を探す",
-  "meta_title": "Bluetoothの探し方｜iPhoneで近くのBluetooth機器を探す・検索する方法",
-  "meta_description": "iPhoneで近くのBluetooth機器を探す方法。設定アプリでは分からない機器の場所を、Bluetoothスキャナーアプリで信号強度・メーカー・モデルつきで一覧表示し、近づいて探せます。",
+  "title": "Bluetoothの探し方｜iPhoneで近くのBluetooth機器を探す・検索する方法",
+  "description": "iPhoneで近くのBluetooth機器を探す方法。設定アプリでは分からない機器の場所を、Bluetoothスキャナーアプリで信号強度・メーカー・モデルつきで一覧表示し、近づいて探せます。",
   "keywords": "bluetooth 探し方, ブルートゥース 探し方, bluetooth 検索, bluetooth スキャナー iphone, bluetooth 探す iphone, 近くのbluetooth機器, bluetooth デバイスを探す, bluetooth検知アプリ",
   "h1": "iPhoneで近くのBluetooth機器を探す方法",
+  "nav_label": "近くのBluetooth機器を探す",
+  "card_title": "iPhoneで近くのBluetooth機器を探す方法",
+  "card_summary": "周囲のBluetooth機器を信号強度・メーカー・モデルつきで一覧表示し、それぞれを見分ける方法。",
   "quick_answer": "iPhoneの設定アプリのBluetooth画面は、ペアリング可能な機器の名前を表示するだけで、どこにあるかは分かりません。近くのBluetooth機器を探すには、Bluetoothスキャナーアプリを使います。Bluetooth Finderは電波の届く範囲にある電源の入った機器を、信号強度・名前・メーカー・モデルつきで一覧表示し、選んだ機器までホット・コールドと距離パーセンテージで案内します。",
   "sections": [
     {
-      "title": "設定アプリのBluetooth画面でできること・できないこと",
+      "heading": "設定アプリのBluetooth画面でできること・できないこと",
       "paragraphs": [
         "「設定」→「Bluetooth」では、ペアリング済みの機器と、近くでペアリング待ちの機器の名前が表示されます。接続はできますが、信号の強さや距離は表示されず、すでに別の機器に接続中のものや、ペアリングモードでない機器は表示されないこともあります。",
         "Bluetoothスキャナーアプリは、機器が周囲に向けて出しているアドバタイズ信号を受信します。ペアリングしていない機器も含めて一覧にでき、信号強度（RSSI）から相対的な距離を判断できます。"
       ]
     },
     {
-      "title": "信号強度で距離を判断する仕組み",
+      "heading": "信号強度で距離を判断する仕組み",
       "paragraphs": [
         "Bluetooth信号は発信源から離れるほど弱くなります。アプリはリアルタイムの信号強度を距離パーセンテージとホット・コールドの段階に変換するので、専門知識がなくても近づいているかどうかが分かります。",
         "壁や人体、金属は信号を弱めるため、数値は多少揺れます。一歩ずつゆっくり動き、数値の傾向を見るのがコツです。BluetoothはGPSではないので地図上の点は示せませんが、屋内の10〜30メートルの範囲なら手の届く距離まで絞り込めます。"
       ]
     }
   ],
-  "steps_title": "Bluetooth Finderで近くのBluetooth機器を探す手順",
-  "steps": [
-    {
-      "title": "アプリを開いてBluetoothを許可",
-      "description": "Bluetooth Finderをインストールし、初回起動時にBluetoothへのアクセスを許可します。"
-    },
-    {
-      "title": "スキャンを開始",
-      "description": "スキャンボタンをタップすると、近くの電源の入ったBluetooth機器が信号強度順に表示されます。"
-    },
-    {
-      "title": "機器の詳細を確認",
-      "description": "機器をタップすると、名前・メーカー・モデル（取得できる場合）が表示され、どの機器か見分けられます。"
-    },
-    {
-      "title": "機器に近づく",
-      "description": "ホット・コールドと距離パーセンテージを見ながら動き、数値が上がる方向に進みます。"
-    },
-    {
-      "title": "場所を特定",
-      "description": "「ベリーホット」で90%を超えたら、機器は手の届く範囲にあります。"
-    }
-  ],
+  "steps": {
+    "heading": "Bluetooth Finderで近くのBluetooth機器を探す手順",
+    "items": [
+      {
+        "name": "アプリを開いてBluetoothを許可",
+        "text": "Bluetooth Finderをインストールし、初回起動時にBluetoothへのアクセスを許可します。"
+      },
+      {
+        "name": "スキャンを開始",
+        "text": "スキャンボタンをタップすると、近くの電源の入ったBluetooth機器が信号強度順に表示されます。"
+      },
+      {
+        "name": "機器の詳細を確認",
+        "text": "機器をタップすると、名前・メーカー・モデル（取得できる場合）が表示され、どの機器か見分けられます。"
+      },
+      {
+        "name": "機器に近づく",
+        "text": "ホット・コールドと距離パーセンテージを見ながら動き、数値が上がる方向に進みます。"
+      },
+      {
+        "name": "場所を特定",
+        "text": "「ベリーホット」で90%を超えたら、機器は手の届く範囲にあります。"
+      }
+    ]
+  },
   "tips": [
     "名前のない機器は、部屋を移動したときに数値がどう変わるかで見分けられます。",
     "周囲に機器が多い場所では、メーカーやモデルで絞り込みましょう。",
@@ -65,20 +70,13 @@
       "answer": "多くの機器はプライバシーのために名前を出さずにアドバタイズしています。メーカー表示や、移動したときの数値の変化で見分けましょう。"
     }
   ],
-  "cta_title": "iPhoneを、Bluetooth探知機に。",
-  "cta_text": "近くのBluetooth機器を一覧表示し、選んだ機器まで案内。App Storeで無料。",
+  "cta": {
+    "title": "iPhoneを、Bluetooth探知機に。",
+    "text": "近くのBluetooth機器を一覧表示し、選んだ機器まで案内。App Storeで無料。"
+  },
   "related": [
-    {
-      "url": "/jp/guides/find-lost-earbuds/",
-      "title": "ワイヤレスイヤホンを無くしたときの見つけ方"
-    },
-    {
-      "url": "/jp/guides/find-airpods-without-find-my/",
-      "title": "「探す」なしでAirPodsを探す方法"
-    },
-    {
-      "url": "/jp/guides/find-lost-smartwatch/",
-      "title": "なくしたスマートウォッチの探し方"
-    }
+    "find-lost-earbuds",
+    "find-airpods-without-find-my",
+    "find-lost-smartwatch"
   ]
 }

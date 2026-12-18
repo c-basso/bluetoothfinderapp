@@ -1,51 +1,56 @@
 {
   "priority": 1,
+  "ct": "g-aplost",
   "en_slug": "how-to-find-lost-airpods",
-  "breadcrumb": "AirPods bị mất",
-  "meta_title": "Cách tìm AirPods bị mất (có và không có ứng dụng Tìm)",
-  "meta_description": "Mất AirPods? Xem vị trí trong ứng dụng Tìm, rồi đi theo tín hiệu Bluetooth theo thời gian thực cho đến khi cầm được chúng – kể cả khi không có Tìm.",
+  "title": "Cách tìm AirPods bị mất (có và không có ứng dụng Tìm)",
+  "description": "Mất AirPods? Xem vị trí trong ứng dụng Tìm, rồi đi theo tín hiệu Bluetooth theo thời gian thực cho đến khi cầm được chúng – kể cả khi không có Tìm.",
   "keywords": "cách tìm airpods bị mất, tìm airpods, airpods thất lạc, airpods bị mất trong nhà, tìm airpods bằng iphone",
   "h1": "Cách tìm AirPods bị mất nhanh nhất",
+  "nav_label": "AirPods bị mất",
+  "card_title": "Cách tìm AirPods bị mất",
+  "card_summary": "Mọi cách thực sự hiệu quả: ứng dụng Tìm, phát âm thanh và đi theo tín hiệu Bluetooth khi ứng dụng Tìm không đủ.",
   "quick_answer": "Nếu đã bật Tìm, hãy mở ứng dụng Tìm trước: ứng dụng hiển thị AirPods trên bản đồ và phát âm thanh, miễn là chúng ở ngoài hộp và còn pin. Nếu không dùng được Tìm, chỉ thấy vị trí cũ hoặc âm thanh quá nhỏ, hãy dùng ứng dụng tìm Bluetooth: AirPods đang bật phát tín hiệu Bluetooth, và khi đi theo cường độ tín hiệu, bạn sẽ tới đúng chỗ của chúng.",
   "sections": [
     {
-      "title": "Bắt đầu với ứng dụng Tìm – và hiểu giới hạn của nó",
+      "heading": "Bắt đầu với ứng dụng Tìm – và hiểu giới hạn của nó",
       "paragraphs": [
         "Với AirPods đã ghép đôi với iPhone, bước đầu tiên là ứng dụng Tìm của Apple: Tìm > Thiết bị > AirPods của bạn, xem bản đồ và chạm Phát âm thanh nếu chúng ở gần. AirPods Pro 2 và đời mới hơn còn có Tìm ở gần với mũi tên chỉ hướng.",
         "Có ba trường hợp thường gặp mà Tìm không giúp được. Vị trí trên bản đồ thường chỉ chính xác tới mức tòa nhà – không cho biết nằm dưới chiếc gối nào. Âm thanh nhỏ và không phát được khi AirPods nằm trong hộp. Còn nếu AirPods chưa từng được thêm vào Tìm, đang liên kết với Tài khoản Apple khác (mua lại) hoặc hiện Ngoại tuyến, ứng dụng đành chịu."
       ]
     },
     {
-      "title": "Vì sao tín hiệu Bluetooth tìm được thứ Tìm không thấy",
+      "heading": "Vì sao tín hiệu Bluetooth tìm được thứ Tìm không thấy",
       "paragraphs": [
         "Khi AirPods ở ngoài hộp và còn pin, mỗi bên tai nghe đều phát tín hiệu Bluetooth Low Energy. Trong nhà, tín hiệu đi được khoảng 10–30 mét và mạnh lên rõ rệt khi bạn lại gần.",
         "Ứng dụng tìm Bluetooth đọc tín hiệu này trực tiếp – không cần Tài khoản Apple, không cần cài đặt và không cần mạng Tìm. Vì vậy đây là công cụ lý tưởng cho 30 mét cuối cùng: Tìm đưa bạn tới đúng phòng, tín hiệu đưa bạn tới đúng chiếc gối."
       ]
     }
   ],
-  "steps_title": "Cách tìm AirPods bằng Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Tải và mở ứng dụng",
-      "description": "Cài Bluetooth Finder từ App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên) và cho phép truy cập Bluetooth khi ứng dụng yêu cầu."
-    },
-    {
-      "title": "Quét thiết bị ở gần",
-      "description": "Bắt đầu quét. Mọi thiết bị Bluetooth đang bật trong phạm vi hiện ra kèm cường độ tín hiệu theo thời gian thực – tìm AirPods của bạn theo tên."
-    },
-    {
-      "title": "Chọn AirPods của bạn",
-      "description": "Chạm vào AirPods trong danh sách. Nếu không có tên, hãy xem trong thông tin thiết bị nhà sản xuất có phải Apple không."
-    },
-    {
-      "title": "Đi chậm quanh phòng",
-      "description": "Đi qua những phòng bạn dùng AirPods lần cuối. Chỉ báo chuyển từ lạnh sang ấm rồi nóng khi tín hiệu mạnh lên."
-    },
-    {
-      "title": "Nhặt lên khi hiện „rất nóng”",
-      "description": "Khi ứng dụng hiện „rất nóng” và phần trăm khoảng cách gần vượt 90%, AirPods nằm trong tầm tay: xem dưới gối, trong túi, túi xách và dưới đồ đạc."
-    }
-  ],
+  "steps": {
+    "heading": "Cách tìm AirPods bằng Bluetooth Finder",
+    "items": [
+      {
+        "name": "Tải và mở ứng dụng",
+        "text": "Cài Bluetooth Finder từ App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên) và cho phép truy cập Bluetooth khi ứng dụng yêu cầu."
+      },
+      {
+        "name": "Quét thiết bị ở gần",
+        "text": "Bắt đầu quét. Mọi thiết bị Bluetooth đang bật trong phạm vi hiện ra kèm cường độ tín hiệu theo thời gian thực – tìm AirPods của bạn theo tên."
+      },
+      {
+        "name": "Chọn AirPods của bạn",
+        "text": "Chạm vào AirPods trong danh sách. Nếu không có tên, hãy xem trong thông tin thiết bị nhà sản xuất có phải Apple không."
+      },
+      {
+        "name": "Đi chậm quanh phòng",
+        "text": "Đi qua những phòng bạn dùng AirPods lần cuối. Chỉ báo chuyển từ lạnh sang ấm rồi nóng khi tín hiệu mạnh lên."
+      },
+      {
+        "name": "Nhặt lên khi hiện „rất nóng”",
+        "text": "Khi ứng dụng hiện „rất nóng” và phần trăm khoảng cách gần vượt 90%, AirPods nằm trong tầm tay: xem dưới gối, trong túi, túi xách và dưới đồ đạc."
+      }
+    ]
+  },
   "tips": [
     "Tìm từng phòng, ghi nhớ phần trăm cao nhất của mỗi phòng và tập trung vào phòng tốt nhất.",
     "Cầm iPhone ở nhiều độ cao khác nhau: tín hiệu mạnh nhất khi không có gì chắn giữa bạn và thiết bị.",
@@ -66,20 +71,13 @@
       "answer": "Có. AirPods hết sạch pin không phát gì nữa, và không ứng dụng nào – kể cả Tìm – có thể thấy chúng theo thời gian thực. Nếu pin có thể đã hết, hãy tìm quanh vị trí cuối cùng trong Tìm và thỉnh thoảng quét lại."
     }
   ],
-  "cta_title": "AirPods của bạn có lẽ đang ở trong phạm vi",
-  "cta_text": "Quét rồi đi theo chỉ dẫn nóng–lạnh cho đến khi nhìn thấy chúng. Miễn phí, không cần cài đặt.",
+  "cta": {
+    "title": "AirPods của bạn có lẽ đang ở trong phạm vi",
+    "text": "Quét rồi đi theo chỉ dẫn nóng–lạnh cho đến khi nhìn thấy chúng. Miễn phí, không cần cài đặt."
+  },
   "related": [
-    {
-      "url": "/vi/huong-dan/tim-airpods-khong-can-ung-dung-tim/",
-      "title": "Tìm AirPods không cần ứng dụng Tìm"
-    },
-    {
-      "url": "/vi/huong-dan/mat-mot-ben-tai-nghe-airpods/",
-      "title": "Mất 1 bên tai nghe AirPods"
-    },
-    {
-      "url": "/vi/huong-dan/tim-airpods-het-pin/",
-      "title": "AirPods hết pin hoặc đã tắt"
-    }
+    "tim-airpods-khong-can-ung-dung-tim",
+    "mat-mot-ben-tai-nghe-airpods",
+    "tim-airpods-het-pin"
   ]
 }

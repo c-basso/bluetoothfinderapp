@@ -1,51 +1,56 @@
 {
   "priority": 3,
+  "ct": "g-ap1",
   "en_slug": "find-one-lost-airpod",
-  "breadcrumb": "Um lado do AirPods",
-  "meta_title": "Perdi um lado do AirPods: como encontrar",
-  "meta_description": "Perdeu um lado do AirPods? Cada lado transmite o próprio sinal Bluetooth. Veja como achar o AirPod esquerdo ou direito com o iPhone, passo a passo.",
+  "title": "Perdi um lado do AirPods: como encontrar",
+  "description": "Perdeu um lado do AirPods? Cada lado transmite o próprio sinal Bluetooth. Veja como achar o AirPod esquerdo ou direito com o iPhone, passo a passo.",
   "keywords": "perdi um lado do airpods, como encontrar um lado do airpods, airpod esquerdo perdido, airpod direito perdido, perdi só um airpod, um lado do fone perdido",
   "h1": "Perdi um lado do AirPods – como encontrar",
+  "nav_label": "Um lado do AirPods",
+  "card_title": "Perdi um lado do AirPods",
+  "card_summary": "Um lado sozinho é minúsculo e silencioso – mas continua transmitindo Bluetooth. Veja como achar.",
   "quick_answer": "Cada lado do AirPods transmite o próprio sinal Bluetooth enquanto está fora do estojo e com bateria. Guarde o outro lado no estojo e feche a tampa para ele não atrapalhar, depois faça a varredura com o Localizar Bluetooth Perdido e siga a indicação quente e frio – a porcentagem de proximidade dispara quando você está bem perto do lado perdido.",
   "sections": [
     {
-      "title": "O que o app Buscar faz com um lado só",
+      "heading": "O que o app Buscar faz com um lado só",
       "paragraphs": [
         "No app Buscar dá para reproduzir um som só no lado esquerdo ou só no direito – é um bom primeiro passo se os AirPods estão vinculados à sua Conta Apple e o lado tem bateria.",
         "Mas o som é baixo, e um lado sozinho se esconde fácil na fresta do sofá, no bolso do casaco ou na roupa de cama, onde você não escuta. O mapa mostra no máximo o prédio. É aí que entra o sinal Bluetooth, que o AirPod transmite mesmo sem fazer barulho."
       ]
     },
     {
-      "title": "Por que o outro lado deve ficar no estojo",
+      "heading": "Por que o outro lado deve ficar no estojo",
       "paragraphs": [
         "Os dois lados transmitem com o mesmo nome. Se o outro estiver do seu lado, o app pode mostrar o sinal forte dele em vez do que você procura.",
         "Coloque o lado que você tem no estojo e feche a tampa – AirPods no estojo fechado param de transmitir. Assim, só o lado perdido fica na lista, e cada mudança na porcentagem é dele."
       ]
     }
   ],
-  "steps_title": "Como encontrar um lado do AirPods com o Localizar Bluetooth Perdido",
-  "steps": [
-    {
-      "title": "Guarde o outro lado no estojo",
-      "description": "Coloque o AirPod que você tem no estojo e feche a tampa, para só o sinal do perdido ficar na lista."
-    },
-    {
-      "title": "Abra o Localizar Bluetooth Perdido",
-      "description": "Baixe o app na App Store (grátis, 24,2 MB, iOS 17.1+) e inicie a varredura onde você estava com o fone por último."
-    },
-    {
-      "title": "Escolha os AirPods na lista",
-      "description": "O lado perdido aparece com o nome dos seus AirPods ou com a Apple como fabricante."
-    },
-    {
-      "title": "Reduza a área aos poucos",
-      "description": "Ande devagar, parando a cada poucos passos. Vá para onde o indicador passa de morno para quente."
-    },
-    {
-      "title": "Procure rente ao chão no “muito quente”",
-      "description": "Acima de 90%, o AirPod está ao alcance da mão – confira frestas do sofá, embaixo da cama, bolsos e capuz do casaco."
-    }
-  ],
+  "steps": {
+    "heading": "Como encontrar um lado do AirPods com o Localizar Bluetooth Perdido",
+    "items": [
+      {
+        "name": "Guarde o outro lado no estojo",
+        "text": "Coloque o AirPod que você tem no estojo e feche a tampa, para só o sinal do perdido ficar na lista."
+      },
+      {
+        "name": "Abra o Localizar Bluetooth Perdido",
+        "text": "Baixe o app na App Store (grátis, 24,2 MB, iOS 17.1+) e inicie a varredura onde você estava com o fone por último."
+      },
+      {
+        "name": "Escolha os AirPods na lista",
+        "text": "O lado perdido aparece com o nome dos seus AirPods ou com a Apple como fabricante."
+      },
+      {
+        "name": "Reduza a área aos poucos",
+        "text": "Ande devagar, parando a cada poucos passos. Vá para onde o indicador passa de morno para quente."
+      },
+      {
+        "name": "Procure rente ao chão no “muito quente”",
+        "text": "Acima de 90%, o AirPod está ao alcance da mão – confira frestas do sofá, embaixo da cama, bolsos e capuz do casaco."
+      }
+    ]
+  },
   "tips": [
     "Um AirPod no chão ou no sofá tem sinal mais fraco – abaixe o iPhone quando a porcentagem parar de subir.",
     "Procure logo: um lado sozinho tem bateria pequena e para de transmitir depois de algumas horas.",
@@ -66,20 +71,13 @@
       "answer": "Um AirPod descarregado não transmite e não dá para localizar ao vivo. Procure ao redor da última localização conhecida no app Buscar e repita a varredura de vez em quando."
     }
   ],
-  "cta_title": "Fone pequeno, pista forte",
-  "cta_text": "Faça a varredura e deixe a porcentagem de proximidade levar você até o lado perdido. Grátis, sem configurar.",
+  "cta": {
+    "title": "Fone pequeno, pista forte",
+    "text": "Faça a varredura e deixe a porcentagem de proximidade levar você até o lado perdido. Grátis, sem configurar."
+  },
   "related": [
-    {
-      "url": "/pt/guias/como-encontrar-airpods-perdidos/",
-      "title": "Como encontrar AirPods perdidos"
-    },
-    {
-      "url": "/pt/guias/encontrar-airpods-descarregado/",
-      "title": "AirPods descarregado ou desligado"
-    },
-    {
-      "url": "/pt/guias/encontrar-estojo-airpods-perdido/",
-      "title": "Estojo do AirPods perdido"
-    }
+    "como-encontrar-airpods-perdidos",
+    "encontrar-airpods-descarregado",
+    "encontrar-estojo-airpods-perdido"
   ]
 }

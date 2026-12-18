@@ -1,51 +1,56 @@
 {
   "priority": 10,
+  "ct": "g-apcase",
   "en_slug": "find-lost-airpods-case",
-  "breadcrumb": "AirPods kutusu",
-  "meta_title": "AirPods kutusu kayboldu: nasıl bulunur? Dürüst cevap",
-  "meta_description": "AirPods kutusunu mu kaybettiniz? Ne zaman bulunabilir, ne zaman bulunamaz ve ne yapmalı – Bul uygulaması ve iPhone'da Bluetooth tarayıcıyla.",
+  "title": "AirPods kutusu kayboldu: nasıl bulunur? Dürüst cevap",
+  "description": "AirPods kutusunu mu kaybettiniz? Ne zaman bulunabilir, ne zaman bulunamaz ve ne yapmalı – Bul uygulaması ve iPhone'da Bluetooth tarayıcıyla.",
   "keywords": "airpods kutusu kayboldu, kaybolan airpods kutusu nasıl bulunur, airpods şarj kutusu bulma, airpods pro kutusu kayboldu, airpods kutusunu kaybettim",
   "h1": "AirPods kutusu kayboldu – nasıl bulunur",
+  "nav_label": "AirPods kutusu",
+  "card_title": "AirPods kutusu kayboldu",
+  "card_summary": "Şarj kutusu hakkında dürüst cevap: ne zaman bulunabilir, ne zaman bulunamaz ve o zaman ne yapmalı.",
   "quick_answer": "Modele ve içinde ne olduğuna bağlı. AirPods Pro 2 ve daha yeni modellerin şarj kutusunun kendi hoparlörü vardır ve Bul uygulamasında bulunabilir. İçinde kulaklık olan kapalı kutu genellikle hiçbir şey yaymaz; boş standart kutunun da etkin vericisi yoktur. Kapak açıksa ya da kulaklıklar yakındaysa Bluetooth Finder AirPods'u algılar ve sizi kutuya götürür.",
   "sections": [
     {
-      "title": "Hangi kutular bulunabilir",
+      "heading": "Hangi kutular bulunabilir",
       "paragraphs": [
         "AirPods Pro 2, aktif gürültü engellemeli AirPods 4 ve daha yeni modellerin şarj kutusunda kendi Bul ağı modülü ve hoparlörü vardır: Bul uygulamasında haritada ayrı görünür ve ses çaldırabilirsiniz. Bu modellerden birine sahipseniz en iyi yol budur.",
         "Eski kutular (AirPods 1–3, 1. nesil AirPods Pro) kendi başına yayın yapmaz. Yerleri yalnızca dolaylı olarak bulunabilir – içindeyken ve kapak açıkken kulaklıklar aracılığıyla ya da kutunun iPhone'a son bağlandığı son konumla."
       ]
     },
     {
-      "title": "Bluetooth tarayıcı ne zaman işe yarar",
+      "heading": "Bluetooth tarayıcı ne zaman işe yarar",
       "paragraphs": [
         "Kutu açıkken AirPods uyanır ve Bluetooth sinyali yayar – o zaman Bluetooth Finder onları algılar ve siz sıcak–soğuk yönlendirmesiyle kutuya ulaşırsınız. Kulaklıklar kutudan düşüp yakında duruyorsa da aynısı geçerlidir.",
         "Dürüst olmak gerekirse: içinde kulaklık olan kapalı kutu ya da boş eski kutu, hiçbir tarayıcının göremeyeceği bir şeydir. O zaman Bul'daki son konum ve yerinde düzenli arama yardımcı olur."
       ]
     }
   ],
-  "steps_title": "Bluetooth Finder ile AirPods kutusunu arama",
-  "steps": [
-    {
-      "title": "Bul uygulamasına bakın",
-      "description": "Bul > Aygıtlar: AirPods Pro 2 ve daha yeni modellerde kutu ayrı görünür – kutuda ses çalın."
-    },
-    {
-      "title": "Bluetooth Finder'ı yükleyin",
-      "description": "Uygulamayı App Store'dan indirin (ücretsiz, 24,2 MB, iOS 17.1+)."
-    },
-    {
-      "title": "Taramayı başlatın",
-      "description": "AirPods açık kutudaysa ya da kutunun yanındaysa listede üretici olarak Apple ile görünür."
-    },
-    {
-      "title": "Sıcak–soğuk yönlendirmesini izleyin",
-      "description": "AirPods'u seçin ve göstergenin soğuktan sıcağa döndüğü yöne gidin."
-    },
-    {
-      "title": "Hiçbir şey görünmüyorsa düzenli arayın",
-      "description": "Son konumdan başlayın: çantalar, mont cepleri, araba, koltuk araları – ve ara ara yeniden tarayın."
-    }
-  ],
+  "steps": {
+    "heading": "Bluetooth Finder ile AirPods kutusunu arama",
+    "items": [
+      {
+        "name": "Bul uygulamasına bakın",
+        "text": "Bul > Aygıtlar: AirPods Pro 2 ve daha yeni modellerde kutu ayrı görünür – kutuda ses çalın."
+      },
+      {
+        "name": "Bluetooth Finder'ı yükleyin",
+        "text": "Uygulamayı App Store'dan indirin (ücretsiz, 24,2 MB, iOS 17.1+)."
+      },
+      {
+        "name": "Taramayı başlatın",
+        "text": "AirPods açık kutudaysa ya da kutunun yanındaysa listede üretici olarak Apple ile görünür."
+      },
+      {
+        "name": "Sıcak–soğuk yönlendirmesini izleyin",
+        "text": "AirPods'u seçin ve göstergenin soğuktan sıcağa döndüğü yöne gidin."
+      },
+      {
+        "name": "Hiçbir şey görünmüyorsa düzenli arayın",
+        "text": "Son konumdan başlayın: çantalar, mont cepleri, araba, koltuk araları – ve ara ara yeniden tarayın."
+      }
+    ]
+  },
   "tips": [
     "Kutu çoğu zaman mont ya da çantayla birlikte kaybolur – iç cepler dahil tüm ceplere bakın.",
     "Kulaklıklar sizdeyse ve yalnızca kutuyu kaybettiyseniz Apple yalnızca kutuyu ücretli olarak değiştirir.",
@@ -66,20 +71,13 @@
       "answer": "Evet, Apple çoğu AirPods modeli için kaybolan şarj kutusunu ücretli olarak değiştirir."
     }
   ],
-  "cta_title": "Kulaklıklar kutunun yanında mı? Bulursunuz",
-  "cta_text": "Çevrenizi tarayın – AirPods yayın yapıyorsa sizi kutuya götürür. Ücretsiz, kurulum yok.",
+  "cta": {
+    "title": "Kulaklıklar kutunun yanında mı? Bulursunuz",
+    "text": "Çevrenizi tarayın – AirPods yayın yapıyorsa sizi kutuya götürür. Ücretsiz, kurulum yok."
+  },
   "related": [
-    {
-      "url": "/tr/rehberler/kaybolan-airpods-nasil-bulunur/",
-      "title": "Kaybolan AirPods nasıl bulunur"
-    },
-    {
-      "url": "/tr/rehberler/sarji-biten-airpods-bulma/",
-      "title": "Şarjı biten veya kapalı AirPods"
-    },
-    {
-      "url": "/tr/rehberler/airpods-tek-tarafi-kayboldu/",
-      "title": "AirPods'un tek tarafı kayboldu"
-    }
+    "kaybolan-airpods-nasil-bulunur",
+    "sarji-biten-airpods-bulma",
+    "airpods-tek-tarafi-kayboldu"
   ]
 }

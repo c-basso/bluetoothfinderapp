@@ -1,15 +1,18 @@
 {
   "priority": 2,
+  "ct": "g-apnofm",
   "en_slug": "find-airpods-without-find-my",
-  "breadcrumb": "AirPods zonder Zoek mijn",
-  "meta_title": "AirPods vinden zonder Zoek mijn of iCloud – zo werkt het",
-  "meta_description": "Zoek mijn nooit aangezet, tweedehands AirPods of geen toegang tot iCloud? Zo spoor je AirPods toch op via hun bluetooth-signaal, met je iPhone.",
+  "title": "AirPods vinden zonder Zoek mijn of iCloud – zo werkt het",
+  "description": "Zoek mijn nooit aangezet, tweedehands AirPods of geen toegang tot iCloud? Zo spoor je AirPods toch op via hun bluetooth-signaal, met je iPhone.",
   "keywords": "airpods zoeken zonder zoek mijn, airpods vinden zonder zoek mijn, airpods vinden zonder icloud, tweedehands airpods vinden, airpods offline vinden, airpods zonder apple account vinden",
   "h1": "AirPods vinden zonder Zoek mijn: zo gaat het",
+  "nav_label": "AirPods zonder Zoek mijn",
+  "card_title": "AirPods vinden zonder Zoek mijn",
+  "card_summary": "Geen iCloud, tweedehands AirPods of Zoek mijn nooit aangezet? Je kunt ze toch opsporen via hun bluetooth-signaal.",
   "quick_answer": "Je kunt verloren AirPods zonder Zoek mijn vinden door hun bluetooth-signaal te volgen. Zolang ze buiten de case zijn en batterij hebben, zenden ze bluetooth low energy-signalen uit met een bereik van zo’n 10–30 meter binnenshuis. Een bluetooth finder-app op je iPhone leest de live signaalsterkte en brengt je naar de oortjes – zonder iCloud, zonder Apple Account en zonder dat Zoek mijn ooit is ingesteld.",
   "sections": [
     {
-      "title": "Waarom Zoek mijn vaak geen optie is",
+      "heading": "Waarom Zoek mijn vaak geen optie is",
       "paragraphs": [
         "Zoek mijn werkt alleen met AirPods die vóór het kwijtraken aan je Apple Account gekoppeld waren. Daardoor staan veel mensen zonder officiële oplossing:"
       ],
@@ -22,36 +25,38 @@
       ]
     },
     {
-      "title": "Het signaal is er nog – je hebt alleen een ontvanger nodig",
+      "heading": "Het signaal is er nog – je hebt alleen een ontvanger nodig",
       "paragraphs": [
         "Geen van deze situaties houdt AirPods tegen om uit te zenden. Het bluetooth-signaal maakt AirPods vindbaar, en het is niet afhankelijk van het netwerk van Apple. Zolang een oortje buiten de case is en batterij heeft, meldt het zich meerdere keren per seconde.",
         "Een bluetooth finder-app maakt van je iPhone de ontvanger van die meldingen. De signaalsterkte (RSSI) stijgt betrouwbaar naarmate je dichterbij komt – de app vertelt je dus met warm en koud of elke stap je dichterbij brengt of niet."
       ]
     }
   ],
-  "steps_title": "Zo vind je AirPods zonder Zoek mijn",
-  "steps": [
-    {
-      "title": "Installeer Bluetooth Apparaat Zoeker",
-      "description": "Gratis in de App Store, 24,2 MB, iOS 17.1+. Geen account, geen inloggen – de app werkt alleen met de live bluetooth-scan."
-    },
-    {
-      "title": "Scan waar je ze het laatst had",
-      "description": "Begin in de meest waarschijnlijke kamer. De scan toont alle ingeschakelde bluetooth-apparaten binnen bereik met hun signaalsterkte."
-    },
-    {
-      "title": "Herken je AirPods in de lijst",
-      "description": "Let op de naam of op Apple als fabrikant in de apparaatgegevens. Apple-apparaten zonder naam met een stabiel signaal zijn goede kandidaten."
-    },
-    {
-      "title": "Volg de warm-koudindicator",
-      "description": "Kies het apparaat en loop langzaam rond. Koud betekent: ergens anders zoeken; Heet betekent: je komt dichterbij; het percentage bevestigt de richting."
-    },
-    {
-      "title": "Doorzoek de hete plek",
-      "description": "Bij Extra heet / boven de 90 % blijf je staan en zoek je binnen een meter: onder kussens, in jaszakken, tussen autostoelen, in tassen."
-    }
-  ],
+  "steps": {
+    "heading": "Zo vind je AirPods zonder Zoek mijn",
+    "items": [
+      {
+        "name": "Installeer Bluetooth Apparaat Zoeker",
+        "text": "Gratis in de App Store, 24,2 MB, iOS 17.1+. Geen account, geen inloggen – de app werkt alleen met de live bluetooth-scan."
+      },
+      {
+        "name": "Scan waar je ze het laatst had",
+        "text": "Begin in de meest waarschijnlijke kamer. De scan toont alle ingeschakelde bluetooth-apparaten binnen bereik met hun signaalsterkte."
+      },
+      {
+        "name": "Herken je AirPods in de lijst",
+        "text": "Let op de naam of op Apple als fabrikant in de apparaatgegevens. Apple-apparaten zonder naam met een stabiel signaal zijn goede kandidaten."
+      },
+      {
+        "name": "Volg de warm-koudindicator",
+        "text": "Kies het apparaat en loop langzaam rond. Koud betekent: ergens anders zoeken; Heet betekent: je komt dichterbij; het percentage bevestigt de richting."
+      },
+      {
+        "name": "Doorzoek de hete plek",
+        "text": "Bij Extra heet / boven de 90 % blijf je staan en zoek je binnen een meter: onder kussens, in jaszakken, tussen autostoelen, in tassen."
+      }
+    ]
+  },
   "tips": [
     "Zet muziek of andere bluetooth-apparaten in de buurt even uit, zodat de lijst overzichtelijker wordt.",
     "Tweedehands AirPods gekocht? Je kunt ze fysiek terugvinden, maar voor Zoek mijn moet de vorige eigenaar ze eerst uit zijn account verwijderen.",
@@ -71,20 +76,13 @@
       "answer": "Niet betrouwbaar. In een gesloten case gaan AirPods in slaapstand en zenden ze niet meer uit. Is de hele case weg, lees dan onze gids over de AirPods-case."
     }
   ],
-  "cta_title": "Geen Zoek mijn? Dan nog steeds een signaal",
-  "cta_text": "Bluetooth Apparaat Zoeker leest het signaal van je AirPods rechtstreeks. Geen account, geen instellingen.",
+  "cta": {
+    "title": "Geen Zoek mijn? Dan nog steeds een signaal",
+    "text": "Bluetooth Apparaat Zoeker leest het signaal van je AirPods rechtstreeks. Geen account, geen instellingen."
+  },
   "related": [
-    {
-      "url": "/nl/gidsen/airpods-kwijt-terugvinden/",
-      "title": "AirPods kwijt? Zo vind je ze terug"
-    },
-    {
-      "url": "/nl/gidsen/airpods-case-kwijt/",
-      "title": "AirPods-case kwijt"
-    },
-    {
-      "url": "/nl/gidsen/bluetooth-oortjes-kwijt/",
-      "title": "Bluetooth-oortjes kwijt"
-    }
+    "airpods-kwijt-terugvinden",
+    "airpods-case-kwijt",
+    "bluetooth-oortjes-kwijt"
   ]
 }

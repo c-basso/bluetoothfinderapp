@@ -1,51 +1,56 @@
 {
   "priority": 7,
+  "ct": "g-watch",
   "en_slug": "find-lost-smartwatch",
-  "breadcrumb": "Đồng hồ thông minh",
-  "meta_title": "Đồng hồ thông minh hoặc Mi Band bị mất: cách tìm",
-  "meta_description": "Mất đồng hồ thông minh, Mi Band, Huawei hay Garmin? Đây là cách tìm bằng iPhone trong nhà, trên xe hoặc trong túi tập gym qua tín hiệu Bluetooth.",
+  "title": "Đồng hồ thông minh hoặc Mi Band bị mất: cách tìm",
+  "description": "Mất đồng hồ thông minh, Mi Band, Huawei hay Garmin? Đây là cách tìm bằng iPhone trong nhà, trên xe hoặc trong túi tập gym qua tín hiệu Bluetooth.",
   "keywords": "đồng hồ thông minh bị mất, tìm đồng hồ thông minh, mi band bị mất, tìm mi band, vòng đeo tay thông minh bị mất, đồng hồ garmin bị mất",
   "h1": "Cách tìm đồng hồ thông minh hoặc vòng đeo tay bị mất",
+  "nav_label": "Đồng hồ thông minh",
+  "card_title": "Đồng hồ thông minh hoặc Mi Band bị mất",
+  "card_summary": "Mi Band, Huawei, Garmin hay Apple Watch: tìm trong nhà hoặc trong túi tập gym qua tín hiệu Bluetooth.",
   "quick_answer": "Đồng hồ thông minh và vòng đeo tay phát Bluetooth gần như liên tục để đồng bộ với điện thoại – nên rất dễ phát hiện. Quét xung quanh bằng Bluetooth Finder, chọn đồng hồ theo tên hoặc nhà sản xuất (Xiaomi, Huawei, Garmin, Amazfit) và đi theo chỉ dẫn nóng–lạnh tới tín hiệu mạnh nhất.",
   "sections": [
     {
-      "title": "Ứng dụng của nhà sản xuất làm được gì",
+      "heading": "Ứng dụng của nhà sản xuất làm được gì",
       "paragraphs": [
         "Apple Watch có thể tìm trong ứng dụng Tìm, Galaxy Watch trong SmartThings Find. Mi Band, Huawei, Garmin hay Amazfit thường chỉ có chức năng „tìm vòng đeo” để làm nó rung – nhưng chỉ khi còn kết nối với điện thoại, và tiếng rung rất khó nghe khi nằm dưới gối.",
         "Nếu vòng đeo đã mất kết nối, ứng dụng của nhà sản xuất không giúp được nữa. Nhưng tín hiệu Bluetooth mà đồng hồ vẫn tiếp tục phát thì vẫn đọc được."
       ]
     },
     {
-      "title": "Vì sao đồng hồ dễ tìm qua tín hiệu",
+      "heading": "Vì sao đồng hồ dễ tìm qua tín hiệu",
       "paragraphs": [
         "Thiết bị đeo phát tín hiệu thường xuyên và đều đặn vì luôn cố gửi số bước, nhịp tim và thông báo. Trong Bluetooth Finder, chúng thường hiện tên đầy đủ, ví dụ „Xiaomi Smart Band 8” hoặc „HUAWEI WATCH FIT”.",
         "Pin của chúng dùng được nhiều ngày, nên kể cả đồng hồ mất từ hôm qua thường vẫn đang phát tín hiệu. Điều đó cho bạn nhiều thời gian hơn so với tai nghe."
       ]
     }
   ],
-  "steps_title": "Cách tìm đồng hồ thông minh bằng Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Cài đặt Bluetooth Finder",
-      "description": "Tải ứng dụng trên App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên)."
-    },
-    {
-      "title": "Ngắt kết nối ứng dụng đồng hồ",
-      "description": "Tạm tắt đồng bộ hoặc Bluetooth trong ứng dụng đồng hồ – đồng hồ không kết nối phát tín hiệu dày hơn và dễ tìm hơn."
-    },
-    {
-      "title": "Bắt đầu quét",
-      "description": "Tìm tên mẫu hoặc nhà sản xuất: Xiaomi, Huawei, Garmin, Amazfit."
-    },
-    {
-      "title": "Đi theo chỉ dẫn nóng–lạnh",
-      "description": "Đi từ phòng này sang phòng khác và theo dõi phần trăm khoảng cách gần. Chọn phòng có giá trị cao nhất."
-    },
-    {
-      "title": "Tìm quanh khi hiện „rất nóng”",
-      "description": "Xem túi tập gym, túi áo, chăn gối, phòng tắm và chỗ bạn tháo đồng hồ ra sạc."
-    }
-  ],
+  "steps": {
+    "heading": "Cách tìm đồng hồ thông minh bằng Bluetooth Finder",
+    "items": [
+      {
+        "name": "Cài đặt Bluetooth Finder",
+        "text": "Tải ứng dụng trên App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên)."
+      },
+      {
+        "name": "Ngắt kết nối ứng dụng đồng hồ",
+        "text": "Tạm tắt đồng bộ hoặc Bluetooth trong ứng dụng đồng hồ – đồng hồ không kết nối phát tín hiệu dày hơn và dễ tìm hơn."
+      },
+      {
+        "name": "Bắt đầu quét",
+        "text": "Tìm tên mẫu hoặc nhà sản xuất: Xiaomi, Huawei, Garmin, Amazfit."
+      },
+      {
+        "name": "Đi theo chỉ dẫn nóng–lạnh",
+        "text": "Đi từ phòng này sang phòng khác và theo dõi phần trăm khoảng cách gần. Chọn phòng có giá trị cao nhất."
+      },
+      {
+        "name": "Tìm quanh khi hiện „rất nóng”",
+        "text": "Xem túi tập gym, túi áo, chăn gối, phòng tắm và chỗ bạn tháo đồng hồ ra sạc."
+      }
+    ]
+  },
   "tips": [
     "Đồng hồ hay bị bỏ quên trong phòng tắm, cạnh bồn rửa và trên tủ đầu giường – hãy bắt đầu từ đó.",
     "Nếu là Apple Watch, hãy dùng Tìm > Thiết bị > Phát âm thanh trước.",
@@ -66,20 +71,13 @@
       "answer": "Thường là cho đến khi hết pin – từ một ngày đến vài tuần, tùy mẫu. Vòng đeo tay thông minh thường dùng lâu hơn đồng hồ thông minh màn hình lớn."
     }
   ],
-  "cta_title": "Đồng hồ của bạn vẫn đang phát tín hiệu",
-  "cta_text": "Quét xung quanh và đi theo tín hiệu tới đồng hồ hoặc vòng đeo tay. Miễn phí, không cần cài đặt.",
+  "cta": {
+    "title": "Đồng hồ của bạn vẫn đang phát tín hiệu",
+    "text": "Quét xung quanh và đi theo tín hiệu tới đồng hồ hoặc vòng đeo tay. Miễn phí, không cần cài đặt."
+  },
   "related": [
-    {
-      "url": "/vi/huong-dan/quet-bluetooth-iphone/",
-      "title": "Quét Bluetooth trên iPhone"
-    },
-    {
-      "url": "/vi/huong-dan/tim-tai-nghe-khong-day-bi-mat/",
-      "title": "Tai nghe không dây bị mất"
-    },
-    {
-      "url": "/vi/huong-dan/tim-loa-bluetooth-bi-mat/",
-      "title": "Loa Bluetooth bị mất"
-    }
+    "quet-bluetooth-iphone",
+    "tim-tai-nghe-khong-day-bi-mat",
+    "tim-loa-bluetooth-bi-mat"
   ]
 }

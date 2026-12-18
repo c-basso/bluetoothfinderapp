@@ -1,51 +1,56 @@
 {
   "priority": 6,
+  "ct": "g-earbuds",
   "en_slug": "find-lost-earbuds",
-  "breadcrumb": "Zgubione słuchawki douszne",
-  "meta_title": "Zgubione słuchawki douszne Bluetooth – jak je znaleźć",
-  "meta_description": "Zgubione słuchawki douszne Galaxy Buds, Xiaomi, JBL lub AirPods? Tak znajdziesz je iPhone’em po sygnale Bluetooth – jedna metoda dla każdej marki.",
+  "title": "Zgubione słuchawki douszne Bluetooth – jak je znaleźć",
+  "description": "Zgubione słuchawki douszne Galaxy Buds, Xiaomi, JBL lub AirPods? Tak znajdziesz je iPhone’em po sygnale Bluetooth – jedna metoda dla każdej marki.",
   "keywords": "zgubione słuchawki douszne, zgubione słuchawki douszne bluetooth, jak znaleźć słuchawki douszne, zgubione słuchawki dokanałowe, zgubione galaxy buds, zgubione słuchawki xiaomi, zgubiona słuchawka bezprzewodowa",
   "h1": "Zgubione słuchawki douszne – jak je znaleźć",
+  "nav_label": "Zgubione słuchawki douszne",
+  "card_title": "Zgubione słuchawki douszne",
+  "card_summary": "Galaxy Buds, Xiaomi, JBL czy każda inna marka: jedna metoda znajdzie je wszystkie, o ile są włączone.",
   "quick_answer": "Włączone słuchawki douszne poza etui nadają sygnał Bluetooth, dopóki mają baterię – niezależnie od marki. Zeskanuj okolicę aplikacją Bluetooth Finder, wybierz słuchawki po nazwie lub producencie i idź za wskazówkami gorąco–zimno. Gdy procent bliskości przekroczy 90%, słuchawki są w zasięgu ręki.",
   "sections": [
     {
-      "title": "Jedna metoda dla każdej marki",
+      "heading": "Jedna metoda dla każdej marki",
       "paragraphs": [
         "Galaxy Buds można szukać w aplikacji SmartThings Find, AirPods w aplikacji Znajdź, a wiele innych marek ma własne aplikacje – ale tylko jeśli używasz telefonu tego samego producenta i wcześniej wszystko skonfigurowałeś. Z iPhone’em i słuchawkami Samsunga, Xiaomi czy JBL zwykle zostajesz bez narzędzia.",
         "Sygnał Bluetooth jest wspólny dla wszystkich. Każde słuchawki douszne nadają go w ten sam sposób, więc Bluetooth Finder działa z Galaxy Buds, Redmi Buds, JBL Tune, Sony WF, Jabra, Soundcore i AirPods tak samo."
       ]
     },
     {
-      "title": "Gdzie najczęściej giną słuchawki douszne",
+      "heading": "Gdzie najczęściej giną słuchawki douszne",
       "paragraphs": [
         "Słuchawki douszne są małe i lekkie, więc wypadają przy zdejmowaniu kaptura, czapki lub bluzy, wsuwają się w szczeliny kanapy i fotela samochodowego, zostają w kieszeniach kurtek i torbach na siłownię.",
         "W większości przypadków leżą w promieniu kilkunastu metrów od miejsca, w którym ostatnio ich używałeś. To idealny zasięg dla szukania po sygnale Bluetooth."
       ]
     }
   ],
-  "steps_title": "Jak znaleźć słuchawki douszne w aplikacji Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Pobierz Bluetooth Finder",
-      "description": "Zainstaluj aplikację z App Store (za darmo, 24,2 MB, iOS 17.1+) i zezwól na dostęp do Bluetooth."
-    },
-    {
-      "title": "Rozpocznij skanowanie",
-      "description": "Wszystkie włączone urządzenia Bluetooth w pobliżu pojawią się z siłą sygnału. Szukaj nazwy modelu lub producenta: Samsung, Xiaomi, JBL."
-    },
-    {
-      "title": "Wybierz swoje słuchawki",
-      "description": "Jeśli zgubiłeś jedną słuchawkę, schowaj drugą do zamkniętego etui, żeby nie zakłócała wyniku."
-    },
-    {
-      "title": "Idź za wskazówkami gorąco–zimno",
-      "description": "Przechodź powoli. Wskaźnik zmienia się z zimno przez ciepło na gorąco, a procent bliskości rośnie."
-    },
-    {
-      "title": "Przeszukaj miejsce przy „bardzo gorąco”",
-      "description": "Powyżej 90% sprawdź szczeliny kanapy, kieszenie, kaptur, podłogę samochodu i torbę."
-    }
-  ],
+  "steps": {
+    "heading": "Jak znaleźć słuchawki douszne w aplikacji Bluetooth Finder",
+    "items": [
+      {
+        "name": "Pobierz Bluetooth Finder",
+        "text": "Zainstaluj aplikację z App Store (za darmo, 24,2 MB, iOS 17.1+) i zezwól na dostęp do Bluetooth."
+      },
+      {
+        "name": "Rozpocznij skanowanie",
+        "text": "Wszystkie włączone urządzenia Bluetooth w pobliżu pojawią się z siłą sygnału. Szukaj nazwy modelu lub producenta: Samsung, Xiaomi, JBL."
+      },
+      {
+        "name": "Wybierz swoje słuchawki",
+        "text": "Jeśli zgubiłeś jedną słuchawkę, schowaj drugą do zamkniętego etui, żeby nie zakłócała wyniku."
+      },
+      {
+        "name": "Idź za wskazówkami gorąco–zimno",
+        "text": "Przechodź powoli. Wskaźnik zmienia się z zimno przez ciepło na gorąco, a procent bliskości rośnie."
+      },
+      {
+        "name": "Przeszukaj miejsce przy „bardzo gorąco”",
+        "text": "Powyżej 90% sprawdź szczeliny kanapy, kieszenie, kaptur, podłogę samochodu i torbę."
+      }
+    ]
+  },
   "tips": [
     "Odłącz słuchawki od telefonu w Ustawienia → Bluetooth – niepołączone częściej nadają.",
     "W samochodzie skanuj z każdego fotela po kolei: metal karoserii mocno zmienia sygnał.",
@@ -66,20 +71,13 @@
       "answer": "Zwykle 10–30 metrów w pomieszczeniach. Małe słuchawki douszne mają słabsze anteny niż słuchawki nauszne, więc zacznij skanowanie blisko miejsca, gdzie ich ostatnio używałeś."
     }
   ],
-  "cta_title": "Każda marka, jedna aplikacja",
-  "cta_text": "Zeskanuj okolicę i idź za sygnałem do swoich słuchawek dousznych. Za darmo, bez konfiguracji.",
+  "cta": {
+    "title": "Każda marka, jedna aplikacja",
+    "text": "Zeskanuj okolicę i idź za sygnałem do swoich słuchawek dousznych. Za darmo, bez konfiguracji."
+  },
   "related": [
-    {
-      "url": "/pl/poradniki/zgubione-sluchawki-bluetooth/",
-      "title": "Zgubione słuchawki Bluetooth"
-    },
-    {
-      "url": "/pl/poradniki/zgubiona-jedna-sluchawka-airpods/",
-      "title": "Zgubiona jedna słuchawka AirPods"
-    },
-    {
-      "url": "/pl/poradniki/jak-znalezc-zgubione-airpods/",
-      "title": "Zgubione AirPods? Jak je znaleźć"
-    }
+    "zgubione-sluchawki-bluetooth",
+    "zgubiona-jedna-sluchawka-airpods",
+    "jak-znalezc-zgubione-airpods"
   ]
 }

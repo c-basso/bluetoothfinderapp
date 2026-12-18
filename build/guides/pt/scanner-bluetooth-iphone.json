@@ -1,51 +1,56 @@
 {
   "priority": 9,
+  "ct": "g-scanner",
   "en_slug": "bluetooth-scanner-iphone",
-  "breadcrumb": "Scanner Bluetooth para iPhone",
-  "meta_title": "Scanner Bluetooth para iPhone: veja dispositivos próximos",
-  "meta_description": "Scanner Bluetooth para iPhone: veja todos os dispositivos Bluetooth próximos com força do sinal, fabricante e modelo – e encontre o que você procura.",
+  "title": "Scanner Bluetooth para iPhone: veja dispositivos próximos",
+  "description": "Scanner Bluetooth para iPhone: veja todos os dispositivos Bluetooth próximos com força do sinal, fabricante e modelo – e encontre o que você procura.",
   "keywords": "scanner bluetooth iphone, scanner bluetooth, dispositivos bluetooth próximos, como ver dispositivos bluetooth por perto, localizar dispositivo bluetooth, detectar dispositivos bluetooth, app scanner bluetooth",
   "h1": "Scanner Bluetooth para iPhone: veja os dispositivos por perto",
+  "nav_label": "Scanner Bluetooth para iPhone",
+  "card_title": "Scanner Bluetooth para iPhone",
+  "card_summary": "Veja todos os dispositivos Bluetooth ao seu redor com força do sinal, fabricante e modelo – e descubra o que é cada um.",
   "quick_answer": "Em Ajustes > Bluetooth, o iPhone só mostra aparelhos pareados ou em modo de pareamento. Para ver todos os dispositivos Bluetooth ligados por perto – com força do sinal, nome, fabricante e modelo – você precisa de um app scanner, como o Localizar Bluetooth Perdido. Escolha qualquer aparelho da lista, e a indicação quente e frio leva você até ele.",
   "sections": [
     {
-      "title": "O que os Ajustes do iPhone não mostram",
+      "heading": "O que os Ajustes do iPhone não mostram",
       "paragraphs": [
         "A lista em Ajustes > Bluetooth é uma lista de conexões, não um scanner. Nela aparecem os seus aparelhos pareados e os que estão em modo de pareamento no momento – mas você não vê os fones do vizinho, o relógio esquecido na gaveta nem a força do sinal.",
         "Um app scanner lê todos os pacotes Bluetooth Low Energy dentro do alcance. Assim você vê o que realmente está transmitindo ao seu redor e consegue medir o quanto está perto."
       ]
     },
     {
-      "title": "Como ler a força do sinal",
+      "heading": "Como ler a força do sinal",
       "paragraphs": [
         "A força do sinal (RSSI) cai com a distância, mas também é afetada por paredes, pelo corpo e por metal. O Localizar Bluetooth Perdido converte esse valor em uma porcentagem de proximidade fácil de entender e nos níveis frio, morno, quente e muito quente, para você não precisar interpretar números em dBm.",
         "O mais importante é a tendência: se a porcentagem sobe quando você anda numa direção, está chegando perto. Acima de 90%, o aparelho normalmente está ao alcance da mão."
       ]
     }
   ],
-  "steps_title": "Como escanear dispositivos Bluetooth com o Localizar Bluetooth Perdido",
-  "steps": [
-    {
-      "title": "Instale o Localizar Bluetooth Perdido",
-      "description": "Baixe o app na App Store (grátis, 24,2 MB, iOS 17.1+) e permita o acesso ao Bluetooth."
-    },
-    {
-      "title": "Inicie a varredura",
-      "description": "Em poucos segundos você vê a lista de todos os dispositivos Bluetooth ligados no alcance, com a força do sinal ao vivo."
-    },
-    {
-      "title": "Confira os dados do dispositivo",
-      "description": "Toque em um aparelho para ver nome, fabricante e modelo – é assim que você reconhece fones, relógios, caixas de som e outros aparelhos."
-    },
-    {
-      "title": "Escolha o aparelho para encontrar",
-      "description": "Quando achar o que procura, entre no modo de busca com a indicação quente e frio."
-    },
-    {
-      "title": "Siga a porcentagem de proximidade",
-      "description": "Ande na direção em que a porcentagem sobe até o indicador mostrar “muito quente”."
-    }
-  ],
+  "steps": {
+    "heading": "Como escanear dispositivos Bluetooth com o Localizar Bluetooth Perdido",
+    "items": [
+      {
+        "name": "Instale o Localizar Bluetooth Perdido",
+        "text": "Baixe o app na App Store (grátis, 24,2 MB, iOS 17.1+) e permita o acesso ao Bluetooth."
+      },
+      {
+        "name": "Inicie a varredura",
+        "text": "Em poucos segundos você vê a lista de todos os dispositivos Bluetooth ligados no alcance, com a força do sinal ao vivo."
+      },
+      {
+        "name": "Confira os dados do dispositivo",
+        "text": "Toque em um aparelho para ver nome, fabricante e modelo – é assim que você reconhece fones, relógios, caixas de som e outros aparelhos."
+      },
+      {
+        "name": "Escolha o aparelho para encontrar",
+        "text": "Quando achar o que procura, entre no modo de busca com a indicação quente e frio."
+      },
+      {
+        "name": "Siga a porcentagem de proximidade",
+        "text": "Ande na direção em que a porcentagem sobe até o indicador mostrar “muito quente”."
+      }
+    ]
+  },
   "tips": [
     "Aparelhos sem nome costumam ser acessórios em modo de economia de energia – confira o fabricante nos dados do dispositivo.",
     "Dê alguns passos e veja quais sinais mudam – isso ajuda a separar o seu aparelho dos aparelhos dos vizinhos.",
@@ -66,20 +71,13 @@
       "answer": "Sim. O app só recebe sinais que os próprios aparelhos transmitem publicamente e não se conecta a eles. Não exige conta nem pareamento."
     }
   ],
-  "cta_title": "Veja o que está transmitindo ao seu redor",
-  "cta_text": "Escaneie os dispositivos Bluetooth próximos e encontre o que você procura. Grátis, sem configurar.",
+  "cta": {
+    "title": "Veja o que está transmitindo ao seu redor",
+    "text": "Escaneie os dispositivos Bluetooth próximos e encontre o que você procura. Grátis, sem configurar."
+  },
   "related": [
-    {
-      "url": "/pt/guias/encontrar-fone-bluetooth-perdido/",
-      "title": "Fone de ouvido Bluetooth perdido"
-    },
-    {
-      "url": "/pt/guias/encontrar-smartwatch-perdido/",
-      "title": "Smartwatch ou Mi Band perdido"
-    },
-    {
-      "url": "/pt/guias/encontrar-airpods-sem-app-buscar/",
-      "title": "Encontrar AirPods sem o app Buscar"
-    }
+    "encontrar-fone-bluetooth-perdido",
+    "encontrar-smartwatch-perdido",
+    "encontrar-airpods-sem-app-buscar"
   ]
 }

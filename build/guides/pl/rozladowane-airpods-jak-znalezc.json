@@ -1,51 +1,56 @@
 {
   "priority": 4,
+  "ct": "g-apdead",
   "en_slug": "find-dead-airpods",
-  "breadcrumb": "Rozładowane AirPods",
-  "meta_title": "Rozładowane AirPods – jak je znaleźć? Uczciwa odpowiedź",
-  "meta_description": "Zgubione AirPods lub słuchawki z rozładowaną baterią? Namierzyć ich na żywo się nie da. Co działa: ostatnia lokalizacja, ponowne skanowanie, mądre szukanie.",
+  "title": "Rozładowane AirPods – jak je znaleźć? Uczciwa odpowiedź",
+  "description": "Zgubione AirPods lub słuchawki z rozładowaną baterią? Namierzyć ich na żywo się nie da. Co działa: ostatnia lokalizacja, ponowne skanowanie, mądre szukanie.",
   "keywords": "rozładowane airpods jak znaleźć, jak znaleźć rozładowane słuchawki, wyłączone słuchawki bluetooth jak znaleźć, airpods offline, airpods brak lokalizacji, rozładowane słuchawki douszne",
   "h1": "Rozładowane lub wyłączone AirPods – jak je znaleźć",
+  "nav_label": "Rozładowane AirPods",
+  "card_title": "Rozładowane lub wyłączone AirPods",
+  "card_summary": "Bateria padła albo sprzęt jest wyłączony? Co wtedy naprawdę pomaga – i jak przygotować się na następny raz.",
   "quick_answer": "Uczciwie: rozładowanych lub wyłączonych AirPods nie da się namierzyć na żywo – nie nadają sygnału, którego mogłaby użyć jakakolwiek aplikacja, także Znajdź. Sprawdź ostatnią znaną lokalizację w aplikacji Znajdź, przeszukaj systematycznie to miejsce i co jakiś czas skanuj aplikacją Bluetooth Finder: słuchawki z resztką baterii często na chwilę się budzą i wtedy je wykryjesz.",
   "sections": [
     {
-      "title": "Co się dzieje, gdy bateria się wyczerpie",
+      "heading": "Co się dzieje, gdy bateria się wyczerpie",
       "paragraphs": [
         "AirPods nadają Bluetooth tylko wtedy, gdy mają zasilanie. Gdy bateria spadnie do zera, słuchawka milknie: nie odtworzy dźwięku, nie zaktualizuje lokalizacji w sieci Znajdź i nie pojawi się w żadnym skanerze. W aplikacji Znajdź zobaczysz wtedy status offline albo ostatnią lokalizację.",
         "Dobra wiadomość: „rozładowane” rzadko znaczy zero. Słuchawki często wyłączają się przy kilku procentach i budzą się na krótko, np. gdy się poruszą. Dlatego warto skanować kilka razy, a nie tylko raz."
       ]
     },
     {
-      "title": "Ostatnia lokalizacja to twój najlepszy punkt startu",
+      "heading": "Ostatnia lokalizacja to twój najlepszy punkt startu",
       "paragraphs": [
         "Jeśli AirPods były w aplikacji Znajdź, pokazuje ona miejsce, w którym ostatnio miały połączenie. To zawęża szukanie do jednego mieszkania, samochodu czy biura.",
         "Potem przeszukuj systematycznie: zacznij od miejsc, w których siedziałeś lub się przebierałeś, sprawdzaj nisko i w szczelinach, a co kilka minut zeskanuj ponownie aplikacją Bluetooth Finder. Jeden przebłysk sygnału z procentem bliskości wystarczy, żeby wskazać właściwy pokój."
       ]
     }
   ],
-  "steps_title": "Jak szukać rozładowanych AirPods z aplikacją Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Sprawdź ostatnią lokalizację",
-      "description": "Otwórz Znajdź → Urządzenia → AirPods i zanotuj ostatnie znane miejsce i godzinę."
-    },
-    {
-      "title": "Zainstaluj Bluetooth Finder",
-      "description": "Pobierz aplikację z App Store (za darmo, 24,2 MB, iOS 17.1+), żeby od razu wychwycić każdy przebłysk sygnału."
-    },
-    {
-      "title": "Skanuj w odstępach",
-      "description": "Rozpocznij skanowanie w ostatniej lokalizacji, a potem powtarzaj je co kilka minut, przeszukując pomieszczenie."
-    },
-    {
-      "title": "Gdy AirPods się pojawią – idź za sygnałem",
-      "description": "Jeśli słuchawki na chwilę się obudzą, wybierz je i idź za wskazówkami gorąco–zimno, zanim znów zgasną."
-    },
-    {
-      "title": "Przygotuj się na następny raz",
-      "description": "Po odnalezieniu naładuj je, włącz Znajdź i zostaw Bluetooth Finder na iPhonie – kolejne szukanie zajmie dwie minuty."
-    }
-  ],
+  "steps": {
+    "heading": "Jak szukać rozładowanych AirPods z aplikacją Bluetooth Finder",
+    "items": [
+      {
+        "name": "Sprawdź ostatnią lokalizację",
+        "text": "Otwórz Znajdź → Urządzenia → AirPods i zanotuj ostatnie znane miejsce i godzinę."
+      },
+      {
+        "name": "Zainstaluj Bluetooth Finder",
+        "text": "Pobierz aplikację z App Store (za darmo, 24,2 MB, iOS 17.1+), żeby od razu wychwycić każdy przebłysk sygnału."
+      },
+      {
+        "name": "Skanuj w odstępach",
+        "text": "Rozpocznij skanowanie w ostatniej lokalizacji, a potem powtarzaj je co kilka minut, przeszukując pomieszczenie."
+      },
+      {
+        "name": "Gdy AirPods się pojawią – idź za sygnałem",
+        "text": "Jeśli słuchawki na chwilę się obudzą, wybierz je i idź za wskazówkami gorąco–zimno, zanim znów zgasną."
+      },
+      {
+        "name": "Przygotuj się na następny raz",
+        "text": "Po odnalezieniu naładuj je, włącz Znajdź i zostaw Bluetooth Finder na iPhonie – kolejne szukanie zajmie dwie minuty."
+      }
+    ]
+  },
   "tips": [
     "Szukaj tam, gdzie bateria mogła się wyczerpać: podczas długiego treningu, podróży albo snu ze słuchawkami.",
     "Zamknięte etui ze słuchawkami w środku również nie nadaje – szukaj go wzrokiem i dotykiem w torbach i kieszeniach.",
@@ -66,20 +71,13 @@
       "answer": "Nie na żywo. Wyłączone słuchawki Sony, JBL czy Samsung nie nadają. Sprawdź ostatnią lokalizację w aplikacji producenta, jeśli ją oferuje, i skanuj ponownie po włączeniu zasilania w pobliżu."
     }
   ],
-  "cta_title": "Następnym razem znajdziesz je w dwie minuty",
-  "cta_text": "Zainstaluj Bluetooth Finder teraz – gdy słuchawki są włączone, prowadzi cię do nich wskazówkami gorąco–zimno. Za darmo.",
+  "cta": {
+    "title": "Następnym razem znajdziesz je w dwie minuty",
+    "text": "Zainstaluj Bluetooth Finder teraz – gdy słuchawki są włączone, prowadzi cię do nich wskazówkami gorąco–zimno. Za darmo."
+  },
   "related": [
-    {
-      "url": "/pl/poradniki/jak-znalezc-zgubione-airpods/",
-      "title": "Zgubione AirPods? Jak je znaleźć"
-    },
-    {
-      "url": "/pl/poradniki/zgubione-etui-airpods/",
-      "title": "Zgubione etui od AirPods"
-    },
-    {
-      "url": "/pl/poradniki/zgubione-sluchawki-bluetooth/",
-      "title": "Zgubione słuchawki Bluetooth"
-    }
+    "jak-znalezc-zgubione-airpods",
+    "zgubione-etui-airpods",
+    "zgubione-sluchawki-bluetooth"
   ]
 }

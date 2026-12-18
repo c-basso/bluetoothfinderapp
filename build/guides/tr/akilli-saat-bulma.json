@@ -1,51 +1,56 @@
 {
   "priority": 7,
+  "ct": "g-watch",
   "en_slug": "find-lost-smartwatch",
-  "breadcrumb": "Akıllı saat",
-  "meta_title": "Akıllı saat veya Mi Band kayboldu: nasıl bulunur",
-  "meta_description": "Akıllı saatiniz, Mi Band, Huawei veya Garmin mi kayboldu? Evde, arabada ya da spor çantasında iPhone ile Bluetooth sinyalinden bulun.",
+  "title": "Akıllı saat veya Mi Band kayboldu: nasıl bulunur",
+  "description": "Akıllı saatiniz, Mi Band, Huawei veya Garmin mi kayboldu? Evde, arabada ya da spor çantasında iPhone ile Bluetooth sinyalinden bulun.",
   "keywords": "akıllı saat kayboldu, akıllı saat bulma, mi band bulma, akıllı bileklik kayboldu, huawei saat kayboldu, garmin kayboldu",
   "h1": "Akıllı saat veya akıllı bileklik nasıl bulunur",
+  "nav_label": "Akıllı saat",
+  "card_title": "Akıllı saat veya Mi Band kayboldu",
+  "card_summary": "Mi Band, Huawei, Garmin veya Apple Watch: evde ya da spor çantasında Bluetooth sinyaliyle bulun.",
   "quick_answer": "Akıllı saatler ve bileklikler telefonla eşitlenmek için neredeyse sürekli Bluetooth yayar – bu yüzden kolayca algılanır. Bluetooth Finder ile çevrenizi tarayın, saati adına veya üreticisine göre seçin (Xiaomi, Huawei, Garmin, Amazfit) ve sıcak–soğuk yönlendirmesiyle en güçlü sinyale gidin.",
   "sections": [
     {
-      "title": "Üreticilerin uygulamaları ne sunar",
+      "heading": "Üreticilerin uygulamaları ne sunar",
       "paragraphs": [
         "Apple Watch, Bul uygulamasında; Galaxy Watch, SmartThings Find'da bulunur. Mi Band, Huawei, Garmin veya Amazfit genellikle en fazla bilekliği titreten bir „bilekliği bul” işlevi sunar – ama yalnızca telefona bağlıyken ve titreşim bir yastığın altında zor duyulur.",
         "Bileklik bağlantıyı kaybettiyse üreticinin uygulaması artık yardımcı olmaz. Ancak saatin yaymaya devam ettiği Bluetooth sinyali hâlâ okunabilir."
       ]
     },
     {
-      "title": "Saatler sinyalle neden kolay bulunur",
+      "heading": "Saatler sinyalle neden kolay bulunur",
       "paragraphs": [
         "Giyilebilir cihazlar sık ve düzenli yayın yapar, çünkü adımları, nabzı ve bildirimleri sürekli göndermeye çalışırlar. Bluetooth Finder'da genellikle tam adlarıyla görünürler, ör. „Xiaomi Smart Band 8” veya „HUAWEI WATCH FIT”.",
         "Pilleri günlerce dayanır; dün kaybolan bir saat bile genellikle hâlâ yayın yapar. Bu, kulaklıklara göre size daha fazla zaman tanır."
       ]
     }
   ],
-  "steps_title": "Bluetooth Finder ile akıllı saat bulma",
-  "steps": [
-    {
-      "title": "Bluetooth Finder'ı yükleyin",
-      "description": "Uygulamayı App Store'dan indirin (ücretsiz, 24,2 MB, iOS 17.1+)."
-    },
-    {
-      "title": "Saatin uygulamasıyla bağlantıyı kesin",
-      "description": "Saatin uygulamasında eşitlemeyi veya Bluetooth'u geçici olarak kapatın – bağlı olmayan saat daha sık yayın yapar ve daha kolay bulunur."
-    },
-    {
-      "title": "Taramayı başlatın",
-      "description": "Model adını veya üreticiyi arayın: Xiaomi, Huawei, Garmin, Amazfit."
-    },
-    {
-      "title": "Sıcak–soğuk yönlendirmesini izleyin",
-      "description": "Yakınlık yüzdesini izleyerek odadan odaya geçin. En yüksek değeri gösteren odayı seçin."
-    },
-    {
-      "title": "„Çok sıcak”ta çevreyi arayın",
-      "description": "Spor çantasına, ceplere, yatak örtüsüne, banyoya ve saati şarja taktığınız yerlere bakın."
-    }
-  ],
+  "steps": {
+    "heading": "Bluetooth Finder ile akıllı saat bulma",
+    "items": [
+      {
+        "name": "Bluetooth Finder'ı yükleyin",
+        "text": "Uygulamayı App Store'dan indirin (ücretsiz, 24,2 MB, iOS 17.1+)."
+      },
+      {
+        "name": "Saatin uygulamasıyla bağlantıyı kesin",
+        "text": "Saatin uygulamasında eşitlemeyi veya Bluetooth'u geçici olarak kapatın – bağlı olmayan saat daha sık yayın yapar ve daha kolay bulunur."
+      },
+      {
+        "name": "Taramayı başlatın",
+        "text": "Model adını veya üreticiyi arayın: Xiaomi, Huawei, Garmin, Amazfit."
+      },
+      {
+        "name": "Sıcak–soğuk yönlendirmesini izleyin",
+        "text": "Yakınlık yüzdesini izleyerek odadan odaya geçin. En yüksek değeri gösteren odayı seçin."
+      },
+      {
+        "name": "„Çok sıcak”ta çevreyi arayın",
+        "text": "Spor çantasına, ceplere, yatak örtüsüne, banyoya ve saati şarja taktığınız yerlere bakın."
+      }
+    ]
+  },
   "tips": [
     "Saatler sıklıkla banyoda, lavabonun yanında ve komodinde kaybolur – oradan başlayın.",
     "Apple Watch ise önce Bul > Aygıtlar > Ses Çal'ı kullanın.",
@@ -66,20 +71,13 @@
       "answer": "Genellikle pil bitene kadar – modele göre bir günden birkaç haftaya kadar. Akıllı bileklikler çoğunlukla büyük ekranlı akıllı saatlerden daha uzun dayanır."
     }
   ],
-  "cta_title": "Saatiniz hâlâ yayın yapıyor",
-  "cta_text": "Çevrenizi tarayın ve sinyali akıllı saatinize veya bilekliğinize kadar takip edin. Ücretsiz, kurulum yok.",
+  "cta": {
+    "title": "Saatiniz hâlâ yayın yapıyor",
+    "text": "Çevrenizi tarayın ve sinyali akıllı saatinize veya bilekliğinize kadar takip edin. Ücretsiz, kurulum yok."
+  },
   "related": [
-    {
-      "url": "/tr/rehberler/bluetooth-tarayici-iphone/",
-      "title": "iPhone için Bluetooth tarayıcı"
-    },
-    {
-      "url": "/tr/rehberler/kablosuz-kulaklik-bulma/",
-      "title": "Kablosuz kulaklık kayboldu"
-    },
-    {
-      "url": "/tr/rehberler/bluetooth-hoparlor-bulma/",
-      "title": "Bluetooth hoparlör kayboldu"
-    }
+    "bluetooth-tarayici-iphone",
+    "kablosuz-kulaklik-bulma",
+    "bluetooth-hoparlor-bulma"
   ]
 }

@@ -1,51 +1,56 @@
 {
   "priority": 9,
+  "ct": "g-scanner",
   "en_slug": "bluetooth-scanner-iphone",
-  "breadcrumb": "Scanner Bluetooth pentru iPhone",
-  "meta_title": "Scanner Bluetooth pentru iPhone: dispozitivele din apropiere",
-  "meta_description": "Scanner Bluetooth pentru iPhone: vezi toate dispozitivele Bluetooth din apropiere cu puterea semnalului, producătorul și modelul – și găsește-l pe cel căutat.",
+  "title": "Scanner Bluetooth pentru iPhone: dispozitivele din apropiere",
+  "description": "Scanner Bluetooth pentru iPhone: vezi toate dispozitivele Bluetooth din apropiere cu puterea semnalului, producătorul și modelul – și găsește-l pe cel căutat.",
   "keywords": "scanner bluetooth iphone, scanner bluetooth, dispozitive bluetooth din apropiere, cum văd dispozitivele bluetooth din jur, detectare dispozitive bluetooth, găsire dispozitiv bluetooth, aplicație scanner bluetooth",
   "h1": "Scanner Bluetooth pentru iPhone: vezi dispozitivele din apropiere",
+  "nav_label": "Scanner Bluetooth pentru iPhone",
+  "card_title": "Scanner Bluetooth pentru iPhone",
+  "card_summary": "Vezi toate dispozitivele Bluetooth din jur cu puterea semnalului, producătorul și modelul – și află ce e fiecare.",
   "quick_answer": "În Configurări → Bluetooth, iPhone-ul arată doar dispozitivele asociate sau aflate în modul de asociere. Ca să vezi toate dispozitivele Bluetooth pornite din apropiere – cu puterea semnalului, nume, producător și model – ai nevoie de o aplicație de scanare, precum Bluetooth Finder. Alege orice dispozitiv din listă, iar indicațiile cald–rece te duc la el.",
   "sections": [
     {
-      "title": "Ce nu arată Configurările iPhone-ului",
+      "heading": "Ce nu arată Configurările iPhone-ului",
       "paragraphs": [
         "Lista din Configurări → Bluetooth e o listă de conexiuni, nu un scanner. Vezi acolo dispozitivele tale asociate și pe cele aflate chiar atunci în modul de asociere – dar nu vezi căștile vecinului, ceasul uitat în sertar și nici puterea semnalului.",
         "O aplicație de scanare citește toate pachetele Bluetooth Low Energy din rază. Așa vezi ce emite cu adevărat în jurul tău și poți măsura cât de departe e."
       ]
     },
     {
-      "title": "Cum citești puterea semnalului",
+      "heading": "Cum citești puterea semnalului",
       "paragraphs": [
         "Puterea semnalului (RSSI) scade cu distanța, dar e influențată și de pereți, de corp și de metal. Bluetooth Finder o transformă într-un procent de apropiere ușor de înțeles și în treptele rece, călduț, cald, foarte cald, ca să nu fie nevoie să interpretezi valori în dBm.",
         "Cel mai important e trendul: dacă procentul crește când mergi într-o direcție, te apropii. Peste 90%, dispozitivul e de obicei la îndemână."
       ]
     }
   ],
-  "steps_title": "Cum scanezi dispozitivele Bluetooth cu Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Instalează Bluetooth Finder",
-      "description": "Descarcă aplicația din App Store (gratuit, 24,2 MB, iOS 17.1+) și permite accesul la Bluetooth."
-    },
-    {
-      "title": "Pornește scanarea",
-      "description": "În câteva secunde vezi lista tuturor dispozitivelor Bluetooth pornite din rază, cu puterea semnalului în timp real."
-    },
-    {
-      "title": "Verifică datele dispozitivului",
-      "description": "Atinge un dispozitiv ca să vezi numele, producătorul și modelul – așa recunoști căști, ceasuri, boxe și alte aparate."
-    },
-    {
-      "title": "Alege dispozitivul de găsit",
-      "description": "Când îl găsești pe cel căutat, intră în modul de căutare cu indicațiile cald–rece."
-    },
-    {
-      "title": "Urmează procentul de apropiere",
-      "description": "Mergi în direcția în care procentul crește, până când indicatorul arată „foarte cald”."
-    }
-  ],
+  "steps": {
+    "heading": "Cum scanezi dispozitivele Bluetooth cu Bluetooth Finder",
+    "items": [
+      {
+        "name": "Instalează Bluetooth Finder",
+        "text": "Descarcă aplicația din App Store (gratuit, 24,2 MB, iOS 17.1+) și permite accesul la Bluetooth."
+      },
+      {
+        "name": "Pornește scanarea",
+        "text": "În câteva secunde vezi lista tuturor dispozitivelor Bluetooth pornite din rază, cu puterea semnalului în timp real."
+      },
+      {
+        "name": "Verifică datele dispozitivului",
+        "text": "Atinge un dispozitiv ca să vezi numele, producătorul și modelul – așa recunoști căști, ceasuri, boxe și alte aparate."
+      },
+      {
+        "name": "Alege dispozitivul de găsit",
+        "text": "Când îl găsești pe cel căutat, intră în modul de căutare cu indicațiile cald–rece."
+      },
+      {
+        "name": "Urmează procentul de apropiere",
+        "text": "Mergi în direcția în care procentul crește, până când indicatorul arată „foarte cald”."
+      }
+    ]
+  },
   "tips": [
     "Dispozitivele fără nume sunt adesea accesorii în mod de economisire a energiei – verifică producătorul în datele dispozitivului.",
     "Fă câțiva pași și vezi ce semnale se schimbă – te ajută să-ți deosebești dispozitivul de cele ale vecinilor.",
@@ -66,20 +71,13 @@
       "answer": "Da. Aplicația doar recepționează semnalele pe care dispozitivele le emit singure, public, și nu se conectează la ele. Nu necesită cont sau asociere."
     }
   ],
-  "cta_title": "Vezi ce emite în jurul tău",
-  "cta_text": "Scanează dispozitivele Bluetooth din apropiere și găsește-l pe cel căutat. Gratuit, fără configurare.",
+  "cta": {
+    "title": "Vezi ce emite în jurul tău",
+    "text": "Scanează dispozitivele Bluetooth din apropiere și găsește-l pe cel căutat. Gratuit, fără configurare."
+  },
   "related": [
-    {
-      "url": "/ro/ghiduri/casti-bluetooth-pierdute/",
-      "title": "Căști Bluetooth pierdute"
-    },
-    {
-      "url": "/ro/ghiduri/smartwatch-pierdut/",
-      "title": "Smartwatch sau brățară pierdută"
-    },
-    {
-      "url": "/ro/ghiduri/airpods-fara-aplicatia-gasire/",
-      "title": "AirPods fără aplicația Găsire"
-    }
+    "casti-bluetooth-pierdute",
+    "smartwatch-pierdut",
+    "airpods-fara-aplicatia-gasire"
   ]
 }

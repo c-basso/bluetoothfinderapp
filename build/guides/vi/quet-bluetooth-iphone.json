@@ -1,51 +1,56 @@
 {
   "priority": 9,
+  "ct": "g-scanner",
   "en_slug": "bluetooth-scanner-iphone",
-  "breadcrumb": "Quét Bluetooth",
-  "meta_title": "Quét Bluetooth trên iPhone: xem thiết bị ở gần",
-  "meta_description": "Quét Bluetooth trên iPhone: xem mọi thiết bị Bluetooth ở gần kèm cường độ tín hiệu, nhà sản xuất và kiểu máy – rồi tìm thiết bị bạn cần.",
+  "title": "Quét Bluetooth trên iPhone: xem thiết bị ở gần",
+  "description": "Quét Bluetooth trên iPhone: xem mọi thiết bị Bluetooth ở gần kèm cường độ tín hiệu, nhà sản xuất và kiểu máy – rồi tìm thiết bị bạn cần.",
   "keywords": "quét bluetooth iphone, ứng dụng quét bluetooth, thiết bị bluetooth gần đây, xem thiết bị bluetooth xung quanh, tìm thiết bị bluetooth, bluetooth scanner",
   "h1": "Quét Bluetooth trên iPhone: xem các thiết bị quanh bạn",
+  "nav_label": "Quét Bluetooth",
+  "card_title": "Quét Bluetooth trên iPhone",
+  "card_summary": "Xem mọi thiết bị Bluetooth quanh bạn kèm cường độ tín hiệu, nhà sản xuất và kiểu máy – và biết cái nào là cái nào.",
   "quick_answer": "Trong Cài đặt > Bluetooth, iPhone chỉ hiển thị thiết bị đã ghép đôi hoặc đang ở chế độ ghép đôi. Để thấy mọi thiết bị Bluetooth đang bật ở gần – kèm cường độ tín hiệu, tên, nhà sản xuất và kiểu máy – bạn cần ứng dụng quét như Bluetooth Finder. Chọn bất kỳ thiết bị nào trong danh sách, chỉ dẫn nóng–lạnh sẽ dẫn bạn tới đó.",
   "sections": [
     {
-      "title": "Những gì Cài đặt của iPhone không hiển thị",
+      "heading": "Những gì Cài đặt của iPhone không hiển thị",
       "paragraphs": [
         "Danh sách trong Cài đặt > Bluetooth là danh sách kết nối, không phải công cụ quét. Bạn thấy các thiết bị đã ghép đôi và những thiết bị đang ở chế độ ghép đôi – nhưng không thấy tai nghe của hàng xóm, chiếc đồng hồ quên trong ngăn kéo hay cường độ tín hiệu.",
         "Ứng dụng quét đọc mọi gói Bluetooth Low Energy trong phạm vi. Nhờ vậy bạn thấy thực sự có gì đang phát quanh mình và ước lượng được nó gần đến mức nào."
       ]
     },
     {
-      "title": "Cách đọc cường độ tín hiệu",
+      "heading": "Cách đọc cường độ tín hiệu",
       "paragraphs": [
         "Cường độ tín hiệu (RSSI) giảm theo khoảng cách, nhưng cũng bị ảnh hưởng bởi tường, cơ thể và kim loại. Bluetooth Finder chuyển giá trị này thành phần trăm khoảng cách gần dễ hiểu và các mức lạnh, ấm, nóng, rất nóng, nên bạn không cần đọc số dBm.",
         "Quan trọng nhất là xu hướng: nếu phần trăm tăng khi bạn đi về một hướng, bạn đang lại gần. Trên 90%, thiết bị thường nằm trong tầm tay."
       ]
     }
   ],
-  "steps_title": "Cách quét thiết bị Bluetooth bằng Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Cài Bluetooth Finder",
-      "description": "Tải ứng dụng trên App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên) và cho phép truy cập Bluetooth."
-    },
-    {
-      "title": "Bắt đầu quét",
-      "description": "Sau vài giây, bạn sẽ thấy danh sách mọi thiết bị Bluetooth đang bật trong phạm vi kèm cường độ tín hiệu theo thời gian thực."
-    },
-    {
-      "title": "Xem thông tin thiết bị",
-      "description": "Chạm vào thiết bị để xem tên, nhà sản xuất và kiểu máy – nhờ đó bạn nhận ra tai nghe, đồng hồ, loa và các thiết bị khác."
-    },
-    {
-      "title": "Chọn thiết bị cần tìm",
-      "description": "Khi thấy thiết bị bạn cần, chuyển sang chế độ tìm với chỉ dẫn nóng–lạnh."
-    },
-    {
-      "title": "Theo dõi phần trăm khoảng cách gần",
-      "description": "Đi về hướng phần trăm tăng cho đến khi chỉ báo hiện „rất nóng”."
-    }
-  ],
+  "steps": {
+    "heading": "Cách quét thiết bị Bluetooth bằng Bluetooth Finder",
+    "items": [
+      {
+        "name": "Cài Bluetooth Finder",
+        "text": "Tải ứng dụng trên App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên) và cho phép truy cập Bluetooth."
+      },
+      {
+        "name": "Bắt đầu quét",
+        "text": "Sau vài giây, bạn sẽ thấy danh sách mọi thiết bị Bluetooth đang bật trong phạm vi kèm cường độ tín hiệu theo thời gian thực."
+      },
+      {
+        "name": "Xem thông tin thiết bị",
+        "text": "Chạm vào thiết bị để xem tên, nhà sản xuất và kiểu máy – nhờ đó bạn nhận ra tai nghe, đồng hồ, loa và các thiết bị khác."
+      },
+      {
+        "name": "Chọn thiết bị cần tìm",
+        "text": "Khi thấy thiết bị bạn cần, chuyển sang chế độ tìm với chỉ dẫn nóng–lạnh."
+      },
+      {
+        "name": "Theo dõi phần trăm khoảng cách gần",
+        "text": "Đi về hướng phần trăm tăng cho đến khi chỉ báo hiện „rất nóng”."
+      }
+    ]
+  },
   "tips": [
     "Thiết bị không có tên thường là phụ kiện ở chế độ tiết kiệm pin – hãy xem nhà sản xuất trong thông tin thiết bị.",
     "Đi vài bước và xem tín hiệu nào thay đổi – điều này giúp phân biệt thiết bị của bạn với thiết bị của hàng xóm.",
@@ -66,20 +71,13 @@
       "answer": "Có. Ứng dụng chỉ nhận tín hiệu mà thiết bị tự phát công khai và không kết nối với chúng. Không cần tài khoản hay ghép đôi."
     }
   ],
-  "cta_title": "Xem những gì đang phát quanh bạn",
-  "cta_text": "Quét thiết bị Bluetooth ở gần và tìm thiết bị bạn cần. Miễn phí, không cần cài đặt.",
+  "cta": {
+    "title": "Xem những gì đang phát quanh bạn",
+    "text": "Quét thiết bị Bluetooth ở gần và tìm thiết bị bạn cần. Miễn phí, không cần cài đặt."
+  },
   "related": [
-    {
-      "url": "/vi/huong-dan/cach-tim-tai-nghe-bluetooth-bi-mat/",
-      "title": "Cách tìm tai nghe Bluetooth bị mất"
-    },
-    {
-      "url": "/vi/huong-dan/tim-dong-ho-thong-minh-bi-mat/",
-      "title": "Đồng hồ thông minh hoặc Mi Band bị mất"
-    },
-    {
-      "url": "/vi/huong-dan/tim-airpods-khong-can-ung-dung-tim/",
-      "title": "Tìm AirPods không cần ứng dụng Tìm"
-    }
+    "cach-tim-tai-nghe-bluetooth-bi-mat",
+    "tim-dong-ho-thong-minh-bi-mat",
+    "tim-airpods-khong-can-ung-dung-tim"
   ]
 }

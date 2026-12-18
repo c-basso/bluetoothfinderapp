@@ -1,22 +1,25 @@
 {
   "priority": 10,
+  "ct": "g-apcase",
   "en_slug": "find-lost-airpods-case",
-  "breadcrumb": "Retrouver un boîtier AirPods",
-  "meta_title": "Boîtier AirPods perdu : peut-on le localiser ?",
-  "meta_description": "Boîtier AirPods perdu, avec ou sans écouteurs ? Quand on peut le localiser (AirPods Pro 2, couvercle ouvert), quand on ne peut pas, et que faire.",
+  "title": "Boîtier AirPods perdu : peut-on le localiser ?",
+  "description": "Boîtier AirPods perdu, avec ou sans écouteurs ? Quand on peut le localiser (AirPods Pro 2, couvercle ouvert), quand on ne peut pas, et que faire.",
   "keywords": "boîtier airpods perdu, retrouver boîtier airpods, localiser boîtier airpods, étui airpods perdu, boîtier de charge airpods perdu, retrouver boîtier airpods sans écouteurs, localiser boîtier airpods pro",
   "h1": "Boîtier AirPods perdu : peut-on le retrouver ?",
+  "nav_label": "Retrouver un boîtier AirPods",
+  "card_title": "Retrouver un boîtier AirPods perdu",
+  "card_summary": "La réponse honnête sur le boîtier de charge : quand on peut le localiser, quand on ne peut pas, et que faire dans chaque cas.",
   "quick_answer": "Tout dépend du modèle. Le boîtier des AirPods Pro 2 possède son propre haut-parleur et se localise dans « Localiser » – utilisez « Localiser » et émettez un son. Les boîtiers standard n'ont aucune électronique de localisation, et un boîtier fermé met les AirPods qu'il contient en veille : rien n'émet. Vos options : les moments où le couvercle est ouvert (les AirPods émettent alors brièvement), la recherche via les écouteurs s'ils sont dehors, et une recherche physique bien menée.",
   "sections": [
     {
-      "title": "Pourquoi le boîtier est la perte la plus difficile",
+      "heading": "Pourquoi le boîtier est la perte la plus difficile",
       "paragraphs": [
         "Le boîtier de charge n'est au fond qu'une batterie avec un couvercle. Sur tous les modèles sauf le boîtier des AirPods Pro 2 (et plus récents), il n'a ni haut-parleur ni entrée propre dans « Localiser » – Apple localise les écouteurs, pas la boîte. Quand les écouteurs sont dedans, couvercle fermé, ils passent en veille et coupent ainsi les seuls émetteurs de l'ensemble.",
         "C'est pourquoi « boîtier perdu avec les AirPods dedans » est le cas le plus difficile, et un conseil honnête compte : aucune app de localisation Bluetooth ne peut détecter un boîtier complètement fermé et endormi. Vous pouvez en revanche profiter des moments où l'ensemble émet."
       ]
     },
     {
-      "title": "Quand un boîtier perdu PEUT être retrouvé",
+      "heading": "Quand un boîtier perdu PEUT être retrouvé",
       "paragraphs": [
         "Trois situations remettent un signal dans l'air :"
       ],
@@ -27,29 +30,31 @@
       ]
     }
   ],
-  "steps_title": "Retrouver un boîtier AirPods avec « Retrouver appareil Bluetooth »",
-  "steps": [
-    {
-      "title": "Vérifiez d'abord « Localiser »",
-      "description": "Pour les AirPods Pro 2 et plus récents, sélectionnez le boîtier et émettez un son. Pour les autres modèles, notez la dernière position connue des écouteurs – le boîtier est généralement avec eux."
-    },
-    {
-      "title": "Scannez avec l'app",
-      "description": "Scannez la zone de recherche. Si le couvercle est ouvert ou entrouvert, les écouteurs à l'intérieur émettent peut-être – s'ils apparaissent, suivez le guidage chaud-froid."
-    },
-    {
-      "title": "Vérifiez les points de charge et les poches",
-      "description": "Pas de signal ? Les boîtiers finissent dans des endroits prévisibles : chargeurs, bords de bureau, poches de veste et de pantalon, poches latérales de sac, porte-gobelets de voiture et interstices du canapé."
-    },
-    {
-      "title": "Relancez un scan après chaque zone fouillée",
-      "description": "Un sac secoué ou des coussins déplacés peuvent ouvrir un couvercle. Relancez un scan après chaque zone fouillée."
-    },
-    {
-      "title": "Évitez la prochaine perte",
-      "description": "Gardez une app de localisation Bluetooth installée et pensez à un boîtier compatible « Localiser » – une énorme différence le jour où il faut chercher."
-    }
-  ],
+  "steps": {
+    "heading": "Retrouver un boîtier AirPods avec « Retrouver appareil Bluetooth »",
+    "items": [
+      {
+        "name": "Vérifiez d'abord « Localiser »",
+        "text": "Pour les AirPods Pro 2 et plus récents, sélectionnez le boîtier et émettez un son. Pour les autres modèles, notez la dernière position connue des écouteurs – le boîtier est généralement avec eux."
+      },
+      {
+        "name": "Scannez avec l'app",
+        "text": "Scannez la zone de recherche. Si le couvercle est ouvert ou entrouvert, les écouteurs à l'intérieur émettent peut-être – s'ils apparaissent, suivez le guidage chaud-froid."
+      },
+      {
+        "name": "Vérifiez les points de charge et les poches",
+        "text": "Pas de signal ? Les boîtiers finissent dans des endroits prévisibles : chargeurs, bords de bureau, poches de veste et de pantalon, poches latérales de sac, porte-gobelets de voiture et interstices du canapé."
+      },
+      {
+        "name": "Relancez un scan après chaque zone fouillée",
+        "text": "Un sac secoué ou des coussins déplacés peuvent ouvrir un couvercle. Relancez un scan après chaque zone fouillée."
+      },
+      {
+        "name": "Évitez la prochaine perte",
+        "text": "Gardez une app de localisation Bluetooth installée et pensez à un boîtier compatible « Localiser » – une énorme différence le jour où il faut chercher."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Peut-on localiser un boîtier AirPods vide ?",
@@ -64,20 +69,13 @@
       "answer": "C'est le cas facile : l'écouteur manquant émet lui-même tant qu'il a de la batterie. Lisez notre guide sur l'AirPod seul : rangez l'écouteur retrouvé dans le boîtier et localisez l'autre grâce à son signal."
     }
   ],
-  "cta_title": "Mettez toutes les chances de votre côté",
-  "cta_text": "Scannez dès que le couvercle a pu s'ouvrir et suivez le guidage chaud-froid. Gratuit dans l'App Store.",
+  "cta": {
+    "title": "Mettez toutes les chances de votre côté",
+    "text": "Scannez dès que le couvercle a pu s'ouvrir et suivez le guidage chaud-froid. Gratuit dans l'App Store."
+  },
   "related": [
-    {
-      "url": "/fr/guides/retrouver-un-airpod-perdu/",
-      "title": "Retrouver un seul AirPod perdu"
-    },
-    {
-      "url": "/fr/guides/retrouver-airpods-perdus/",
-      "title": "Retrouver des AirPods perdus"
-    },
-    {
-      "url": "/fr/guides/retrouver-airpods-sans-localiser/",
-      "title": "Retrouver des AirPods sans « Localiser »"
-    }
+    "retrouver-un-airpod-perdu",
+    "retrouver-airpods-perdus",
+    "retrouver-airpods-sans-localiser"
   ]
 }

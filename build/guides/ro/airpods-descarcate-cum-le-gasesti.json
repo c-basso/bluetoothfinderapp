@@ -1,51 +1,56 @@
 {
   "priority": 4,
+  "ct": "g-apdead",
   "en_slug": "find-dead-airpods",
-  "breadcrumb": "AirPods descărcate",
-  "meta_title": "AirPods descărcate – cum le găsești? Răspunsul sincer",
-  "meta_description": "Ai pierdut AirPods sau căști cu bateria descărcată? În timp real nu se poate. Ce funcționează: ultima locație, scanări repetate și o căutare inteligentă.",
+  "title": "AirPods descărcate – cum le găsești? Răspunsul sincer",
+  "description": "Ai pierdut AirPods sau căști cu bateria descărcată? În timp real nu se poate. Ce funcționează: ultima locație, scanări repetate și o căutare inteligentă.",
   "keywords": "airpods descărcate cum le găsesc, căști descărcate pierdute, căști bluetooth oprite cum le găsesc, airpods offline, airpods fără locație, căști wireless descărcate",
   "h1": "AirPods descărcate sau oprite – cum le găsești",
+  "nav_label": "AirPods descărcate",
+  "card_title": "AirPods descărcate sau oprite",
+  "card_summary": "Bateria s-a terminat sau dispozitivul e oprit? Ce te mai ajută cu adevărat – și cum te pregătești pentru data viitoare.",
   "quick_answer": "Sincer: AirPods descărcate sau oprite nu pot fi găsite în timp real – nu emit niciun semnal pe care să-l poată folosi vreo aplicație, nici măcar Găsire. Verifică ultima locație cunoscută în aplicația Găsire, caută metodic acolo și scanează din când în când cu Bluetooth Finder: căștile cu un rest de baterie se trezesc adesea pentru câteva momente, iar atunci le prinzi semnalul.",
   "sections": [
     {
-      "title": "Ce se întâmplă când se termină bateria",
+      "heading": "Ce se întâmplă când se termină bateria",
       "paragraphs": [
         "AirPods emit Bluetooth doar cât au energie. Când bateria ajunge la zero, casca amuțește: nu redă sunet, nu-și actualizează locația în rețeaua Găsire și nu apare în niciun scanner. În aplicația Găsire vezi atunci că e offline sau doar ultima poziție.",
         "Vestea bună: „descărcat” înseamnă rar zero absolut. Căștile se opresc adesea la câteva procente și se trezesc scurt, de exemplu când sunt mișcate. De aceea merită să scanezi de mai multe ori, nu doar o dată."
       ]
     },
     {
-      "title": "Ultima locație e cel mai bun punct de plecare",
+      "heading": "Ultima locație e cel mai bun punct de plecare",
       "paragraphs": [
         "Dacă AirPods erau în Găsire, aplicația arată unde au avut ultima dată conexiune. Asta restrânge căutarea la o locuință, o mașină sau un birou.",
         "Apoi caută metodic: începe cu locurile unde ai stat sau te-ai schimbat, verifică jos și prin spații înguste, iar la fiecare câteva minute scanează din nou cu Bluetooth Finder. O singură sclipire de semnal cu procentul de apropiere e suficientă ca să-ți arate camera potrivită."
       ]
     }
   ],
-  "steps_title": "Cum cauți AirPods descărcate cu Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Verifică ultima locație",
-      "description": "Deschide Găsire → Dispozitive → AirPods și notează ultimul loc și ora cunoscute."
-    },
-    {
-      "title": "Instalează Bluetooth Finder",
-      "description": "Descarcă aplicația din App Store (gratuit, 24,2 MB, iOS 17.1+), ca să prinzi imediat orice sclipire de semnal."
-    },
-    {
-      "title": "Scanează la intervale",
-      "description": "Pornește scanarea la ultima locație și repet-o la fiecare câteva minute în timp ce cauți prin cameră."
-    },
-    {
-      "title": "Când apar AirPods – urmează semnalul",
-      "description": "Dacă AirPods se trezesc pentru o clipă, alege-le și urmează indicațiile cald–rece înainte să se stingă din nou."
-    },
-    {
-      "title": "Pregătește-te pentru data viitoare",
-      "description": "După ce le găsești, încarcă-le, activează Găsire și păstrează Bluetooth Finder pe iPhone – următoarea căutare durează două minute."
-    }
-  ],
+  "steps": {
+    "heading": "Cum cauți AirPods descărcate cu Bluetooth Finder",
+    "items": [
+      {
+        "name": "Verifică ultima locație",
+        "text": "Deschide Găsire → Dispozitive → AirPods și notează ultimul loc și ora cunoscute."
+      },
+      {
+        "name": "Instalează Bluetooth Finder",
+        "text": "Descarcă aplicația din App Store (gratuit, 24,2 MB, iOS 17.1+), ca să prinzi imediat orice sclipire de semnal."
+      },
+      {
+        "name": "Scanează la intervale",
+        "text": "Pornește scanarea la ultima locație și repet-o la fiecare câteva minute în timp ce cauți prin cameră."
+      },
+      {
+        "name": "Când apar AirPods – urmează semnalul",
+        "text": "Dacă AirPods se trezesc pentru o clipă, alege-le și urmează indicațiile cald–rece înainte să se stingă din nou."
+      },
+      {
+        "name": "Pregătește-te pentru data viitoare",
+        "text": "După ce le găsești, încarcă-le, activează Găsire și păstrează Bluetooth Finder pe iPhone – următoarea căutare durează două minute."
+      }
+    ]
+  },
   "tips": [
     "Caută acolo unde bateria s-ar fi putut termina: la un antrenament lung, într-o călătorie sau dormind cu căștile.",
     "O carcasă închisă cu căștile înăuntru nu emite nici ea – caut-o cu ochii și cu mâna prin genți și buzunare.",
@@ -66,20 +71,13 @@
       "answer": "Nu în timp real. Căștile Sony, JBL sau Samsung oprite nu emit. Verifică ultimul loc de conectare în aplicația producătorului, dacă oferă așa ceva, și scanează din nou după ce căștile pornesc."
     }
   ],
-  "cta_title": "Data viitoare le găsești în două minute",
-  "cta_text": "Instalează Bluetooth Finder acum – cât căștile sunt pornite, te duce la ele cu indicațiile cald–rece. Gratuit.",
+  "cta": {
+    "title": "Data viitoare le găsești în două minute",
+    "text": "Instalează Bluetooth Finder acum – cât căștile sunt pornite, te duce la ele cu indicațiile cald–rece. Gratuit."
+  },
   "related": [
-    {
-      "url": "/ro/ghiduri/cum-gasesti-airpods-pierdute/",
-      "title": "Cum găsești AirPods pierdute"
-    },
-    {
-      "url": "/ro/ghiduri/carcasa-airpods-pierduta/",
-      "title": "Carcasa AirPods pierdută"
-    },
-    {
-      "url": "/ro/ghiduri/casti-bluetooth-pierdute/",
-      "title": "Căști Bluetooth pierdute"
-    }
+    "cum-gasesti-airpods-pierdute",
+    "carcasa-airpods-pierduta",
+    "casti-bluetooth-pierdute"
   ]
 }

@@ -1,51 +1,56 @@
 {
   "priority": 7,
+  "ct": "g-watch",
   "en_slug": "find-lost-smartwatch",
-  "breadcrumb": "スマートウォッチの探し方",
-  "meta_title": "スマートウォッチをなくした時の探し方｜Fitbit・Garmin・スマートバンド",
-  "meta_description": "スマートウォッチやスマートバンドをなくした？Fitbit、Garmin、Xiaomi Smart Band、Apple Watchは常にBluetooth信号を出しているので、iPhoneで信号をたどって見つけられます。",
+  "title": "スマートウォッチをなくした時の探し方｜Fitbit・Garmin・スマートバンド",
+  "description": "スマートウォッチやスマートバンドをなくした？Fitbit、Garmin、Xiaomi Smart Band、Apple Watchは常にBluetooth信号を出しているので、iPhoneで信号をたどって見つけられます。",
   "keywords": "スマートウォッチ なくした, スマートウォッチ 紛失 探す, スマートバンド なくした, fitbit なくした, garmin 探す, xiaomi smart band 探す, apple watch なくした 家の中",
   "h1": "スマートウォッチ・スマートバンドをなくした時の探し方",
+  "nav_label": "スマートウォッチの探し方",
+  "card_title": "なくしたスマートウォッチの探し方",
+  "card_summary": "Fitbit、Garmin、Xiaomi Smart Band、Apple Watch。家の中やジムのバッグからBluetooth信号で見つけます。",
   "quick_answer": "スマートウォッチやスマートバンドは、ほぼ常にBluetooth信号を出しているため、Bluetooth機器の中でも見つけやすい部類です。iPhoneのBluetooth探索アプリでスキャンし、名前やメーカーで自分の時計を選び、信号が強くなる方へ進みましょう。Apple Watchなら「探す」でサウンドを鳴らせますが、Fitbit、Garmin、Xiaomi Smart Bandなどは「探す」に対応していないため、信号の追跡が一番確実な方法です。",
   "sections": [
     {
-      "title": "スマートウォッチが見つけやすい理由",
+      "heading": "スマートウォッチが見つけやすい理由",
       "paragraphs": [
         "スマートウォッチやフィットネストラッカーは、通知や健康データをスマートフォンと同期するため、ほぼ常にBluetooth接続を保っています。電池も数日〜数週間持つものが多く、なくしてからしばらく経っても信号を出し続けていることがよくあります。",
         "なくす場所も決まっています。ジムのバッグ、洗面所、ベッドの周り、服の袖の中、充電器の近く。信号をたどって部屋を絞り込めば、あとは数分です。"
       ]
     },
     {
-      "title": "メーカーのアプリとの使い分け",
+      "heading": "メーカーのアプリとの使い分け",
       "paragraphs": [
         "FitbitやGarminのアプリには、時計を振動させたりアラームを鳴らしたりする機能がある機種もあります。ただし、スマートフォンと接続できている場合に限られ、音や振動は小さめです。",
         "まず接続を確認し、鳴らせるなら鳴らしましょう。聞こえない、接続できない場合は、Bluetooth Finderで信号の強さを見ながら探すのが近道です。"
       ]
     }
   ],
-  "steps_title": "Bluetooth Finderでスマートウォッチを探す手順",
-  "steps": [
-    {
-      "title": "スキャンを開始",
-      "description": "Bluetooth Finderを開いてスキャンします。スマートウォッチやバンドが名前やメーカーとともに表示されます。"
-    },
-    {
-      "title": "自分の時計を選ぶ",
-      "description": "名前（例：Fitbit Charge、Forerunner、Smart Band）やメーカーで見分けてタップします。"
-    },
-    {
-      "title": "部屋を絞り込む",
-      "description": "家の中を一周し、距離パーセンテージが最も高くなる部屋を探します。"
-    },
-    {
-      "title": "ホット・コールドに従う",
-      "description": "その部屋でゆっくり動き、「ホット」「ベリーホット」へ近づく方向に進みます。"
-    },
-    {
-      "title": "周囲を確認",
-      "description": "90%を超えたら、バッグの中、服の袖やポケット、ベッドの周り、洗面所を確認しましょう。"
-    }
-  ],
+  "steps": {
+    "heading": "Bluetooth Finderでスマートウォッチを探す手順",
+    "items": [
+      {
+        "name": "スキャンを開始",
+        "text": "Bluetooth Finderを開いてスキャンします。スマートウォッチやバンドが名前やメーカーとともに表示されます。"
+      },
+      {
+        "name": "自分の時計を選ぶ",
+        "text": "名前（例：Fitbit Charge、Forerunner、Smart Band）やメーカーで見分けてタップします。"
+      },
+      {
+        "name": "部屋を絞り込む",
+        "text": "家の中を一周し、距離パーセンテージが最も高くなる部屋を探します。"
+      },
+      {
+        "name": "ホット・コールドに従う",
+        "text": "その部屋でゆっくり動き、「ホット」「ベリーホット」へ近づく方向に進みます。"
+      },
+      {
+        "name": "周囲を確認",
+        "text": "90%を超えたら、バッグの中、服の袖やポケット、ベッドの周り、洗面所を確認しましょう。"
+      }
+    ]
+  },
   "tips": [
     "時計がスマートフォンと接続中でも、Bluetooth Finderで信号強度を確認できます。",
     "ジムのロッカーや更衣室でなくした場合は、施設の忘れ物窓口にも確認しましょう。",
@@ -65,20 +70,13 @@
       "answer": "電池切れの時計は信号を出さないので、リアルタイムでは探せません。最後に着けていた場所や充電した場所を中心に探しましょう。"
     }
   ],
-  "cta_title": "時計は、まだ信号を出しています。",
-  "cta_text": "スキャンして時計を選び、ホット・コールドに従うだけ。App Storeで無料。",
+  "cta": {
+    "title": "時計は、まだ信号を出しています。",
+    "text": "スキャンして時計を選び、ホット・コールドに従うだけ。App Storeで無料。"
+  },
   "related": [
-    {
-      "url": "/jp/guides/bluetooth-scanner-iphone/",
-      "title": "iPhoneで近くのBluetooth機器を探す方法"
-    },
-    {
-      "url": "/jp/guides/find-lost-earbuds/",
-      "title": "ワイヤレスイヤホンを無くしたときの見つけ方"
-    },
-    {
-      "url": "/jp/guides/find-lost-bluetooth-speaker/",
-      "title": "Bluetoothスピーカーの探し方"
-    }
+    "bluetooth-scanner-iphone",
+    "find-lost-earbuds",
+    "find-lost-bluetooth-speaker"
   ]
 }

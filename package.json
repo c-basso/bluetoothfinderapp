@@ -7,6 +7,7 @@
     "start": "npx http-server",
     "site:preview": "website-deploy preview",
     "site:preview:local": "website-deploy preview --local",
+    "qr": "website-deploy qr",
     "index:now": "website-deploy index:now",
     "index:google": "website-deploy index:google",
     "index:google:status": "website-deploy index:google --status",

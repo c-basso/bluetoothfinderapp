@@ -1,51 +1,56 @@
 {
   "priority": 6,
+  "ct": "g-earbuds",
   "en_slug": "find-lost-earbuds",
-  "breadcrumb": "Kablosuz kulaklık",
-  "meta_title": "Kablosuz kulaklık kayboldu: Galaxy Buds, Xiaomi, JBL bulma",
-  "meta_description": "Galaxy Buds, Xiaomi, JBL veya AirPods kablosuz kulaklığınız mı kayboldu? iPhone ile Bluetooth sinyalinden bulun – her marka için tek yöntem.",
+  "title": "Kablosuz kulaklık kayboldu: Galaxy Buds, Xiaomi, JBL bulma",
+  "description": "Galaxy Buds, Xiaomi, JBL veya AirPods kablosuz kulaklığınız mı kayboldu? iPhone ile Bluetooth sinyalinden bulun – her marka için tek yöntem.",
   "keywords": "kablosuz kulaklık kayboldu, kablosuz kulaklık bulma, galaxy buds kayboldu, buds sağ teki kayboldu, xiaomi kulaklık kayboldu, tws kulaklık bulma, kulak içi kulaklık kayboldu",
   "h1": "Kaybolan kablosuz kulaklık nasıl bulunur",
+  "nav_label": "Kablosuz kulaklık",
+  "card_title": "Kablosuz kulaklık kayboldu",
+  "card_summary": "Galaxy Buds, Xiaomi, JBL veya başka bir marka: açık oldukları sürece tek yöntem hepsini bulur.",
   "quick_answer": "Kutu dışındaki açık kablosuz kulaklıklar, markası ne olursa olsun pili oldukça Bluetooth sinyali yayar. Bluetooth Finder ile çevrenizi tarayın, kulaklığı adına veya üreticisine göre seçin ve sıcak–soğuk yönlendirmesini izleyin. Yakınlık yüzdesi %90'ı geçtiğinde kulaklık elinizin altındadır.",
   "sections": [
     {
-      "title": "Her marka için tek yöntem",
+      "heading": "Her marka için tek yöntem",
       "paragraphs": [
         "Galaxy Buds'ı SmartThings Find'da, AirPods'u Bul uygulamasında arayabilirsiniz; birçok markanın kendi uygulaması da vardır – ama yalnızca aynı markanın telefonunu kullanıyor ve her şeyi önceden ayarlamışsanız. iPhone ile Samsung, Xiaomi veya JBL kulaklık kullanıyorsanız genellikle elinizde araç kalmaz. Samsung forumlarındaki „Buds sağ teki kayboldu” konuları bunu çok iyi gösterir.",
         "Bluetooth sinyali hepsinde ortaktır. Her kablosuz kulaklık aynı şekilde yayın yapar; bu yüzden Bluetooth Finder Galaxy Buds, Redmi Buds, JBL Tune, Sony WF, Soundcore ve AirPods ile aynı şekilde çalışır."
       ]
     },
     {
-      "title": "Kablosuz kulaklıklar en çok nerede kaybolur",
+      "heading": "Kablosuz kulaklıklar en çok nerede kaybolur",
       "paragraphs": [
         "Kablosuz kulaklıklar küçük ve hafiftir: kapüşon, bere ya da sweatshirt çıkarırken düşer, koltuk ve araba koltuğu aralarına kayar, mont ceplerinde ve spor çantasında unutulur.",
         "Çoğu zaman en son kullandığınız yerin birkaç metre yakınındadır. Bluetooth sinyaliyle arama için tam uygun yarıçap."
       ]
     }
   ],
-  "steps_title": "Bluetooth Finder ile kablosuz kulaklık bulma",
-  "steps": [
-    {
-      "title": "Bluetooth Finder'ı indirin",
-      "description": "Uygulamayı App Store'dan yükleyin (ücretsiz, 24,2 MB, iOS 17.1+) ve Bluetooth erişimine izin verin."
-    },
-    {
-      "title": "Taramayı başlatın",
-      "description": "Yakındaki açık tüm Bluetooth cihazları sinyal güçleriyle görünür. Model adını veya üreticiyi arayın: Samsung, Xiaomi, JBL."
-    },
-    {
-      "title": "Kulaklığınızı seçin",
-      "description": "Tek tarafı kaybettiyseniz diğerini kapalı kutuya koyun; sonucu karıştırmasın."
-    },
-    {
-      "title": "Sıcak–soğuk yönlendirmesini izleyin",
-      "description": "Yavaşça ilerleyin. Gösterge soğuktan ılığa ve sıcağa döner, yakınlık yüzdesi artar."
-    },
-    {
-      "title": "„Çok sıcak”ta çevreyi arayın",
-      "description": "%90'ın üzerinde koltuk aralarına, ceplere, kapüşona, araba tabanına ve çantaya bakın."
-    }
-  ],
+  "steps": {
+    "heading": "Bluetooth Finder ile kablosuz kulaklık bulma",
+    "items": [
+      {
+        "name": "Bluetooth Finder'ı indirin",
+        "text": "Uygulamayı App Store'dan yükleyin (ücretsiz, 24,2 MB, iOS 17.1+) ve Bluetooth erişimine izin verin."
+      },
+      {
+        "name": "Taramayı başlatın",
+        "text": "Yakındaki açık tüm Bluetooth cihazları sinyal güçleriyle görünür. Model adını veya üreticiyi arayın: Samsung, Xiaomi, JBL."
+      },
+      {
+        "name": "Kulaklığınızı seçin",
+        "text": "Tek tarafı kaybettiyseniz diğerini kapalı kutuya koyun; sonucu karıştırmasın."
+      },
+      {
+        "name": "Sıcak–soğuk yönlendirmesini izleyin",
+        "text": "Yavaşça ilerleyin. Gösterge soğuktan ılığa ve sıcağa döner, yakınlık yüzdesi artar."
+      },
+      {
+        "name": "„Çok sıcak”ta çevreyi arayın",
+        "text": "%90'ın üzerinde koltuk aralarına, ceplere, kapüşona, araba tabanına ve çantaya bakın."
+      }
+    ]
+  },
   "tips": [
     "Ayarlar > Bluetooth'ta kulaklığın telefonla bağlantısını kesin – bağlı değilken daha sık yayın yapar.",
     "Arabada her koltuktan sırayla tarayın: metal gövde sinyali çok etkiler.",
@@ -66,20 +71,13 @@
       "answer": "Kapalı alanda genellikle 10–30 metre. Kulak içi kulaklıkların antenleri kulak üstülerden zayıftır; bu yüzden taramaya en son kullandığınız yerin yakınında başlayın."
     }
   ],
-  "cta_title": "Her marka, tek uygulama",
-  "cta_text": "Çevrenizi tarayın ve sinyali kablosuz kulaklığınıza kadar takip edin. Ücretsiz, kurulum yok.",
+  "cta": {
+    "title": "Her marka, tek uygulama",
+    "text": "Çevrenizi tarayın ve sinyali kablosuz kulaklığınıza kadar takip edin. Ücretsiz, kurulum yok."
+  },
   "related": [
-    {
-      "url": "/tr/rehberler/kaybolan-bluetooth-kulaklik-bulma/",
-      "title": "Kaybolan Bluetooth kulaklık nasıl bulunur"
-    },
-    {
-      "url": "/tr/rehberler/airpods-tek-tarafi-kayboldu/",
-      "title": "AirPods'un tek tarafı kayboldu"
-    },
-    {
-      "url": "/tr/rehberler/kaybolan-airpods-nasil-bulunur/",
-      "title": "Kaybolan AirPods nasıl bulunur"
-    }
+    "kaybolan-bluetooth-kulaklik-bulma",
+    "airpods-tek-tarafi-kayboldu",
+    "kaybolan-airpods-nasil-bulunur"
   ]
 }

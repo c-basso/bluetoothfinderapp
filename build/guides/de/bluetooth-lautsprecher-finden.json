@@ -1,54 +1,59 @@
 {
   "priority": 8,
+  "ct": "g-speaker",
   "en_slug": "find-lost-bluetooth-speaker",
-  "breadcrumb": "Bluetooth-Lautsprecher finden",
-  "meta_title": "JBL Box orten: Bluetooth-Lautsprecher finden – so geht's",
-  "meta_description": "Kann man eine JBL Box orten? Ja, solange sie eingeschaltet ist. So findest du einen verlorenen Bluetooth-Lautsprecher (JBL, Bose, Anker, Sony) mit dem iPhone.",
+  "title": "JBL Box orten: Bluetooth-Lautsprecher finden – so geht's",
+  "description": "Kann man eine JBL Box orten? Ja, solange sie eingeschaltet ist. So findest du einen verlorenen Bluetooth-Lautsprecher (JBL, Bose, Anker, Sony) mit dem iPhone.",
   "keywords": "jbl box orten, kann man jbl boxen orten, bluetooth lautsprecher finden, bluetooth box finden, jbl lautsprecher finden, bose lautsprecher finden, bluetooth lautsprecher orten",
   "h1": "Bluetooth-Lautsprecher finden: Kann man eine JBL Box orten?",
+  "nav_label": "Bluetooth-Lautsprecher finden",
+  "card_title": "Bluetooth-Lautsprecher finden",
+  "card_summary": "Kann man eine JBL Box orten? Ja, solange sie eingeschaltet ist. Folge ihrem starken Signal bis zu ihr.",
   "quick_answer": "Ja, du kannst eine verlorene JBL Box (oder einen Lautsprecher von Bose, Anker, Sony) orten, solange sie eingeschaltet und in Bluetooth-Reichweite ist – etwa 30 Meter. Die meisten Lautsprecher haben kein GPS und keine Kartenortung, senden aber ständig ein starkes Bluetooth-Signal. Scanne mit einer Bluetooth-Finder-App, wähle den Lautsprecher und folge der Heiß-Kalt-Anzeige. Ist er ausgeschaltet, kann ihn nichts erkennen: Such am letzten Nutzungsort und scanne später erneut.",
   "sections": [
     {
-      "title": "Kann man eine JBL Box orten?",
+      "heading": "Kann man eine JBL Box orten?",
       "paragraphs": [
         "Ja, mit einer Bedingung: Sie muss eingeschaltet sein. Die meisten JBL-Lautsprecher (Flip, Charge, Clip, Go, Xtreme) haben kein GPS und sind weder in Apples „Wo ist?“ noch in Googles „Mein Gerät finden“, also zeigt keine Karte, wo sie stehen. Die JBL-App steuert Klang und Einstellungen – sie ist kein Ortungswerkzeug.",
         "Was alle JBL-Lautsprecher haben, ist ein Bluetooth-Funkmodul, das im eingeschalteten Zustand sendet. Eine Bluetooth-Finder-App liest die Stärke dieses Signals und sagt dir, ob du dich näherst oder entfernst – so kommst du zur Box, auch wenn keine App sie auf einer Karte markieren kann. Das gilt genauso für Bose SoundLink, Anker Soundcore, Sony, UE und Marshall."
       ]
     },
     {
-      "title": "Lautsprecher: der bestmögliche Fall",
+      "heading": "Lautsprecher: der bestmögliche Fall",
       "paragraphs": [
         "Bluetooth-Lautsprecher sind dafür gebaut, von überall im Raum und durch Möbel hindurch erreichbar zu sein – ihr Signal ist stark und stabil. Wo das Signal eines Ohrhörers auf 20 Metern flackert, ist das eines Lautsprechers oft über ein ganzes Stockwerk klar lesbar. Die Heiß-Kalt-Suche geht dadurch schnell und eindeutig.",
         "Außerdem sind sie leicht zu erkennen: Lautsprecher senden fast immer den Produktnamen („JBL Flip 6“, „Bose SoundLink“), du musst also nicht raten, welcher Eintrag deiner ist."
       ]
     },
     {
-      "title": "Der einzige Haken: das Auto-Aus",
+      "heading": "Der einzige Haken: das Auto-Aus",
       "paragraphs": [
         "Viele Lautsprecher schalten sich nach 10–20 Minuten ohne Wiedergabe ab, um Akku zu sparen – typisch bei JBL und Anker. Findet der Scan nichts, ist der Lautsprecher wahrscheinlich aus, nicht weg. Such dort, wo er zuletzt lief; und wenn ihn jemand findet und einschaltet, erkennt ihn dein nächster Scan sofort.",
         "Extra-Trick: Ist der Lautsprecher an und noch mit deinem Handy gekoppelt, spiel irgendetwas ab. Ein Lautsprecher, der im Schrank laut Musik spielt, verrät sich selbst."
       ]
     }
   ],
-  "steps_title": "Bluetooth-Lautsprecher mit „Verlorenes Gerät finden“ orten",
-  "steps": [
-    {
-      "title": "Zuerst den Kopplungstrick probieren",
-      "description": "Zeigt dein iPhone den Lautsprecher noch als verbunden, spiel Audio darüber ab und horch. Oft ist die Suche damit schon erledigt."
-    },
-    {
-      "title": "Mit der App scannen",
-      "description": "Kein Ton? Scanne den Bereich. Ein eingeschalteter Lautsprecher erscheint mit starkem Signal und meist mit vollem Produktnamen."
-    },
-    {
-      "title": "Der Heiß-Kalt-Spur folgen",
-      "description": "Wähle den Lautsprecher und geh los. Das starke Signal macht die Richtung eindeutig – der Prozentwert steigt schnell, je näher du kommst."
-    },
-    {
-      "title": "Geschlossene Orte am heißen Punkt prüfen",
-      "description": "Lautsprecher landen in Regalen und Taschen: Schränke, Möbel, Kofferraum, Picknicktaschen oder unter Handtüchern. Bei Sehr heiß öffne, was in der Nähe ist."
-    }
-  ],
+  "steps": {
+    "heading": "Bluetooth-Lautsprecher mit „Verlorenes Gerät finden“ orten",
+    "items": [
+      {
+        "name": "Zuerst den Kopplungstrick probieren",
+        "text": "Zeigt dein iPhone den Lautsprecher noch als verbunden, spiel Audio darüber ab und horch. Oft ist die Suche damit schon erledigt."
+      },
+      {
+        "name": "Mit der App scannen",
+        "text": "Kein Ton? Scanne den Bereich. Ein eingeschalteter Lautsprecher erscheint mit starkem Signal und meist mit vollem Produktnamen."
+      },
+      {
+        "name": "Der Heiß-Kalt-Spur folgen",
+        "text": "Wähle den Lautsprecher und geh los. Das starke Signal macht die Richtung eindeutig – der Prozentwert steigt schnell, je näher du kommst."
+      },
+      {
+        "name": "Geschlossene Orte am heißen Punkt prüfen",
+        "text": "Lautsprecher landen in Regalen und Taschen: Schränke, Möbel, Kofferraum, Picknicktaschen oder unter Handtüchern. Bei Sehr heiß öffne, was in der Nähe ist."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Kann man eine JBL Box per GPS orten?",
@@ -67,20 +72,13 @@
       "answer": "Nur solange er in Bluetooth-Reichweite ist (etwa 30 Meter). Bluetooth-Finder sind für verlegte Geräte gedacht, nicht für die Fernortung. Bei Diebstahl prüf, ob die Marke eine Netzwerk-Ortung bietet, und erstatte Anzeige."
     }
   ],
-  "cta_title": "Deine Box ist wahrscheinlich nur verlegt",
-  "cta_text": "Scanne, folge dem starken Signal und hol sie aus dem Schrank. Kostenlos im App Store.",
+  "cta": {
+    "title": "Deine Box ist wahrscheinlich nur verlegt",
+    "text": "Scanne, folge dem starken Signal und hol sie aus dem Schrank. Kostenlos im App Store."
+  },
   "related": [
-    {
-      "url": "/de/ratgeber/bluetooth-kopfhoerer-finden/",
-      "title": "Verlorene Bluetooth-Kopfhörer finden"
-    },
-    {
-      "url": "/de/ratgeber/bluetooth-geraete-in-der-naehe-finden/",
-      "title": "Bluetooth-Geräte in der Nähe finden"
-    },
-    {
-      "url": "/de/ratgeber/smartwatch-finden/",
-      "title": "Smartwatch oder Fitnessarmband finden"
-    }
+    "bluetooth-kopfhoerer-finden",
+    "bluetooth-geraete-in-der-naehe-finden",
+    "smartwatch-finden"
   ]
 }

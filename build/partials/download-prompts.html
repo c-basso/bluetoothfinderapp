@@ -1,0 +1,34 @@
+<!-- Download prompts: sticky App Store bar (iOS) + Metrica goal per App Store click -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      var bar = document.querySelector('.sticky-cta');
+      if (bar && d.classList.contains('is-ios') && 'IntersectionObserver' in window) {
+        var inView = new Set();
+        var scrolled = false;
+        var update = function () {
+          bar.classList.toggle('is-shown', scrolled && inView.size === 0);
+        };
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { inView.add(e.target); } else { inView.delete(e.target); }
+          });
+          update();
+        });
+        Array.prototype.forEach.call(document.querySelectorAll('.cta-button'), function (el) {
+          if (!bar.contains(el)) { io.observe(el); }
+        });
+        window.addEventListener('scroll', function () {
+          var next = window.scrollY > 300;
+          if (next !== scrolled) { scrolled = next; update(); }
+        }, { passive: true });
+      }
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
+        if (!a || !window.ym) { return; }
+        var ct = '';
+        try { ct = new URL(a.href).searchParams.get('ct') || ''; } catch (err) {}
+        window.ym(106104643, 'reachGoal', 'app_store_click', { ct: ct });
+      }, true);
+    })();
+  </script>

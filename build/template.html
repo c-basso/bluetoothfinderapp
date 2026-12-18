@@ -2,94 +2,7 @@
 <html lang="{{meta.html_lang}}">
 
 <head>
-  <meta charset="UTF-8">
-  <!-- Platform class for download prompts: is-ios / is-android / is-desktop (set before first paint) -->
-  <script>
-    (function (d, n) {
-      var ua = n.userAgent || '';
-      var ios = /iPhone|iPad|iPod/.test(ua) || (n.platform === 'MacIntel' && n.maxTouchPoints > 1);
-      var android = /Android/i.test(ua);
-      var mobile = ios || android || /Mobi|Tablet|Silk|Kindle/i.test(ua);
-      d.className += ios ? ' is-ios' : android ? ' is-android' : mobile ? ' is-mobile' : ' is-desktop';
-    })(document.documentElement, navigator);
-  </script>
-  
-  <!-- Preconnect to external domains for performance -->
-  <link rel="preconnect" href="https://apps.apple.com">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preconnect" href="https://mc.yandex.ru">
-  <link rel="dns-prefetch" href="https://apps.apple.com">
-  <link rel="dns-prefetch" href="https://mc.yandex.ru">
-  
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
-  <title>{{meta.title}}</title>
-  
-  <!-- App Store Smart App Banner -->
-  <meta name="apple-itunes-app" content="app-id={{meta.app_store_id}}">
-  
-  <!-- Core SEO -->
-  <meta name="description" content="{{meta.description}}">
-  <meta name="keywords" content="{{meta.keywords}}">
-  <meta name="author" content="{{meta.author}}">
-  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-  <meta name="googlebot" content="index, follow">
-  <meta name="bingbot" content="index, follow">
-  <link rel="canonical" href="{{meta.canonical}}">
-  
-  <!-- Alternate Language Links -->
-  {{#each meta.alternate_languages as |lang|}}
-  <link rel="alternate" hreflang="{{lang.lang}}" href="{{lang.url}}" />
-  {{/each}}
-  <link rel="alternate" hreflang="x-default" href="{{meta.alternate_default}}" />
-  
-  <!-- PWA & Theming -->
-  <meta name="theme-color" content="{{meta.theme_color}}">
-  <meta name="msapplication-TileColor" content="{{meta.theme_color}}">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="{{meta.apple_mobile_web_app_status_bar_style}}">
-  
-  <!-- Open Graph -->
-  <meta property="og:title" content="{{meta.og_title}}">
-  <meta property="og:description" content="{{meta.og_description}}">
-  <meta property="og:image" content="{{meta.og_image}}">
-  <meta property="og:image:alt" content="{{meta.og_image_alt}}">
-  <meta property="og:image:width" content="{{meta.og_image_width}}">
-  <meta property="og:image:height" content="{{meta.og_image_height}}">
-  <meta property="og:logo" content="{{meta.og_logo|html_attr}}">
-  <meta property="og:type" content="{{meta.og_type}}">
-  <meta property="og:url" content="{{meta.og_url}}">
-  <meta property="og:site_name" content="{{meta.og_site_name|html_attr}}">
-  <meta property="og:locale" content="{{meta.og_locale}}">
-  
-  <!-- Twitter Cards -->
-  <meta name="twitter:card" content="{{meta.twitter_card}}">
-  <meta name="twitter:url" content="{{meta.twitter_url}}">
-  <meta name="twitter:title" content="{{meta.twitter_title}}">
-  <meta name="twitter:description" content="{{meta.twitter_description}}">
-  <meta name="twitter:image" content="{{meta.twitter_image}}">
-  <meta name="twitter:image:alt" content="{{meta.twitter_image_alt}}">
-  <meta name="twitter:image:width" content="{{meta.twitter_image_width}}">
-  <meta name="twitter:image:height" content="{{meta.twitter_image_height}}">
-  
-  <!-- Icons & Manifest -->
-  <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
-  <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
-  <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon-96x96.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
-  <link rel="mask-icon" href="/img/favicon.svg" color="{{meta.theme_color}}">
-  <link rel="manifest" href="/site.webmanifest">
-  <link rel="icon" type="image/png" sizes="192x192" href="/img/web-app-manifest-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="/img/web-app-manifest-512x512.png">
-  
-  <!-- Application Name -->
-  <meta name="application-name" content="{{header.application_name}}">
-  
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/site.css?v={{meta.version}}">
-
+{{> head}}
 </head>
 
 <body>
@@ -102,7 +15,7 @@
         </div>
         <h1>{{header.title}}</h1>
         <p class="subtitle">{{header.tagline}}</p>
-        <a href="{{header.download_url}}" class="cta-button" aria-label="{{header.download_aria_label}}" rel="noopener noreferrer">
+        <a href="{{header.download_url|fill:place=hero|attr}}" class="cta-button" aria-label="{{header.download_aria_label}}" rel="noopener noreferrer">
           <span>{{header.download_text}}</span>
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -112,10 +25,7 @@
         <p class="hero-meta">{{header.meta_line}}</p>
         {{/if}}
         <p class="android-note">{{cta.android_note}}</p>
-        <div class="qr-card">
-          {{cta.qr_svg}}
-          <p><strong>{{cta.qr_title}}</strong><span>{{cta.qr_text}}</span></p>
-        </div>
+        {{> qr-card}}
       </div>
     </section>
 
@@ -222,9 +132,9 @@
         </div>
         <div class="guides-grid">
           {{#each guides.items as |guide|}}
-          <a class="guide-card fade-in" href="{{guide.url}}">
+          <a class="guide-card fade-in" href="{{guide.url|path}}">
             <h3>{{guide.title}}</h3>
-            <p>{{guide.teaser}}</p>
+            <p>{{guide.summary}}</p>
             <span class="guide-card-link">{{guides.read_label}}</span>
           </a>
           {{/each}}
@@ -319,17 +229,14 @@
           <h2 style="margin-bottom: 24px;">{{final_cta.title}}</h2>
           <p>{{final_cta.paragraph1}}</p>
           <div style="margin-top: 48px;">
-            <a href="{{final_cta.cta_url}}" class="cta-button" aria-label="{{final_cta.cta_aria_label}}" rel="noopener noreferrer">
+            <a href="{{header.download_url|fill:place=final|attr}}" class="cta-button" aria-label="{{final_cta.cta_aria_label}}" rel="noopener noreferrer">
               <span>{{final_cta.cta_text}}</span>
               <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
               </svg>
             </a>
             <p class="android-note">{{cta.android_note}}</p>
-            <div class="qr-card">
-          {{cta.qr_svg}}
-          <p><strong>{{cta.qr_title}}</strong><span>{{cta.qr_text}}</span></p>
-        </div>
+            {{> qr-card}}
           </div>
         </div>
       </section>
@@ -337,20 +244,14 @@
 
     <!-- Footer -->
     <footer role="contentinfo">
-      <nav class="footer-languages" aria-label="Languages"><ul>{{#each footer_languages as |l|}}<li><a href="{{l.url}}" hreflang="{{l.hreflang}}" lang="{{l.hreflang}}"{{#if l.current}} aria-current="true"{{/if}}>{{l.name}}</a></li>{{/each}}</ul></nav>
+      {{> footer-languages}}
       <p>{{footer.copyright}}</p>
       <p>{{#if footer.guides_url}}<a href="{{footer.guides_url}}">{{footer.guides_link}}</a> | {{/if}}<a href="{{footer.privacy_url}}">{{footer.privacy_link}}</a> | <a href="{{footer.terms_url}}">{{footer.terms_link}}</a></p>
       <p class="last-updated" aria-label="{{seo.last_updated_label}}">{{seo.last_updated_label}} {{seo.last_updated}}</p>
     </footer>
   </div>
 
-  <!-- Sticky download bar (shown on iPhone after scrolling past the hero button) -->
-  <div class="sticky-cta" aria-hidden="false">
-    <img src="/img/appstore/icon-192.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-    <a href="{{cta.sticky_url}}" class="cta-button" aria-label="{{header.download_aria_label}}" rel="noopener noreferrer">
-      <span>{{header.download_text}}</span>
-    </a>
-  </div>
+  {{> sticky-cta label="header.download_text" aria="header.download_aria_label"}}
 
   <!-- Structured Data (JSON-LD) for SEO -->
   <script type="application/ld+json">
@@ -363,6 +264,10 @@
   
   <script type="application/ld+json">
     {{seo.structured_data.website|json}}
+  </script>
+
+  <script type="application/ld+json">
+    {{seo.structured_data.webpage|json}}
   </script>
   
   <script type="application/ld+json">
@@ -398,59 +303,9 @@
     });
   </script>
 
-  <!-- Download prompts: sticky App Store bar (iOS) + Metrica goal per App Store click -->
-  <script>
-    (function () {
-      var d = document.documentElement;
-      var bar = document.querySelector('.sticky-cta');
-      if (bar && d.classList.contains('is-ios') && 'IntersectionObserver' in window) {
-        var inView = new Set();
-        var scrolled = false;
-        var update = function () {
-          bar.classList.toggle('is-shown', scrolled && inView.size === 0);
-        };
-        var io = new IntersectionObserver(function (entries) {
-          entries.forEach(function (e) {
-            if (e.isIntersecting) { inView.add(e.target); } else { inView.delete(e.target); }
-          });
-          update();
-        });
-        Array.prototype.forEach.call(document.querySelectorAll('.cta-button'), function (el) {
-          if (!bar.contains(el)) { io.observe(el); }
-        });
-        window.addEventListener('scroll', function () {
-          var next = window.scrollY > 300;
-          if (next !== scrolled) { scrolled = next; update(); }
-        }, { passive: true });
-      }
-      document.addEventListener('click', function (e) {
-        var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
-        if (!a || !window.ym) { return; }
-        var ct = '';
-        try { ct = new URL(a.href).searchParams.get('ct') || ''; } catch (err) {}
-        window.ym(106104643, 'reachGoal', 'app_store_click', { ct: ct });
-      }, true);
-    })();
-  </script>
+  {{> download-prompts}}
 
-  <!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-    (function (m, e, t, r, i, k, a) {
-      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
-      m[i].l = 1 * new Date();
-      for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
-      k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
-    })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
-
-    ym(106104643, "init", {
-      clickmap: true,
-      trackLinks: true,
-      accurateTrackBounce: true
-    });
-  </script>
-  <noscript>
-    <div><img src="https://mc.yandex.ru/watch/106104643" style="position:absolute; left:-9999px;" alt="" /></div>
-  </noscript>
+  {{> yandex-metrika}}
 </body>
 
 </html>

@@ -1,51 +1,56 @@
 {
   "priority": 3,
+  "ct": "g-ap1",
   "en_slug": "find-one-lost-airpod",
-  "breadcrumb": "Einzelnen AirPod finden",
-  "meta_title": "Einen AirPod verloren? So findest du den einzelnen Ohrhörer",
-  "meta_description": "Nur einen AirPod verloren (links oder rechts)? Jeder Ohrhörer sendet sein eigenes Bluetooth-Signal. So findest du ihn mit Ton und Heiß-Kalt-Anzeige – auch im Sofa.",
+  "title": "Einen AirPod verloren? So findest du den einzelnen Ohrhörer",
+  "description": "Nur einen AirPod verloren (links oder rechts)? Jeder Ohrhörer sendet sein eigenes Bluetooth-Signal. So findest du ihn mit Ton und Heiß-Kalt-Anzeige – auch im Sofa.",
   "keywords": "einen airpod verloren, einzelnen airpod finden, airpod verloren finden, linken airpod finden, rechten airpod finden, airpod im sofa verloren",
   "h1": "Einen AirPod verloren? So findest du ihn",
+  "nav_label": "Einzelnen AirPod finden",
+  "card_title": "Einzelnen AirPod finden",
+  "card_summary": "Ein einzelner Ohrhörer ist winzig und stumm – aber er sendet weiter Bluetooth. So spürst du ihn auf.",
   "quick_answer": "Ein einzelner AirPod lässt sich finden, weil jeder Ohrhörer sein eigenes Bluetooth-Signal sendet, solange er außerhalb des Case ist und Akku hat. Nutze „Ton abspielen“ in „Wo ist?“, wenn die AirPods registriert waren (es kann nur den fehlenden Ohrhörer klingeln lassen), und eine Bluetooth-Finder-App, um seiner Signalstärke zu folgen, wenn der Ton zu leise ist, von einem Kissen gedämpft wird oder „Wo ist?“ keine Option ist.",
   "sections": [
     {
-      "title": "Das Problem mit dem einzelnen Ohrhörer",
+      "heading": "Das Problem mit dem einzelnen Ohrhörer",
       "paragraphs": [
         "Einen AirPod zu verlieren ist der häufigste Fall: Er fällt ins Sofa, rutscht in eine Jackentasche oder rollt unter den Autositz. Nach Gehör ist er am schwersten zu finden: winzig, meist weich gelandet, der Lautsprecher zeigt irgendwohin. Den Ton aus „Ton abspielen“ schlucken genau die Stoffe, in die er fällt.",
         "Die gute Nachricht: Jeder AirPod ist ein eigener Bluetooth-Sender. Links und rechts senden getrennt, also meldet sich der verlorene weiter, solange er Strom hat – im Ruhezustand meist noch mehrere Stunden nach dem Herunterfallen."
       ]
     },
     {
-      "title": "Erst der Ton, dann das Signal",
+      "heading": "Erst der Ton, dann das Signal",
       "paragraphs": [
         "Sind deine AirPods in „Wo ist?“, probier zuerst „Ton abspielen“ und schalte den Ohrhörer stumm, den du noch hast, damit nur der verlorene klingelt. Geh leise durch den Bereich und horch.",
         "Hörst du nichts oder ist „Wo ist?“ nicht verfügbar, wechsle zur Signalortung. Kissen stören die Signalstärke nicht: Sie steigt, je näher du physisch kommst – egal, ob der Ohrhörer im Sofa, im Schuh oder in der Manteltasche steckt."
       ]
     }
   ],
-  "steps_title": "Einzelnen AirPod mit „Verlorenes Gerät finden“ aufspüren",
-  "steps": [
-    {
-      "title": "Den vorhandenen Ohrhörer ins Case legen",
-      "description": "Schließ das Case mit dem verbliebenen Ohrhörer darin. Er hört auf zu senden – das einzige AirPods-Signal im Raum ist dann das des verlorenen."
-    },
-    {
-      "title": "Mit der App scannen",
-      "description": "Öffne „Verlorenes Gerät finden“ und scanne. Dein verlorener AirPod erscheint mit seiner Live-Signalstärke in der Geräteliste."
-    },
-    {
-      "title": "Auswählen und losgehen",
-      "description": "Dreh eine langsame Runde durch den Raum und beobachte die Heiß-Kalt-Anzeige: Kalt ist die falsche Richtung, Heiß heißt weiter so."
-    },
-    {
-      "title": "Mit dem Prozentwert eingrenzen",
-      "description": "Die Nähe in Prozent steigt, je näher du kommst. Bei über 90 % liegt der Ohrhörer eine Armlänge von dir entfernt."
-    },
-    {
-      "title": "Unten und im Weichen suchen",
-      "description": "Einzelne Ohrhörer landen unten: zwischen Kissen, unter Möbelkanten, in Schuhen oder in den Sitzschienen im Auto. Tast den heißen Punkt mit der Hand ab."
-    }
-  ],
+  "steps": {
+    "heading": "Einzelnen AirPod mit „Verlorenes Gerät finden“ aufspüren",
+    "items": [
+      {
+        "name": "Den vorhandenen Ohrhörer ins Case legen",
+        "text": "Schließ das Case mit dem verbliebenen Ohrhörer darin. Er hört auf zu senden – das einzige AirPods-Signal im Raum ist dann das des verlorenen."
+      },
+      {
+        "name": "Mit der App scannen",
+        "text": "Öffne „Verlorenes Gerät finden“ und scanne. Dein verlorener AirPod erscheint mit seiner Live-Signalstärke in der Geräteliste."
+      },
+      {
+        "name": "Auswählen und losgehen",
+        "text": "Dreh eine langsame Runde durch den Raum und beobachte die Heiß-Kalt-Anzeige: Kalt ist die falsche Richtung, Heiß heißt weiter so."
+      },
+      {
+        "name": "Mit dem Prozentwert eingrenzen",
+        "text": "Die Nähe in Prozent steigt, je näher du kommst. Bei über 90 % liegt der Ohrhörer eine Armlänge von dir entfernt."
+      },
+      {
+        "name": "Unten und im Weichen suchen",
+        "text": "Einzelne Ohrhörer landen unten: zwischen Kissen, unter Möbelkanten, in Schuhen oder in den Sitzschienen im Auto. Tast den heißen Punkt mit der Hand ab."
+      }
+    ]
+  },
   "tips": [
     "Such zuerst in dem Raum, in dem er die Verbindung verloren hat: Dein iPhone war verbunden, bis der Ohrhörer außer Reichweite war.",
     "Ein einzelner AirPod im Ruhezustand sendet Stunden, aber keine Tage. Such ihn möglichst noch am selben Tag.",
@@ -65,20 +70,13 @@
       "answer": "Geh deinen Weg noch einmal ab und scanne dabei. Im Freien reicht Bluetooth weiter, ohne Hindernisse oft über 30 Meter – geh also langsam, warte, bis das Signal auftaucht, und folge dann der Heiß-Kalt-Anzeige."
     }
   ],
-  "cta_title": "Der fehlende Ohrhörer sendet noch",
-  "cta_text": "Scanne jetzt, solange sein Akku hält, und folge dem Signal bis zum Versteck. Kostenlos im App Store.",
+  "cta": {
+    "title": "Der fehlende Ohrhörer sendet noch",
+    "text": "Scanne jetzt, solange sein Akku hält, und folge dem Signal bis zum Versteck. Kostenlos im App Store."
+  },
   "related": [
-    {
-      "url": "/de/ratgeber/airpods-finden/",
-      "title": "AirPods finden"
-    },
-    {
-      "url": "/de/ratgeber/airpods-finden-ohne-wo-ist/",
-      "title": "AirPods finden ohne „Wo ist?“"
-    },
-    {
-      "url": "/de/ratgeber/in-ear-kopfhoerer-finden/",
-      "title": "Kabellose In-Ear-Kopfhörer finden"
-    }
+    "airpods-finden",
+    "airpods-finden-ohne-wo-ist",
+    "in-ear-kopfhoerer-finden"
   ]
 }

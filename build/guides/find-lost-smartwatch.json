@@ -1,45 +1,51 @@
 {
   "priority": 7,
-  "breadcrumb": "Find Lost Smartwatch",
-  "meta_title": "How to Find a Lost Smartwatch or Fitness Tracker (Fitbit, Garmin)",
-  "meta_description": "Fitbit, Garmin, Amazfit and most fitness trackers can't play a sound or show a map. Track their Bluetooth signal with your iPhone instead — a step-by-step guide.",
+  "ct": "g-watch",
+  "es_slug": "encontrar-reloj-inteligente-perdido",
+  "title": "How to Find a Lost Smartwatch or Fitness Tracker (Fitbit, Garmin)",
+  "description": "Fitbit, Garmin, Amazfit and most fitness trackers can't play a sound or show a map. Track their Bluetooth signal with your iPhone instead — a step-by-step guide.",
   "keywords": "find lost smartwatch, find my fitbit, lost garmin watch, find fitness tracker, lost apple watch at home, smartwatch finder",
   "h1": "How to Find a Lost Smartwatch or Fitness Tracker",
+  "nav_label": "Find Lost Smartwatch",
+  "card_title": "Find a Lost Smartwatch or Fitness Tracker",
+  "card_summary": "Fitbit, Garmin, Amazfit or Apple Watch — locate it in your home or gym bag by its Bluetooth signal.",
   "quick_answer": "Smartwatches and fitness trackers are among the easiest lost devices to find by Bluetooth: they broadcast almost constantly and their batteries last days or weeks. Scan with a Bluetooth finder app, select your watch from the list, and follow the hot–cold signal guidance. For an Apple Watch, try Find My first; for Fitbit, Garmin, Amazfit and most others, signal tracking is the main option.",
   "sections": [
     {
-      "title": "Watches Are Always Talking",
+      "heading": "Watches Are Always Talking",
       "paragraphs": [
         "Unlike earbuds that sleep in a case, a smartwatch's whole job is staying connected — so it advertises over Bluetooth nearly continuously, whether it's on a nightstand, in a gym bag, or between couch cushions. Combined with multi-day battery life (often 5–14 days for fitness trackers), a misplaced watch usually stays findable for a long time.",
         "Brand tools vary widely: Apple Watch has full Find My support with sound and a map; Fitbit's app can show a rough last-synced location; many Garmin, Amazfit and budget trackers offer little more than a \"last connected\" note. Signal tracking works the same for all of them."
       ]
     },
     {
-      "title": "Where Watches Actually Hide",
+      "heading": "Where Watches Actually Hide",
       "paragraphs": [
         "Watches get taken off in predictable moments: charging, showering, washing dishes, sleeping, and workouts. That means the usual suspects are chargers (including behind furniture), bathroom shelves, kitchen counters, bedside tables, gym bags and jacket sleeves. Scan first to confirm the watch is in range, then let the hot–cold guidance choose the room for you."
       ]
     }
   ],
-  "steps_title": "Locate Your Watch With Find Bluetooth Device",
-  "steps": [
-    {
-      "title": "Scan your home or gym bag radius",
-      "description": "Open the app and scan. Watches show up reliably thanks to their frequent advertising — look for the model name or manufacturer."
-    },
-    {
-      "title": "Select your watch",
-      "description": "Confirm it's yours via the device details (name, manufacturer, model) — useful in a home with several wearables."
-    },
-    {
-      "title": "Walk the rooms",
-      "description": "Move from room to room watching the indicator. The room where it jumps from Warm to Hot is your room."
-    },
-    {
-      "title": "Pinpoint and check the usual spots",
-      "description": "At Very Hot / 90%+, check chargers, shelves, pockets, bag compartments and under the bed within arm's reach."
-    }
-  ],
+  "steps": {
+    "heading": "Locate Your Watch With Find Bluetooth Device",
+    "items": [
+      {
+        "name": "Scan your home or gym bag radius",
+        "text": "Open the app and scan. Watches show up reliably thanks to their frequent advertising — look for the model name or manufacturer."
+      },
+      {
+        "name": "Select your watch",
+        "text": "Confirm it's yours via the device details (name, manufacturer, model) — useful in a home with several wearables."
+      },
+      {
+        "name": "Walk the rooms",
+        "text": "Move from room to room watching the indicator. The room where it jumps from Warm to Hot is your room."
+      },
+      {
+        "name": "Pinpoint and check the usual spots",
+        "text": "At Very Hot / 90%+, check chargers, shelves, pockets, bag compartments and under the bed within arm's reach."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Can I make my Fitbit or Garmin play a sound?",
@@ -54,21 +60,13 @@
       "answer": "Yes, start there: Find My shows a map and plays a sound. If the watch is offline, silenced, or the ping is inaudible, a Bluetooth scan can still detect and track its signal while it's powered on and in range."
     }
   ],
-  "cta_title": "Your watch is broadcasting right now",
-  "cta_text": "Days of battery life mean a lost watch stays findable. Scan and follow the signal.",
+  "cta": {
+    "title": "Your watch is broadcasting right now",
+    "text": "Days of battery life mean a lost watch stays findable. Scan and follow the signal."
+  },
   "related": [
-    {
-      "url": "/guides/bluetooth-scanner-iphone/",
-      "title": "Bluetooth Scanner for iPhone"
-    },
-    {
-      "url": "/guides/find-lost-bluetooth-headphones/",
-      "title": "Find Lost Bluetooth Headphones"
-    },
-    {
-      "url": "/guides/find-lost-bluetooth-speaker/",
-      "title": "Find a Lost Bluetooth Speaker"
-    }
-  ],
-  "es_slug": "encontrar-reloj-inteligente-perdido"
+    "bluetooth-scanner-iphone",
+    "find-lost-bluetooth-headphones",
+    "find-lost-bluetooth-speaker"
+  ]
 }

@@ -1,15 +1,18 @@
 {
   "priority": 2,
+  "ct": "g-apnofm",
   "en_slug": "find-airpods-without-find-my",
-  "breadcrumb": "Trovare gli AirPods senza Dov'è",
-  "meta_title": "Trovare gli AirPods senza Dov'è e senza iCloud",
-  "meta_description": "AirPods non presenti in Dov'è, usati o senza iCloud? Ritrovali seguendo il loro segnale Bluetooth con l'iPhone. Metodo passo passo.",
+  "title": "Trovare gli AirPods senza Dov'è e senza iCloud",
+  "description": "AirPods non presenti in Dov'è, usati o senza iCloud? Ritrovali seguendo il loro segnale Bluetooth con l'iPhone. Metodo passo passo.",
   "keywords": "trovare airpods senza dov'è, rintracciare airpods senza dov'è, airpods non compaiono in dov'è, trovare airpods senza icloud, airpods usati persi, airpods offline dov'è, trovare airpods con android",
   "h1": "Trovare gli AirPods senza Dov'è",
+  "nav_label": "Trovare gli AirPods senza Dov'è",
+  "card_title": "Trovare gli AirPods senza Dov'è",
+  "card_summary": "Niente iCloud, AirPods usati o Dov'è mai attivato? Puoi comunque individuarli grazie al loro segnale Bluetooth.",
   "quick_answer": "Puoi ritrovare gli AirPods persi senza Dov'è seguendo il loro segnale Bluetooth. Finché sono fuori dalla custodia e carichi, trasmettono segnali Bluetooth Low Energy con una portata di circa 10–30 metri al chiuso. Un'app localizzatore Bluetooth su iPhone legge l'intensità del segnale in tempo reale e ti guida fino agli auricolari – senza iCloud, senza Account Apple e senza che Dov'è sia mai stato configurato.",
   "sections": [
     {
-      "title": "Perché spesso Dov'è non è un'opzione",
+      "heading": "Perché spesso Dov'è non è un'opzione",
       "paragraphs": [
         "Dov'è funziona solo con AirPods associati al tuo Account Apple prima della perdita. Per questo molte persone si ritrovano senza una soluzione ufficiale:"
       ],
@@ -22,36 +25,38 @@
       ]
     },
     {
-      "title": "Il segnale c'è sempre – serve solo un ricevitore",
+      "heading": "Il segnale c'è sempre – serve solo un ricevitore",
       "paragraphs": [
         "Nessuna di queste situazioni impedisce agli AirPods di trasmettere. È il segnale Bluetooth a renderli rilevabili, e non dipende dalla rete di Apple. Finché un auricolare è fuori dalla custodia e carico, si annuncia più volte al secondo.",
         "Un'app localizzatore Bluetooth trasforma il tuo iPhone in un ricevitore di quei segnali. L'intensità del segnale (RSSI) cresce in modo affidabile man mano che ti avvicini: l'app ti dice quindi, con Caldo e Freddo, se ogni passo ti porta più vicino oppure no."
       ]
     }
   ],
-  "steps_title": "Trovare gli AirPods senza Dov'è, passo dopo passo",
-  "steps": [
-    {
-      "title": "Installa Trovare Cuffie Bluetooth",
-      "description": "Gratis su App Store, 24,2 MB, iOS 17.1+. Nessun account né registrazione – l'app funziona solo con la scansione Bluetooth in tempo reale."
-    },
-    {
-      "title": "Scansiona dove li avevi l'ultima volta",
-      "description": "Parti dalla stanza più probabile. La scansione mostra tutti i dispositivi Bluetooth accesi nel raggio d'azione con l'intensità del loro segnale."
-    },
-    {
-      "title": "Individua i tuoi AirPods nell'elenco",
-      "description": "Cerca il loro nome o Apple come produttore nei dettagli del dispositivo. Un dispositivo Apple senza nome con segnale stabile è un ottimo candidato."
-    },
-    {
-      "title": "Segui la guida caldo-freddo",
-      "description": "Seleziona il dispositivo e muoviti lentamente. Freddo: cerca altrove; Caldo: ti stai avvicinando; la percentuale conferma la direzione."
-    },
-    {
-      "title": "Perlustra il punto caldo",
-      "description": "Con Molto caldo / oltre il 90% fermati e cerca entro un metro: sotto i cuscini, nelle tasche delle giacche, tra i sedili dell'auto, nelle borse."
-    }
-  ],
+  "steps": {
+    "heading": "Trovare gli AirPods senza Dov'è, passo dopo passo",
+    "items": [
+      {
+        "name": "Installa Trovare Cuffie Bluetooth",
+        "text": "Gratis su App Store, 24,2 MB, iOS 17.1+. Nessun account né registrazione – l'app funziona solo con la scansione Bluetooth in tempo reale."
+      },
+      {
+        "name": "Scansiona dove li avevi l'ultima volta",
+        "text": "Parti dalla stanza più probabile. La scansione mostra tutti i dispositivi Bluetooth accesi nel raggio d'azione con l'intensità del loro segnale."
+      },
+      {
+        "name": "Individua i tuoi AirPods nell'elenco",
+        "text": "Cerca il loro nome o Apple come produttore nei dettagli del dispositivo. Un dispositivo Apple senza nome con segnale stabile è un ottimo candidato."
+      },
+      {
+        "name": "Segui la guida caldo-freddo",
+        "text": "Seleziona il dispositivo e muoviti lentamente. Freddo: cerca altrove; Caldo: ti stai avvicinando; la percentuale conferma la direzione."
+      },
+      {
+        "name": "Perlustra il punto caldo",
+        "text": "Con Molto caldo / oltre il 90% fermati e cerca entro un metro: sotto i cuscini, nelle tasche delle giacche, tra i sedili dell'auto, nelle borse."
+      }
+    ]
+  },
   "tips": [
     "Se compaiono più dispositivi Apple, metti in un cassetto gli altri dispositivi collegati all'iPhone e ripeti la scansione.",
     "Una scansione dal centro della stanza dà valori più chiari che dalla porta.",
@@ -71,20 +76,13 @@
       "answer": "Non in modo affidabile. Nella custodia chiusa gli AirPods vanno in stop e smettono di trasmettere. Se è sparita tutta la custodia, leggi la nostra guida sulla custodia degli AirPods."
     }
   ],
-  "cta_title": "Niente Dov'è? Nessun problema.",
-  "cta_text": "Segui il segnale in tempo reale dei tuoi AirPods – senza account e senza configurazione. Gratis su App Store.",
+  "cta": {
+    "title": "Niente Dov'è? Nessun problema.",
+    "text": "Segui il segnale in tempo reale dei tuoi AirPods – senza account e senza configurazione. Gratis su App Store."
+  },
   "related": [
-    {
-      "url": "/it/guide/come-ritrovare-airpods-persi/",
-      "title": "Come ritrovare gli AirPods persi"
-    },
-    {
-      "url": "/it/guide/trovare-custodia-airpods-persa/",
-      "title": "Trovare la custodia degli AirPods persa"
-    },
-    {
-      "url": "/it/guide/trovare-auricolari-wireless-persi/",
-      "title": "Trovare auricolari wireless persi"
-    }
+    "come-ritrovare-airpods-persi",
+    "trovare-custodia-airpods-persa",
+    "trovare-auricolari-wireless-persi"
   ]
 }

@@ -1,51 +1,56 @@
 {
   "priority": 2,
+  "ct": "g-apnofm",
   "en_slug": "find-airpods-without-find-my",
-  "breadcrumb": "Bul olmadan AirPods",
-  "meta_title": "Bul uygulaması ve iCloud olmadan AirPods nasıl bulunur",
-  "meta_description": "Bul hiç açılmadı, ikinci el AirPods ya da iCloud erişimi yok mu? AirPods'u iPhone ile Bluetooth sinyalinden adım adım bulun.",
+  "title": "Bul uygulaması ve iCloud olmadan AirPods nasıl bulunur",
+  "description": "Bul hiç açılmadı, ikinci el AirPods ya da iCloud erişimi yok mu? AirPods'u iPhone ile Bluetooth sinyalinden adım adım bulun.",
   "keywords": "bul uygulaması olmadan airpods bulma, icloud olmadan airpods, ikinci el airpods kayboldu, airpods bul'da görünmüyor, apple hesabı olmadan airpods bulma",
   "h1": "Bul uygulaması olmadan AirPods nasıl bulunur",
+  "nav_label": "Bul olmadan AirPods",
+  "card_title": "Bul uygulaması olmadan AirPods bulma",
+  "card_summary": "iCloud yok, ikinci el AirPods ya da Bul hiç açılmamış mı? Bluetooth sinyaliyle yine de bulabilirsiniz.",
   "quick_answer": "Mümkün. Bul uygulaması yalnızca Apple Hesabınıza bağlı AirPods ile çalışır, ama kutu dışındaki açık her AirPods bir Bluetooth sinyali yayar. Bluetooth Finder gibi bir Bluetooth bulucu uygulaması bu sinyali doğrudan okur ve sizi sıcak–soğuk yönlendirmesiyle kulaklıklara götürür – iCloud, hesap ve önceden kurulum olmadan.",
   "sections": [
     {
-      "title": "Bul uygulamasının yardımcı olamadığı durumlar",
+      "heading": "Bul uygulamasının yardımcı olamadığı durumlar",
       "paragraphs": [
         "Bul, AirPods'u yalnızca önceden Apple Hesabınıza bağlandıysa gösterir. İkinci el aldıysanız ve hâlâ önceki sahibine bağlıysa, Bul'u hiç açmadıysanız, başkasının iPhone'unu kullanıyorsanız ya da Apple Hesabı parolanızı hatırlamıyorsanız orada görünmez.",
         "AirPods Bul'da olsa bile çoğu zaman Çevrimdışı ya da saatler öncesine ait bir konumla görünür. Tüm bu durumlarda hesaptan bağımsız çalışan tek bir şey kalır: kulaklıkların kendisinin yaydığı Bluetooth sinyali."
       ]
     },
     {
-      "title": "Bluetooth sinyaliyle arama nasıl çalışır",
+      "heading": "Bluetooth sinyaliyle arama nasıl çalışır",
       "paragraphs": [
         "Kutudan çıkmış ve şarjlı AirPods düzenli olarak kısa Bluetooth Low Energy paketleri gönderir. Yakındaki her telefon bunları alabilir – sahibi olmanız ya da eşlemiş olmanız gerekmez.",
         "Bluetooth Finder bu sinyalin gücünü canlı ölçer ve yakınlık yüzdesine ve soğuk, ılık, sıcak, çok sıcak seviyelerine dönüştürür. Haritada bir nokta görmezsiniz ama 10–30 metrelik yarıçapta kulaklıklara evi rastgele karıştırmaktan çok daha hızlı ulaşırsınız."
       ]
     }
   ],
-  "steps_title": "Bluetooth Finder ile Bul olmadan AirPods bulma",
-  "steps": [
-    {
-      "title": "Bluetooth Finder'ı yükleyin",
-      "description": "Uygulamayı App Store'dan indirin (ücretsiz, 24,2 MB, iOS 17.1+). AirPods'a bağlı Apple Hesabı'na ya da iCloud'a ihtiyacınız yok."
-    },
-    {
-      "title": "Kaybettiğiniz yere dönün",
-      "description": "AirPods'u en son kullandığınız yere gidin – ev, ofis, araba. Bluetooth sinyali yalnızca 10–30 metreye ulaşır."
-    },
-    {
-      "title": "Taramayı başlatın",
-      "description": "Yakındaki açık tüm Bluetooth cihazları listede görünür. AirPods genellikle bir ada sahiptir ve üretici olarak Apple görünür."
-    },
-    {
-      "title": "Sıcak–soğuk yönlendirmesini izleyin",
-      "description": "AirPods'u seçip yavaşça ilerleyin. Gösterge soğuktan sıcağa dönüyor ve yüzde artıyorsa doğru yoldasınız."
-    },
-    {
-      "title": "„Çok sıcak”ta çevreyi arayın",
-      "description": "%90'ın üzerinde kulaklıklar hemen yanınızdadır – koltuk aralarına, ceplere, çantalara ve mobilyaların altına bakın."
-    }
-  ],
+  "steps": {
+    "heading": "Bluetooth Finder ile Bul olmadan AirPods bulma",
+    "items": [
+      {
+        "name": "Bluetooth Finder'ı yükleyin",
+        "text": "Uygulamayı App Store'dan indirin (ücretsiz, 24,2 MB, iOS 17.1+). AirPods'a bağlı Apple Hesabı'na ya da iCloud'a ihtiyacınız yok."
+      },
+      {
+        "name": "Kaybettiğiniz yere dönün",
+        "text": "AirPods'u en son kullandığınız yere gidin – ev, ofis, araba. Bluetooth sinyali yalnızca 10–30 metreye ulaşır."
+      },
+      {
+        "name": "Taramayı başlatın",
+        "text": "Yakındaki açık tüm Bluetooth cihazları listede görünür. AirPods genellikle bir ada sahiptir ve üretici olarak Apple görünür."
+      },
+      {
+        "name": "Sıcak–soğuk yönlendirmesini izleyin",
+        "text": "AirPods'u seçip yavaşça ilerleyin. Gösterge soğuktan sıcağa dönüyor ve yüzde artıyorsa doğru yoldasınız."
+      },
+      {
+        "name": "„Çok sıcak”ta çevreyi arayın",
+        "text": "%90'ın üzerinde kulaklıklar hemen yanınızdadır – koltuk aralarına, ceplere, çantalara ve mobilyaların altına bakın."
+      }
+    ]
+  },
   "tips": [
     "AirPods kapalı kutudaysa sinyal yaymaz – o zaman son konum ve kutunun bulunduğu yeri dikkatle aramak işe yarar.",
     "Önceki sahibinin hesabına bağlı ikinci el AirPods Bluetooth yaymaya devam eder – tarayıcı onları görür.",
@@ -66,20 +71,13 @@
       "answer": "Hayır. Bluetooth kapalı alanda yaklaşık 10–30 metrelik bir yarıçapta çalışır. Uzakta kaybolan AirPods için Bul ağı ve önceden Apple Hesabı bağlantısı gerekir."
     }
   ],
-  "cta_title": "Hesap yok, iCloud yok – yalnızca sinyal",
-  "cta_text": "Çevrenizi tarayın ve sıcak–soğuk yönlendirmesiyle AirPods'unuza gidin. Ücretsiz, kurulum yok.",
+  "cta": {
+    "title": "Hesap yok, iCloud yok – yalnızca sinyal",
+    "text": "Çevrenizi tarayın ve sıcak–soğuk yönlendirmesiyle AirPods'unuza gidin. Ücretsiz, kurulum yok."
+  },
   "related": [
-    {
-      "url": "/tr/rehberler/kaybolan-airpods-nasil-bulunur/",
-      "title": "Kaybolan AirPods nasıl bulunur"
-    },
-    {
-      "url": "/tr/rehberler/airpods-tek-tarafi-kayboldu/",
-      "title": "AirPods'un tek tarafı kayboldu"
-    },
-    {
-      "url": "/tr/rehberler/bluetooth-tarayici-iphone/",
-      "title": "iPhone için Bluetooth tarayıcı"
-    }
+    "kaybolan-airpods-nasil-bulunur",
+    "airpods-tek-tarafi-kayboldu",
+    "bluetooth-tarayici-iphone"
   ]
 }

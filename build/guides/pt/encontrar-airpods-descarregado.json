@@ -1,51 +1,56 @@
 {
   "priority": 4,
+  "ct": "g-apdead",
   "en_slug": "find-dead-airpods",
-  "breadcrumb": "AirPods descarregado",
-  "meta_title": "AirPods descarregado: como encontrar? A resposta honesta",
-  "meta_description": "Perdeu AirPods ou fone com a bateria descarregada? Localizar ao vivo não dá. O que funciona: última localização, nova varredura e uma busca inteligente.",
+  "title": "AirPods descarregado: como encontrar? A resposta honesta",
+  "description": "Perdeu AirPods ou fone com a bateria descarregada? Localizar ao vivo não dá. O que funciona: última localização, nova varredura e uma busca inteligente.",
   "keywords": "airpods descarregado como encontrar, como achar fone descarregado, fone bluetooth desligado como encontrar, airpods sem localização, airpods offline, fone sem fio sem bateria perdido",
   "h1": "AirPods descarregado ou desligado – como encontrar",
+  "nav_label": "AirPods descarregado",
+  "card_title": "AirPods descarregado ou desligado",
+  "card_summary": "Bateria acabou ou o aparelho está desligado? O que ainda ajuda de verdade – e como se preparar para a próxima vez.",
   "quick_answer": "Sendo honesto: AirPods descarregados ou desligados não podem ser localizados ao vivo – eles não transmitem nenhum sinal que um app consiga usar, nem o Buscar. Veja a última localização conhecida no app Buscar, procure com método nesse lugar e faça a varredura com o Localizar Bluetooth Perdido de vez em quando: fones com um restinho de bateria costumam acordar por alguns instantes, e aí você pega o sinal.",
   "sections": [
     {
-      "title": "O que acontece quando a bateria acaba",
+      "heading": "O que acontece quando a bateria acaba",
       "paragraphs": [
         "Os AirPods só transmitem Bluetooth quando têm energia. Quando a bateria chega a zero, o fone fica mudo: não toca som, não atualiza a localização na rede Buscar e não aparece em nenhum scanner. No app Buscar, aparece então só a última posição conhecida, ou nenhuma localização.",
         "A boa notícia: “descarregado” raramente é zero absoluto. Os fones costumam desligar com poucos por cento e acordar rapidinho, por exemplo quando são mexidos. Por isso vale fazer a varredura várias vezes, e não só uma."
       ]
     },
     {
-      "title": "A última localização é o seu melhor ponto de partida",
+      "heading": "A última localização é o seu melhor ponto de partida",
       "paragraphs": [
         "Se os AirPods estavam no Buscar, o app mostra onde eles tiveram conexão pela última vez. Isso reduz a busca a uma casa, um carro ou um escritório.",
         "Depois, procure com método: comece pelos lugares onde você sentou ou trocou de roupa, olhe embaixo e nas frestas e, a cada poucos minutos, faça uma nova varredura com o Localizar Bluetooth Perdido. Um único lampejo de sinal com a porcentagem de proximidade já indica o cômodo certo."
       ]
     }
   ],
-  "steps_title": "Como procurar AirPods descarregados com o Localizar Bluetooth Perdido",
-  "steps": [
-    {
-      "title": "Veja a última localização",
-      "description": "Abra Buscar > Dispositivos > AirPods e anote o último lugar e horário conhecidos."
-    },
-    {
-      "title": "Instale o Localizar Bluetooth Perdido",
-      "description": "Baixe o app na App Store (grátis, 24,2 MB, iOS 17.1+) para pegar na hora qualquer lampejo de sinal."
-    },
-    {
-      "title": "Faça varreduras em intervalos",
-      "description": "Inicie a varredura na última localização e repita a cada poucos minutos enquanto revista o ambiente."
-    },
-    {
-      "title": "Se os AirPods aparecerem – siga o sinal",
-      "description": "Se os fones acordarem por um momento, escolha eles e siga a indicação quente e frio antes que apaguem de novo."
-    },
-    {
-      "title": "Prepare-se para a próxima vez",
-      "description": "Depois de achar, carregue, ative o Buscar e deixe o Localizar Bluetooth Perdido no iPhone – a próxima busca leva dois minutos."
-    }
-  ],
+  "steps": {
+    "heading": "Como procurar AirPods descarregados com o Localizar Bluetooth Perdido",
+    "items": [
+      {
+        "name": "Veja a última localização",
+        "text": "Abra Buscar > Dispositivos > AirPods e anote o último lugar e horário conhecidos."
+      },
+      {
+        "name": "Instale o Localizar Bluetooth Perdido",
+        "text": "Baixe o app na App Store (grátis, 24,2 MB, iOS 17.1+) para pegar na hora qualquer lampejo de sinal."
+      },
+      {
+        "name": "Faça varreduras em intervalos",
+        "text": "Inicie a varredura na última localização e repita a cada poucos minutos enquanto revista o ambiente."
+      },
+      {
+        "name": "Se os AirPods aparecerem – siga o sinal",
+        "text": "Se os fones acordarem por um momento, escolha eles e siga a indicação quente e frio antes que apaguem de novo."
+      },
+      {
+        "name": "Prepare-se para a próxima vez",
+        "text": "Depois de achar, carregue, ative o Buscar e deixe o Localizar Bluetooth Perdido no iPhone – a próxima busca leva dois minutos."
+      }
+    ]
+  },
   "tips": [
     "Procure onde a bateria pode ter acabado: num treino longo, numa viagem ou dormindo de fone.",
     "Um estojo fechado com os fones dentro também não transmite – procure com os olhos e as mãos em bolsas e bolsos.",
@@ -66,20 +71,13 @@
       "answer": "Não ao vivo. Fones JBL, QCY, Sony ou Samsung desligados não transmitem. Veja o último lugar de conexão no app do fabricante, se ele tiver essa função, e faça a varredura de novo quando o fone voltar a ligar."
     }
   ],
-  "cta_title": "Na próxima vez, você acha em dois minutos",
-  "cta_text": "Instale o Localizar Bluetooth Perdido agora – com os fones ligados, ele leva você até eles com a indicação quente e frio. Grátis.",
+  "cta": {
+    "title": "Na próxima vez, você acha em dois minutos",
+    "text": "Instale o Localizar Bluetooth Perdido agora – com os fones ligados, ele leva você até eles com a indicação quente e frio. Grátis."
+  },
   "related": [
-    {
-      "url": "/pt/guias/como-encontrar-airpods-perdidos/",
-      "title": "Como encontrar AirPods perdidos"
-    },
-    {
-      "url": "/pt/guias/encontrar-estojo-airpods-perdido/",
-      "title": "Estojo do AirPods perdido"
-    },
-    {
-      "url": "/pt/guias/encontrar-fone-bluetooth-perdido/",
-      "title": "Fone de ouvido Bluetooth perdido"
-    }
+    "como-encontrar-airpods-perdidos",
+    "encontrar-estojo-airpods-perdido",
+    "encontrar-fone-bluetooth-perdido"
   ]
 }

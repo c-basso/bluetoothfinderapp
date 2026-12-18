@@ -1,51 +1,56 @@
 {
   "priority": 2,
+  "ct": "g-apnofm",
   "en_slug": "find-airpods-without-find-my",
-  "breadcrumb": "AirPods bez aplikacji Znajdź",
-  "meta_title": "Jak znaleźć AirPods bez aplikacji Znajdź i bez iCloud",
-  "meta_description": "Znajdź nigdy niewłączone, używane AirPods albo brak dostępu do iCloud? Tak namierzysz AirPods iPhone’em po sygnale Bluetooth – krok po kroku.",
+  "title": "Jak znaleźć AirPods bez aplikacji Znajdź i bez iCloud",
+  "description": "Znajdź nigdy niewłączone, używane AirPods albo brak dostępu do iCloud? Tak namierzysz AirPods iPhone’em po sygnale Bluetooth – krok po kroku.",
   "keywords": "jak znaleźć airpods bez aplikacji znajdź, airpods bez icloud, znaleźć airpods bez znajdź, używane airpods zgubione, airpods nie ma w znajdź, namierzyć airpods bez konta apple",
   "h1": "Jak znaleźć AirPods bez aplikacji Znajdź",
+  "nav_label": "AirPods bez aplikacji Znajdź",
+  "card_title": "Jak znaleźć AirPods bez aplikacji Znajdź",
+  "card_summary": "Bez iCloud, używane AirPods albo Znajdź nigdy niewłączone? Nadal namierzysz je po sygnale Bluetooth.",
   "quick_answer": "Tak, da się. Aplikacja Znajdź działa tylko z AirPods powiązanymi z twoim kontem Apple, ale każde włączone AirPods poza etui nadają sygnał Bluetooth. Aplikacja do szukania urządzeń Bluetooth, taka jak Bluetooth Finder, odczytuje ten sygnał bezpośrednio i prowadzi cię do słuchawek wskazówkami gorąco–zimno – bez iCloud, bez konta i bez wcześniejszej konfiguracji.",
   "sections": [
     {
-      "title": "Kiedy aplikacja Znajdź nie pomoże",
+      "heading": "Kiedy aplikacja Znajdź nie pomoże",
       "paragraphs": [
         "Znajdź pokazuje AirPods tylko wtedy, gdy zostały wcześniej powiązane z twoim kontem Apple. Brakuje ich tam, jeśli kupiłeś je jako używane i nadal są przypisane do poprzedniego właściciela, jeśli nigdy nie włączyłeś funkcji Znajdź, jeśli korzystasz z cudzego iPhone’a albo nie pamiętasz hasła do konta Apple.",
         "Nawet gdy AirPods są w Znajdź, często widnieje przy nich status offline albo lokalizacja sprzed kilku godzin. W każdym z tych przypadków pozostaje jedna rzecz, która działa niezależnie od konta: sygnał Bluetooth, który słuchawki nadają same."
       ]
     },
     {
-      "title": "Jak działa szukanie po sygnale Bluetooth",
+      "heading": "Jak działa szukanie po sygnale Bluetooth",
       "paragraphs": [
         "Wyjęte z etui i naładowane AirPods regularnie wysyłają krótkie pakiety Bluetooth Low Energy. Każdy telefon w pobliżu może je odebrać – nie trzeba być ich właścicielem ani mieć ich sparowanych.",
         "Bluetooth Finder mierzy siłę tego sygnału na żywo i zamienia ją na procent bliskości oraz poziomy zimno, ciepło, gorąco i bardzo gorąco. Nie zobaczysz punktu na mapie, ale w promieniu 10–30 metrów dojdziesz do słuchawek szybciej niż przeszukując mieszkanie na ślepo."
       ]
     }
   ],
-  "steps_title": "Jak znaleźć AirPods bez Znajdź w aplikacji Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Zainstaluj Bluetooth Finder",
-      "description": "Pobierz aplikację z App Store (za darmo, 24,2 MB, iOS 17.1+). Nie potrzebujesz konta Apple przypisanego do AirPods ani iCloud."
-    },
-    {
-      "title": "Wróć tam, gdzie je zgubiłeś",
-      "description": "Idź do miejsca, w którym ostatnio miałeś AirPods – mieszkanie, biuro, samochód. Sygnał Bluetooth sięga tylko 10–30 metrów."
-    },
-    {
-      "title": "Rozpocznij skanowanie",
-      "description": "Na liście pojawią się wszystkie włączone urządzenia Bluetooth w pobliżu. AirPods zwykle mają nazwę, a jako producent wyświetla się Apple."
-    },
-    {
-      "title": "Idź za wskazówkami gorąco–zimno",
-      "description": "Wybierz AirPods i powoli się przemieszczaj. Gdy wskaźnik zmienia się z zimno na gorąco, a procent rośnie, idziesz w dobrą stronę."
-    },
-    {
-      "title": "Przeszukaj miejsce przy „bardzo gorąco”",
-      "description": "Powyżej 90% słuchawki są tuż obok – sprawdź szczeliny w kanapie, kieszenie, torby i pod meblami."
-    }
-  ],
+  "steps": {
+    "heading": "Jak znaleźć AirPods bez Znajdź w aplikacji Bluetooth Finder",
+    "items": [
+      {
+        "name": "Zainstaluj Bluetooth Finder",
+        "text": "Pobierz aplikację z App Store (za darmo, 24,2 MB, iOS 17.1+). Nie potrzebujesz konta Apple przypisanego do AirPods ani iCloud."
+      },
+      {
+        "name": "Wróć tam, gdzie je zgubiłeś",
+        "text": "Idź do miejsca, w którym ostatnio miałeś AirPods – mieszkanie, biuro, samochód. Sygnał Bluetooth sięga tylko 10–30 metrów."
+      },
+      {
+        "name": "Rozpocznij skanowanie",
+        "text": "Na liście pojawią się wszystkie włączone urządzenia Bluetooth w pobliżu. AirPods zwykle mają nazwę, a jako producent wyświetla się Apple."
+      },
+      {
+        "name": "Idź za wskazówkami gorąco–zimno",
+        "text": "Wybierz AirPods i powoli się przemieszczaj. Gdy wskaźnik zmienia się z zimno na gorąco, a procent rośnie, idziesz w dobrą stronę."
+      },
+      {
+        "name": "Przeszukaj miejsce przy „bardzo gorąco”",
+        "text": "Powyżej 90% słuchawki są tuż obok – sprawdź szczeliny w kanapie, kieszenie, torby i pod meblami."
+      }
+    ]
+  },
   "tips": [
     "Jeśli AirPods leżą w zamkniętym etui, nie nadają sygnału – wtedy pomoże ostatnia lokalizacja i przeszukanie miejsca, w którym miałeś etui.",
     "Używane AirPods powiązane z kontem poprzedniego właściciela nadal nadają Bluetooth – skaner je widzi.",
@@ -66,20 +71,13 @@
       "answer": "Nie. Bluetooth działa w promieniu około 10–30 metrów w pomieszczeniach. Do lokalizowania AirPods zgubionych daleko potrzebna jest sieć Znajdź i wcześniejsze powiązanie z kontem Apple."
     }
   ],
-  "cta_title": "Bez konta, bez iCloud – po prostu sygnał",
-  "cta_text": "Zeskanuj okolicę i idź za wskazówkami gorąco–zimno do swoich AirPods. Za darmo, bez konfiguracji.",
+  "cta": {
+    "title": "Bez konta, bez iCloud – po prostu sygnał",
+    "text": "Zeskanuj okolicę i idź za wskazówkami gorąco–zimno do swoich AirPods. Za darmo, bez konfiguracji."
+  },
   "related": [
-    {
-      "url": "/pl/poradniki/jak-znalezc-zgubione-airpods/",
-      "title": "Zgubione AirPods? Jak je znaleźć"
-    },
-    {
-      "url": "/pl/poradniki/zgubiona-jedna-sluchawka-airpods/",
-      "title": "Zgubiona jedna słuchawka AirPods"
-    },
-    {
-      "url": "/pl/poradniki/skaner-bluetooth-iphone/",
-      "title": "Skaner Bluetooth na iPhone’a"
-    }
+    "jak-znalezc-zgubione-airpods",
+    "zgubiona-jedna-sluchawka-airpods",
+    "skaner-bluetooth-iphone"
   ]
 }

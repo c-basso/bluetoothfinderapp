@@ -1,51 +1,56 @@
 {
   "priority": 10,
+  "ct": "g-apcase",
   "en_slug": "find-lost-airpods-case",
-  "breadcrumb": "Hộp sạc AirPods",
-  "meta_title": "Mất hộp sạc AirPods: có tìm được không? Câu trả lời thật",
-  "meta_description": "Mất hộp sạc AirPods? Khi nào tìm được, khi nào không và nên làm gì – với ứng dụng Tìm và ứng dụng quét Bluetooth trên iPhone.",
+  "title": "Mất hộp sạc AirPods: có tìm được không? Câu trả lời thật",
+  "description": "Mất hộp sạc AirPods? Khi nào tìm được, khi nào không và nên làm gì – với ứng dụng Tìm và ứng dụng quét Bluetooth trên iPhone.",
   "keywords": "mất hộp sạc airpods, tìm hộp sạc airpods, mất hộp airpods, hộp sạc airpods pro bị mất, tìm hộp airpods bị mất",
   "h1": "Mất hộp sạc AirPods – cách tìm",
+  "nav_label": "Hộp sạc AirPods",
+  "card_title": "Mất hộp sạc AirPods",
+  "card_summary": "Câu trả lời thật về hộp sạc: khi nào tìm được, khi nào không và nên làm gì.",
   "quick_answer": "Còn tùy đời máy và thứ bên trong. Hộp sạc của AirPods Pro 2 và đời mới hơn có loa riêng và có thể tìm trong ứng dụng Tìm. Hộp đóng nắp có tai nghe bên trong thường không phát gì, còn hộp sạc thường để trống không có bộ phát. Nếu nắp đang mở hoặc tai nghe ở gần, Bluetooth Finder sẽ phát hiện AirPods và dẫn bạn tới hộp.",
   "sections": [
     {
-      "title": "Hộp sạc nào tìm được",
+      "heading": "Hộp sạc nào tìm được",
       "paragraphs": [
         "Hộp sạc của AirPods Pro 2, AirPods 4 có chống ồn chủ động và các đời mới hơn có mô-đun mạng Tìm và loa riêng: trong ứng dụng Tìm bạn thấy hộp riêng trên bản đồ và có thể phát âm thanh. Nếu bạn có các mẫu này, đây là cách tốt nhất.",
         "Hộp đời cũ (AirPods 1–3, AirPods Pro thế hệ 1) không tự phát tín hiệu. Chỉ có thể biết vị trí gián tiếp – qua tai nghe khi nằm bên trong và nắp mở, hoặc qua vị trí cuối cùng khi hộp kết nối với iPhone lần gần nhất."
       ]
     },
     {
-      "title": "Khi nào ứng dụng quét Bluetooth giúp được",
+      "heading": "Khi nào ứng dụng quét Bluetooth giúp được",
       "paragraphs": [
         "Khi mở nắp hộp, AirPods thức dậy và phát tín hiệu Bluetooth – lúc đó Bluetooth Finder sẽ phát hiện, và bạn tới được hộp nhờ chỉ dẫn nóng–lạnh. Điều tương tự áp dụng khi tai nghe rơi ra khỏi hộp và nằm gần đó.",
         "Nói thật: hộp đóng nắp có tai nghe bên trong hoặc hộp đời cũ để trống là thứ mà không ứng dụng quét nào nhìn thấy được. Khi đó, vị trí cuối cùng trong ứng dụng Tìm và việc tìm kỹ tại chỗ mới giúp được."
       ]
     }
   ],
-  "steps_title": "Cách tìm hộp sạc AirPods với Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Kiểm tra ứng dụng Tìm",
-      "description": "Tìm > Thiết bị: với AirPods Pro 2 và đời mới hơn, hộp sạc hiện riêng – hãy phát âm thanh trên hộp."
-    },
-    {
-      "title": "Cài đặt Bluetooth Finder",
-      "description": "Tải ứng dụng trên App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên)."
-    },
-    {
-      "title": "Bắt đầu quét",
-      "description": "Nếu AirPods nằm trong hộp đang mở nắp hoặc ở gần hộp, chúng sẽ hiện trong danh sách với nhà sản xuất là Apple."
-    },
-    {
-      "title": "Đi theo chỉ dẫn nóng–lạnh",
-      "description": "Chọn AirPods và đi về phía chỉ báo chuyển từ lạnh sang nóng."
-    },
-    {
-      "title": "Không thấy gì thì tìm có phương pháp",
-      "description": "Bắt đầu từ vị trí cuối cùng: túi xách, túi áo khoác, xe, khe sofa – và thỉnh thoảng quét lại."
-    }
-  ],
+  "steps": {
+    "heading": "Cách tìm hộp sạc AirPods với Bluetooth Finder",
+    "items": [
+      {
+        "name": "Kiểm tra ứng dụng Tìm",
+        "text": "Tìm > Thiết bị: với AirPods Pro 2 và đời mới hơn, hộp sạc hiện riêng – hãy phát âm thanh trên hộp."
+      },
+      {
+        "name": "Cài đặt Bluetooth Finder",
+        "text": "Tải ứng dụng trên App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên)."
+      },
+      {
+        "name": "Bắt đầu quét",
+        "text": "Nếu AirPods nằm trong hộp đang mở nắp hoặc ở gần hộp, chúng sẽ hiện trong danh sách với nhà sản xuất là Apple."
+      },
+      {
+        "name": "Đi theo chỉ dẫn nóng–lạnh",
+        "text": "Chọn AirPods và đi về phía chỉ báo chuyển từ lạnh sang nóng."
+      },
+      {
+        "name": "Không thấy gì thì tìm có phương pháp",
+        "text": "Bắt đầu từ vị trí cuối cùng: túi xách, túi áo khoác, xe, khe sofa – và thỉnh thoảng quét lại."
+      }
+    ]
+  },
   "tips": [
     "Hộp sạc thường mất cùng áo khoác hoặc túi xách – hãy kiểm tra mọi ngăn, kể cả ngăn trong.",
     "Nếu vẫn còn tai nghe và chỉ mất hộp sạc, Apple có dịch vụ thay riêng hộp sạc có tính phí.",
@@ -66,20 +71,13 @@
       "answer": "Được, Apple có dịch vụ thay hộp sạc bị mất có tính phí cho hầu hết các mẫu AirPods."
     }
   ],
-  "cta_title": "Tai nghe ở gần hộp? Bạn sẽ tìm thấy",
-  "cta_text": "Quét xung quanh – nếu AirPods đang phát tín hiệu, chúng sẽ dẫn bạn tới hộp. Miễn phí, không cần cài đặt.",
+  "cta": {
+    "title": "Tai nghe ở gần hộp? Bạn sẽ tìm thấy",
+    "text": "Quét xung quanh – nếu AirPods đang phát tín hiệu, chúng sẽ dẫn bạn tới hộp. Miễn phí, không cần cài đặt."
+  },
   "related": [
-    {
-      "url": "/vi/huong-dan/cach-tim-airpods-bi-mat/",
-      "title": "Cách tìm AirPods bị mất"
-    },
-    {
-      "url": "/vi/huong-dan/tim-airpods-het-pin/",
-      "title": "AirPods hết pin hoặc đã tắt"
-    },
-    {
-      "url": "/vi/huong-dan/mat-mot-ben-tai-nghe-airpods/",
-      "title": "Mất 1 bên tai nghe AirPods"
-    }
+    "cach-tim-airpods-bi-mat",
+    "tim-airpods-het-pin",
+    "mat-mot-ben-tai-nghe-airpods"
   ]
 }

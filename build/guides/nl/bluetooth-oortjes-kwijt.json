@@ -1,22 +1,25 @@
 {
   "priority": 6,
+  "ct": "g-earbuds",
   "en_slug": "find-lost-earbuds",
-  "breadcrumb": "Bluetooth-oortjes kwijt",
-  "meta_title": "Bluetooth-oortjes kwijt? Oordopjes terugvinden met je iPhone",
-  "meta_description": "Bluetooth-oortjes of draadloze oordopjes kwijt? Galaxy Buds, JBL, Jabra, Xiaomi: zo vind je ze terug via hun signaal, zolang ze aan staan.",
+  "title": "Bluetooth-oortjes kwijt? Oordopjes terugvinden met je iPhone",
+  "description": "Bluetooth-oortjes of draadloze oordopjes kwijt? Galaxy Buds, JBL, Jabra, Xiaomi: zo vind je ze terug via hun signaal, zolang ze aan staan.",
   "keywords": "bluetooth oortjes kwijt, bluetooth oordopjes terugvinden, kan ik mijn verloren bluetooth oordopjes terugvinden, draadloze oortjes kwijt, oordopjes kwijt, galaxy buds kwijt, earbuds kwijt",
   "h1": "Bluetooth-oortjes kwijt? Zo vind je je oordopjes terug",
+  "nav_label": "Bluetooth-oortjes kwijt",
+  "card_title": "Bluetooth-oortjes kwijt",
+  "card_summary": "Galaxy Buds, Xiaomi, JBL of elk ander merk: één methode vindt ze allemaal, zolang ze aan staan.",
   "quick_answer": "Ja, je kunt verloren bluetooth-oordopjes terugvinden zolang ze aan staan en batterij hebben. Draadloze oortjes van elk merk – Galaxy Buds, JBL, Jabra, Sony, Xiaomi, Soundcore – zenden buiten hun case bluetooth uit. Een bluetooth finder-app op je iPhone ziet dat signaal en brengt je met de warm-koudindicator en het nabijheidspercentage tot binnen handbereik. Zitten ze in een gesloten case, dan zenden de meeste niet uit.",
   "sections": [
     {
-      "title": "Eén methode voor elk merk",
+      "heading": "Eén methode voor elk merk",
       "paragraphs": [
         "Samsung heeft SmartThings Find, Apple heeft Zoek mijn, en de meeste andere merken hebben niets. Bovendien werkt SmartThings Find niet vanaf een iPhone. Heb je Galaxy Buds en een iPhone, of oortjes van een merk zonder zoekfunctie, dan sta je er zonder officiële hulp voor.",
         "Bluetooth is wel overal hetzelfde. Ingeschakelde oortjes melden zich voortdurend bij apparaten in de buurt, en die meldingen kan een finder-app lezen – met signaalsterkte, en vaak met naam en fabrikant."
       ]
     },
     {
-      "title": "Waar oortjes meestal liggen",
+      "heading": "Waar oortjes meestal liggen",
       "paragraphs": [
         "Oortjes zijn klein en vallen geruisloos. De meeste worden teruggevonden op een paar vaste plekken:"
       ],
@@ -29,29 +32,31 @@
       ]
     }
   ],
-  "steps_title": "Zo vind je je oortjes met Bluetooth Apparaat Zoeker",
-  "steps": [
-    {
-      "title": "Scan apparaten in de buurt",
-      "description": "Open Bluetooth Apparaat Zoeker en start een scan. Je oortjes verschijnen met naam of fabrikant en hun signaalsterkte."
-    },
-    {
-      "title": "Kies je oortjes",
-      "description": "Tik op je oortjes. Twee items met dezelfde naam zijn vaak het linker en rechter oortje – kies het oortje dat je mist."
-    },
-    {
-      "title": "Loop warmer",
-      "description": "Loop langzaam rond en volg de indicator van Koud naar Heet. Het nabijheidspercentage laat zien of je dichterbij komt."
-    },
-    {
-      "title": "Ga laag bij Heet",
-      "description": "Oortjes liggen vaak laag. Houd je iPhone dicht bij de bank, het bed of de vloer zodra het warm wordt."
-    },
-    {
-      "title": "Pak ze bij Extra heet",
-      "description": "Bij Extra heet en meer dan 90 % liggen ze binnen een meter. Voel in kieren, zakken en tasvakken."
-    }
-  ],
+  "steps": {
+    "heading": "Zo vind je je oortjes met Bluetooth Apparaat Zoeker",
+    "items": [
+      {
+        "name": "Scan apparaten in de buurt",
+        "text": "Open Bluetooth Apparaat Zoeker en start een scan. Je oortjes verschijnen met naam of fabrikant en hun signaalsterkte."
+      },
+      {
+        "name": "Kies je oortjes",
+        "text": "Tik op je oortjes. Twee items met dezelfde naam zijn vaak het linker en rechter oortje – kies het oortje dat je mist."
+      },
+      {
+        "name": "Loop warmer",
+        "text": "Loop langzaam rond en volg de indicator van Koud naar Heet. Het nabijheidspercentage laat zien of je dichterbij komt."
+      },
+      {
+        "name": "Ga laag bij Heet",
+        "text": "Oortjes liggen vaak laag. Houd je iPhone dicht bij de bank, het bed of de vloer zodra het warm wordt."
+      },
+      {
+        "name": "Pak ze bij Extra heet",
+        "text": "Bij Extra heet en meer dan 90 % liggen ze binnen een meter. Voel in kieren, zakken en tasvakken."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Werkt dit met Galaxy Buds op een iPhone?",
@@ -66,20 +71,13 @@
       "answer": "Kijk naar naam, fabrikant en model in de apparaatgegevens. Geen naam? Loop een paar meter: het item waarvan het signaal duidelijk verandert terwijl andere gelijk blijven, is meestal het apparaat dat je zoekt."
     }
   ],
-  "cta_title": "Je oortjes liggen waarschijnlijk dichterbij dan je denkt",
-  "cta_text": "Scan ze en volg de warm-koudindicator tot je ze vindt. Elk merk, gratis.",
+  "cta": {
+    "title": "Je oortjes liggen waarschijnlijk dichterbij dan je denkt",
+    "text": "Scan ze en volg de warm-koudindicator tot je ze vindt. Elk merk, gratis."
+  },
   "related": [
-    {
-      "url": "/nl/gidsen/een-airpod-kwijt/",
-      "title": "Eén AirPod kwijt"
-    },
-    {
-      "url": "/nl/gidsen/bluetooth-koptelefoon-kwijt/",
-      "title": "Bluetooth-koptelefoon kwijt"
-    },
-    {
-      "url": "/nl/gidsen/lege-airpods-vinden/",
-      "title": "Lege of uitgeschakelde AirPods vinden"
-    }
+    "een-airpod-kwijt",
+    "bluetooth-koptelefoon-kwijt",
+    "lege-airpods-vinden"
   ]
 }

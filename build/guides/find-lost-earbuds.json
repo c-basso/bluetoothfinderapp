@@ -1,50 +1,56 @@
 {
   "priority": 6,
-  "breadcrumb": "Find Lost Earbuds",
-  "meta_title": "How to Find Lost Earbuds – Galaxy Buds, Jabra, JBL & More",
-  "meta_description": "Lost wireless earbuds of any brand? While they're out of the case and powered on, they broadcast Bluetooth. Track the signal with your iPhone — here's the full method.",
+  "ct": "g-earbuds",
+  "es_slug": "encontrar-auriculares-inalambricos-perdidos",
+  "title": "How to Find Lost Earbuds – Galaxy Buds, Jabra, JBL & More",
+  "description": "Lost wireless earbuds of any brand? While they're out of the case and powered on, they broadcast Bluetooth. Track the signal with your iPhone — here's the full method.",
   "keywords": "find lost earbuds, find my earbuds, lost galaxy buds, lost jabra earbuds, find wireless earbuds, earbud finder app",
   "h1": "How to Find Lost Earbuds (Any Brand)",
+  "nav_label": "Find Lost Earbuds",
+  "card_title": "Find Lost Earbuds (Any Brand)",
+  "card_summary": "Galaxy Buds, Jabra, Anker and every other brand: one method finds them all while they're powered on.",
   "quick_answer": "Lost earbuds can be found while they're out of their case and charged: every wireless earbud broadcasts Bluetooth Low Energy signals that a finder app can track by strength. This works for Galaxy Buds, Jabra, JBL, Anker Soundcore, Nothing Ear and every other brand — on an iPhone, without the brand's own companion app or an account.",
   "sections": [
     {
-      "title": "The Cross-Brand Problem",
+      "heading": "The Cross-Brand Problem",
       "paragraphs": [
         "Each earbud brand has its own finding story: Samsung's SmartThings Find works mainly with Galaxy phones, Jabra's app shows a last-known map pin, and many budget brands offer nothing at all. If you use iPhone with non-Apple earbuds — a very common combination — you often fall through every crack: no Find My, and the brand's finder is Android-first or nonexistent.",
         "Bluetooth itself is the common denominator. Every wireless earbud speaks it, and every powered-on earbud advertises its presence several times a second. One signal-tracking method covers every brand."
       ]
     },
     {
-      "title": "What You Need to Know Before Searching",
+      "heading": "What You Need to Know Before Searching",
       "paragraphs": [
         "Earbuds broadcast when they're out of the case and charged; inside a closed case they sleep. A single dropped bud typically keeps advertising for several hours of standby.",
         "Range is 10–30 meters indoors. That's small enough that you should search room by room, and large enough that one scan usually covers the whole apartment or your section of the office."
       ]
     }
   ],
-  "steps_title": "Track Any Earbud With Find Bluetooth Device",
-  "steps": [
-    {
-      "title": "Scan the likely area",
-      "description": "Open the app in the room where you last had the earbuds and start a scan. All powered-on Bluetooth devices in range appear with signal strength."
-    },
-    {
-      "title": "Identify your buds",
-      "description": "Look for the product name (e.g. \"Galaxy Buds3 Pro\", \"Jabra Elite\") or match the manufacturer in device details."
-    },
-    {
-      "title": "Reduce the noise",
-      "description": "Put your own connected devices in another room if the list is crowded — what remains steady in the list is your target."
-    },
-    {
-      "title": "Follow hot–cold to the source",
-      "description": "Select the earbuds and move slowly. Watch the indicator warm and the percentage climb as you approach."
-    },
-    {
-      "title": "Sweep the hotspot",
-      "description": "At Very Hot, search soft, low places within arm's reach — earbuds sink into cushions, pockets, bags and car seat gaps."
-    }
-  ],
+  "steps": {
+    "heading": "Track Any Earbud With Find Bluetooth Device",
+    "items": [
+      {
+        "name": "Scan the likely area",
+        "text": "Open the app in the room where you last had the earbuds and start a scan. All powered-on Bluetooth devices in range appear with signal strength."
+      },
+      {
+        "name": "Identify your buds",
+        "text": "Look for the product name (e.g. \"Galaxy Buds3 Pro\", \"Jabra Elite\") or match the manufacturer in device details."
+      },
+      {
+        "name": "Reduce the noise",
+        "text": "Put your own connected devices in another room if the list is crowded — what remains steady in the list is your target."
+      },
+      {
+        "name": "Follow hot–cold to the source",
+        "text": "Select the earbuds and move slowly. Watch the indicator warm and the percentage climb as you approach."
+      },
+      {
+        "name": "Sweep the hotspot",
+        "text": "At Very Hot, search soft, low places within arm's reach — earbuds sink into cushions, pockets, bags and car seat gaps."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Do I need the brand's companion app?",
@@ -59,21 +65,13 @@
       "answer": "Closed cases put earbuds to sleep, so they won't appear in a scan. Search for the case visually in the usual spots, and scan again if there's a chance the case is open or a bud fell out separately."
     }
   ],
-  "cta_title": "One method, every earbud brand",
-  "cta_text": "Scan, identify, follow the signal. Find Bluetooth Device is free on the App Store.",
+  "cta": {
+    "title": "One method, every earbud brand",
+    "text": "Scan, identify, follow the signal. Find Bluetooth Device is free on the App Store."
+  },
   "related": [
-    {
-      "url": "/guides/find-one-lost-airpod/",
-      "title": "Find One Lost AirPod"
-    },
-    {
-      "url": "/guides/find-lost-bluetooth-headphones/",
-      "title": "Find Lost Bluetooth Headphones"
-    },
-    {
-      "url": "/guides/find-airpods-without-find-my/",
-      "title": "Find AirPods Without Find My"
-    }
-  ],
-  "es_slug": "encontrar-auriculares-inalambricos-perdidos"
+    "find-one-lost-airpod",
+    "find-lost-bluetooth-headphones",
+    "find-airpods-without-find-my"
+  ]
 }

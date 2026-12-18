@@ -1,51 +1,56 @@
 {
   "priority": 2,
+  "ct": "g-apnofm",
   "en_slug": "find-airpods-without-find-my",
-  "breadcrumb": "AirPods không cần Tìm",
-  "meta_title": "Tìm AirPods không cần ứng dụng Tìm và không cần iCloud",
-  "meta_description": "Chưa từng bật Tìm, AirPods mua lại hay không vào được iCloud? Đây là cách tìm AirPods bằng iPhone qua tín hiệu Bluetooth, từng bước một.",
+  "title": "Tìm AirPods không cần ứng dụng Tìm và không cần iCloud",
+  "description": "Chưa từng bật Tìm, AirPods mua lại hay không vào được iCloud? Đây là cách tìm AirPods bằng iPhone qua tín hiệu Bluetooth, từng bước một.",
   "keywords": "tìm airpods không cần ứng dụng tìm, airpods không có icloud, airpods mua lại bị mất, airpods không hiện trong tìm, tìm airpods không cần tài khoản apple",
   "h1": "Cách tìm AirPods không cần ứng dụng Tìm",
+  "nav_label": "AirPods không cần Tìm",
+  "card_title": "Tìm AirPods không cần ứng dụng Tìm",
+  "card_summary": "Không có iCloud, AirPods mua lại hay chưa từng bật Tìm? Vẫn tìm được qua tín hiệu Bluetooth.",
   "quick_answer": "Hoàn toàn được. Ứng dụng Tìm chỉ hoạt động với AirPods đã liên kết với Tài khoản Apple của bạn, nhưng AirPods nào đang bật và ở ngoài hộp cũng phát tín hiệu Bluetooth. Ứng dụng tìm Bluetooth như Bluetooth Finder đọc trực tiếp tín hiệu đó và dẫn bạn tới tai nghe bằng chỉ dẫn nóng–lạnh – không cần iCloud, không cần tài khoản và không cần cài đặt trước.",
   "sections": [
     {
-      "title": "Khi ứng dụng Tìm không giúp được",
+      "heading": "Khi ứng dụng Tìm không giúp được",
       "paragraphs": [
         "Tìm chỉ hiển thị AirPods nếu chúng đã được liên kết trước với Tài khoản Apple của bạn. Chúng sẽ không có ở đó nếu bạn mua lại và vẫn còn gắn với chủ cũ, nếu bạn chưa từng bật Tìm, nếu bạn đang dùng iPhone của người khác hoặc quên mật khẩu Tài khoản Apple.",
         "Ngay cả khi AirPods có trong Tìm, chúng thường hiện Ngoại tuyến hoặc vị trí từ nhiều giờ trước. Trong mọi trường hợp đó, vẫn còn một thứ hoạt động không phụ thuộc tài khoản: tín hiệu Bluetooth do chính tai nghe phát ra."
       ]
     },
     {
-      "title": "Tìm theo tín hiệu Bluetooth hoạt động thế nào",
+      "heading": "Tìm theo tín hiệu Bluetooth hoạt động thế nào",
       "paragraphs": [
         "Khi ra khỏi hộp và còn pin, AirPods liên tục gửi các gói Bluetooth Low Energy ngắn. Bất kỳ điện thoại nào ở gần cũng nhận được – không cần là chủ sở hữu hay đã ghép đôi.",
         "Bluetooth Finder đo cường độ tín hiệu này theo thời gian thực và chuyển thành phần trăm khoảng cách gần cùng các mức lạnh, ấm, nóng và rất nóng. Bạn sẽ không thấy chấm trên bản đồ, nhưng trong bán kính 10–30 mét bạn sẽ tới được tai nghe nhanh hơn nhiều so với lục tung nhà một cách ngẫu nhiên."
       ]
     }
   ],
-  "steps_title": "Cách tìm AirPods không cần Tìm bằng Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Cài Bluetooth Finder",
-      "description": "Tải ứng dụng trên App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên). Bạn không cần Tài khoản Apple liên kết với AirPods hay iCloud."
-    },
-    {
-      "title": "Quay lại nơi làm mất",
-      "description": "Đến nơi bạn dùng AirPods lần cuối – nhà, văn phòng, xe. Tín hiệu Bluetooth chỉ đi được 10–30 mét."
-    },
-    {
-      "title": "Bắt đầu quét",
-      "description": "Mọi thiết bị Bluetooth đang bật ở gần hiện trong danh sách. AirPods thường có tên và nhà sản xuất hiển thị là Apple."
-    },
-    {
-      "title": "Đi theo chỉ dẫn nóng–lạnh",
-      "description": "Chọn AirPods và di chuyển chậm. Nếu chỉ báo chuyển từ lạnh sang nóng và phần trăm tăng, bạn đang đi đúng hướng."
-    },
-    {
-      "title": "Tìm quanh khi hiện „rất nóng”",
-      "description": "Trên 90%, tai nghe ở ngay cạnh bạn – xem khe sofa, túi áo, túi xách và dưới đồ đạc."
-    }
-  ],
+  "steps": {
+    "heading": "Cách tìm AirPods không cần Tìm bằng Bluetooth Finder",
+    "items": [
+      {
+        "name": "Cài Bluetooth Finder",
+        "text": "Tải ứng dụng trên App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên). Bạn không cần Tài khoản Apple liên kết với AirPods hay iCloud."
+      },
+      {
+        "name": "Quay lại nơi làm mất",
+        "text": "Đến nơi bạn dùng AirPods lần cuối – nhà, văn phòng, xe. Tín hiệu Bluetooth chỉ đi được 10–30 mét."
+      },
+      {
+        "name": "Bắt đầu quét",
+        "text": "Mọi thiết bị Bluetooth đang bật ở gần hiện trong danh sách. AirPods thường có tên và nhà sản xuất hiển thị là Apple."
+      },
+      {
+        "name": "Đi theo chỉ dẫn nóng–lạnh",
+        "text": "Chọn AirPods và di chuyển chậm. Nếu chỉ báo chuyển từ lạnh sang nóng và phần trăm tăng, bạn đang đi đúng hướng."
+      },
+      {
+        "name": "Tìm quanh khi hiện „rất nóng”",
+        "text": "Trên 90%, tai nghe ở ngay cạnh bạn – xem khe sofa, túi áo, túi xách và dưới đồ đạc."
+      }
+    ]
+  },
   "tips": [
     "Nếu AirPods nằm trong hộp đóng nắp, chúng không phát tín hiệu – lúc đó vị trí cuối cùng và việc tìm kỹ chỗ đặt hộp sẽ giúp ích.",
     "AirPods mua lại còn liên kết với tài khoản chủ cũ vẫn phát Bluetooth – ứng dụng quét vẫn thấy.",
@@ -66,20 +71,13 @@
       "answer": "Không. Bluetooth hoạt động trong bán kính khoảng 10–30 mét trong nhà. Để tìm AirPods bị mất ở xa, bạn cần mạng Tìm và liên kết trước với Tài khoản Apple."
     }
   ],
-  "cta_title": "Không tài khoản, không iCloud – chỉ cần tín hiệu",
-  "cta_text": "Quét xung quanh và đi theo chỉ dẫn nóng–lạnh tới AirPods của bạn. Miễn phí, không cần cài đặt.",
+  "cta": {
+    "title": "Không tài khoản, không iCloud – chỉ cần tín hiệu",
+    "text": "Quét xung quanh và đi theo chỉ dẫn nóng–lạnh tới AirPods của bạn. Miễn phí, không cần cài đặt."
+  },
   "related": [
-    {
-      "url": "/vi/huong-dan/cach-tim-airpods-bi-mat/",
-      "title": "Cách tìm AirPods bị mất"
-    },
-    {
-      "url": "/vi/huong-dan/mat-mot-ben-tai-nghe-airpods/",
-      "title": "Mất 1 bên tai nghe AirPods"
-    },
-    {
-      "url": "/vi/huong-dan/quet-bluetooth-iphone/",
-      "title": "Quét Bluetooth trên iPhone"
-    }
+    "cach-tim-airpods-bi-mat",
+    "mat-mot-ben-tai-nghe-airpods",
+    "quet-bluetooth-iphone"
   ]
 }

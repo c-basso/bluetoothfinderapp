@@ -1,0 +1,80 @@
+  <meta charset="UTF-8">
+  {{> platform-class}}
+  
+  <!-- Preconnect to external domains for performance -->
+  <link rel="preconnect" href="https://apps.apple.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://mc.yandex.ru">
+  <link rel="dns-prefetch" href="https://apps.apple.com">
+  <link rel="dns-prefetch" href="https://mc.yandex.ru">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover">
+  <title>{{meta.title}}</title>
+  
+  <!-- App Store Smart App Banner -->
+  <meta name="apple-itunes-app" content="app-id={{meta.app_store_id}}">
+  
+  <!-- Core SEO -->
+  <meta name="description" content="{{meta.description}}">
+  <meta name="keywords" content="{{meta.keywords}}">
+  <meta name="author" content="{{meta.author}}">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <meta name="bingbot" content="index, follow">
+  <link rel="canonical" href="{{meta.canonical}}">
+  
+  <!-- Alternate Language Links -->
+  {{#each meta.alternate_languages as |lang|}}
+  <link rel="alternate" hreflang="{{lang.hreflang}}" href="{{lang.url}}" />
+  {{/each}}
+  <link rel="alternate" hreflang="x-default" href="{{meta.alternate_default}}" />
+  
+  <!-- PWA & Theming -->
+  <meta name="theme-color" content="{{meta.theme_color}}">
+  <meta name="msapplication-TileColor" content="{{meta.theme_color}}">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="{{meta.apple_mobile_web_app_status_bar_style}}">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="{{meta.og_title}}">
+  <meta property="og:description" content="{{meta.og_description}}">
+  <meta property="og:image" content="{{meta.og_image}}">
+  <meta property="og:image:alt" content="{{meta.og_image_alt}}">
+  <meta property="og:image:width" content="{{meta.og_image_width}}">
+  <meta property="og:image:height" content="{{meta.og_image_height}}">
+  <meta property="og:logo" content="{{meta.og_logo|html_attr}}">
+  <meta property="og:type" content="{{meta.og_type}}">
+  <meta property="og:url" content="{{meta.og_url}}">
+  <meta property="og:site_name" content="{{meta.og_site_name|html_attr}}">
+  <meta property="og:locale" content="{{meta.og_locale}}">
+  {{#each meta.og_locale_alternates as |alt|}}<meta property="og:locale:alternate" content="{{alt}}">
+  {{/each}}
+  
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="{{meta.twitter_card}}">
+  <meta name="twitter:url" content="{{meta.twitter_url}}">
+  <meta name="twitter:title" content="{{meta.twitter_title}}">
+  <meta name="twitter:description" content="{{meta.twitter_description}}">
+  <meta name="twitter:image" content="{{meta.twitter_image}}">
+  <meta name="twitter:image:alt" content="{{meta.twitter_image_alt}}">
+  <meta name="twitter:image:width" content="{{meta.twitter_image_width}}">
+  <meta name="twitter:image:height" content="{{meta.twitter_image_height}}">
+  
+  <!-- Icons & Manifest -->
+  <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
+  <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/img/favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
+  <link rel="mask-icon" href="/img/favicon.svg" color="{{meta.theme_color}}">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="/img/web-app-manifest-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/img/web-app-manifest-512x512.png">
+  
+  <!-- Application Name -->
+  <meta name="application-name" content="{{header.application_name}}">
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/site.css?v={{meta.version}}">

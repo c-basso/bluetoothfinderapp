@@ -1,51 +1,56 @@
 {
   "priority": 8,
+  "ct": "g-speaker",
   "en_slug": "find-lost-bluetooth-speaker",
-  "breadcrumb": "Loa Bluetooth bị mất",
-  "meta_title": "Loa Bluetooth hoặc loa JBL bị mất: cách tìm",
-  "meta_description": "Có tìm được loa JBL không? Có, nếu loa còn bật. Đây là cách tìm loa Bluetooth bị mất bằng iPhone qua cường độ tín hiệu, từng bước.",
+  "title": "Loa Bluetooth hoặc loa JBL bị mất: cách tìm",
+  "description": "Có tìm được loa JBL không? Có, nếu loa còn bật. Đây là cách tìm loa Bluetooth bị mất bằng iPhone qua cường độ tín hiệu, từng bước.",
   "keywords": "loa bluetooth bị mất, tìm loa jbl, loa jbl bị mất, tìm loa bluetooth, loa di động bị mất, loa sony bị mất",
   "h1": "Cách tìm loa Bluetooth bị mất",
+  "nav_label": "Loa Bluetooth bị mất",
+  "card_title": "Loa Bluetooth bị mất",
+  "card_summary": "Có tìm được loa JBL không? Có, nếu loa còn bật. Đi theo tín hiệu mạnh của nó cho đến khi thấy.",
   "quick_answer": "Nếu loa còn bật, bạn có thể tìm được. Loa JBL, Sony, Bose hay Anker có bộ phát Bluetooth mạnh và thường hiện trong danh sách từ hầu hết mọi nơi trong nhà hoặc ngoài sân. Quét xung quanh bằng Bluetooth Finder, chọn loa và đi theo chỉ dẫn nóng–lạnh cho đến khi phần trăm khoảng cách gần đạt mức cao nhất.",
   "sections": [
     {
-      "title": "Thử âm thanh trước",
+      "heading": "Thử âm thanh trước",
       "paragraphs": [
         "Nếu loa trong phạm vi và vẫn ghép đôi với điện thoại, hãy kết nối và bật nhạc – đó là cách nhanh nhất. Ứng dụng JBL Portable hay Sony Music Center cũng giúp được, nhưng chỉ khi đang kết nối.",
         "Khi loa không kết nối được, đang tắt tiếng hoặc người khác đang kết nối, bạn cần cách khác: đi theo tín hiệu Bluetooth của nó."
       ]
     },
     {
-      "title": "Vì sao loa dễ phát hiện",
+      "heading": "Vì sao loa dễ phát hiện",
       "paragraphs": [
         "Loa di động có pin lớn hơn và ăng-ten mạnh hơn tai nghe, nên tín hiệu đi xa hơn – trong nhà thường xuyên qua nhiều bức tường, ngoài sân có thể tới vài chục mét.",
         "Điều đó có nghĩa loa sẽ hiện trong danh sách nhanh, nhưng cường độ tín hiệu thay đổi chậm hơn. Vì vậy với loa, nên so sánh phần trăm khoảng cách gần giữa các phòng thay vì từng bước."
       ]
     }
   ],
-  "steps_title": "Cách tìm loa bằng Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Cài đặt Bluetooth Finder",
-      "description": "Tải ứng dụng trên App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên)."
-    },
-    {
-      "title": "Bắt đầu quét",
-      "description": "Tìm tên mẫu (ví dụ JBL Flip 6, JBL Charge 5, JBL Go 3, SRS-XB) hoặc nhà sản xuất."
-    },
-    {
-      "title": "So sánh các phòng",
-      "description": "Dừng ở mỗi phòng và ghi lại phần trăm khoảng cách gần. Chọn phòng có giá trị cao nhất."
-    },
-    {
-      "title": "Thu hẹp bằng chỉ dẫn nóng–lạnh",
-      "description": "Trong phòng tốt nhất, đi chậm cho đến khi chỉ báo hiện „rất nóng”."
-    },
-    {
-      "title": "Kiểm tra chỗ khuất",
-      "description": "Loa hay nằm trong tủ, gầm giường, cốp xe, túi đi biển hoặc nhà kho ngoài sân."
-    }
-  ],
+  "steps": {
+    "heading": "Cách tìm loa bằng Bluetooth Finder",
+    "items": [
+      {
+        "name": "Cài đặt Bluetooth Finder",
+        "text": "Tải ứng dụng trên App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên)."
+      },
+      {
+        "name": "Bắt đầu quét",
+        "text": "Tìm tên mẫu (ví dụ JBL Flip 6, JBL Charge 5, JBL Go 3, SRS-XB) hoặc nhà sản xuất."
+      },
+      {
+        "name": "So sánh các phòng",
+        "text": "Dừng ở mỗi phòng và ghi lại phần trăm khoảng cách gần. Chọn phòng có giá trị cao nhất."
+      },
+      {
+        "name": "Thu hẹp bằng chỉ dẫn nóng–lạnh",
+        "text": "Trong phòng tốt nhất, đi chậm cho đến khi chỉ báo hiện „rất nóng”."
+      },
+      {
+        "name": "Kiểm tra chỗ khuất",
+        "text": "Loa hay nằm trong tủ, gầm giường, cốp xe, túi đi biển hoặc nhà kho ngoài sân."
+      }
+    ]
+  },
   "tips": [
     "Nhiều loa tự tắt sau vài phút không dùng – hãy tìm nhanh khi loa còn phát tín hiệu.",
     "Ngoài trời phạm vi rộng hơn, nên hãy đi một vòng quanh khu vực trước và xem phần trăm tăng ở đâu.",
@@ -66,20 +71,13 @@
       "answer": "Ứng dụng của nhà sản xuất chủ yếu hoạt động khi đang kết nối và thường không hiển thị vị trí trên bản đồ. Ứng dụng quét Bluetooth hoạt động mà không cần kết nối."
     }
   ],
-  "cta_title": "Loa vẫn ở đó – chỉ đang im lặng",
-  "cta_text": "Quét xung quanh và đi theo tín hiệu mạnh của nó. Miễn phí, không cần cài đặt.",
+  "cta": {
+    "title": "Loa vẫn ở đó – chỉ đang im lặng",
+    "text": "Quét xung quanh và đi theo tín hiệu mạnh của nó. Miễn phí, không cần cài đặt."
+  },
   "related": [
-    {
-      "url": "/vi/huong-dan/quet-bluetooth-iphone/",
-      "title": "Quét Bluetooth trên iPhone"
-    },
-    {
-      "url": "/vi/huong-dan/cach-tim-tai-nghe-bluetooth-bi-mat/",
-      "title": "Cách tìm tai nghe Bluetooth bị mất"
-    },
-    {
-      "url": "/vi/huong-dan/tim-dong-ho-thong-minh-bi-mat/",
-      "title": "Đồng hồ thông minh hoặc Mi Band bị mất"
-    }
+    "quet-bluetooth-iphone",
+    "cach-tim-tai-nghe-bluetooth-bi-mat",
+    "tim-dong-ho-thong-minh-bi-mat"
   ]
 }

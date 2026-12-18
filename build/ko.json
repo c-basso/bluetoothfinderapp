@@ -1,7 +1,6 @@
 {
   "meta": {
     "lang": "ko",
-    "html_lang": "ko",
     "title": "블루투스 기기 찾기 앱(무료)｜Bluetooth Finder – 블루투스 이어폰·에어팟 찾기",
     "description": "잃어버린 에어팟·무선 이어폰·헤드폰·스마트워치를 iPhone으로 찾는 무료 앱. 주변 블루투스 기기를 스캔하고 핫·콜드 안내와 거리 퍼센트로 손이 닿는 곳까지 안내합니다. 설정 필요 없음.",
     "keywords": "블루투스 찾기, 블루투스 기기 찾기, 분실 블루투스 기기 찾기, 블루투스 이어폰 찾기, 무선 이어폰 찾기, 블루투스 이어폰 찾기 앱, 에어팟 찾기, 블루투스 검색, 블루투스 찾는법, bluetooth finder, 블루투스 파인더",
@@ -11,16 +10,12 @@
     "og_description": "전원이 켜진 블루투스 기기라면 에어팟, 무선 이어폰, 헤드폰, 스마트워치, 스피커까지 브랜드와 상관없이 탐지합니다. 핫·콜드 안내와 거리 퍼센트로 소파 틈이나 가방 속까지 안내합니다. 한쪽만 잃어버린 이어폰도 OK. 무료, 설정 없는 iPhone 앱.",
     "og_image": "https://bluetoothfinderapp.com/ko/site_preview.png",
     "og_image_alt": "Bluetooth Finder 앱: 잃어버린 에어팟과 무선 이어폰을 스캔해서 찾기",
-    "og_image_width": "1140",
-    "og_image_height": "599",
     "og_locale": "ko_KR",
     "twitter_url": "https://bluetoothfinderapp.com/ko/",
     "twitter_title": "Bluetooth Finder｜잃어버린 블루투스 이어폰·에어팟을 iPhone으로 찾는 앱",
     "twitter_description": "주변 블루투스 기기를 스캔하고 핫·콜드 안내와 거리 퍼센트로 찾을 때까지 안내합니다. 에어팟, 무선 이어폰(한쪽만이라도), 헤드폰, 스마트워치, 스피커 지원. 나의 찾기도 사전 등록도 필요 없는 무료 iPhone 앱입니다.",
     "twitter_image": "https://bluetoothfinderapp.com/ko/site_preview.png",
     "twitter_image_alt": "Bluetooth Finder 앱: 잃어버린 에어팟과 무선 이어폰을 스캔해서 찾기",
-    "twitter_image_width": "1140",
-    "twitter_image_height": "599",
     "canonical": "https://bluetoothfinderapp.com/ko/",
     "og_type": "website",
     "twitter_card": "summary_large_image",
@@ -132,13 +127,9 @@
     ]
   },
   "guides": {
-    "lang": "ko",
-    "og_locale": "ko_KR",
-    "date_locale": "ko-KR",
-    "home_url": "/ko/",
-    "guides_url": "/ko/guides/",
-    "guides_path": "ko/guides",
-    "site_name": "Bluetooth Finder",
+    "title": "가이드: 잃어버린 기기 찾는법",
+    "subtitle": "자주 겪는 상황별 단계 가이드. 되는 것과 안 되는 것, 그리고 기기를 되찾는 방법을 정리했습니다.",
+    "read_label": "가이드 읽기 →",
     "nav_name": "Bluetooth Finder",
     "labels": {
       "home": "홈",
@@ -154,75 +145,15 @@
       "cta_button": "App Store에서 다운로드",
       "cta_aria": "App Store에서 Bluetooth Finder 다운로드"
     },
-    "footer": {
-      "copyright": "© {year} Bluetooth Finder. All rights reserved.",
-      "privacy_link": "개인정보 처리방침",
-      "terms_link": "이용 약관"
-    },
     "hub": {
+      "title": "잃어버린 블루투스 기기 찾는법 가이드｜에어팟·무선 이어폰·스마트워치",
+      "description": "잃어버린 에어팟, 무선 이어폰(한쪽만이라도), 헤드폰, 스마트워치, 블루투스 스피커를 찾는 방법을 상황별로 정리했습니다. 나의 찾기가 없어도 iPhone으로 찾을 수 있습니다.",
       "h1": "가이드: 잃어버린 블루투스 기기 찾는법",
-      "meta_title": "잃어버린 블루투스 기기 찾는법 가이드｜에어팟·무선 이어폰·스마트워치",
-      "meta_description": "잃어버린 에어팟, 무선 이어폰(한쪽만이라도), 헤드폰, 스마트워치, 블루투스 스피커를 찾는 방법을 상황별로 정리했습니다. 나의 찾기가 없어도 iPhone으로 찾을 수 있습니다.",
       "intro_label": "이 페이지에 대해",
       "intro": "상황별로 실용적이고 솔직한 가이드입니다. 나의 찾기 유무와 상관없이 에어팟을 찾는 방법, 한쪽만 잃어버린 이어폰, 갤럭시 버즈·소니·JBL 이어폰과 헤드폰, 스마트워치, 스피커, 방전된 기기까지. 각 가이드에서 실제로 효과가 있는 방법과 iPhone의 Bluetooth Finder 앱으로 기기를 찾는 순서를 설명합니다.",
       "cta_title": "이 페이지의 모든 가이드에 쓰는 앱",
       "cta_text": "Bluetooth Finder는 주변 블루투스 신호를 스캔하고, 전원이 켜진 기기까지 핫·콜드 안내와 거리 퍼센트로 안내합니다. 무료, 24.2 MB, iOS 17.1 이상. App Store에서는 ‘분실 블루투스 기기 찾기’라는 이름으로 제공됩니다."
-    },
-    "title": "가이드: 잃어버린 기기 찾는법",
-    "subtitle": "자주 겪는 상황별 단계 가이드. 되는 것과 안 되는 것, 그리고 기기를 되찾는 방법을 정리했습니다.",
-    "read_label": "가이드 읽기 →",
-    "items": [
-      {
-        "url": "/ko/guides/how-to-find-lost-airpods/",
-        "title": "에어팟 잃어버렸을 때 찾는법",
-        "teaser": "실제로 통하는 방법만 모았습니다. 나의 찾기, 사운드 재생, 그리고 나의 찾기로 안 될 때 블루투스 신호를 따라가는 방법."
-      },
-      {
-        "url": "/ko/guides/find-airpods-without-find-my/",
-        "title": "나의 찾기 없이 에어팟 찾는 방법",
-        "teaser": "iCloud가 없거나, 중고 에어팟이거나, 나의 찾기에 등록하지 않았나요? 그래도 블루투스 신호로 찾을 수 있습니다."
-      },
-      {
-        "url": "/ko/guides/find-one-lost-airpod/",
-        "title": "에어팟 한쪽 잃어버렸을 때 찾는법",
-        "teaser": "한쪽 이어폰은 작고 소리도 작습니다. 하지만 블루투스 신호는 계속 보내고 있습니다. 그 신호로 찾는 방법."
-      },
-      {
-        "url": "/ko/guides/find-dead-airpods/",
-        "title": "꺼진 에어팟·방전된 이어폰 찾는 방법",
-        "teaser": "배터리 0% 또는 전원 꺼짐. 그래도 할 수 있는 것과 다음을 대비하는 방법."
-      },
-      {
-        "url": "/ko/guides/find-lost-bluetooth-headphones/",
-        "title": "블루투스 헤드폰 잃어버렸을 때 찾는법",
-        "teaser": "소니, 보스, JBL, 비츠. 대부분의 헤드폰은 나의 찾기를 지원하지 않습니다. 신호 강도로 찾으세요."
-      },
-      {
-        "url": "/ko/guides/find-lost-earbuds/",
-        "title": "블루투스 이어폰 찾기: 무선 이어폰 찾는법",
-        "teaser": "갤럭시 버즈, 소니, JBL, QCY, 앤커. 한쪽만이라도 전원이 켜져 있으면 브랜드와 상관없이 같은 방법으로 찾을 수 있습니다."
-      },
-      {
-        "url": "/ko/guides/find-lost-smartwatch/",
-        "title": "잃어버린 스마트워치 찾는법",
-        "teaser": "갤럭시 워치, 미밴드, 핏빗, 가민, Apple Watch. 집 안이나 헬스장 가방 속에서 블루투스 신호로 찾습니다."
-      },
-      {
-        "url": "/ko/guides/find-lost-bluetooth-speaker/",
-        "title": "블루투스 스피커 찾는법",
-        "teaser": "JBL 플립6도 찾을 수 있을까요? 전원이 켜져 있다면 가능합니다. 강한 신호를 따라가 찾으세요."
-      },
-      {
-        "url": "/ko/guides/bluetooth-scanner-iphone/",
-        "title": "iPhone으로 주변 블루투스 기기 검색하는 방법",
-        "teaser": "주변 블루투스 기기를 신호 강도·제조사·모델과 함께 목록으로 보고 하나씩 구별하는 방법."
-      },
-      {
-        "url": "/ko/guides/find-lost-airpods-case/",
-        "title": "에어팟 케이스(본체) 잃어버렸을 때 찾는법",
-        "teaser": "충전 케이스에 대한 솔직한 답. 찾을 수 있을 때, 찾을 수 없을 때, 그리고 어느 경우든 해야 할 일."
-      }
-    ]
+    }
   },
   "final_cta": {
     "title": "잃어버린 기기는 아직 가까이에 있습니다.",
@@ -256,12 +187,30 @@
     "last_updated_label": "최종 업데이트",
     "key_facts_title": "숫자로 보는 Bluetooth Finder",
     "key_facts": [
-      { "value": "무료", "label": "무료 다운로드, 프리미엄은 선택" },
-      { "value": "24.2 MB", "label": "앱 용량: 몇 초면 설치" },
-      { "value": "iOS 17.1+", "label": "iPhone에서 작동" },
-      { "value": "10~30 m", "label": "실내 블루투스 일반 도달 거리" },
-      { "value": "31개 언어", "label": "한국어 외 30개 언어 지원" },
-      { "value": "설정 0", "label": "계정·페어링·나의 찾기 필요 없음" }
+      {
+        "value": "무료",
+        "label": "무료 다운로드, 프리미엄은 선택"
+      },
+      {
+        "value": "24.2 MB",
+        "label": "앱 용량: 몇 초면 설치"
+      },
+      {
+        "value": "iOS 17.1+",
+        "label": "iPhone에서 작동"
+      },
+      {
+        "value": "10~30 m",
+        "label": "실내 블루투스 일반 도달 거리"
+      },
+      {
+        "value": "31개 언어",
+        "label": "한국어 외 30개 언어 지원"
+      },
+      {
+        "value": "설정 0",
+        "label": "계정·페어링·나의 찾기 필요 없음"
+      }
     ],
     "comparison_title": "Bluetooth Finder vs Apple 나의 찾기 vs 일반 블루투스 스캐너",
     "comparison_intro": "잃어버린 기기를 찾는 세 가지 방법과 각각 언제 쓰면 좋은지:",
@@ -445,8 +394,40 @@
         "@context": "https://schema.org",
         "@type": "HowTo",
         "name": "Bluetooth Finder로 잃어버린 블루투스 기기 찾는 방법",
-        "description": "iPhone으로 잃어버린 에어팟, 무선 이어폰, 헤드폰, 스마트워치, 스피커를 Bluetooth Finder의 핫·콜드 안내와 거리 퍼센트로 찾는 순서."
+        "description": "iPhone으로 잃어버린 에어팟, 무선 이어폰, 헤드폰, 스마트워치, 스피커를 Bluetooth Finder의 핫·콜드 안내와 거리 퍼센트로 찾는 순서.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "앱 다운로드",
+            "text": "App Store에서 Bluetooth Finder(스토어 이름 ‘분실 블루투스 기기 찾기’)를 무료로 다운로드하세요. iOS 17.1 이상을 지원하며 용량이 24.2 MB라 몇 초면 설치됩니다."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "주변 기기 스캔",
+            "text": "앱을 열고 스캔을 시작하세요. 신호가 닿는 범위의 전원이 켜진 블루투스 기기가 신호 강도와 함께 목록에 나타납니다."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "잃어버린 기기 선택",
+            "text": "이름·제조사·모델로 내 기기를 찾으세요. 헷갈릴 때는 방을 옮길 때 숫자가 바뀌는 이름 없는 신호가 찾는 기기인 경우가 대부분입니다."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "핫·콜드 안내를 따라 걷기",
+            "text": "천천히 걸어 다니세요. 신호가 강해질수록 ‘콜드’에서 ‘웜’, 그리고 ‘핫’으로 바뀌고 거리 퍼센트도 올라갑니다."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "기기 회수",
+            "text": "‘베리 핫’에서 90%를 넘으면 기기는 손이 닿는 거리에 있습니다. 쿠션 밑, 외투 주머니, 가방 속, 서랍 안을 확인하세요."
+          }
+        ]
       }
     }
+  },
+  "cta": {
+    "qr_title": "컴퓨터로 보고 계신가요?",
+    "qr_text": "iPhone 카메라로 코드를 스캔하면 App Store에서 앱이 열립니다.",
+    "android_note": "이 앱은 iPhone 전용이며 Android 버전은 없습니다."
   }
 }

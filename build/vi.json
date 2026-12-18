@@ -10,16 +10,12 @@
     "og_description": "Tìm AirPods, tai nghe không dây, tai nghe chụp tai và mọi thiết bị Bluetooth đang bật bằng iPhone. Quét rồi đi theo chỉ dẫn nóng–lạnh, không cần cài đặt.",
     "og_image": "https://bluetoothfinderapp.com/site_preview.png",
     "og_image_alt": "Bluetooth Finder: quét thiết bị Bluetooth ở gần để tìm AirPods và tai nghe bị mất",
-    "og_image_width": "1140",
-    "og_image_height": "599",
     "og_locale": "vi_VN",
     "twitter_url": "https://bluetoothfinderapp.com/vi/",
     "twitter_title": "Bluetooth Finder – tìm tai nghe và thiết bị Bluetooth bị mất",
     "twitter_description": "Tìm AirPods, tai nghe và mọi thiết bị Bluetooth đang bật bằng iPhone. Chỉ dẫn nóng–lạnh và cường độ tín hiệu, không cần cài đặt.",
     "twitter_image": "https://bluetoothfinderapp.com/site_preview.png",
     "twitter_image_alt": "Bluetooth Finder: quét thiết bị Bluetooth ở gần để tìm AirPods và tai nghe bị mất",
-    "twitter_image_width": "1140",
-    "twitter_image_height": "599",
     "canonical": "https://bluetoothfinderapp.com/vi/",
     "og_type": "website",
     "twitter_card": "summary_large_image",
@@ -131,13 +127,9 @@
     ]
   },
   "guides": {
-    "lang": "vi",
-    "og_locale": "vi_VN",
-    "date_locale": "vi-VN",
-    "home_url": "/vi/",
-    "guides_url": "/vi/huong-dan/",
-    "guides_path": "vi/huong-dan",
-    "site_name": "Bluetooth Finder",
+    "title": "Hướng dẫn: cách tìm lại thiết bị",
+    "subtitle": "Hướng dẫn từng bước cho các tình huống thường gặp: cách nào hiệu quả, cách nào không và làm sao lấy lại thiết bị.",
+    "read_label": "Đọc hướng dẫn →",
     "nav_name": "Bluetooth Finder",
     "labels": {
       "home": "Trang chủ",
@@ -153,75 +145,15 @@
       "cta_button": "Tải về trên App Store",
       "cta_aria": "Tải Bluetooth Finder về trên App Store"
     },
-    "footer": {
-      "copyright": "© {year} Bluetooth Finder. Bảo lưu mọi quyền.",
-      "privacy_link": "Chính sách quyền riêng tư",
-      "terms_link": "Điều khoản sử dụng"
-    },
     "hub": {
+      "title": "Hướng dẫn tìm tai nghe Bluetooth, AirPods và đồng hồ bị mất",
+      "description": "Hướng dẫn từng bước tìm AirPods, tai nghe không dây và chụp tai, đồng hồ thông minh và loa bị mất bằng iPhone – kể cả thiết bị không có trong ứng dụng Tìm.",
       "h1": "Hướng dẫn: cách tìm thiết bị bị mất",
-      "meta_title": "Hướng dẫn tìm tai nghe Bluetooth, AirPods và đồng hồ bị mất",
-      "meta_description": "Hướng dẫn từng bước tìm AirPods, tai nghe không dây và chụp tai, đồng hồ thông minh và loa bị mất bằng iPhone – kể cả thiết bị không có trong ứng dụng Tìm.",
       "intro_label": "Bạn sẽ thấy gì ở đây",
       "intro": "Những hướng dẫn thực tế và trung thực cho mọi tình huống: AirPods có hoặc không có ứng dụng Tìm, mất 1 bên tai nghe, tai nghe Sony, JBL và Xiaomi, đồng hồ thông minh, loa và tình trạng hết pin. Mỗi hướng dẫn giải thích cách nào thực sự hiệu quả và chỉ cách tìm thiết bị bằng ứng dụng Bluetooth Finder trên iPhone.",
       "cta_title": "Một ứng dụng cho mọi hướng dẫn trên trang này",
       "cta_text": "Bluetooth Finder quét tín hiệu Bluetooth xung quanh và dẫn bạn tới mọi thiết bị đang bật bằng chỉ dẫn nóng–lạnh và phần trăm khoảng cách gần. Miễn phí, 24,2 MB, iOS 17.1 trở lên."
-    },
-    "title": "Hướng dẫn: cách tìm lại thiết bị",
-    "subtitle": "Hướng dẫn từng bước cho các tình huống thường gặp: cách nào hiệu quả, cách nào không và làm sao lấy lại thiết bị.",
-    "read_label": "Đọc hướng dẫn →",
-    "items": [
-      {
-        "url": "/vi/huong-dan/cach-tim-airpods-bi-mat/",
-        "title": "Cách tìm AirPods bị mất",
-        "teaser": "Mọi cách thực sự hiệu quả: ứng dụng Tìm, phát âm thanh và đi theo tín hiệu Bluetooth khi ứng dụng Tìm không đủ."
-      },
-      {
-        "url": "/vi/huong-dan/tim-airpods-khong-can-ung-dung-tim/",
-        "title": "Tìm AirPods không cần ứng dụng Tìm",
-        "teaser": "Không có iCloud, AirPods mua lại hay chưa từng bật Tìm? Vẫn tìm được qua tín hiệu Bluetooth."
-      },
-      {
-        "url": "/vi/huong-dan/mat-mot-ben-tai-nghe-airpods/",
-        "title": "Mất 1 bên tai nghe AirPods",
-        "teaser": "Một bên tai nghe rất nhỏ và im lặng – nhưng vẫn phát Bluetooth. Đây là cách tìm."
-      },
-      {
-        "url": "/vi/huong-dan/tim-airpods-het-pin/",
-        "title": "AirPods hết pin hoặc đã tắt",
-        "teaser": "Hết pin hay tắt nguồn? Điều gì vẫn thực sự giúp được – và cách chuẩn bị cho lần sau."
-      },
-      {
-        "url": "/vi/huong-dan/cach-tim-tai-nghe-bluetooth-bi-mat/",
-        "title": "Cách tìm tai nghe Bluetooth bị mất",
-        "teaser": "Sony, JBL, Bose hay Beats: phần lớn tai nghe không có trong ứng dụng Tìm. Hãy tìm qua cường độ tín hiệu."
-      },
-      {
-        "url": "/vi/huong-dan/tim-tai-nghe-khong-day-bi-mat/",
-        "title": "Tai nghe không dây bị mất",
-        "teaser": "Galaxy Buds, Xiaomi, JBL hay bất kỳ hãng nào: một cách tìm được tất cả, miễn là còn bật."
-      },
-      {
-        "url": "/vi/huong-dan/tim-dong-ho-thong-minh-bi-mat/",
-        "title": "Đồng hồ thông minh hoặc Mi Band bị mất",
-        "teaser": "Mi Band, Huawei, Garmin hay Apple Watch: tìm trong nhà hoặc trong túi tập gym qua tín hiệu Bluetooth."
-      },
-      {
-        "url": "/vi/huong-dan/tim-loa-bluetooth-bi-mat/",
-        "title": "Loa Bluetooth bị mất",
-        "teaser": "Có tìm được loa JBL không? Có, nếu loa còn bật. Đi theo tín hiệu mạnh của nó cho đến khi thấy."
-      },
-      {
-        "url": "/vi/huong-dan/quet-bluetooth-iphone/",
-        "title": "Quét Bluetooth trên iPhone",
-        "teaser": "Xem mọi thiết bị Bluetooth quanh bạn kèm cường độ tín hiệu, nhà sản xuất và kiểu máy – và biết cái nào là cái nào."
-      },
-      {
-        "url": "/vi/huong-dan/tim-hop-sac-airpods-bi-mat/",
-        "title": "Mất hộp sạc AirPods",
-        "teaser": "Câu trả lời thật về hộp sạc: khi nào tìm được, khi nào không và nên làm gì."
-      }
-    ]
+    }
   },
   "final_cta": {
     "title": "Thiết bị của bạn vẫn ở gần. Hãy lấy lại nó.",
@@ -459,8 +391,40 @@
         "@context": "https://schema.org",
         "@type": "HowTo",
         "name": "Cách tìm thiết bị Bluetooth bị mất bằng ứng dụng Bluetooth Finder",
-        "description": "Từng bước: cách dùng ứng dụng Bluetooth Finder trên iPhone để tìm AirPods, tai nghe, đồng hồ thông minh và loa bị mất bằng chỉ dẫn nóng–lạnh và cường độ tín hiệu theo phần trăm."
+        "description": "Từng bước: cách dùng ứng dụng Bluetooth Finder trên iPhone để tìm AirPods, tai nghe, đồng hồ thông minh và loa bị mất bằng chỉ dẫn nóng–lạnh và cường độ tín hiệu theo phần trăm.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Tải ứng dụng",
+            "text": "Tải Bluetooth Finder miễn phí trên App Store. Ứng dụng cần iOS 17.1 trở lên và chỉ nặng 24,2 MB – cài qua Wi-Fi trong vài giây."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Quét thiết bị ở gần",
+            "text": "Mở ứng dụng và bắt đầu quét. Mọi thiết bị Bluetooth đang bật trong phạm vi sẽ hiện ra kèm cường độ tín hiệu."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Chọn thiết bị bị mất",
+            "text": "Nhận ra nó qua tên, nhà sản xuất hoặc kiểu máy. Chưa chắc? Thường đó là tín hiệu mạnh không có tên và thay đổi khi bạn đi từ phòng này sang phòng khác."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Đi theo chỉ dẫn nóng–lạnh",
+            "text": "Đi chậm quanh phòng. Chỉ báo chuyển từ lạnh sang ấm rồi nóng khi tín hiệu mạnh lên, và phần trăm khoảng cách gần tăng dần khi bạn lại gần."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Tìm thấy và nhặt lên",
+            "text": "Khi hiện „rất nóng” và trên 90%, thiết bị nằm trong tầm tay. Hãy kiểm tra dưới gối, trong túi áo khoác, túi xách và ngăn kéo quanh bạn."
+          }
+        ]
       }
     }
+  },
+  "cta": {
+    "qr_title": "Bạn đang dùng máy tính?",
+    "qr_text": "Quét mã bằng camera iPhone để mở ứng dụng trên App Store.",
+    "android_note": "Ứng dụng chỉ dành cho iPhone, không có phiên bản Android."
   }
 }

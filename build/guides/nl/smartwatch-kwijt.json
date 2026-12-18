@@ -1,51 +1,56 @@
 {
   "priority": 7,
+  "ct": "g-watch",
   "en_slug": "find-lost-smartwatch",
-  "breadcrumb": "Smartwatch kwijt",
-  "meta_title": "Smartwatch of fitnesstracker kwijt? Zo vind je hem terug",
-  "meta_description": "Smartwatch, Fitbit, Garmin of Xiaomi Band kwijt? Ze zenden bijna continu bluetooth uit. Zo vind je je horloge in huis of in je sporttas met je iPhone.",
+  "title": "Smartwatch of fitnesstracker kwijt? Zo vind je hem terug",
+  "description": "Smartwatch, Fitbit, Garmin of Xiaomi Band kwijt? Ze zenden bijna continu bluetooth uit. Zo vind je je horloge in huis of in je sporttas met je iPhone.",
   "keywords": "smartwatch kwijt, smartwatch terugvinden, fitnesstracker kwijt, fitbit kwijt, garmin kwijt, xiaomi band kwijt, horloge kwijt bluetooth, apple watch kwijt",
   "h1": "Smartwatch of fitnesstracker kwijt? Zo vind je hem terug",
+  "nav_label": "Smartwatch kwijt",
+  "card_title": "Smartwatch of fitnesstracker kwijt",
+  "card_summary": "Fitbit, Garmin, Xiaomi Band of Apple Watch: vind ze in huis of in je sporttas via hun bluetooth-signaal.",
   "quick_answer": "Smartwatches en fitnesstrackers zijn goed terug te vinden via bluetooth, omdat ze bijna continu uitzenden om met je telefoon te synchroniseren. Scan met een bluetooth finder-app, kies je horloge op naam of fabrikant (Fitbit, Garmin, Xiaomi, Samsung, Huawei) en volg de warm-koudindicator. Een Apple Watch zoek je eerst in Zoek mijn; een Fitbit of Garmin vind je met de app van de fabrikant hooguit op de laatste synchronisatieplek.",
   "sections": [
     {
-      "title": "Waarom horloges makkelijker te vinden zijn",
+      "heading": "Waarom horloges makkelijker te vinden zijn",
       "paragraphs": [
         "Een smartwatch of tracker moet steeds stappen, hartslag en meldingen uitwisselen met je telefoon. Daarom blijft de bluetooth-verbinding vrijwel altijd actief, ook als het scherm uit is. De batterij gaat bovendien dagen mee – je hebt dus meer tijd dan bij oortjes.",
         "De apps van Fitbit, Garmin Connect en Zepp tonen soms wanneer het horloge het laatst synchroniseerde. Dat vertelt je in welke ruimte je moet beginnen. Daarna doet de signaalsterkte de rest."
       ]
     },
     {
-      "title": "Verbonden horloges en de scan",
+      "heading": "Verbonden horloges en de scan",
       "paragraphs": [
         "Een horloge dat actief met een andere telefoon verbonden is, zendt soms minder vaak uit. Lukt het niet om het in de lijst te zien, zet bluetooth op die andere telefoon dan even uit en scan opnieuw.",
         "Liggen er meer horloges in huis, kijk dan naar het model in de apparaatgegevens – zo volg je zeker je eigen tracker."
       ]
     }
   ],
-  "steps_title": "Zo vind je je smartwatch met Bluetooth Apparaat Zoeker",
-  "steps": [
-    {
-      "title": "Check de laatste synchronisatie",
-      "description": "Kijk in de app van je horloge (Fitbit, Garmin Connect, Zepp, Galaxy Wearable) waar en wanneer het laatst gesynchroniseerd is."
-    },
-    {
-      "title": "Scan in die ruimte",
-      "description": "Open Bluetooth Apparaat Zoeker en start een scan. Je horloge verschijnt meestal met naam of fabrikant."
-    },
-    {
-      "title": "Kies het horloge",
-      "description": "Tik erop en controleer het model in de apparaatgegevens."
-    },
-    {
-      "title": "Volg het signaal",
-      "description": "Loop rond en volg de indicator van Koud naar Extra heet. Het nabijheidspercentage stijgt als je dichterbij komt."
-    },
-    {
-      "title": "Zoek de directe omgeving af",
-      "description": "Horloges liggen vaak in sporttassen, bij de wastafel, naast het bed of in jaszakken."
-    }
-  ],
+  "steps": {
+    "heading": "Zo vind je je smartwatch met Bluetooth Apparaat Zoeker",
+    "items": [
+      {
+        "name": "Check de laatste synchronisatie",
+        "text": "Kijk in de app van je horloge (Fitbit, Garmin Connect, Zepp, Galaxy Wearable) waar en wanneer het laatst gesynchroniseerd is."
+      },
+      {
+        "name": "Scan in die ruimte",
+        "text": "Open Bluetooth Apparaat Zoeker en start een scan. Je horloge verschijnt meestal met naam of fabrikant."
+      },
+      {
+        "name": "Kies het horloge",
+        "text": "Tik erop en controleer het model in de apparaatgegevens."
+      },
+      {
+        "name": "Volg het signaal",
+        "text": "Loop rond en volg de indicator van Koud naar Extra heet. Het nabijheidspercentage stijgt als je dichterbij komt."
+      },
+      {
+        "name": "Zoek de directe omgeving af",
+        "text": "Horloges liggen vaak in sporttassen, bij de wastafel, naast het bed of in jaszakken."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Werkt dit met Fitbit, Garmin en Xiaomi?",
@@ -60,20 +65,13 @@
       "answer": "Dan zendt het niet meer uit en kan geen app het live zien. Zoek op de plek van de laatste synchronisatie en scan opnieuw zodra het misschien weer aan staat."
     }
   ],
-  "cta_title": "Je horloge zendt de hele dag uit",
-  "cta_text": "Gebruik dat in je voordeel: scan en volg de warm-koudindicator. Gratis.",
+  "cta": {
+    "title": "Je horloge zendt de hele dag uit",
+    "text": "Gebruik dat in je voordeel: scan en volg de warm-koudindicator. Gratis."
+  },
   "related": [
-    {
-      "url": "/nl/gidsen/bluetooth-apparaten-in-de-buurt-zoeken/",
-      "title": "Bluetooth-apparaten in de buurt zoeken"
-    },
-    {
-      "url": "/nl/gidsen/bluetooth-oortjes-kwijt/",
-      "title": "Bluetooth-oortjes kwijt"
-    },
-    {
-      "url": "/nl/gidsen/bluetooth-speaker-kwijt/",
-      "title": "Bluetooth-speaker kwijt"
-    }
+    "bluetooth-apparaten-in-de-buurt-zoeken",
+    "bluetooth-oortjes-kwijt",
+    "bluetooth-speaker-kwijt"
   ]
 }

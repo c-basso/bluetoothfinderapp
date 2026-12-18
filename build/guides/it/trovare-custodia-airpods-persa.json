@@ -1,22 +1,25 @@
 {
   "priority": 10,
+  "ct": "g-apcase",
   "en_slug": "find-lost-airpods-case",
-  "breadcrumb": "Trovare la custodia degli AirPods",
-  "meta_title": "Custodia degli AirPods persa: si può localizzare?",
-  "meta_description": "Custodia degli AirPods persa, con o senza auricolari? Quando si può localizzare (AirPods Pro 2, coperchio aperto), quando no, e cosa fare.",
+  "title": "Custodia degli AirPods persa: si può localizzare?",
+  "description": "Custodia degli AirPods persa, con o senza auricolari? Quando si può localizzare (AirPods Pro 2, coperchio aperto), quando no, e cosa fare.",
   "keywords": "custodia airpods persa, trovare custodia airpods, localizzare custodia airpods, custodia di ricarica airpods persa, trovare custodia airpods senza auricolari, localizzare custodia airpods pro, ho perso la custodia degli airpods",
   "h1": "Custodia degli AirPods persa: si può ritrovare?",
+  "nav_label": "Trovare la custodia degli AirPods",
+  "card_title": "Trovare la custodia degli AirPods persa",
+  "card_summary": "La risposta onesta sulla custodia di ricarica: quando si può localizzare, quando no, e cosa fare in ogni caso.",
   "quick_answer": "Dipende dal modello. La custodia degli AirPods Pro 2 ha un proprio altoparlante e si localizza in Dov'è – usa Dov'è e riproduci un suono. Le custodie standard non hanno elettronica di localizzazione, e una custodia chiusa mette in stop gli AirPods che contiene: niente trasmette. Le tue opzioni: i momenti in cui il coperchio è aperto (gli AirPods trasmettono brevemente), la ricerca tramite gli auricolari se sono fuori, e una ricerca fisica ben fatta.",
   "sections": [
     {
-      "title": "Perché la custodia è la perdita più difficile",
+      "heading": "Perché la custodia è la perdita più difficile",
       "paragraphs": [
         "La custodia di ricarica in fondo è solo una batteria con un coperchio. Su tutti i modelli tranne la custodia degli AirPods Pro 2 (e successivi) non ha altoparlante né una voce propria in Dov'è – Apple localizza gli auricolari, non la scatola. Quando gli auricolari sono dentro a coperchio chiuso vanno in stop, spegnendo così gli unici trasmettitori dell'insieme.",
         "Per questo \"custodia persa con gli AirPods dentro\" è il caso più difficile, e serve un consiglio onesto: nessuna app localizzatore Bluetooth può rilevare una custodia completamente chiusa e in stop. Puoi però sfruttare i momenti in cui l'insieme trasmette."
       ]
     },
     {
-      "title": "Quando una custodia persa SI PUÒ ritrovare",
+      "heading": "Quando una custodia persa SI PUÒ ritrovare",
       "paragraphs": [
         "Tre situazioni rimettono un segnale nell'aria:"
       ],
@@ -27,29 +30,31 @@
       ]
     }
   ],
-  "steps_title": "Trovare la custodia degli AirPods con Trovare Cuffie Bluetooth",
-  "steps": [
-    {
-      "title": "Controlla prima Dov'è",
-      "description": "Per AirPods Pro 2 e successivi, seleziona la custodia e riproduci un suono. Per gli altri modelli, annota l'ultima posizione nota degli auricolari – di solito la custodia è con loro."
-    },
-    {
-      "title": "Scansiona con l'app",
-      "description": "Scansiona la zona di ricerca. Se il coperchio è aperto o socchiuso, gli auricolari all'interno potrebbero trasmettere – se compaiono, segui la guida caldo-freddo."
-    },
-    {
-      "title": "Controlla punti di ricarica e tasche",
-      "description": "Nessun segnale? Le custodie finiscono in posti prevedibili: caricabatterie, bordi della scrivania, tasche di giacche e pantaloni, tasche laterali delle borse, portabicchieri dell'auto e fessure del divano."
-    },
-    {
-      "title": "Ripeti la scansione dopo ogni zona",
-      "description": "Una borsa scossa o dei cuscini spostati possono aprire un coperchio. Ripeti la scansione dopo ogni zona perlustrata."
-    },
-    {
-      "title": "Evita la prossima perdita",
-      "description": "Tieni installata un'app localizzatore Bluetooth e valuta una custodia compatibile con Dov'è – un'enorme differenza il giorno in cui devi cercare."
-    }
-  ],
+  "steps": {
+    "heading": "Trovare la custodia degli AirPods con Trovare Cuffie Bluetooth",
+    "items": [
+      {
+        "name": "Controlla prima Dov'è",
+        "text": "Per AirPods Pro 2 e successivi, seleziona la custodia e riproduci un suono. Per gli altri modelli, annota l'ultima posizione nota degli auricolari – di solito la custodia è con loro."
+      },
+      {
+        "name": "Scansiona con l'app",
+        "text": "Scansiona la zona di ricerca. Se il coperchio è aperto o socchiuso, gli auricolari all'interno potrebbero trasmettere – se compaiono, segui la guida caldo-freddo."
+      },
+      {
+        "name": "Controlla punti di ricarica e tasche",
+        "text": "Nessun segnale? Le custodie finiscono in posti prevedibili: caricabatterie, bordi della scrivania, tasche di giacche e pantaloni, tasche laterali delle borse, portabicchieri dell'auto e fessure del divano."
+      },
+      {
+        "name": "Ripeti la scansione dopo ogni zona",
+        "text": "Una borsa scossa o dei cuscini spostati possono aprire un coperchio. Ripeti la scansione dopo ogni zona perlustrata."
+      },
+      {
+        "name": "Evita la prossima perdita",
+        "text": "Tieni installata un'app localizzatore Bluetooth e valuta una custodia compatibile con Dov'è – un'enorme differenza il giorno in cui devi cercare."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Si può localizzare una custodia degli AirPods vuota?",
@@ -64,20 +69,13 @@
       "answer": "È il caso facile: l'auricolare mancante trasmette da solo finché ha batteria. Leggi la nostra guida sul singolo AirPod: metti l'auricolare ritrovato nella custodia e localizza l'altro grazie al suo segnale."
     }
   ],
-  "cta_title": "Metti tutte le probabilità dalla tua parte",
-  "cta_text": "Scansiona appena il coperchio potrebbe essersi aperto e segui la guida caldo-freddo. Gratis su App Store.",
+  "cta": {
+    "title": "Metti tutte le probabilità dalla tua parte",
+    "text": "Scansiona appena il coperchio potrebbe essersi aperto e segui la guida caldo-freddo. Gratis su App Store."
+  },
   "related": [
-    {
-      "url": "/it/guide/trovare-un-airpod-perso/",
-      "title": "Trovare un solo AirPod perso"
-    },
-    {
-      "url": "/it/guide/come-ritrovare-airpods-persi/",
-      "title": "Come ritrovare gli AirPods persi"
-    },
-    {
-      "url": "/it/guide/trovare-airpods-senza-dov-e/",
-      "title": "Trovare gli AirPods senza Dov'è"
-    }
+    "trovare-un-airpod-perso",
+    "come-ritrovare-airpods-persi",
+    "trovare-airpods-senza-dov-e"
   ]
 }

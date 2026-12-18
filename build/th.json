@@ -10,16 +10,12 @@
     "og_description": "หา AirPods หูฟังไร้สาย หูฟังครอบหู และอุปกรณ์ Bluetooth ที่เปิดอยู่ด้วย iPhone สแกนแล้วเดินตามระบบบอก ร้อน–เย็น ไม่ต้องตั้งค่าอะไร",
     "og_image": "https://bluetoothfinderapp.com/site_preview.png",
     "og_image_alt": "Bluetooth Finder: สแกนอุปกรณ์ Bluetooth ใกล้ตัวเพื่อหา AirPods และหูฟังที่หาย",
-    "og_image_width": "1140",
-    "og_image_height": "599",
     "og_locale": "th_TH",
     "twitter_url": "https://bluetoothfinderapp.com/th/",
     "twitter_title": "Bluetooth Finder – แอปหาหูฟังและอุปกรณ์บลูทูธที่หาย",
     "twitter_description": "หา AirPods หูฟัง และอุปกรณ์ Bluetooth ที่เปิดอยู่ด้วย iPhone ระบบบอก ร้อน–เย็น และความแรงสัญญาณ ไม่ต้องตั้งค่า",
     "twitter_image": "https://bluetoothfinderapp.com/site_preview.png",
     "twitter_image_alt": "Bluetooth Finder: สแกนอุปกรณ์ Bluetooth ใกล้ตัวเพื่อหา AirPods และหูฟังที่หาย",
-    "twitter_image_width": "1140",
-    "twitter_image_height": "599",
     "canonical": "https://bluetoothfinderapp.com/th/",
     "og_type": "website",
     "twitter_card": "summary_large_image",
@@ -131,13 +127,9 @@
     ]
   },
   "guides": {
-    "lang": "th",
-    "og_locale": "th_TH",
-    "date_locale": "th-TH",
-    "home_url": "/th/",
-    "guides_url": "/th/guides/",
-    "guides_path": "th/guides",
-    "site_name": "Bluetooth Finder",
+    "title": "คู่มือ: วิธีหาอุปกรณ์ที่หาย",
+    "subtitle": "คู่มือทีละขั้นตอนสำหรับสถานการณ์ที่เจอบ่อย อะไรได้ผล อะไรไม่ได้ผล และจะเอาของคืนมาได้อย่างไร",
+    "read_label": "อ่านคู่มือ →",
     "nav_name": "Bluetooth Finder",
     "labels": {
       "home": "หน้าแรก",
@@ -153,75 +145,15 @@
       "cta_button": "ดาวน์โหลดบน App Store",
       "cta_aria": "ดาวน์โหลด Bluetooth Finder บน App Store"
     },
-    "footer": {
-      "copyright": "© {year} Bluetooth Finder สงวนลิขสิทธิ์",
-      "privacy_link": "นโยบายความเป็นส่วนตัว",
-      "terms_link": "ข้อกำหนดการใช้งาน"
-    },
     "hub": {
+      "title": "คู่มือหาหูฟังบลูทูธ AirPods และสมาร์ทวอทช์ที่หาย",
+      "description": "คู่มือทีละขั้นตอนสำหรับหา AirPods หูฟังไร้สาย หูฟังครอบหู สมาร์ทวอทช์ และลำโพงที่หายด้วย iPhone รวมถึงอุปกรณ์ที่ไม่อยู่ในแอปค้นหาของฉัน",
       "h1": "คู่มือ: วิธีหาอุปกรณ์ที่หาย",
-      "meta_title": "คู่มือหาหูฟังบลูทูธ AirPods และสมาร์ทวอทช์ที่หาย",
-      "meta_description": "คู่มือทีละขั้นตอนสำหรับหา AirPods หูฟังไร้สาย หูฟังครอบหู สมาร์ทวอทช์ และลำโพงที่หายด้วย iPhone รวมถึงอุปกรณ์ที่ไม่อยู่ในแอปค้นหาของฉัน",
       "intro_label": "ในหน้านี้มีอะไร",
       "intro": "คู่มือที่ใช้งานได้จริงและตรงไปตรงมาสำหรับทุกสถานการณ์ ทั้ง AirPods ที่มีหรือไม่มีแอปค้นหาของฉัน หูฟังหายข้างเดียว หูฟัง Sony, JBL และ Bose สมาร์ทวอทช์ ลำโพง และแบตหมด แต่ละคู่มืออธิบายว่าอะไรได้ผลจริง และแสดงวิธีหาอุปกรณ์ด้วยแอป Bluetooth Finder บน iPhone",
       "cta_title": "แอปเดียวสำหรับทุกคู่มือในหน้านี้",
       "cta_text": "Bluetooth Finder สแกนสัญญาณ Bluetooth รอบตัว แล้วพาคุณไปยังอุปกรณ์ที่เปิดอยู่ด้วยระบบบอก ร้อน–เย็น และเปอร์เซ็นต์ความใกล้ ฟรี 24.2 MB iOS 17.1 ขึ้นไป"
-    },
-    "title": "คู่มือ: วิธีหาอุปกรณ์ที่หาย",
-    "subtitle": "คู่มือทีละขั้นตอนสำหรับสถานการณ์ที่เจอบ่อย อะไรได้ผล อะไรไม่ได้ผล และจะเอาของคืนมาได้อย่างไร",
-    "read_label": "อ่านคู่มือ →",
-    "items": [
-      {
-        "url": "/th/guides/how-to-find-lost-airpods/",
-        "title": "AirPods หาย หายังไง",
-        "teaser": "ทุกวิธีที่ได้ผลจริง ทั้งแอปค้นหาของฉัน การเล่นเสียง และการตามสัญญาณ Bluetooth เมื่อแอปค้นหาของฉันช่วยไม่ได้"
-      },
-      {
-        "url": "/th/guides/find-airpods-without-find-my/",
-        "title": "หา AirPods โดยไม่ใช้แอปค้นหาของฉัน",
-        "teaser": "ไม่มี iCloud, AirPods มือสอง หรือไม่เคยเปิดค้นหาของฉัน ก็ยังตามหาได้จากสัญญาณ Bluetooth"
-      },
-      {
-        "url": "/th/guides/find-one-lost-airpod/",
-        "title": "AirPods หายข้างเดียว",
-        "teaser": "หูฟังข้างเดียวทั้งเล็กและเงียบ แต่ยังส่งสัญญาณ Bluetooth อยู่ นี่คือวิธีตามหา"
-      },
-      {
-        "url": "/th/guides/find-dead-airpods/",
-        "title": "AirPods แบตหมดหรือปิดอยู่",
-        "teaser": "แบตหมดหรือปิดเครื่อง อะไรที่ยังช่วยได้จริง และเตรียมตัวอย่างไรสำหรับครั้งหน้า"
-      },
-      {
-        "url": "/th/guides/find-lost-bluetooth-headphones/",
-        "title": "หูฟังบลูทูธหาย",
-        "teaser": "Sony, JBL, Bose หรือ Beats หูฟังส่วนใหญ่ไม่อยู่ในแอปค้นหาของฉัน แต่ตามหาได้จากความแรงสัญญาณ"
-      },
-      {
-        "url": "/th/guides/find-lost-earbuds/",
-        "title": "หูฟังไร้สายหาย",
-        "teaser": "Galaxy Buds, Xiaomi, JBL หรือยี่ห้อไหนก็ตาม วิธีเดียวหาได้ทุกยี่ห้อ ขอแค่ยังเปิดอยู่"
-      },
-      {
-        "url": "/th/guides/find-lost-smartwatch/",
-        "title": "สมาร์ทวอทช์หรือ Mi Band หาย",
-        "teaser": "Mi Band, Garmin, Huawei หรือ Apple Watch หาเจอในบ้านหรือในกระเป๋าฟิตเนสจากสัญญาณ Bluetooth"
-      },
-      {
-        "url": "/th/guides/find-lost-bluetooth-speaker/",
-        "title": "ลำโพงบลูทูธหาย",
-        "teaser": "หาลำโพง JBL ได้ไหม ได้ ถ้ายังเปิดอยู่ เดินตามสัญญาณแรง ๆ ของมันจนเจอ"
-      },
-      {
-        "url": "/th/guides/bluetooth-scanner-iphone/",
-        "title": "สแกนบลูทูธบน iPhone",
-        "teaser": "ดูอุปกรณ์ Bluetooth ทั้งหมดรอบตัว พร้อมความแรงสัญญาณ ผู้ผลิต และรุ่น แล้วรู้ว่าตัวไหนเป็นอะไร"
-      },
-      {
-        "url": "/th/guides/find-lost-airpods-case/",
-        "title": "เคส AirPods หาย",
-        "teaser": "คำตอบตรง ๆ เรื่องเคสชาร์จ เมื่อไหร่หาได้ เมื่อไหร่หาไม่ได้ และควรทำอย่างไร"
-      }
-    ]
+    }
   },
   "final_cta": {
     "title": "อุปกรณ์ของคุณยังอยู่ใกล้ ๆ ไปเอาคืนกัน",
@@ -459,8 +391,40 @@
         "@context": "https://schema.org",
         "@type": "HowTo",
         "name": "วิธีหาอุปกรณ์ Bluetooth ที่หายด้วยแอป Bluetooth Finder",
-        "description": "ทีละขั้นตอน: วิธีใช้แอป Bluetooth Finder บน iPhone หา AirPods หูฟัง สมาร์ทวอทช์ และลำโพงที่หาย ด้วยระบบบอก ร้อน–เย็น และความแรงสัญญาณเป็นเปอร์เซ็นต์"
+        "description": "ทีละขั้นตอน: วิธีใช้แอป Bluetooth Finder บน iPhone หา AirPods หูฟัง สมาร์ทวอทช์ และลำโพงที่หาย ด้วยระบบบอก ร้อน–เย็น และความแรงสัญญาณเป็นเปอร์เซ็นต์",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "ดาวน์โหลดแอป",
+            "text": "ดาวน์โหลด Bluetooth Finder ฟรีจาก App Store ต้องใช้ iOS 17.1 ขึ้นไป ขนาดเพียง 24.2 MB ติดตั้งผ่าน Wi-Fi ได้ในไม่กี่วินาที"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "สแกนอุปกรณ์ใกล้ตัว",
+            "text": "เปิดแอปแล้วเริ่มสแกน อุปกรณ์ Bluetooth ที่เปิดอยู่ในระยะทั้งหมดจะขึ้นในรายการพร้อมความแรงสัญญาณ"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "เลือกอุปกรณ์ที่หาย",
+            "text": "ดูจากชื่อ ผู้ผลิต หรือรุ่น ถ้าไม่แน่ใจ มักเป็นสัญญาณแรงที่ไม่มีชื่อ และเปลี่ยนไปเมื่อคุณเดินจากห้องหนึ่งไปอีกห้อง"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "เดินตามระบบบอก ร้อน–เย็น",
+            "text": "ค่อย ๆ เดินไปรอบห้อง ตัวบอกจะเปลี่ยนจาก เย็น เป็น อุ่น และ ร้อน เมื่อสัญญาณแรงขึ้น และเปอร์เซ็นต์ความใกล้จะเพิ่มขึ้นเมื่อคุณเข้าใกล้"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "เจอแล้วหยิบได้เลย",
+            "text": "เมื่อขึ้น ร้อนมาก และเกิน 90% อุปกรณ์อยู่ใกล้แค่เอื้อมมือ ลองดูใต้หมอน ในกระเป๋าเสื้อ กระเป๋าถือ และลิ้นชักรอบตัว"
+          }
+        ]
       }
     }
+  },
+  "cta": {
+    "qr_title": "กำลังใช้คอมพิวเตอร์อยู่ใช่ไหม",
+    "qr_text": "สแกนโค้ดด้วยกล้อง iPhone เพื่อเปิดแอปใน App Store",
+    "android_note": "แอปนี้ใช้ได้เฉพาะบน iPhone ไม่มีเวอร์ชัน Android"
   }
 }

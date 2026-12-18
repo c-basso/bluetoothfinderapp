@@ -1,51 +1,56 @@
 {
   "priority": 5,
+  "ct": "g-phones",
   "en_slug": "find-lost-bluetooth-headphones",
-  "breadcrumb": "Fone de ouvido Bluetooth perdido",
-  "meta_title": "Perdeu o fone JBL, Sony ou Bose? Como achar, mesmo desligado",
-  "meta_description": "Fone JBL, Sony ou Bose não aparece no Buscar? Ligado, o iPhone segue o sinal Bluetooth até ele. Desligado? Veja onde procurar primeiro.",
+  "title": "Perdeu o fone JBL, Sony ou Bose? Como achar, mesmo desligado",
+  "description": "Fone JBL, Sony ou Bose não aparece no Buscar? Ligado, o iPhone segue o sinal Bluetooth até ele. Desligado? Veja onde procurar primeiro.",
   "keywords": "como encontrar fone de ouvido bluetooth perdido, perdi meu fone bluetooth, como achar fone bluetooth, fone de ouvido perdido, headphone perdido, fone jbl perdido, fone sony perdido, aplicativo para encontrar fone bluetooth",
   "h1": "Como encontrar fone de ouvido Bluetooth perdido",
+  "nav_label": "Fone de ouvido Bluetooth perdido",
+  "card_title": "Fone de ouvido Bluetooth perdido",
+  "card_summary": "JBL, Sony, Bose ou Beats: a maioria dos fones não está no app Buscar. Encontre pela força do sinal.",
   "quick_answer": "Se o fone estiver ligado e dentro do alcance, dá para achar pelo sinal Bluetooth. Todo fone ligado – JBL, Sony, Bose, Beats, Sennheiser – transmite um sinal que fica mais forte conforme você chega perto. Faça a varredura com o Localizar Bluetooth Perdido, escolha o fone na lista e siga a indicação quente e frio até a porcentagem de proximidade passar de 90%.",
   "sections": [
     {
-      "title": "Por que a maioria dos fones não está no app Buscar",
+      "heading": "Por que a maioria dos fones não está no app Buscar",
       "paragraphs": [
         "O app Buscar da Apple funciona com AirPods, alguns modelos Beats e poucos acessórios certificados para a rede Buscar. Fones JBL, Sony, Bose ou Sennheiser normalmente não aparecem nele, e os apps dos fabricantes mostram no máximo o último lugar em que o fone se conectou ao celular.",
         "Por isso, quem pesquisa “perdi meu fone” geralmente cai em dicas que terminam no app Buscar. Se o seu fone não está lá, você precisa de um método que funcione com qualquer marca: o sinal Bluetooth."
       ]
     },
     {
-      "title": "Como o sinal leva você até o fone",
+      "heading": "Como o sinal leva você até o fone",
       "paragraphs": [
         "Fones Bluetooth ligados transmitem sinal o tempo todo – principalmente quando não estão conectados ao celular e ficam procurando conexão. Em ambientes internos, ele alcança 10–30 metros.",
         "O Localizar Bluetooth Perdido mostra esse sinal com nome, fabricante e modelo e converte a força dele em porcentagem de proximidade e nos níveis frio, morno, quente e muito quente. Headphones têm antenas maiores que fones intra-auriculares, então costumam ser detectados de mais longe."
       ]
     }
   ],
-  "steps_title": "Como encontrar o fone com o Localizar Bluetooth Perdido",
-  "steps": [
-    {
-      "title": "Desconecte o fone do celular",
-      "description": "Em Ajustes > Bluetooth, desconecte o fone (sem esquecer o dispositivo). Fones desconectados transmitem com mais frequência e são mais fáceis de detectar."
-    },
-    {
-      "title": "Abra o Localizar Bluetooth Perdido",
-      "description": "Baixe o app na App Store (grátis, 24,2 MB, iOS 17.1+) e inicie a varredura."
-    },
-    {
-      "title": "Encontre o fone na lista",
-      "description": "Procure o nome do modelo (ex.: JBL Tune 510BT, WH-1000XM5, QC45) ou o fabricante – JBL, Sony, Bose."
-    },
-    {
-      "title": "Siga a indicação quente e frio",
-      "description": "Passe de um cômodo para outro. Onde o indicador muda de frio para quente, você está mais perto."
-    },
-    {
-      "title": "Procure em volta no “muito quente”",
-      "description": "Acima de 90%, o fone está bem do seu lado – olhe embaixo das almofadas, atrás do sofá, na mochila e no armário."
-    }
-  ],
+  "steps": {
+    "heading": "Como encontrar o fone com o Localizar Bluetooth Perdido",
+    "items": [
+      {
+        "name": "Desconecte o fone do celular",
+        "text": "Em Ajustes > Bluetooth, desconecte o fone (sem esquecer o dispositivo). Fones desconectados transmitem com mais frequência e são mais fáceis de detectar."
+      },
+      {
+        "name": "Abra o Localizar Bluetooth Perdido",
+        "text": "Baixe o app na App Store (grátis, 24,2 MB, iOS 17.1+) e inicie a varredura."
+      },
+      {
+        "name": "Encontre o fone na lista",
+        "text": "Procure o nome do modelo (ex.: JBL Tune 510BT, WH-1000XM5, QC45) ou o fabricante – JBL, Sony, Bose."
+      },
+      {
+        "name": "Siga a indicação quente e frio",
+        "text": "Passe de um cômodo para outro. Onde o indicador muda de frio para quente, você está mais perto."
+      },
+      {
+        "name": "Procure em volta no “muito quente”",
+        "text": "Acima de 90%, o fone está bem do seu lado – olhe embaixo das almofadas, atrás do sofá, na mochila e no armário."
+      }
+    ]
+  },
   "tips": [
     "Se o fone desliga sozinho, procure rápido – depois de alguns minutos sem conexão ele pode desligar.",
     "Confira o app do fabricante (ex.: JBL Headphones, Sony Headphones Connect): às vezes ele mostra o último lugar de conexão.",
@@ -66,20 +71,13 @@
       "answer": "Fone desligado não transmite, então não dá para localizar ao vivo. Veja o último lugar de conexão no app do fabricante e procure ali com método."
     }
   ],
-  "cta_title": "Encontre o seu fone – de qualquer marca",
-  "cta_text": "Faça a varredura e siga o sinal até o seu fone JBL, Sony, Bose ou Beats. Grátis, sem configurar.",
+  "cta": {
+    "title": "Encontre o seu fone – de qualquer marca",
+    "text": "Faça a varredura e siga o sinal até o seu fone JBL, Sony, Bose ou Beats. Grátis, sem configurar."
+  },
   "related": [
-    {
-      "url": "/pt/guias/encontrar-fone-sem-fio-perdido/",
-      "title": "Fone sem fio perdido"
-    },
-    {
-      "url": "/pt/guias/encontrar-airpods-descarregado/",
-      "title": "Fone descarregado ou desligado"
-    },
-    {
-      "url": "/pt/guias/scanner-bluetooth-iphone/",
-      "title": "Scanner Bluetooth para iPhone"
-    }
+    "encontrar-fone-sem-fio-perdido",
+    "encontrar-airpods-descarregado",
+    "scanner-bluetooth-iphone"
   ]
 }

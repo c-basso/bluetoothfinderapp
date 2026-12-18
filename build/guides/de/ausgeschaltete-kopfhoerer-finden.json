@@ -1,29 +1,32 @@
 {
   "priority": 4,
+  "ct": "g-apdead",
   "en_slug": "find-dead-airpods",
-  "breadcrumb": "Ausgeschaltete Kopfhörer finden",
-  "meta_title": "Ausgeschaltete Kopfhörer & AirPods mit leerem Akku finden",
-  "meta_description": "Bluetooth-Gerät ausgeschaltet oder AirPods-Akku leer? Was dann wirklich hilft: letzter Standort, Rest-Akku, gezieltes Absuchen – und Vorsorge fürs nächste Mal.",
+  "title": "Ausgeschaltete Kopfhörer & AirPods mit leerem Akku finden",
+  "description": "Bluetooth-Gerät ausgeschaltet oder AirPods-Akku leer? Was dann wirklich hilft: letzter Standort, Rest-Akku, gezieltes Absuchen – und Vorsorge fürs nächste Mal.",
   "keywords": "ausgeschaltete kopfhörer finden, ausgeschaltetes bluetooth gerät finden, airpods akku leer finden, airpods finden akku leer, ausgeschaltete airpods finden, ausgeschaltete smartwatch orten",
   "h1": "Ausgeschaltete Kopfhörer und AirPods mit leerem Akku finden",
+  "nav_label": "Ausgeschaltete Kopfhörer finden",
+  "card_title": "Ausgeschaltete Kopfhörer finden",
+  "card_summary": "Akku leer oder Gerät aus? Was dann wirklich noch hilft – und wie du beim nächsten Mal vorbereitet bist.",
   "quick_answer": "Ausgeschaltete Kopfhörer oder AirPods mit komplett leerem Akku lassen sich nicht live orten: Sie senden kein Bluetooth mehr, also kann keine App – auch „Wo ist?“ nicht – sie erkennen. Was hilft: den letzten bekannten Standort in „Wo ist?“ oder der Hersteller-App prüfen und dort suchen; regelmäßig mit einem Bluetooth-Finder neu scannen, weil Geräte mit Rest-Akku kurz aufwachen; und die typischen Verstecke systematisch absuchen. Dieser Ratgeber erklärt alle drei Schritte.",
   "sections": [
     {
-      "title": "Die ehrliche Physik eines ausgeschalteten Geräts",
+      "heading": "Die ehrliche Physik eines ausgeschalteten Geräts",
       "paragraphs": [
         "Jede Methode zum Finden – „Wo ist?“, genaue Suche, Ton abspielen, Bluetooth-Scan – setzt voraus, dass das Gerät ein Funksignal sendet. Ohne Strom kein Signal, ohne Signal nichts zu erkennen. Jede App, die verspricht, einen komplett leeren AirPod live zu orten, verspricht zu viel.",
         "Die Suche ist deshalb nicht sinnlos. Die Strategie wechselt nur: weg vom Signalverfolgen, hin zum Eingrenzen des Suchbereichs – und dazu, das Signal sofort zu erwischen, wenn es zurückkommt."
       ]
     },
     {
-      "title": "Ausgeschaltet, leer oder nur außer Reichweite?",
+      "heading": "Ausgeschaltet, leer oder nur außer Reichweite?",
       "paragraphs": [
         "Prüf zuerst, ob wirklich der Akku das Problem ist. Leere AirPods zeigen klare Zeichen: In „Wo ist?“ steht „Offline“ oder „Kein Standort gefunden“ mit einer älteren Uhrzeit, „Ton abspielen“ schlägt fehl, sie fehlen in der Bluetooth-Liste und im Batterie-Widget des iPhone, und ein Bluetooth-Scan findet sie nicht.",
         "Zeigt „Wo ist?“ einen Live-Standort oder eine frische Zeit wie „Jetzt“ oder „Vor 2 Minuten“, ist der Akku nicht leer: Spiel einen Ton ab und scanne sofort. Liegt die letzte Zeit Stunden zurück, geh davon aus, dass der Akku dann leer wurde – Ort und Zeit sind dein Suchbereich. Over-Ear-Kopfhörer von Sony, Bose oder JBL schalten sich dagegen meist per Auto-Aus nach 5–30 Minuten ohne Musik ab und liegen dann fast immer ein, zwei Räume vom letzten Nutzungsort entfernt."
       ]
     },
     {
-      "title": "Drei Dinge, die wirklich funktionieren",
+      "heading": "Drei Dinge, die wirklich funktionieren",
       "paragraphs": [
         "Erstens: der letzte bekannte Standort. War „Wo ist?“ eingerichtet, hat es gespeichert, wo die AirPods zuletzt verbunden waren; viele Hersteller-Apps (Sony, Bose, JBL) speichern zumindest die Zeit der letzten Verbindung. Dieser Ort ist dein Suchbereich.",
         "Zweitens: der Rest-Akku. „Leere“ Akkus erholen sich nach einer Pause oft ein wenig, und AirPods, die kurz in ein geladenes Case kommen, senden wieder. Den Bereich alle paar Stunden mit einem Bluetooth-Finder zu scannen kostet nichts und hat oft Erfolg.",
@@ -31,29 +34,31 @@
       ]
     }
   ],
-  "steps_title": "So gehst du mit „Verlorenes Gerät finden“ vor",
-  "steps": [
-    {
-      "title": "Letzten Standort festhalten",
-      "description": "Öffne „Wo ist?“ → Geräte → deine AirPods (oder die Hersteller-App deiner Kopfhörer). Notier Zeit und Ort der letzten Verbindung, auch wenn „Offline“ dasteht."
-    },
-    {
-      "title": "Dort mit der App scannen",
-      "description": "Starte am letzten Standort einen Bluetooth-Scan. Hat das Gerät noch etwas Akku und ist eingeschaltet, erscheint es in der Liste – folge sofort der Heiß-Kalt-Anzeige."
-    },
-    {
-      "title": "Systematisch absuchen",
-      "description": "Kein Signal? Prüf die wahrscheinlichsten Stellen: Kissen, Taschen, Wäsche, unter Möbeln, Sitzschienen im Auto und Taschenfutter."
-    },
-    {
-      "title": "Regelmäßig neu scannen",
-      "description": "Wiederhol den Scan ein paar Tage lang morgens und abends. Eine kurze Akku-Erholung oder jemand, der die Kopfhörer bewegt oder einschaltet, bringt das Signal zurück."
-    },
-    {
-      "title": "Fürs nächste Mal vorsorgen",
-      "description": "Lass einen Bluetooth-Finder installiert und aktiviere in „Wo ist?“ die Mitteilungen beim Zurücklassen. Geräte, die noch senden, findest du in Minuten statt Tagen."
-    }
-  ],
+  "steps": {
+    "heading": "So gehst du mit „Verlorenes Gerät finden“ vor",
+    "items": [
+      {
+        "name": "Letzten Standort festhalten",
+        "text": "Öffne „Wo ist?“ → Geräte → deine AirPods (oder die Hersteller-App deiner Kopfhörer). Notier Zeit und Ort der letzten Verbindung, auch wenn „Offline“ dasteht."
+      },
+      {
+        "name": "Dort mit der App scannen",
+        "text": "Starte am letzten Standort einen Bluetooth-Scan. Hat das Gerät noch etwas Akku und ist eingeschaltet, erscheint es in der Liste – folge sofort der Heiß-Kalt-Anzeige."
+      },
+      {
+        "name": "Systematisch absuchen",
+        "text": "Kein Signal? Prüf die wahrscheinlichsten Stellen: Kissen, Taschen, Wäsche, unter Möbeln, Sitzschienen im Auto und Taschenfutter."
+      },
+      {
+        "name": "Regelmäßig neu scannen",
+        "text": "Wiederhol den Scan ein paar Tage lang morgens und abends. Eine kurze Akku-Erholung oder jemand, der die Kopfhörer bewegt oder einschaltet, bringt das Signal zurück."
+      },
+      {
+        "name": "Fürs nächste Mal vorsorgen",
+        "text": "Lass einen Bluetooth-Finder installiert und aktiviere in „Wo ist?“ die Mitteilungen beim Zurücklassen. Geräte, die noch senden, findest du in Minuten statt Tagen."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Zeigt „Wo ist?“ meine AirPods, wenn der Akku leer ist?",
@@ -72,20 +77,13 @@
       "answer": "Ja, ab und zu. Kommen die Ohrhörer zurück in ein geladenes Case, schaltet jemand die Kopfhörer ein oder weckt die Restspannung ein Gerät kurz auf, erkennt der Scan es. 30 Sekunden Scannen kosten nichts."
     }
   ],
-  "cta_title": "Beim nächsten Mal in Minuten statt Tagen",
-  "cta_text": "Installier den Bluetooth-Finder jetzt – dann findest du Geräte, solange sie noch senden. Kostenlos im App Store.",
+  "cta": {
+    "title": "Beim nächsten Mal in Minuten statt Tagen",
+    "text": "Installier den Bluetooth-Finder jetzt – dann findest du Geräte, solange sie noch senden. Kostenlos im App Store."
+  },
   "related": [
-    {
-      "url": "/de/ratgeber/airpods-finden/",
-      "title": "AirPods finden"
-    },
-    {
-      "url": "/de/ratgeber/bluetooth-kopfhoerer-finden/",
-      "title": "Verlorene Bluetooth-Kopfhörer finden"
-    },
-    {
-      "url": "/de/ratgeber/airpods-case-finden/",
-      "title": "AirPods Case finden"
-    }
+    "airpods-finden",
+    "bluetooth-kopfhoerer-finden",
+    "airpods-case-finden"
   ]
 }

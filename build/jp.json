@@ -1,7 +1,6 @@
 {
   "meta": {
     "lang": "ja",
-    "html_lang": "ja",
     "title": "Bluetooth 探す アプリ（無料）｜Bluetooth Finder – イヤホン・AirPodsを探す",
     "description": "なくしたAirPods・ワイヤレスイヤホン・ヘッドホン・スマートウォッチをiPhoneで探す無料アプリ。近くのBluetooth機器をスキャンし、ホット・コールドと距離パーセンテージで見つかるまで案内。設定不要。",
     "keywords": "bluetooth 探す, ブルートゥース 探す, bluetooth 探す アプリ 無料, bluetooth finder, ブルートゥースファインダー, イヤホン 探す アプリ, ワイヤレスイヤホン 探す アプリ, bluetooth デバイスを探す, bluetooth機器 探す, AirPods 探す, bluetooth 探す iphone",
@@ -11,16 +10,12 @@
     "og_description": "電源の入ったBluetooth機器なら、AirPods、ワイヤレスイヤホン、ヘッドホン、スマートウォッチ、スピーカーまでメーカーを問わず検出。ホット・コールドと距離パーセンテージで、ソファのすき間やバッグの中まで案内します。片方だけなくしたイヤホンにも。無料・設定不要のiPhoneアプリ。",
     "og_image": "https://bluetoothfinderapp.com/jp/site_preview.png",
     "og_image_alt": "Bluetooth Finderアプリ：なくしたAirPodsやワイヤレスイヤホンをスキャンして探す",
-    "og_image_width": "1140",
-    "og_image_height": "599",
     "og_locale": "ja_JP",
     "twitter_url": "https://bluetoothfinderapp.com/jp/",
     "twitter_title": "Bluetooth Finder｜なくしたイヤホン・AirPodsをiPhoneで探すアプリ",
     "twitter_description": "近くのBluetooth機器をスキャンし、ホット・コールドと距離パーセンテージで見つかるまで案内。AirPods、ワイヤレスイヤホン（片方だけでも）、ヘッドホン、スマートウォッチ、スピーカーに対応。「探す」も事前登録も不要、無料のiPhoneアプリです。",
     "twitter_image": "https://bluetoothfinderapp.com/jp/site_preview.png",
     "twitter_image_alt": "Bluetooth Finderアプリ：なくしたAirPodsやワイヤレスイヤホンをスキャンして探す",
-    "twitter_image_width": "1140",
-    "twitter_image_height": "599",
     "canonical": "https://bluetoothfinderapp.com/jp/",
     "og_type": "website",
     "twitter_card": "summary_large_image",
@@ -132,13 +127,9 @@
     ]
   },
   "guides": {
-    "lang": "ja",
-    "og_locale": "ja_JP",
-    "date_locale": "ja-JP",
-    "home_url": "/jp/",
-    "guides_url": "/jp/guides/",
-    "guides_path": "jp/guides",
-    "site_name": "Bluetooth Finder",
+    "title": "ガイド：なくした機器の探し方",
+    "subtitle": "よくある状況ごとの手順ガイド。できること、できないこと、そして機器を取り戻す方法を解説します。",
+    "read_label": "ガイドを読む →",
     "nav_name": "Bluetooth Finder",
     "labels": {
       "home": "ホーム",
@@ -154,75 +145,15 @@
       "cta_button": "App Storeでダウンロード",
       "cta_aria": "Bluetooth FinderをApp Storeでダウンロード"
     },
-    "footer": {
-      "copyright": "© {year} Bluetooth Finder. All rights reserved.",
-      "privacy_link": "プライバシーポリシー",
-      "terms_link": "利用規約"
-    },
     "hub": {
+      "title": "なくしたBluetooth機器の探し方ガイド｜AirPods・イヤホン・スマートウォッチ",
+      "description": "なくしたAirPods、ワイヤレスイヤホン（片方だけも）、ヘッドホン、スマートウォッチ、Bluetoothスピーカーの探し方を状況別に解説。「探す」がなくてもiPhoneで探せます。",
       "h1": "ガイド：なくしたBluetooth機器の探し方",
-      "meta_title": "なくしたBluetooth機器の探し方ガイド｜AirPods・イヤホン・スマートウォッチ",
-      "meta_description": "なくしたAirPods、ワイヤレスイヤホン（片方だけも）、ヘッドホン、スマートウォッチ、Bluetoothスピーカーの探し方を状況別に解説。「探す」がなくてもiPhoneで探せます。",
       "intro_label": "このページについて",
       "intro": "状況ごとの実践的で正直なガイドです。「探す」の有無にかかわらずAirPodsを探す方法、片方だけなくしたイヤホン、ソニーやAnker、JBLのイヤホン・ヘッドホン、スマートウォッチ、スピーカー、電池切れの機器まで。それぞれのガイドで、実際に効果のある方法と、iPhoneのBluetooth Finderアプリで機器を見つける手順を説明します。",
       "cta_title": "このページのすべてのガイドに使えるアプリ",
       "cta_text": "Bluetooth Finderは近くのBluetooth信号をスキャンし、電源の入った機器までホット・コールドと距離パーセンテージで案内します。無料、24.2 MB、iOS 17.1以降。App Storeでは「device finder 探す ヘッドフォン」の名前で配信中です。"
-    },
-    "title": "ガイド：なくした機器の探し方",
-    "subtitle": "よくある状況ごとの手順ガイド。できること、できないこと、そして機器を取り戻す方法を解説します。",
-    "read_label": "ガイドを読む →",
-    "items": [
-      {
-        "url": "/jp/guides/how-to-find-lost-airpods/",
-        "title": "なくしたAirPodsの探し方",
-        "teaser": "本当に使える方法をまとめました。「探す」、サウンドを再生、そして「探す」で見つからないときにBluetooth信号をたどる方法。"
-      },
-      {
-        "url": "/jp/guides/find-airpods-without-find-my/",
-        "title": "「探す」なしでAirPodsを探す方法",
-        "teaser": "iCloudがない、中古のAirPods、「探す」に登録していない。それでもBluetooth信号から探せます。"
-      },
-      {
-        "url": "/jp/guides/find-one-lost-airpod/",
-        "title": "AirPodsを片方だけなくしたときの探し方",
-        "teaser": "片耳のイヤホンは小さくて音も小さい。でもBluetooth信号は出し続けています。その見つけ方を解説。"
-      },
-      {
-        "url": "/jp/guides/find-dead-airpods/",
-        "title": "電池切れのAirPods・イヤホンを探す方法",
-        "teaser": "バッテリーがゼロ、または電源オフ。それでもできることと、次に備える方法。"
-      },
-      {
-        "url": "/jp/guides/find-lost-bluetooth-headphones/",
-        "title": "Bluetoothヘッドホンをなくしたときの探し方",
-        "teaser": "ソニー、Bose、JBL、Beats。ほとんどのヘッドホンは「探す」に対応していません。信号強度で探しましょう。"
-      },
-      {
-        "url": "/jp/guides/find-lost-earbuds/",
-        "title": "ワイヤレスイヤホンを無くしたときの見つけ方",
-        "teaser": "Anker、ソニー、AVIOT、JBL、Galaxy Buds。片方だけでも、電源が入っていればメーカーを問わず同じ方法で探せます。"
-      },
-      {
-        "url": "/jp/guides/find-lost-smartwatch/",
-        "title": "なくしたスマートウォッチの探し方",
-        "teaser": "Fitbit、Garmin、Xiaomi Smart Band、Apple Watch。家の中やジムのバッグからBluetooth信号で見つけます。"
-      },
-      {
-        "url": "/jp/guides/find-lost-bluetooth-speaker/",
-        "title": "Bluetoothスピーカーの探し方",
-        "teaser": "JBLのスピーカーは探せる？電源が入っていれば探せます。強い信号をたどって見つけましょう。"
-      },
-      {
-        "url": "/jp/guides/bluetooth-scanner-iphone/",
-        "title": "iPhoneで近くのBluetooth機器を探す方法",
-        "teaser": "周囲のBluetooth機器を信号強度・メーカー・モデルつきで一覧表示し、それぞれを見分ける方法。"
-      },
-      {
-        "url": "/jp/guides/find-lost-airpods-case/",
-        "title": "AirPodsのケースをなくしたときの探し方",
-        "teaser": "充電ケースについての正直な答え。探せるとき、探せないとき、そしてどちらの場合でもやるべきこと。"
-      }
-    ]
+    }
   },
   "final_cta": {
     "title": "なくした機器は、まだすぐ近くにあります。",
@@ -463,8 +394,40 @@
         "@context": "https://schema.org",
         "@type": "HowTo",
         "name": "Bluetooth Finderでなくしたbluetooth機器を探す方法",
-        "description": "iPhoneでなくしたAirPods、ワイヤレスイヤホン、ヘッドホン、スマートウォッチ、スピーカーを、Bluetooth Finderのホット・コールドと距離パーセンテージで探す手順。"
+        "description": "iPhoneでなくしたAirPods、ワイヤレスイヤホン、ヘッドホン、スマートウォッチ、スピーカーを、Bluetooth Finderのホット・コールドと距離パーセンテージで探す手順。",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "アプリをダウンロード",
+            "text": "App StoreからBluetooth Finder（ストアでの名前は「device finder 探す ヘッドフォン」）を無料でダウンロードします。iOS 17.1以降に対応し、容量は24.2 MBなので数秒でインストールできます。"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "近くの機器をスキャン",
+            "text": "アプリを開いてスキャンを開始します。電波の届く範囲にある電源の入ったBluetooth機器が、信号強度つきで一覧に表示されます。"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "なくした機器を選ぶ",
+            "text": "名前・メーカー・モデルで自分の機器を見分けます。迷ったときは、部屋を移動したときに数値が変わる名前のない信号が目当ての機器であることがほとんどです。"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "ホット・コールドに従って歩く",
+            "text": "ゆっくりと歩き回ります。信号が強くなるにつれて「コールド」から「ウォーム」、そして「ホット」へと変わり、距離パーセンテージも上がっていきます。"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "機器を回収",
+            "text": "「ベリーホット」で90%を超えたら、機器は手の届く範囲にあります。クッションの下、上着のポケット、バッグの中、引き出しの中を確認しましょう。"
+          }
+        ]
       }
     }
+  },
+  "cta": {
+    "qr_title": "パソコンでご覧ですか？",
+    "qr_text": "iPhoneのカメラでコードを読み取ると、App Storeでアプリが開きます。",
+    "android_note": "このアプリはiPhone専用です。Android版はありません。"
   }
 }

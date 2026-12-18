@@ -1,15 +1,18 @@
 {
   "priority": 2,
+  "ct": "g-apnofm",
   "en_slug": "find-airpods-without-find-my",
-  "breadcrumb": "AirPods finden ohne „Wo ist?“",
-  "meta_title": "AirPods finden ohne „Wo ist?“ & ohne iCloud – so geht's",
-  "meta_description": "AirPods nicht in „Wo ist?“, gebraucht gekauft oder kein iCloud-Zugang? So ortest du sie trotzdem über ihr Bluetooth-Signal – Schritt für Schritt mit dem iPhone.",
+  "title": "AirPods finden ohne „Wo ist?“ & ohne iCloud – so geht's",
+  "description": "AirPods nicht in „Wo ist?“, gebraucht gekauft oder kein iCloud-Zugang? So ortest du sie trotzdem über ihr Bluetooth-Signal – Schritt für Schritt mit dem iPhone.",
   "keywords": "airpods finden ohne wo ist, airpods orten ohne wo ist, airpods ohne icloud finden, gebrauchte airpods finden, airpods nicht in wo ist, airpods offline finden",
   "h1": "AirPods finden ohne „Wo ist?“",
+  "nav_label": "AirPods finden ohne „Wo ist?“",
+  "card_title": "AirPods finden ohne „Wo ist?“",
+  "card_summary": "Kein iCloud, gebrauchte AirPods oder „Wo ist?“ nie aktiviert? Du kannst sie trotzdem über ihr Bluetooth-Signal orten.",
   "quick_answer": "Du kannst verlorene AirPods ohne „Wo ist?“ finden, indem du ihrem Bluetooth-Signal folgst. Solange sie außerhalb des Case sind und Akku haben, senden sie Bluetooth-Low-Energy-Signale mit etwa 10–30 Metern Reichweite in Innenräumen. Eine Bluetooth-Finder-App auf dem iPhone liest die Live-Signalstärke und führt dich zu den Ohrhörern – ohne iCloud, ohne Apple Account und ohne dass „Wo ist?“ je eingerichtet war.",
   "sections": [
     {
-      "title": "Warum „Wo ist?“ oft keine Option ist",
+      "heading": "Warum „Wo ist?“ oft keine Option ist",
       "paragraphs": [
         "„Wo ist?“ funktioniert nur mit AirPods, die vor dem Verlust mit deinem Apple Account verknüpft wurden. Damit stehen viele ohne offizielle Lösung da:"
       ],
@@ -22,36 +25,38 @@
       ]
     },
     {
-      "title": "Das Signal ist trotzdem da – du brauchst nur einen Empfänger",
+      "heading": "Das Signal ist trotzdem da – du brauchst nur einen Empfänger",
       "paragraphs": [
         "Keine dieser Situationen hält AirPods davon ab zu senden. Das Bluetooth-Signal macht AirPods auffindbar, und es hängt nicht von Apples Netzwerk ab. Solange ein Ohrhörer außerhalb des Case ist und Akku hat, meldet er sich mehrmals pro Sekunde.",
         "Eine Bluetooth-Finder-App macht dein iPhone zum Empfänger dieser Meldungen. Die Signalstärke (RSSI) steigt verlässlich, je näher du kommst – die App sagt dir also mit Heiß und Kalt, ob dich jeder Schritt näher bringt oder nicht."
       ]
     }
   ],
-  "steps_title": "AirPods ohne „Wo ist?“ finden – Schritt für Schritt",
-  "steps": [
-    {
-      "title": "„Verlorenes Gerät finden“ installieren",
-      "description": "Kostenlos im App Store, 24,2 MB, iOS 17.1+. Kein Konto, keine Anmeldung – die App arbeitet nur mit dem Live-Bluetooth-Scan."
-    },
-    {
-      "title": "Dort scannen, wo du sie zuletzt hattest",
-      "description": "Fang im wahrscheinlichsten Raum an. Der Scan zeigt alle eingeschalteten Bluetooth-Geräte in Reichweite mit ihrer Signalstärke."
-    },
-    {
-      "title": "AirPods in der Liste erkennen",
-      "description": "Achte auf ihren Namen oder auf Apple als Hersteller in den Gerätedetails. Apple-Geräte ohne Namen mit stabilem Signal sind gute Kandidaten."
-    },
-    {
-      "title": "Der Heiß-Kalt-Anzeige folgen",
-      "description": "Wähle das Gerät und beweg dich langsam. Kalt heißt: anderswo suchen; Heiß heißt: du kommst näher; der Prozentwert bestätigt die Richtung."
-    },
-    {
-      "title": "Den heißen Punkt absuchen",
-      "description": "Bei Sehr heiß / über 90 % bleib stehen und such im Umkreis von einem Meter: unter Kissen, in Jackentaschen, zwischen Autositzen, in Taschen."
-    }
-  ],
+  "steps": {
+    "heading": "AirPods ohne „Wo ist?“ finden – Schritt für Schritt",
+    "items": [
+      {
+        "name": "„Verlorenes Gerät finden“ installieren",
+        "text": "Kostenlos im App Store, 24,2 MB, iOS 17.1+. Kein Konto, keine Anmeldung – die App arbeitet nur mit dem Live-Bluetooth-Scan."
+      },
+      {
+        "name": "Dort scannen, wo du sie zuletzt hattest",
+        "text": "Fang im wahrscheinlichsten Raum an. Der Scan zeigt alle eingeschalteten Bluetooth-Geräte in Reichweite mit ihrer Signalstärke."
+      },
+      {
+        "name": "AirPods in der Liste erkennen",
+        "text": "Achte auf ihren Namen oder auf Apple als Hersteller in den Gerätedetails. Apple-Geräte ohne Namen mit stabilem Signal sind gute Kandidaten."
+      },
+      {
+        "name": "Der Heiß-Kalt-Anzeige folgen",
+        "text": "Wähle das Gerät und beweg dich langsam. Kalt heißt: anderswo suchen; Heiß heißt: du kommst näher; der Prozentwert bestätigt die Richtung."
+      },
+      {
+        "name": "Den heißen Punkt absuchen",
+        "text": "Bei Sehr heiß / über 90 % bleib stehen und such im Umkreis von einem Meter: unter Kissen, in Jackentaschen, zwischen Autositzen, in Taschen."
+      }
+    ]
+  },
   "tips": [
     "Erscheinen mehrere Apple-Geräte, leg deine anderen mit dem iPhone verbundenen Geräte in eine Schublade und scanne erneut.",
     "Aus der Raummitte gescannt sind die Werte klarer als von der Tür aus.",
@@ -71,20 +76,13 @@
       "answer": "Nicht zuverlässig. Im geschlossenen Case gehen AirPods in den Ruhezustand und senden nicht mehr. Ist das ganze Case weg, lies unseren Ratgeber zum AirPods Case."
     }
   ],
-  "cta_title": "Kein „Wo ist?“? Kein Problem.",
-  "cta_text": "Folge dem Live-Signal deiner AirPods – ohne Konto und ohne Einrichtung. Kostenlos im App Store.",
+  "cta": {
+    "title": "Kein „Wo ist?“? Kein Problem.",
+    "text": "Folge dem Live-Signal deiner AirPods – ohne Konto und ohne Einrichtung. Kostenlos im App Store."
+  },
   "related": [
-    {
-      "url": "/de/ratgeber/airpods-finden/",
-      "title": "AirPods finden"
-    },
-    {
-      "url": "/de/ratgeber/airpods-case-finden/",
-      "title": "AirPods Case finden"
-    },
-    {
-      "url": "/de/ratgeber/in-ear-kopfhoerer-finden/",
-      "title": "Kabellose In-Ear-Kopfhörer finden"
-    }
+    "airpods-finden",
+    "airpods-case-finden",
+    "in-ear-kopfhoerer-finden"
   ]
 }

@@ -12,18 +12,27 @@ const APP_ID = '6756609274';
 const APP_STORE_URL = `https://apps.apple.com/app/id${APP_ID}`;
 
 /**
- * App Store Connect campaign links: every visible "Download" button gets its own
- * `ct` (campaign) so App Analytics → Acquisition → Campaigns shows page views
- * and installs per page and per button. `pt` is the provider token.
- * Apple limits `ct` to 40 characters.
- * Structured data, llms.txt and the web manifest keep the clean APP_STORE_URL.
+ * App Store Connect campaign links: every visible "Download" button gets its own `ct` (campaign), so
+ * App Analytics → Acquisition → Campaigns shows page views and installs per page and per button. `pt` is the
+ * provider token. The generator fills `{lang}`; templates fill `{page_key}` (home, hub, a guide's `ct`) and the
+ * place of the button: `{{header.download_url|fill:place=hero|attr}}` → `ct=de-home-hero`, `ct=de-g-aplost-nav`.
+ * Apple limits `ct` to 40 characters. Structured data, llms.txt and the web manifest keep the clean APP_STORE_URL.
  */
 const APP_STORE_PROVIDER_TOKEN = '118672082';
+const APP_STORE_CAMPAIGN_URL = `https://apps.apple.com/app/apple-store/id${APP_ID}?pt=${APP_STORE_PROVIDER_TOKEN}&ct={lang}-{page_key}-{place}&mt=8`;
 
+/** A campaign link with a fixed `ct` (QR codes: `de-qr`; links inside locale texts: `de-home-text`). */
 function appStoreCampaignUrl(campaign) {
     const ct = String(campaign).toLowerCase().replace(/[^a-z0-9-]+/g, '-').slice(0, 40);
     return `https://apps.apple.com/app/apple-store/id${APP_ID}?pt=${APP_STORE_PROVIDER_TOKEN}&ct=${ct}&mt=8`;
 }
+
+/** Values every page gets in `meta`. */
+const SHARED_SITE_META = { app_store_id: APP_ID };
+const FOOTER_PRIVACY_URL = '/privacy.html';
+const FOOTER_TERMS_URL = '/terms.html';
+/** The date pages stated before automatic page dates (build/content-dates.json) took over. */
+const SITE_CONTENT_UPDATED_ISO = '2026-12-18';
 
 const LANGUAGES = [
     DEFAULT_LANGUAGE,
@@ -57,7 +66,8 @@ const URLS = LANGUAGES.map((code) => ({
 }));
 
 const ADDITIONAL_URLS = [
-    `${SITE_URL}llms.txt`
+    `${SITE_URL}llms.txt`,
+    `${SITE_URL}llms-full.txt`
 ];
 
 /**
@@ -207,14 +217,15 @@ const EXPECTED_JSON_LD_TYPES = [
     'MobileApplication', // or 'SoftwareApplication' - MobileApplication is more specific
     'Organization',
     'WebSite',
+    'WebPage',
     'HowTo',
     'FAQPage',
     'BreadcrumbList'
 ];
 
 // JSON-LD types of a guide page and of a guides hub (build/guide-template.html, build/guides-hub-template.html).
-const EXPECTED_GUIDE_JSON_LD_TYPES = ['Article', 'HowTo', 'FAQPage', 'BreadcrumbList'];
-const EXPECTED_GUIDES_HUB_JSON_LD_TYPES = ['CollectionPage', 'BreadcrumbList'];
+const EXPECTED_GUIDE_JSON_LD_TYPES = ['Article', 'HowTo', 'FAQPage', 'WebPage', 'BreadcrumbList'];
+const EXPECTED_GUIDES_HUB_JSON_LD_TYPES = ['CollectionPage', 'ItemList', 'BreadcrumbList'];
 
 const INDEX_NOW_KEY = 'ss4jhZbfts8Rc6oerEe3DdIo';
 
@@ -247,5 +258,10 @@ module.exports = {
     APP_ID,
     APP_STORE_URL,
     APP_STORE_PROVIDER_TOKEN,
+    APP_STORE_CAMPAIGN_URL,
     appStoreCampaignUrl,
+    SHARED_SITE_META,
+    FOOTER_PRIVACY_URL,
+    FOOTER_TERMS_URL,
+    SITE_CONTENT_UPDATED_ISO,
 };

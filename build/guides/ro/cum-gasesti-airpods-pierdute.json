@@ -1,51 +1,56 @@
 {
   "priority": 1,
+  "ct": "g-aplost",
   "en_slug": "how-to-find-lost-airpods",
-  "breadcrumb": "AirPods pierdute",
-  "meta_title": "Cum găsești AirPods pierdute (cu și fără aplicația Găsire)",
-  "meta_description": "Ai pierdut AirPods? Verifică locația în aplicația Găsire, apoi urmează semnalul Bluetooth în timp real până le ai în mână – chiar și complet fără Găsire.",
+  "title": "Cum găsești AirPods pierdute (cu și fără aplicația Găsire)",
+  "description": "Ai pierdut AirPods? Verifică locația în aplicația Găsire, apoi urmează semnalul Bluetooth în timp real până le ai în mână – chiar și complet fără Găsire.",
   "keywords": "airpods pierdute, cum găsesc airpods, am pierdut airpods, cum găsești airpods pierdute, airpods pierdute în casă, găsire airpods cu iphone",
   "h1": "Cum găsești rapid AirPods pierdute",
+  "nav_label": "AirPods pierdute",
+  "card_title": "Cum găsești AirPods pierdute",
+  "card_summary": "Toate metodele care chiar funcționează: aplicația Găsire, redarea unui sunet și urmărirea semnalului Bluetooth când Găsire nu e de ajuns.",
   "quick_answer": "Dacă Găsire era activat, deschide mai întâi aplicația Găsire: îți arată AirPods pe hartă și poate reda un sunet, cât timp sunt în afara carcasei și au baterie. Dacă Găsire nu e disponibil, arată doar o locație veche sau sunetul e prea slab, folosește o aplicație de căutare Bluetooth: AirPods pornite emit un semnal Bluetooth, iar urmărindu-i puterea ajungi exact la ele.",
   "sections": [
     {
-      "title": "Începe cu aplicația Găsire – și cunoaște-i limitele",
+      "heading": "Începe cu aplicația Găsire – și cunoaște-i limitele",
       "paragraphs": [
         "Pentru AirPods asociate cu iPhone-ul tău, aplicația Găsire de la Apple este primul pas: Găsire → Dispozitive → AirPods, uită-te pe hartă și atinge Redare sunet dacă sunt în apropiere. AirPods Pro 2 și modelele mai noi oferă chiar Găsire în apropiere, cu o săgeată de direcție.",
         "În trei situații frecvente, Găsire nu te ajută. Locația de pe hartă e de obicei precisă doar la nivel de clădire – sub care pernă a canapelei, nu-ți spune. Sunetul e slab și nu funcționează când AirPods sunt în carcasă. Iar dacă AirPods n-au fost niciodată adăugate în Găsire, aparțin altui Cont Apple (cumpărate second-hand) sau apar offline, aplicația nu poate face nimic."
       ]
     },
     {
-      "title": "De ce semnalul Bluetooth găsește ce nu vede Găsire",
+      "heading": "De ce semnalul Bluetooth găsește ce nu vede Găsire",
       "paragraphs": [
         "Cât timp AirPods sunt în afara carcasei și au baterie, fiecare cască emite semnale Bluetooth Low Energy. În interior ajung la aproximativ 10–30 de metri, iar puterea lor crește clar pe măsură ce te apropii.",
         "O aplicație de căutare Bluetooth citește acest semnal direct – fără Cont Apple, fără configurare și fără rețeaua Găsire. De aceea e instrumentul ideal pentru ultimii 30 de metri: Găsire te duce în camera potrivită, semnalul – la perna potrivită."
       ]
     }
   ],
-  "steps_title": "Cum găsești AirPods cu Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Descarcă și deschide aplicația",
-      "description": "Instalează Bluetooth Finder din App Store (gratuit, 24,2 MB, iOS 17.1+) și permite accesul la Bluetooth când aplicația îl cere."
-    },
-    {
-      "title": "Scanează dispozitivele din apropiere",
-      "description": "Pornește scanarea. Toate dispozitivele Bluetooth pornite din rază apar într-o listă cu puterea semnalului în timp real – caută-ți AirPods după nume."
-    },
-    {
-      "title": "Alege-ți AirPods",
-      "description": "Atinge AirPods în listă. Dacă nu apare un nume, verifică în datele dispozitivului dacă producătorul afișat e Apple."
-    },
-    {
-      "title": "Mergi încet prin cameră",
-      "description": "Treci prin camerele în care le-ai avut ultima dată. Indicatorul trece de la rece la călduț și cald pe măsură ce semnalul se întărește."
-    },
-    {
-      "title": "Ridică-le la „foarte cald”",
-      "description": "Când aplicația arată „foarte cald”, iar procentul de apropiere trece de 90%, AirPods sunt la îndemână: uită-te sub perne, în buzunare, genți și sub mobilă."
-    }
-  ],
+  "steps": {
+    "heading": "Cum găsești AirPods cu Bluetooth Finder",
+    "items": [
+      {
+        "name": "Descarcă și deschide aplicația",
+        "text": "Instalează Bluetooth Finder din App Store (gratuit, 24,2 MB, iOS 17.1+) și permite accesul la Bluetooth când aplicația îl cere."
+      },
+      {
+        "name": "Scanează dispozitivele din apropiere",
+        "text": "Pornește scanarea. Toate dispozitivele Bluetooth pornite din rază apar într-o listă cu puterea semnalului în timp real – caută-ți AirPods după nume."
+      },
+      {
+        "name": "Alege-ți AirPods",
+        "text": "Atinge AirPods în listă. Dacă nu apare un nume, verifică în datele dispozitivului dacă producătorul afișat e Apple."
+      },
+      {
+        "name": "Mergi încet prin cameră",
+        "text": "Treci prin camerele în care le-ai avut ultima dată. Indicatorul trece de la rece la călduț și cald pe măsură ce semnalul se întărește."
+      },
+      {
+        "name": "Ridică-le la „foarte cald”",
+        "text": "Când aplicația arată „foarte cald”, iar procentul de apropiere trece de 90%, AirPods sunt la îndemână: uită-te sub perne, în buzunare, genți și sub mobilă."
+      }
+    ]
+  },
   "tips": [
     "Caută cameră cu cameră, reține cel mai mare procent din fiecare și concentrează-te pe cea mai bună.",
     "Ține iPhone-ul la înălțimi diferite: semnalul e cel mai puternic când nimic nu stă între tine și dispozitiv.",
@@ -66,20 +71,13 @@
       "answer": "Da. O cască complet descărcată nu mai emite nimic și nicio aplicație – nici Găsire – n-o poate vedea în timp real. Dacă bateria s-ar fi putut termina, caută în jurul ultimei locații din Găsire și scanează din nou din când în când."
     }
   ],
-  "cta_title": "AirPods tale sunt probabil acum în rază",
-  "cta_text": "Scanează-le și urmează indicațiile cald–rece până le vezi. Gratuit, fără configurare.",
+  "cta": {
+    "title": "AirPods tale sunt probabil acum în rază",
+    "text": "Scanează-le și urmează indicațiile cald–rece până le vezi. Gratuit, fără configurare."
+  },
   "related": [
-    {
-      "url": "/ro/ghiduri/airpods-fara-aplicatia-gasire/",
-      "title": "AirPods fără aplicația Găsire"
-    },
-    {
-      "url": "/ro/ghiduri/o-casca-airpods-pierduta/",
-      "title": "Ai pierdut o cască AirPods"
-    },
-    {
-      "url": "/ro/ghiduri/airpods-descarcate-cum-le-gasesti/",
-      "title": "AirPods descărcate sau oprite"
-    }
+    "airpods-fara-aplicatia-gasire",
+    "o-casca-airpods-pierduta",
+    "airpods-descarcate-cum-le-gasesti"
   ]
 }

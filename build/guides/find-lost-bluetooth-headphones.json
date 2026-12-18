@@ -1,28 +1,32 @@
 {
   "priority": 5,
-  "breadcrumb": "Find Lost Bluetooth Headphones",
-  "meta_title": "Lost Bluetooth Headphones? How to Find Them, Even If Off",
-  "meta_description": "No Find My for Bose, Sony or JBL? If they're on, your iPhone follows their Bluetooth signal. If they're turned off, here's where to look first.",
+  "ct": "g-phones",
+  "es_slug": "encontrar-auriculares-bluetooth-perdidos",
+  "title": "Lost Bluetooth Headphones? How to Find Them, Even If Off",
+  "description": "No Find My for Bose, Sony or JBL? If they're on, your iPhone follows their Bluetooth signal. If they're turned off, here's where to look first.",
   "keywords": "find lost bluetooth headphones, how to find lost bluetooth headphones that are turned off, can you track bose headphones, find my bose headphones, lost sony headphones, find beats headphones, track bluetooth headphones",
   "h1": "How to Find Lost Bluetooth Headphones",
+  "nav_label": "Find Lost Bluetooth Headphones",
+  "card_title": "Find Lost Bluetooth Headphones",
+  "card_summary": "Beats, Sony, Bose or JBL — most headphones aren't in Find My. Track them by signal strength instead.",
   "quick_answer": "Most Bluetooth headphones — Sony, Bose, JBL, Sennheiser and many Beats models — are not in Apple's Find My network, so there's no map to check. But while they're powered on, they broadcast a Bluetooth signal with a 10–30 meter indoor range. A Bluetooth finder app on your iPhone tracks that signal's strength and guides you to the headphones with hot–cold feedback.",
   "sections": [
     {
-      "title": "Why There's No \"Find My\" for Most Headphones",
+      "heading": "Why There's No \"Find My\" for Most Headphones",
       "paragraphs": [
         "Apple's Find My network covers Apple audio gear and a short list of certified accessories. Nearly everything else — including most premium headphones from Sony, Bose and Sennheiser — has no network tracking at all. Some brands' companion apps show a last-connected timestamp, but nothing that guides you to the device.",
         "What every Bluetooth headphone does have is the radio itself. Powered-on headphones advertise over Bluetooth continuously (that's how your phone finds them to connect), and many stay on for hours after you set them down — auto-off timers of 15 minutes to several hours are typical, and plenty of models default to staying on."
       ]
     },
     {
-      "title": "Headphones Are Easy Targets for Signal Tracking",
+      "heading": "Headphones Are Easy Targets for Signal Tracking",
       "paragraphs": [
         "Compared to a single earbud, headphones are a best-case scenario: bigger antennas, stronger transmit power, and batteries that last 30–60 hours. If your headphones were on when you misplaced them, there's a good chance they're still broadcasting right now.",
         "The signal also carries useful identity data — device name (often \"WH-1000XM5\" or \"Bose QC\"), manufacturer and model — so you can confirm you're tracking your own headphones and not a neighbor's speaker."
       ]
     },
     {
-      "title": "How to Find Headphones That Are Turned Off",
+      "heading": "How to Find Headphones That Are Turned Off",
       "paragraphs": [
         "Honest answer first: headphones that are switched off don't transmit anything, so no app can detect them live — not a Bluetooth scanner, and not Find My. What you can do is shrink the search area and catch them the moment they wake up.",
         "Start with time and place. Your iPhone and most brand apps (Bose, Sony, JBL) know when the headphones last connected — match that moment to where you were. Auto-off usually kicks in 5 to 30 minutes after the music stops, so the headphones are almost always within a room or two of where you last listened, or wherever you went right after.",
@@ -31,25 +35,27 @@
       ]
     }
   ],
-  "steps_title": "Find Your Headphones With the App",
-  "steps": [
-    {
-      "title": "Install and scan",
-      "description": "Get Find Bluetooth Device from the App Store (free, iOS 17.1+), open it, and start a scan where you think you left the headphones."
-    },
-    {
-      "title": "Spot your model in the list",
-      "description": "Headphones usually appear under their model name. Check device details for manufacturer and model if the name is generic."
-    },
-    {
-      "title": "Select and follow hot–cold",
-      "description": "Walk the area slowly. The indicator warms as the signal strengthens; the proximity percentage confirms you're headed the right way."
-    },
-    {
-      "title": "Pinpoint the spot",
-      "description": "At Very Hot / 90%+, you're within arm's reach. Check bags, desk drawers, car back seats, gym lockers and coat hooks."
-    }
-  ],
+  "steps": {
+    "heading": "Find Your Headphones With the App",
+    "items": [
+      {
+        "name": "Install and scan",
+        "text": "Get Find Bluetooth Device from the App Store (free, iOS 17.1+), open it, and start a scan where you think you left the headphones."
+      },
+      {
+        "name": "Spot your model in the list",
+        "text": "Headphones usually appear under their model name. Check device details for manufacturer and model if the name is generic."
+      },
+      {
+        "name": "Select and follow hot–cold",
+        "text": "Walk the area slowly. The indicator warms as the signal strengthens; the proximity percentage confirms you're headed the right way."
+      },
+      {
+        "name": "Pinpoint the spot",
+        "text": "At Very Hot / 90%+, you're within arm's reach. Check bags, desk drawers, car back seats, gym lockers and coat hooks."
+      }
+    ]
+  },
   "tips": [
     "If nothing appears, the headphones may have auto-powered off. Search where you last used them — and next time, catch them before the timer.",
     "Many headphones broadcast while charging too; don't rule out the charging cable behind the desk.",
@@ -73,21 +79,13 @@
       "answer": "Typically within 10–30 meters indoors — about the size of an apartment or an office floor section. Walk between rooms while scanning; the moment they're in range, they appear in the list."
     }
   ],
-  "cta_title": "30–60 hour batteries mean they're probably still on",
-  "cta_text": "Scan now, pick your headphones from the list, and follow the signal to wherever you left them.",
+  "cta": {
+    "title": "30–60 hour batteries mean they're probably still on",
+    "text": "Scan now, pick your headphones from the list, and follow the signal to wherever you left them."
+  },
   "related": [
-    {
-      "url": "/guides/find-lost-earbuds/",
-      "title": "Find Lost Earbuds (Any Brand)"
-    },
-    {
-      "url": "/guides/bluetooth-scanner-iphone/",
-      "title": "Bluetooth Scanner for iPhone"
-    },
-    {
-      "url": "/guides/how-to-find-lost-airpods/",
-      "title": "How to Find Lost AirPods"
-    }
-  ],
-  "es_slug": "encontrar-auriculares-bluetooth-perdidos"
+    "find-lost-earbuds",
+    "bluetooth-scanner-iphone",
+    "how-to-find-lost-airpods"
+  ]
 }

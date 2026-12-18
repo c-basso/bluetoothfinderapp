@@ -1,22 +1,25 @@
 {
   "priority": 10,
+  "ct": "g-apcase",
   "en_slug": "find-lost-airpods-case",
-  "breadcrumb": "AirPods Case finden",
-  "meta_title": "AirPods Case verloren? So findest du das Ladecase",
-  "meta_description": "AirPods Case verloren, mit oder ohne AirPods darin? Die ehrliche Antwort: wann du das Ladecase orten kannst (AirPods Pro 2, Deckel offen) und wie du es sonst findest.",
+  "title": "AirPods Case verloren? So findest du das Ladecase",
+  "description": "AirPods Case verloren, mit oder ohne AirPods darin? Die ehrliche Antwort: wann du das Ladecase orten kannst (AirPods Pro 2, Deckel offen) und wie du es sonst findest.",
   "keywords": "airpods case verloren, airpods case finden, airpods ladecase finden, airpods case orten, airpods hülle verloren, airpods case ohne airpods finden",
   "h1": "AirPods Case verloren? So findest du es",
+  "nav_label": "AirPods Case finden",
+  "card_title": "AirPods Case finden",
+  "card_summary": "Die ehrliche Antwort zum Ladecase: wann du es orten kannst, wann nicht und was du jeweils tun solltest.",
   "quick_answer": "Ob du ein verlorenes AirPods Case orten kannst, hängt vom Modell ab. Das Case der AirPods Pro 2 hat einen eigenen Lautsprecher und ist in „Wo ist?“ ortbar – nutze „Wo ist?“ und spiel einen Ton ab. Standard-Cases haben keine Ortungselektronik, und ein geschlossenes Case schickt die AirPods darin schlafen, also sendet nichts. Deine Optionen: Momente mit offenem Deckel (dann senden die AirPods kurz), die Suche über die Ohrhörer, falls sie außerhalb sind, und eine kluge physische Suche.",
   "sections": [
     {
-      "title": "Warum das Case der schwierigste Verlust ist",
+      "heading": "Warum das Case der schwierigste Verlust ist",
       "paragraphs": [
         "Das Ladecase ist im Grunde ein Akku mit Deckel. Bei allen Modellen außer dem Case der AirPods Pro 2 (und neuer) hat es weder Lautsprecher noch eigenen Eintrag in „Wo ist?“ – Apple ortet die Ohrhörer, nicht die Box. Liegen die Ohrhörer mit geschlossenem Deckel darin, gehen sie in den Ruhezustand und schalten damit die einzigen Sender des Sets stumm.",
         "Deshalb ist „Case mit AirPods darin verloren“ der schwierigste Fall, und ehrlicher Rat zählt: Kein Bluetooth-Finder kann ein komplett geschlossenes, schlafendes Case erkennen. Du kannst aber die Momente nutzen, in denen das Set sendet."
       ]
     },
     {
-      "title": "Wann sich ein verlorenes Case DOCH finden lässt",
+      "heading": "Wann sich ein verlorenes Case DOCH finden lässt",
       "paragraphs": [
         "Drei Situationen bringen wieder ein Signal in die Luft:"
       ],
@@ -27,29 +30,31 @@
       ]
     }
   ],
-  "steps_title": "AirPods Case mit „Verlorenes Gerät finden“ suchen",
-  "steps": [
-    {
-      "title": "Zuerst in „Wo ist?“ nachsehen",
-      "description": "Bei AirPods Pro 2 und neuer wähle das Case und spiel einen Ton ab. Bei anderen Modellen notier den letzten bekannten Standort der Ohrhörer – das Case ist meist bei ihnen."
-    },
-    {
-      "title": "Mit der App scannen",
-      "description": "Scanne den Suchbereich. Ist der Deckel offen oder einen Spalt auf, senden die Ohrhörer darin vielleicht – erscheinen sie, folge der Heiß-Kalt-Anzeige."
-    },
-    {
-      "title": "Ladeplätze und Taschen prüfen",
-      "description": "Kein Signal? Cases landen an vorhersehbaren Orten: Ladegeräte, Schreibtischkanten, Jacken- und Hosentaschen, Seitenfächer von Taschen, Getränkehalter im Auto und Sofaritzen."
-    },
-    {
-      "title": "Nach dem Umräumen neu scannen",
-      "description": "Eine geschüttelte Tasche oder verschobene Kissen können einen Deckel öffnen. Scanne nach jedem durchsuchten Bereich erneut."
-    },
-    {
-      "title": "Den nächsten Verlust vermeiden",
-      "description": "Lass einen Bluetooth-Finder installiert und denk über ein Case-Modell mit „Wo ist?“-Unterstützung nach – beim Finden ein riesiger Unterschied."
-    }
-  ],
+  "steps": {
+    "heading": "AirPods Case mit „Verlorenes Gerät finden“ suchen",
+    "items": [
+      {
+        "name": "Zuerst in „Wo ist?“ nachsehen",
+        "text": "Bei AirPods Pro 2 und neuer wähle das Case und spiel einen Ton ab. Bei anderen Modellen notier den letzten bekannten Standort der Ohrhörer – das Case ist meist bei ihnen."
+      },
+      {
+        "name": "Mit der App scannen",
+        "text": "Scanne den Suchbereich. Ist der Deckel offen oder einen Spalt auf, senden die Ohrhörer darin vielleicht – erscheinen sie, folge der Heiß-Kalt-Anzeige."
+      },
+      {
+        "name": "Ladeplätze und Taschen prüfen",
+        "text": "Kein Signal? Cases landen an vorhersehbaren Orten: Ladegeräte, Schreibtischkanten, Jacken- und Hosentaschen, Seitenfächer von Taschen, Getränkehalter im Auto und Sofaritzen."
+      },
+      {
+        "name": "Nach dem Umräumen neu scannen",
+        "text": "Eine geschüttelte Tasche oder verschobene Kissen können einen Deckel öffnen. Scanne nach jedem durchsuchten Bereich erneut."
+      },
+      {
+        "name": "Den nächsten Verlust vermeiden",
+        "text": "Lass einen Bluetooth-Finder installiert und denk über ein Case-Modell mit „Wo ist?“-Unterstützung nach – beim Finden ein riesiger Unterschied."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Kann ich ein leeres AirPods Case orten?",
@@ -64,20 +69,13 @@
       "answer": "Das ist die einfache Variante: Der fehlende Ohrhörer sendet selbst, solange er Akku hat. Lies unseren Ratgeber zum einzelnen AirPod: Leg den gefundenen Ohrhörer ins Case und orte den fehlenden über sein Signal."
     }
   ],
-  "cta_title": "Für Ohrhörer, offene Cases und das nächste Mal",
-  "cta_text": "Scanne, solange der Deckel offen sein könnte, und finde fehlende Ohrhörer in Minuten. Kostenlos im App Store.",
+  "cta": {
+    "title": "Für Ohrhörer, offene Cases und das nächste Mal",
+    "text": "Scanne, solange der Deckel offen sein könnte, und finde fehlende Ohrhörer in Minuten. Kostenlos im App Store."
+  },
   "related": [
-    {
-      "url": "/de/ratgeber/einzelnen-airpod-finden/",
-      "title": "Einzelnen AirPod finden"
-    },
-    {
-      "url": "/de/ratgeber/ausgeschaltete-kopfhoerer-finden/",
-      "title": "Ausgeschaltete Kopfhörer finden"
-    },
-    {
-      "url": "/de/ratgeber/airpods-finden/",
-      "title": "AirPods finden"
-    }
+    "einzelnen-airpod-finden",
+    "ausgeschaltete-kopfhoerer-finden",
+    "airpods-finden"
   ]
 }

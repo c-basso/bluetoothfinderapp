@@ -1,51 +1,56 @@
 {
   "priority": 2,
+  "ct": "g-apnofm",
   "en_slug": "find-airpods-without-find-my",
-  "breadcrumb": "AirPods fără aplicația Găsire",
-  "meta_title": "Cum găsești AirPods fără aplicația Găsire și fără iCloud",
-  "meta_description": "N-ai activat niciodată Găsire, ai AirPods second-hand sau n-ai acces la iCloud? Iată cum găsești AirPods cu iPhone-ul după semnalul Bluetooth, pas cu pas.",
+  "title": "Cum găsești AirPods fără aplicația Găsire și fără iCloud",
+  "description": "N-ai activat niciodată Găsire, ai AirPods second-hand sau n-ai acces la iCloud? Iată cum găsești AirPods cu iPhone-ul după semnalul Bluetooth, pas cu pas.",
   "keywords": "găsire airpods fără aplicația găsire, airpods fără icloud, cum găsesc airpods fără găsire, airpods second-hand pierdute, airpods nu apar în găsire, găsire airpods fără cont apple",
   "h1": "Cum găsești AirPods fără aplicația Găsire",
+  "nav_label": "AirPods fără aplicația Găsire",
+  "card_title": "AirPods fără aplicația Găsire",
+  "card_summary": "Fără iCloud, AirPods second-hand sau Găsire n-a fost activat niciodată? Tot le poți găsi după semnalul Bluetooth.",
   "quick_answer": "Se poate. Aplicația Găsire funcționează doar cu AirPods asociate cu Contul tău Apple, dar orice AirPods pornite și scoase din carcasă emit un semnal Bluetooth. O aplicație de căutare Bluetooth, precum Bluetooth Finder, citește direct acest semnal și te duce la căști cu indicațiile cald–rece – fără iCloud, fără cont și fără configurare prealabilă.",
   "sections": [
     {
-      "title": "Când aplicația Găsire nu te ajută",
+      "heading": "Când aplicația Găsire nu te ajută",
       "paragraphs": [
         "Găsire afișează AirPods doar dacă au fost asociate dinainte cu Contul tău Apple. Nu apar acolo dacă le-ai cumpărat second-hand și sunt încă legate de fostul proprietar, dacă n-ai activat niciodată Găsire, dacă folosești iPhone-ul altcuiva sau dacă nu-ți amintești parola Contului Apple.",
         "Chiar și când AirPods sunt în Găsire, apar adesea offline sau cu o locație de acum câteva ore. În toate aceste cazuri rămâne un singur lucru care funcționează indiferent de cont: semnalul Bluetooth pe care îl emit chiar căștile."
       ]
     },
     {
-      "title": "Cum funcționează căutarea după semnal Bluetooth",
+      "heading": "Cum funcționează căutarea după semnal Bluetooth",
       "paragraphs": [
         "Scoase din carcasă și încărcate, AirPods trimit regulat pachete scurte Bluetooth Low Energy. Orice telefon din apropiere le poate recepționa – nu trebuie să fii proprietarul și nici să le ai asociate.",
         "Bluetooth Finder măsoară puterea acestui semnal în timp real și o transformă în procent de apropiere și în treptele rece, călduț, cald și foarte cald. Nu vezi un punct pe hartă, dar într-o rază de 10–30 de metri ajungi la căști mult mai repede decât dacă răscolești casa la întâmplare."
       ]
     }
   ],
-  "steps_title": "Cum găsești AirPods fără Găsire cu Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Instalează Bluetooth Finder",
-      "description": "Descarcă aplicația din App Store (gratuit, 24,2 MB, iOS 17.1+). Nu ai nevoie de Contul Apple asociat cu AirPods și nici de iCloud."
-    },
-    {
-      "title": "Întoarce-te unde le-ai pierdut",
-      "description": "Mergi acolo unde ai avut ultima dată AirPods – acasă, la birou, în mașină. Semnalul Bluetooth ajunge doar la 10–30 de metri."
-    },
-    {
-      "title": "Pornește scanarea",
-      "description": "Toate dispozitivele Bluetooth pornite din apropiere apar în listă. AirPods au de obicei un nume, iar ca producător apare Apple."
-    },
-    {
-      "title": "Urmează indicațiile cald–rece",
-      "description": "Alege AirPods și deplasează-te încet. Dacă indicatorul trece de la rece la cald și procentul crește, mergi în direcția bună."
-    },
-    {
-      "title": "Caută în jur la „foarte cald”",
-      "description": "Peste 90%, căștile sunt chiar lângă tine – verifică spațiile din canapea, buzunarele, gențile și sub mobilă."
-    }
-  ],
+  "steps": {
+    "heading": "Cum găsești AirPods fără Găsire cu Bluetooth Finder",
+    "items": [
+      {
+        "name": "Instalează Bluetooth Finder",
+        "text": "Descarcă aplicația din App Store (gratuit, 24,2 MB, iOS 17.1+). Nu ai nevoie de Contul Apple asociat cu AirPods și nici de iCloud."
+      },
+      {
+        "name": "Întoarce-te unde le-ai pierdut",
+        "text": "Mergi acolo unde ai avut ultima dată AirPods – acasă, la birou, în mașină. Semnalul Bluetooth ajunge doar la 10–30 de metri."
+      },
+      {
+        "name": "Pornește scanarea",
+        "text": "Toate dispozitivele Bluetooth pornite din apropiere apar în listă. AirPods au de obicei un nume, iar ca producător apare Apple."
+      },
+      {
+        "name": "Urmează indicațiile cald–rece",
+        "text": "Alege AirPods și deplasează-te încet. Dacă indicatorul trece de la rece la cald și procentul crește, mergi în direcția bună."
+      },
+      {
+        "name": "Caută în jur la „foarte cald”",
+        "text": "Peste 90%, căștile sunt chiar lângă tine – verifică spațiile din canapea, buzunarele, gențile și sub mobilă."
+      }
+    ]
+  },
   "tips": [
     "Dacă AirPods sunt în carcasa închisă, nu emit semnal – atunci ajută ultima locație și o căutare atentă acolo unde ai avut carcasa.",
     "AirPods second-hand legate de contul fostului proprietar emit în continuare Bluetooth – scannerul le vede.",
@@ -66,20 +71,13 @@
       "answer": "Nu. Bluetooth funcționează pe o rază de aproximativ 10–30 de metri în interior. Pentru AirPods pierdute departe ai nevoie de rețeaua Găsire și de asocierea prealabilă cu Contul Apple."
     }
   ],
-  "cta_title": "Fără cont, fără iCloud – doar semnalul",
-  "cta_text": "Scanează zona și urmează indicațiile cald–rece până la AirPods. Gratuit, fără configurare.",
+  "cta": {
+    "title": "Fără cont, fără iCloud – doar semnalul",
+    "text": "Scanează zona și urmează indicațiile cald–rece până la AirPods. Gratuit, fără configurare."
+  },
   "related": [
-    {
-      "url": "/ro/ghiduri/cum-gasesti-airpods-pierdute/",
-      "title": "Cum găsești AirPods pierdute"
-    },
-    {
-      "url": "/ro/ghiduri/o-casca-airpods-pierduta/",
-      "title": "Ai pierdut o cască AirPods"
-    },
-    {
-      "url": "/ro/ghiduri/scanner-bluetooth-iphone/",
-      "title": "Scanner Bluetooth pentru iPhone"
-    }
+    "cum-gasesti-airpods-pierdute",
+    "o-casca-airpods-pierduta",
+    "scanner-bluetooth-iphone"
   ]
 }

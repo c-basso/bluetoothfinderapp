@@ -1,22 +1,25 @@
 {
   "priority": 10,
+  "ct": "g-apcase",
   "en_slug": "find-lost-airpods-case",
-  "breadcrumb": "Encontrar estuche de AirPods perdido",
-  "meta_title": "Cómo encontrar el estuche de los AirPods: guía honesta",
-  "meta_description": "Un estuche de AirPods cerrado no emite Bluetooth. Descubre cuándo SÍ se puede encontrar, cómo buscarlo y qué estuches son compatibles con Buscar.",
+  "title": "Cómo encontrar el estuche de los AirPods: guía honesta",
+  "description": "Un estuche de AirPods cerrado no emite Bluetooth. Descubre cuándo SÍ se puede encontrar, cómo buscarlo y qué estuches son compatibles con Buscar.",
   "keywords": "encontrar estuche airpods perdido, perdí el estuche de los airpods, encontrar estuche de carga airpods, buscar estuche airpods, rastrear estuche airpods, case airpods perdido",
   "h1": "Cómo encontrar el estuche de los AirPods perdido",
+  "nav_label": "Encontrar estuche de AirPods perdido",
+  "card_title": "Encontrar el estuche de los AirPods",
+  "card_summary": "La respuesta honesta sobre rastrear un estuche: cuándo se puede encontrar, cuándo no y qué hacer en cada caso.",
   "quick_answer": "Que un estuche de AirPods perdido se pueda rastrear depende del modelo. El estuche de los AirPods Pro 2 tiene altavoz propio y es compatible con Buscar: usa Buscar y reproduce un sonido. Los estuches estándar no tienen electrónica para rastrearlos, y un estuche cerrado pone en reposo los auriculares de dentro, así que nada emite. Tus opciones: los momentos con el estuche abierto (con la tapa abierta y los auriculares dentro, emiten brevemente), buscar por los auriculares si están fuera del estuche y una búsqueda física inteligente.",
   "sections": [
     {
-      "title": "Por qué el estuche es la pérdida más difícil",
+      "heading": "Por qué el estuche es la pérdida más difícil",
       "paragraphs": [
         "El estuche de carga es básicamente una batería con tapa. En todos los modelos salvo el estuche de los AirPods Pro 2 (y posteriores) no tiene altavoz ni presencia propia en Buscar: Apple rastrea los auriculares, no la caja. Y cuando los auriculares están dentro con la tapa cerrada, entran en reposo para ahorrar batería, lo que silencia los únicos transmisores del conjunto.",
         "Por eso «perdí el estuche con los auriculares dentro» es el peor caso, y un consejo honesto importa: ningún buscador Bluetooth puede detectar un estuche totalmente cerrado y en reposo. Lo que sí puedes hacer es aprovechar los momentos en que el conjunto emite."
       ]
     },
     {
-      "title": "Cuándo SÍ se puede encontrar un estuche perdido",
+      "heading": "Cuándo SÍ se puede encontrar un estuche perdido",
       "paragraphs": [
         "Hay tres situaciones que vuelven a poner una señal en el aire:"
       ],
@@ -27,29 +30,31 @@
       ]
     }
   ],
-  "steps_title": "El plan de búsqueda, en orden",
-  "steps": [
-    {
-      "title": "Mira primero en Buscar",
-      "description": "Con los AirPods Pro 2 y posteriores, selecciona el estuche y reproduce un sonido. Con otros modelos, apunta la última ubicación conocida de los auriculares: el estuche suele estar con ellos."
-    },
-    {
-      "title": "Escanea con Buscador Bluetooth Perdido",
-      "description": "Haz un escaneo en la zona de búsqueda. Si la tapa está abierta o entreabierta, los auriculares de dentro pueden estar emitiendo; si aparecen, sigue la guía de frío y calor."
-    },
-    {
-      "title": "Revisa los sitios de carga y bolsillos",
-      "description": "¿Sin señal? Los estuches acaban en sitios previsibles: cargadores, bordes del escritorio, bolsillos de chaquetas y vaqueros, bolsillos laterales de bolsos, portavasos del coche y huecos del sofá."
-    },
-    {
-      "title": "Vuelve a escanear después de mover cosas",
-      "description": "Sacudir un bolso o mover cojines puede abrir una tapa. Escanea de nuevo después de cada zona que revuelvas."
-    },
-    {
-      "title": "Evita la próxima pérdida",
-      "description": "Ten instalado un buscador Bluetooth y plantéate un modelo de estuche compatible con Buscar: la diferencia para encontrarlo es enorme."
-    }
-  ],
+  "steps": {
+    "heading": "El plan de búsqueda, en orden",
+    "items": [
+      {
+        "name": "Mira primero en Buscar",
+        "text": "Con los AirPods Pro 2 y posteriores, selecciona el estuche y reproduce un sonido. Con otros modelos, apunta la última ubicación conocida de los auriculares: el estuche suele estar con ellos."
+      },
+      {
+        "name": "Escanea con Buscador Bluetooth Perdido",
+        "text": "Haz un escaneo en la zona de búsqueda. Si la tapa está abierta o entreabierta, los auriculares de dentro pueden estar emitiendo; si aparecen, sigue la guía de frío y calor."
+      },
+      {
+        "name": "Revisa los sitios de carga y bolsillos",
+        "text": "¿Sin señal? Los estuches acaban en sitios previsibles: cargadores, bordes del escritorio, bolsillos de chaquetas y vaqueros, bolsillos laterales de bolsos, portavasos del coche y huecos del sofá."
+      },
+      {
+        "name": "Vuelve a escanear después de mover cosas",
+        "text": "Sacudir un bolso o mover cojines puede abrir una tapa. Escanea de nuevo después de cada zona que revuelvas."
+      },
+      {
+        "name": "Evita la próxima pérdida",
+        "text": "Ten instalado un buscador Bluetooth y plantéate un modelo de estuche compatible con Buscar: la diferencia para encontrarlo es enorme."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "¿Puedo rastrear un estuche de AirPods vacío?",
@@ -64,20 +69,13 @@
       "answer": "Esa es la versión fácil: el auricular que falta emite por su cuenta mientras tenga batería. Consulta nuestra guía para encontrar un AirPod perdido: guarda en el estuche el auricular encontrado y rastrea el que falta por su señal."
     }
   ],
-  "cta_title": "Atrapa el estuche en sus momentos de actividad",
-  "cta_text": "Escanea mientras buscas: basta con que la tapa se abra para que los auriculares de dentro se delaten.",
+  "cta": {
+    "title": "Atrapa el estuche en sus momentos de actividad",
+    "text": "Escanea mientras buscas: basta con que la tapa se abra para que los auriculares de dentro se delaten."
+  },
   "related": [
-    {
-      "url": "/es/guias/encontrar-un-airpod-perdido/",
-      "title": "Encontrar un AirPod perdido"
-    },
-    {
-      "url": "/es/guias/encontrar-airpods-sin-bateria/",
-      "title": "Encontrar AirPods sin batería"
-    },
-    {
-      "url": "/es/guias/como-encontrar-airpods-perdidos/",
-      "title": "Cómo encontrar AirPods perdidos"
-    }
+    "encontrar-un-airpod-perdido",
+    "encontrar-airpods-sin-bateria",
+    "como-encontrar-airpods-perdidos"
   ]
 }

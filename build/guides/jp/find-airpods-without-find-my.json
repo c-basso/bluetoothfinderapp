@@ -1,15 +1,18 @@
 {
   "priority": 2,
+  "ct": "g-apnofm",
   "en_slug": "find-airpods-without-find-my",
-  "breadcrumb": "「探す」なしでAirPodsを探す",
-  "meta_title": "「探す」なしでAirPodsを探す方法｜登録していない・中古・iCloudなし",
-  "meta_description": "AirPodsが「探す」に表示されない、登録していない、中古で前の持ち主のまま。それでもケースの外にあれば、iPhoneでBluetooth信号をたどって探せます。",
+  "title": "「探す」なしでAirPodsを探す方法｜登録していない・中古・iCloudなし",
+  "description": "AirPodsが「探す」に表示されない、登録していない、中古で前の持ち主のまま。それでもケースの外にあれば、iPhoneでBluetooth信号をたどって探せます。",
   "keywords": "airpods 探す 登録してない, airpods 探すに表示されない, 探す なし airpods, 中古 airpods 探す, airpods icloud なし 探す, airpods android 探す",
   "h1": "「探す」なしでAirPodsを探す方法",
+  "nav_label": "「探す」なしでAirPodsを探す",
+  "card_title": "「探す」なしでAirPodsを探す方法",
+  "card_summary": "iCloudがない、中古のAirPods、「探す」に登録していない。それでもBluetooth信号から探せます。",
   "quick_answer": "「探す」がなくても、Bluetooth信号をたどればAirPodsは探せます。ケースの外にあって電池が残っていれば、AirPodsは屋内でおよそ10〜30メートル届くBluetooth Low Energy信号を出しています。iPhoneのBluetooth探索アプリがリアルタイムの信号強度を読み取り、イヤホンまで案内します。iCloudアカウント、Apple Account、「探す」の事前設定は不要です。",
   "sections": [
     {
-      "title": "「探す」が使えないよくあるケース",
+      "heading": "「探す」が使えないよくあるケース",
       "paragraphs": [
         "「探す」で探せるのは、なくす前に自分のApple Accountに登録していたAirPodsだけです。そのため、公式の方法が使えない人は少なくありません。"
       ],
@@ -22,36 +25,38 @@
       ]
     },
     {
-      "title": "信号はそこにある。読み取る道具があればいい",
+      "heading": "信号はそこにある。読み取る道具があればいい",
       "paragraphs": [
         "どの状況でも、AirPods自体が信号を出すことは止まりません。Bluetoothのアドバタイズは、AirPodsが接続可能な状態を保つための仕組みで、Appleのネットワークとは無関係に行われます。ケースの外で電池が残っていれば、イヤホンは1秒間に何度も自分の存在を知らせています。",
         "Bluetooth探索アプリは、iPhoneをその信号の受信機に変えます。信号強度（RSSI）は発信源に近づくほど予測どおりに上がるため、アプリは一歩ごとに近づいているか離れているかを、ホット・コールドの分かりやすい言葉で伝えます。"
       ]
     }
   ],
-  "steps_title": "「探す」なしでAirPodsを探す手順",
-  "steps": [
-    {
-      "title": "Bluetooth Finderをインストール",
-      "description": "App Storeで無料（24.2 MB、iOS 17.1以降）。アカウント作成も、AirPodsとのペアリングも不要です。"
-    },
-    {
-      "title": "最後にAirPodsを使った場所でスキャン",
-      "description": "最後に音楽を聴いていた場所、またはなくしたと思う部屋でスキャンを始めます。"
-    },
-    {
-      "title": "一覧からAirPodsを選ぶ",
-      "description": "AirPodsの名前、またはメーカーがAppleの機器を探します。中古品の場合、前の持ち主の名前（例：「◯◯のAirPods」）で表示されることがあります。"
-    },
-    {
-      "title": "ホット・コールドに従う",
-      "description": "ゆっくり歩き、「ホット」に変わり距離パーセンテージが上がる方向へ進みます。"
-    },
-    {
-      "title": "手の届く範囲で探す",
-      "description": "「ベリーホット」で90%を超えたら、AirPodsはすぐ近くです。クッション、ポケット、バッグ、家具の下を確認しましょう。"
-    }
-  ],
+  "steps": {
+    "heading": "「探す」なしでAirPodsを探す手順",
+    "items": [
+      {
+        "name": "Bluetooth Finderをインストール",
+        "text": "App Storeで無料（24.2 MB、iOS 17.1以降）。アカウント作成も、AirPodsとのペアリングも不要です。"
+      },
+      {
+        "name": "最後にAirPodsを使った場所でスキャン",
+        "text": "最後に音楽を聴いていた場所、またはなくしたと思う部屋でスキャンを始めます。"
+      },
+      {
+        "name": "一覧からAirPodsを選ぶ",
+        "text": "AirPodsの名前、またはメーカーがAppleの機器を探します。中古品の場合、前の持ち主の名前（例：「◯◯のAirPods」）で表示されることがあります。"
+      },
+      {
+        "name": "ホット・コールドに従う",
+        "text": "ゆっくり歩き、「ホット」に変わり距離パーセンテージが上がる方向へ進みます。"
+      },
+      {
+        "name": "手の届く範囲で探す",
+        "text": "「ベリーホット」で90%を超えたら、AirPodsはすぐ近くです。クッション、ポケット、バッグ、家具の下を確認しましょう。"
+      }
+    ]
+  },
   "tips": [
     "AirPodsがケースの中にある可能性が高いなら、ふたが閉じている間は信号は出ません。家族にケースを見かけたか聞いてみましょう。",
     "見つかったら、すぐに自分のApple Accountに登録し「探す」をオンにしておくと、次回に備えられます。",
@@ -71,20 +76,13 @@
       "answer": "電池切れ、ケースの中でスリープ中、または近くに中継するAppleデバイスがないことが主な原因です。電池が残っているなら、近くでBluetoothスキャンをすれば検出できます。"
     }
   ],
-  "cta_title": "「探す」がなくても、AirPodsは探せます。",
-  "cta_text": "アカウント不要。スキャンしてAirPodsを選び、信号をたどりましょう。App Storeで無料。",
+  "cta": {
+    "title": "「探す」がなくても、AirPodsは探せます。",
+    "text": "アカウント不要。スキャンしてAirPodsを選び、信号をたどりましょう。App Storeで無料。"
+  },
   "related": [
-    {
-      "url": "/jp/guides/how-to-find-lost-airpods/",
-      "title": "なくしたAirPodsの探し方"
-    },
-    {
-      "url": "/jp/guides/find-one-lost-airpod/",
-      "title": "AirPodsを片方だけなくしたときの探し方"
-    },
-    {
-      "url": "/jp/guides/bluetooth-scanner-iphone/",
-      "title": "iPhoneで近くのBluetooth機器を探す方法"
-    }
+    "how-to-find-lost-airpods",
+    "find-one-lost-airpod",
+    "bluetooth-scanner-iphone"
   ]
 }

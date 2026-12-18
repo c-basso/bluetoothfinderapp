@@ -1,51 +1,56 @@
 {
   "priority": 6,
+  "ct": "g-earbuds",
   "en_slug": "find-lost-earbuds",
-  "breadcrumb": "Encontrar auriculares inalámbricos perdidos",
-  "meta_title": "Encontrar auriculares inalámbricos perdidos: Galaxy Buds, JBL",
-  "meta_description": "¿Perdiste tus auriculares inalámbricos, sean de la marca que sean? Fuera del estuche y encendidos emiten Bluetooth: rastrea su señal con tu iPhone.",
+  "title": "Encontrar auriculares inalámbricos perdidos: Galaxy Buds, JBL",
+  "description": "¿Perdiste tus auriculares inalámbricos, sean de la marca que sean? Fuera del estuche y encendidos emiten Bluetooth: rastrea su señal con tu iPhone.",
   "keywords": "encontrar auriculares inalámbricos perdidos, buscar mis auriculares, galaxy buds perdidos, auriculares xiaomi perdidos, encontrar audífonos inalámbricos, app para encontrar auriculares",
   "h1": "Cómo encontrar auriculares inalámbricos perdidos (cualquier marca)",
+  "nav_label": "Encontrar auriculares inalámbricos perdidos",
+  "card_title": "Encontrar auriculares inalámbricos perdidos",
+  "card_summary": "Galaxy Buds, Xiaomi, JBL y cualquier otra marca: un solo método los encuentra mientras estén encendidos.",
   "quick_answer": "Los auriculares inalámbricos perdidos se pueden encontrar mientras estén fuera del estuche y con batería: todos emiten señales Bluetooth de baja energía que una app buscadora puede rastrear por su intensidad. Funciona con Galaxy Buds, Xiaomi, JBL, Jabra, Anker Soundcore, Nothing Ear y cualquier otra marca, desde un iPhone y sin la app de la marca ni una cuenta.",
   "sections": [
     {
-      "title": "El problema de las distintas marcas",
+      "heading": "El problema de las distintas marcas",
       "paragraphs": [
         "Cada marca de auriculares tiene su propia forma de buscarlos: SmartThings Find de Samsung funciona sobre todo con móviles Galaxy, la app de Jabra muestra un punto en el mapa con la última ubicación y muchas marcas económicas no ofrecen nada. Si usas un iPhone con auriculares de otra marca, una combinación muy habitual, a menudo te quedas sin ninguna opción: no tienes Buscar y el buscador de la marca está pensado para Android o no existe.",
         "El denominador común es el propio Bluetooth. Todos los auriculares inalámbricos lo usan, y todos los que están encendidos anuncian su presencia varias veces por segundo. Un solo método de rastreo de señal sirve para todas las marcas."
       ]
     },
     {
-      "title": "Lo que debes saber antes de buscar",
+      "heading": "Lo que debes saber antes de buscar",
       "paragraphs": [
         "Los auriculares emiten cuando están fuera del estuche y con batería; dentro de un estuche cerrado, están en reposo. Un auricular suelto que se ha caído suele seguir emitiendo durante varias horas en reposo.",
         "El alcance es de 10–30 metros en interiores. Es lo bastante corto como para buscar habitación por habitación, y lo bastante amplio como para que un escaneo cubra normalmente todo el piso o tu zona de la oficina."
       ]
     }
   ],
-  "steps_title": "Rastrea cualquier auricular con Buscador Bluetooth Perdido",
-  "steps": [
-    {
-      "title": "Escanea la zona probable",
-      "description": "Abre la app en la habitación donde tuviste los auriculares por última vez e inicia un escaneo. Aparecen todos los dispositivos Bluetooth encendidos a tu alcance con su intensidad de señal."
-    },
-    {
-      "title": "Identifica tus auriculares",
-      "description": "Busca el nombre del producto (por ejemplo, «Galaxy Buds3 Pro», «Redmi Buds» o «Jabra Elite») o comprueba el fabricante en los detalles del dispositivo."
-    },
-    {
-      "title": "Reduce el ruido",
-      "description": "Si la lista está llena, lleva tus otros dispositivos conectados a otra habitación: lo que siga estable en la lista es tu objetivo."
-    },
-    {
-      "title": "Sigue el frío y calor hasta el origen",
-      "description": "Selecciona los auriculares y muévete despacio. Verás cómo el indicador se calienta y el porcentaje sube al acercarte."
-    },
-    {
-      "title": "Barre el punto caliente",
-      "description": "Con Muy caliente, busca en sitios bajos y blandos al alcance de la mano: los auriculares se hunden en cojines, bolsillos, bolsos y huecos de los asientos del coche."
-    }
-  ],
+  "steps": {
+    "heading": "Rastrea cualquier auricular con Buscador Bluetooth Perdido",
+    "items": [
+      {
+        "name": "Escanea la zona probable",
+        "text": "Abre la app en la habitación donde tuviste los auriculares por última vez e inicia un escaneo. Aparecen todos los dispositivos Bluetooth encendidos a tu alcance con su intensidad de señal."
+      },
+      {
+        "name": "Identifica tus auriculares",
+        "text": "Busca el nombre del producto (por ejemplo, «Galaxy Buds3 Pro», «Redmi Buds» o «Jabra Elite») o comprueba el fabricante en los detalles del dispositivo."
+      },
+      {
+        "name": "Reduce el ruido",
+        "text": "Si la lista está llena, lleva tus otros dispositivos conectados a otra habitación: lo que siga estable en la lista es tu objetivo."
+      },
+      {
+        "name": "Sigue el frío y calor hasta el origen",
+        "text": "Selecciona los auriculares y muévete despacio. Verás cómo el indicador se calienta y el porcentaje sube al acercarte."
+      },
+      {
+        "name": "Barre el punto caliente",
+        "text": "Con Muy caliente, busca en sitios bajos y blandos al alcance de la mano: los auriculares se hunden en cojines, bolsillos, bolsos y huecos de los asientos del coche."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "¿Necesito la app de la marca?",
@@ -60,20 +65,13 @@
       "answer": "Los estuches cerrados ponen los auriculares en reposo, así que no aparecerán en el escaneo. Busca el estuche a simple vista en los sitios habituales y vuelve a escanear si es posible que el estuche esté abierto o que un auricular se haya caído por separado."
     }
   ],
-  "cta_title": "Un método para todas las marcas",
-  "cta_text": "Escanea, identifica y sigue la señal. Buscador Bluetooth Perdido es gratis en App Store.",
+  "cta": {
+    "title": "Un método para todas las marcas",
+    "text": "Escanea, identifica y sigue la señal. Buscador Bluetooth Perdido es gratis en App Store."
+  },
   "related": [
-    {
-      "url": "/es/guias/encontrar-un-airpod-perdido/",
-      "title": "Encontrar un AirPod perdido"
-    },
-    {
-      "url": "/es/guias/encontrar-auriculares-bluetooth-perdidos/",
-      "title": "Encontrar auriculares Bluetooth perdidos"
-    },
-    {
-      "url": "/es/guias/encontrar-airpods-sin-buscar/",
-      "title": "Encontrar AirPods sin Buscar"
-    }
+    "encontrar-un-airpod-perdido",
+    "encontrar-auriculares-bluetooth-perdidos",
+    "encontrar-airpods-sin-buscar"
   ]
 }

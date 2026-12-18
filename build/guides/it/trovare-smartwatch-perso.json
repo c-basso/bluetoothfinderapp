@@ -1,46 +1,51 @@
 {
   "priority": 7,
+  "ct": "g-watch",
   "en_slug": "find-lost-smartwatch",
-  "breadcrumb": "Trovare uno smartwatch perso",
-  "meta_title": "Smartwatch perso: come trovare Fitbit, Garmin, Xiaomi",
-  "meta_description": "Smartwatch o fitness tracker perso? Fitbit, Garmin, Xiaomi Smart Band o Apple Watch trasmettono in Bluetooth: ritrovali con l'iPhone.",
+  "title": "Smartwatch perso: come trovare Fitbit, Garmin, Xiaomi",
+  "description": "Smartwatch o fitness tracker perso? Fitbit, Garmin, Xiaomi Smart Band o Apple Watch trasmettono in Bluetooth: ritrovali con l'iPhone.",
   "keywords": "smartwatch perso, trovare smartwatch perso, localizzare smartwatch, smartband persa, fitness tracker perso, trovare fitbit perso, localizzare garmin, xiaomi smart band persa, apple watch perso in casa",
   "h1": "Smartwatch o fitness tracker perso: come ritrovarlo",
+  "nav_label": "Trovare uno smartwatch perso",
+  "card_title": "Trovare uno smartwatch perso",
+  "card_summary": "Fitbit, Garmin, Xiaomi Smart Band o Apple Watch: ritrovalo in casa o nella borsa della palestra grazie al segnale Bluetooth.",
   "quick_answer": "Smartwatch e fitness tracker sono tra i dispositivi più facili da ritrovare: trasmettono in Bluetooth quasi di continuo e la batteria dura giorni, a volte settimane. Scansiona con un'app localizzatore Bluetooth, scegli il tuo orologio dall'elenco e segui la guida caldo-freddo. Per un Apple Watch prova prima Dov'è; per Fitbit, Garmin, Xiaomi, Amazfit e quasi tutti gli altri, la localizzazione tramite segnale è l'opzione principale.",
   "sections": [
     {
-      "title": "Gli orologi non smettono mai di trasmettere",
+      "heading": "Gli orologi non smettono mai di trasmettere",
       "paragraphs": [
         "A differenza degli auricolari che dormono nella custodia, uno smartwatch è progettato per restare connesso – quindi trasmette in Bluetooth quasi sempre, che sia sul comodino, nella borsa della palestra o tra i cuscini del divano. Con una batteria che dura diversi giorni (spesso 5–14 giorni per una smartband), un orologio smarrito resta rilevabile a lungo.",
         "Gli strumenti delle marche sono molto diversi tra loro: Apple Watch supporta Dov'è con suono e mappa; l'app Fitbit a volte mostra una posizione approssimativa dell'ultima sincronizzazione; molti orologi Garmin, Xiaomi, Amazfit e smartband economiche offrono poco più dell'orario dell'ultima connessione. La localizzazione tramite segnale funziona allo stesso modo per tutti."
       ]
     },
     {
-      "title": "Dove finiscono davvero gli orologi",
+      "heading": "Dove finiscono davvero gli orologi",
       "paragraphs": [
         "Ci si toglie l'orologio in momenti prevedibili: per ricaricarlo, per la doccia, per lavare i piatti, per dormire e per fare sport. I soliti sospetti sono quindi i caricabatterie (anche dietro i mobili), le mensole del bagno, il piano della cucina, il comodino, la borsa della palestra e le maniche delle giacche. Scansiona prima per confermare che l'orologio sia nel raggio d'azione, poi lascia che la guida caldo-freddo scelga la stanza per te."
       ]
     }
   ],
-  "steps_title": "Trovare il tuo orologio con Trovare Cuffie Bluetooth",
-  "steps": [
-    {
-      "title": "Scansiona la casa o la borsa della palestra",
-      "description": "Apri l'app e avvia una scansione. Gli orologi compaiono in modo affidabile perché trasmettono spesso – cerca il nome del modello o il produttore."
-    },
-    {
-      "title": "Seleziona il tuo orologio",
-      "description": "Conferma con i dettagli del dispositivo (nome, produttore, modello) che sia proprio il tuo – utile in una casa con più dispositivi indossabili."
-    },
-    {
-      "title": "Passa da una stanza all'altra",
-      "description": "Spostati di stanza in stanza osservando l'indicatore. La stanza in cui passa da Tiepido a Caldo è quella giusta."
-    },
-    {
-      "title": "Individualo e controlla i posti abituali",
-      "description": "Con Molto caldo / oltre il 90%, controlla caricabatterie, mensole, borse, tasche dello zaino e sotto il letto a portata di mano."
-    }
-  ],
+  "steps": {
+    "heading": "Trovare il tuo orologio con Trovare Cuffie Bluetooth",
+    "items": [
+      {
+        "name": "Scansiona la casa o la borsa della palestra",
+        "text": "Apri l'app e avvia una scansione. Gli orologi compaiono in modo affidabile perché trasmettono spesso – cerca il nome del modello o il produttore."
+      },
+      {
+        "name": "Seleziona il tuo orologio",
+        "text": "Conferma con i dettagli del dispositivo (nome, produttore, modello) che sia proprio il tuo – utile in una casa con più dispositivi indossabili."
+      },
+      {
+        "name": "Passa da una stanza all'altra",
+        "text": "Spostati di stanza in stanza osservando l'indicatore. La stanza in cui passa da Tiepido a Caldo è quella giusta."
+      },
+      {
+        "name": "Individualo e controlla i posti abituali",
+        "text": "Con Molto caldo / oltre il 90%, controlla caricabatterie, mensole, borse, tasche dello zaino e sotto il letto a portata di mano."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Si può far suonare un Fitbit o un Garmin?",
@@ -55,20 +60,13 @@
       "answer": "Sì, inizia da lì: Dov'è mostra una mappa e riproduce un suono. Se l'orologio è offline, in modalità silenziosa o il suono non si sente, una scansione Bluetooth può rilevarne il segnale e seguirlo finché è acceso e nel raggio d'azione."
     }
   ],
-  "cta_title": "Il tuo orologio trasmette ancora – seguilo",
-  "cta_text": "Scansiona, seleziona il tuo orologio e lascia che la guida caldo-freddo ti porti da lui. Gratis su App Store.",
+  "cta": {
+    "title": "Il tuo orologio trasmette ancora – seguilo",
+    "text": "Scansiona, seleziona il tuo orologio e lascia che la guida caldo-freddo ti porti da lui. Gratis su App Store."
+  },
   "related": [
-    {
-      "url": "/it/guide/trovare-dispositivi-bluetooth-vicini/",
-      "title": "Come trovare un dispositivo Bluetooth vicino"
-    },
-    {
-      "url": "/it/guide/trovare-auricolari-wireless-persi/",
-      "title": "Trovare auricolari wireless persi"
-    },
-    {
-      "url": "/it/guide/trovare-cassa-bluetooth-persa/",
-      "title": "Trovare una cassa Bluetooth persa"
-    }
+    "trovare-dispositivi-bluetooth-vicini",
+    "trovare-auricolari-wireless-persi",
+    "trovare-cassa-bluetooth-persa"
   ]
 }

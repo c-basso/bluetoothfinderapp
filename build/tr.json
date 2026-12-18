@@ -10,16 +10,12 @@
     "og_description": "AirPods, kablosuz kulaklık, kulak üstü kulaklık ve açık her Bluetooth cihazını iPhone ile bulun. Tarayın ve sıcak–soğuk yönlendirmesini izleyin, kurulum yok.",
     "og_image": "https://bluetoothfinderapp.com/site_preview.png",
     "og_image_alt": "Bluetooth Finder: yakındaki Bluetooth cihazlarını tarayarak kaybolan AirPods ve kulaklıkları bulma",
-    "og_image_width": "1140",
-    "og_image_height": "599",
     "og_locale": "tr_TR",
     "twitter_url": "https://bluetoothfinderapp.com/tr/",
     "twitter_title": "Bluetooth Finder – kaybolan kulaklık ve Bluetooth cihazlarını bulun",
     "twitter_description": "AirPods, kulaklık ve açık her Bluetooth cihazını iPhone ile bulun. Sıcak–soğuk yönlendirmesi ve sinyal gücü, kurulum yok.",
     "twitter_image": "https://bluetoothfinderapp.com/site_preview.png",
     "twitter_image_alt": "Bluetooth Finder: yakındaki Bluetooth cihazlarını tarayarak kaybolan AirPods ve kulaklıkları bulma",
-    "twitter_image_width": "1140",
-    "twitter_image_height": "599",
     "canonical": "https://bluetoothfinderapp.com/tr/",
     "og_type": "website",
     "twitter_card": "summary_large_image",
@@ -40,10 +36,26 @@
   },
   "screenshots": {
     "items": [
-      { "src": "/img/appstore/screenshot-1-cover.webp", "alt": "iPhone'da Bluetooth Finder: kaybolan AirPods ve kulaklıkları bulmak için başlangıç ekranı", "caption": "Tek dokunuşla tarama" },
-      { "src": "/img/appstore/screenshot-2-track.webp", "alt": "Kaybolan bir Bluetooth cihazına sıcak–soğuk yönlendirmesi ve yakınlık yüzdesi gösteren arama ekranı", "caption": "Sıcak–soğuk ve yakınlık yüzdesi" },
-      { "src": "/img/appstore/screenshot-3-scan.webp", "alt": "iPhone'da Bluetooth tarayıcı: yakındaki Bluetooth cihazlarının sinyal gücüyle listesi", "caption": "Yakındaki tüm cihazlar ve sinyal güçleri" },
-      { "src": "/img/appstore/screenshot-4-info.webp", "alt": "Bir Bluetooth cihazının bilgileri: ad, üretici ve model", "caption": "Ad, üretici ve model" }
+      {
+        "src": "/img/appstore/screenshot-1-cover.webp",
+        "alt": "iPhone'da Bluetooth Finder: kaybolan AirPods ve kulaklıkları bulmak için başlangıç ekranı",
+        "caption": "Tek dokunuşla tarama"
+      },
+      {
+        "src": "/img/appstore/screenshot-2-track.webp",
+        "alt": "Kaybolan bir Bluetooth cihazına sıcak–soğuk yönlendirmesi ve yakınlık yüzdesi gösteren arama ekranı",
+        "caption": "Sıcak–soğuk ve yakınlık yüzdesi"
+      },
+      {
+        "src": "/img/appstore/screenshot-3-scan.webp",
+        "alt": "iPhone'da Bluetooth tarayıcı: yakındaki Bluetooth cihazlarının sinyal gücüyle listesi",
+        "caption": "Yakındaki tüm cihazlar ve sinyal güçleri"
+      },
+      {
+        "src": "/img/appstore/screenshot-4-info.webp",
+        "alt": "Bir Bluetooth cihazının bilgileri: ad, üretici ve model",
+        "caption": "Ad, üretici ve model"
+      }
     ]
   },
   "content": {
@@ -56,33 +68,68 @@
     "title": "Bluetooth cihazlarını bulun: AirPods, kulaklık ve akıllı saat",
     "subtitle": "Tek bir iş için tasarlandı: kaybolan Bluetooth cihazınızı hızla bulmak.",
     "items": [
-      { "number": "1", "title": "Saniyeler içinde Bluetooth tarayıcı", "description": "Tek dokunuş yeterli: uygulama yakındaki açık tüm Bluetooth cihazlarını bulur ve anlık sinyal güçleriyle gösterir. AirPods, kablosuz ve kulak üstü kulaklıklar, akıllı saatler, akıllı bileklikler, hoparlörler – Bluetooth yayan her şey listede görünür." },
-      { "number": "2", "title": "Sıcak–soğuk yönlendirmesi", "description": "Odada dolaşın; uygulama anlık sinyale göre soğuk, ılık, sıcak veya çok sıcak gösterir. Bütün çekmeceleri karıştırmak yerine birkaç dakikalık bir sıcak–soğuk oyunu oynar ve kazanırsınız." },
-      { "number": "3", "title": "Yakınlık yüzdesi", "description": "Bir yüzde ne kadar yakın olduğunuzu gösterir. Kulaklığın altına kaydığı yastığa yaklaştıkça değerin %40'tan %95'e çıktığını izleyin." },
-      { "number": "4", "title": "Karışıklığa son veren cihaz bilgileri", "description": "Bulunan her cihazın adı, üreticisi ve modeli, komşunun televizyonunu değil kendi AirPods Pro'nuzu takip etmenizi sağlar – sinyal dolu yerlerde bile." },
-      { "number": "5", "title": "Kurulum yok, hesap yok", "description": "Bir şeyi kaybetmeden önce hiçbir ayar yapmanız gerekmez. Uygulama cihazları canlı Bluetooth sinyalinden bulur – ikinci el AirPods, Sony, JBL veya Bose kulaklıklar ve Bul uygulamasına hiç eklenmemiş cihazlar dahil." },
-      { "number": "6", "title": "Eşyaları kaybettiğiniz her yerde çalışır", "description": "Evde, ofiste, spor salonunda, arabada, metroda veya kafede. Kapalı alanda Bluetooth genellikle 10–30 metreye ulaşır – cihazların çoğunun kaybolduğu yarıçap tam olarak budur." }
+      {
+        "number": "1",
+        "title": "Saniyeler içinde Bluetooth tarayıcı",
+        "description": "Tek dokunuş yeterli: uygulama yakındaki açık tüm Bluetooth cihazlarını bulur ve anlık sinyal güçleriyle gösterir. AirPods, kablosuz ve kulak üstü kulaklıklar, akıllı saatler, akıllı bileklikler, hoparlörler – Bluetooth yayan her şey listede görünür."
+      },
+      {
+        "number": "2",
+        "title": "Sıcak–soğuk yönlendirmesi",
+        "description": "Odada dolaşın; uygulama anlık sinyale göre soğuk, ılık, sıcak veya çok sıcak gösterir. Bütün çekmeceleri karıştırmak yerine birkaç dakikalık bir sıcak–soğuk oyunu oynar ve kazanırsınız."
+      },
+      {
+        "number": "3",
+        "title": "Yakınlık yüzdesi",
+        "description": "Bir yüzde ne kadar yakın olduğunuzu gösterir. Kulaklığın altına kaydığı yastığa yaklaştıkça değerin %40'tan %95'e çıktığını izleyin."
+      },
+      {
+        "number": "4",
+        "title": "Karışıklığa son veren cihaz bilgileri",
+        "description": "Bulunan her cihazın adı, üreticisi ve modeli, komşunun televizyonunu değil kendi AirPods Pro'nuzu takip etmenizi sağlar – sinyal dolu yerlerde bile."
+      },
+      {
+        "number": "5",
+        "title": "Kurulum yok, hesap yok",
+        "description": "Bir şeyi kaybetmeden önce hiçbir ayar yapmanız gerekmez. Uygulama cihazları canlı Bluetooth sinyalinden bulur – ikinci el AirPods, Sony, JBL veya Bose kulaklıklar ve Bul uygulamasına hiç eklenmemiş cihazlar dahil."
+      },
+      {
+        "number": "6",
+        "title": "Eşyaları kaybettiğiniz her yerde çalışır",
+        "description": "Evde, ofiste, spor salonunda, arabada, metroda veya kafede. Kapalı alanda Bluetooth genellikle 10–30 metreye ulaşır – cihazların çoğunun kaybolduğu yarıçap tam olarak budur."
+      }
     ]
   },
   "how_it_works": {
     "title": "Nasıl çalışır",
     "subtitle": "İndirmeden bulmaya yaklaşık iki dakika.",
     "steps": [
-      { "title": "Uygulamayı indirin", "description": "Bluetooth Finder'ı App Store'dan ücretsiz indirin. iOS 17.1 veya üstü gerekir ve yalnızca 24,2 MB'tır – Wi-Fi ile birkaç saniyede yüklenir." },
-      { "title": "Yakındaki cihazları tarayın", "description": "Uygulamayı açın ve taramayı başlatın. Menzildeki açık tüm Bluetooth cihazları sinyal güçleriyle bir listede görünür." },
-      { "title": "Kaybolan cihazı seçin", "description": "Adından, üreticisinden veya modelinden tanıyın. Emin değil misiniz? Genellikle odadan odaya geçtiğinizde değişen, adı olmayan güçlü sinyaldir." },
-      { "title": "Sıcak–soğuk yönlendirmesini izleyin", "description": "Odada yavaşça dolaşın. Sinyal güçlendikçe gösterge soğuktan ılığa ve sıcağa döner, yaklaştıkça yakınlık yüzdesi artar." },
-      { "title": "Bulun ve alın", "description": "„Çok sıcak” ve %90'ın üzerinde cihaz elinizin altındadır. Yastıkların altına, mont ceplerine, çantalara ve çevrenizdeki çekmecelere bakın." }
+      {
+        "title": "Uygulamayı indirin",
+        "description": "Bluetooth Finder'ı App Store'dan ücretsiz indirin. iOS 17.1 veya üstü gerekir ve yalnızca 24,2 MB'tır – Wi-Fi ile birkaç saniyede yüklenir."
+      },
+      {
+        "title": "Yakındaki cihazları tarayın",
+        "description": "Uygulamayı açın ve taramayı başlatın. Menzildeki açık tüm Bluetooth cihazları sinyal güçleriyle bir listede görünür."
+      },
+      {
+        "title": "Kaybolan cihazı seçin",
+        "description": "Adından, üreticisinden veya modelinden tanıyın. Emin değil misiniz? Genellikle odadan odaya geçtiğinizde değişen, adı olmayan güçlü sinyaldir."
+      },
+      {
+        "title": "Sıcak–soğuk yönlendirmesini izleyin",
+        "description": "Odada yavaşça dolaşın. Sinyal güçlendikçe gösterge soğuktan ılığa ve sıcağa döner, yaklaştıkça yakınlık yüzdesi artar."
+      },
+      {
+        "title": "Bulun ve alın",
+        "description": "„Çok sıcak” ve %90'ın üzerinde cihaz elinizin altındadır. Yastıkların altına, mont ceplerine, çantalara ve çevrenizdeki çekmecelere bakın."
+      }
     ]
   },
   "guides": {
-    "lang": "tr",
-    "og_locale": "tr_TR",
-    "date_locale": "tr-TR",
-    "home_url": "/tr/",
-    "guides_url": "/tr/rehberler/",
-    "guides_path": "tr/rehberler",
-    "site_name": "Bluetooth Finder",
+    "title": "Rehberler: cihazınızı nasıl bulursunuz",
+    "subtitle": "En sık yaşanan durumlar için adım adım rehberler: ne işe yarar, ne yaramaz ve cihazınızı nasıl geri alırsınız.",
+    "read_label": "Rehberi okuyun →",
     "nav_name": "Bluetooth Finder",
     "labels": {
       "home": "Ana sayfa",
@@ -98,35 +145,15 @@
       "cta_button": "App Store'dan İndirin",
       "cta_aria": "Bluetooth Finder'ı App Store'dan indirin"
     },
-    "footer": {
-      "copyright": "© {year} Bluetooth Finder. Tüm hakları saklıdır.",
-      "privacy_link": "Gizlilik Politikası",
-      "terms_link": "Kullanım Koşulları"
-    },
     "hub": {
+      "title": "Rehberler: kaybolan kulaklık, AirPods ve akıllı saat nasıl bulunur",
+      "description": "iPhone ile kaybolan AirPods, kablosuz ve kulak üstü kulaklık, akıllı saat ve hoparlörü bulmak için adım adım rehberler – Bul uygulamasında olmayan cihazlar dahil.",
       "h1": "Rehberler: kaybolan cihazlar nasıl bulunur",
-      "meta_title": "Rehberler: kaybolan kulaklık, AirPods ve akıllı saat nasıl bulunur",
-      "meta_description": "iPhone ile kaybolan AirPods, kablosuz ve kulak üstü kulaklık, akıllı saat ve hoparlörü bulmak için adım adım rehberler – Bul uygulamasında olmayan cihazlar dahil.",
       "intro_label": "Burada neler var",
       "intro": "Her duruma uygun pratik ve dürüst rehberler: Bul uygulamasıyla veya onsuz AirPods, tek tarafı kaybolan kulaklık, Sony, JBL ve Samsung kulaklıklar, akıllı saatler, hoparlörler ve biten piller. Her rehber gerçekte neyin işe yaradığını açıklar ve cihazı iPhone'da Bluetooth Finder uygulamasıyla nasıl bulacağınızı gösterir.",
       "cta_title": "Bu sayfadaki tüm rehberler için tek uygulama",
       "cta_text": "Bluetooth Finder yakındaki Bluetooth sinyallerini tarar ve sıcak–soğuk yönlendirmesi ile yakınlık yüzdesiyle sizi açık her cihaza götürür. Ücretsiz, 24,2 MB, iOS 17.1+."
-    },
-    "title": "Rehberler: cihazınızı nasıl bulursunuz",
-    "subtitle": "En sık yaşanan durumlar için adım adım rehberler: ne işe yarar, ne yaramaz ve cihazınızı nasıl geri alırsınız.",
-    "read_label": "Rehberi okuyun →",
-    "items": [
-      { "url": "/tr/rehberler/kaybolan-airpods-nasil-bulunur/", "title": "Kaybolan AirPods nasıl bulunur", "teaser": "Gerçekten işe yarayan tüm yöntemler: Bul uygulaması, ses çalma ve Bul yetmediğinde Bluetooth sinyalini takip etmek." },
-      { "url": "/tr/rehberler/bul-olmadan-airpods-bulma/", "title": "Bul uygulaması olmadan AirPods bulma", "teaser": "iCloud yok, ikinci el AirPods ya da Bul hiç açılmamış mı? Bluetooth sinyaliyle yine de bulabilirsiniz." },
-      { "url": "/tr/rehberler/airpods-tek-tarafi-kayboldu/", "title": "AirPods'un tek tarafı kayboldu", "teaser": "Tek bir kulaklık minicik ve sessizdir – ama Bluetooth yaymaya devam eder. İşte nasıl bulacağınız." },
-      { "url": "/tr/rehberler/sarji-biten-airpods-bulma/", "title": "Şarjı biten veya kapalı AirPods", "teaser": "Pil bitti ya da cihaz kapalı mı? Hâlâ gerçekten işe yarayanlar – ve bir dahaki sefere nasıl hazırlıklı olursunuz." },
-      { "url": "/tr/rehberler/kaybolan-bluetooth-kulaklik-bulma/", "title": "Kaybolan Bluetooth kulaklık nasıl bulunur", "teaser": "Sony, JBL, Bose veya Beats: kulaklıkların çoğu Bul uygulamasında yoktur. Sinyal gücüyle bulun." },
-      { "url": "/tr/rehberler/kablosuz-kulaklik-bulma/", "title": "Kablosuz kulaklık kayboldu", "teaser": "Galaxy Buds, Xiaomi, JBL veya başka bir marka: açık oldukları sürece tek yöntem hepsini bulur." },
-      { "url": "/tr/rehberler/akilli-saat-bulma/", "title": "Akıllı saat veya Mi Band kayboldu", "teaser": "Mi Band, Huawei, Garmin veya Apple Watch: evde ya da spor çantasında Bluetooth sinyaliyle bulun." },
-      { "url": "/tr/rehberler/bluetooth-hoparlor-bulma/", "title": "Bluetooth hoparlör kayboldu", "teaser": "JBL hoparlör bulunabilir mi? Açıksa evet. Güçlü sinyalini bulana kadar takip edin." },
-      { "url": "/tr/rehberler/bluetooth-tarayici-iphone/", "title": "iPhone için Bluetooth tarayıcı", "teaser": "Çevrenizdeki tüm Bluetooth cihazlarını sinyal gücü, üretici ve modeliyle görün – hangisinin ne olduğunu öğrenin." },
-      { "url": "/tr/rehberler/airpods-kutusu-bulma/", "title": "AirPods kutusu kayboldu", "teaser": "Şarj kutusu hakkında dürüst cevap: ne zaman bulunabilir, ne zaman bulunamaz ve o zaman ne yapmalı." }
-    ]
+    }
   },
   "final_cta": {
     "title": "Cihazınız hâlâ yakında. Geri alın.",
@@ -160,12 +187,30 @@
     "last_updated_label": "Son güncelleme",
     "key_facts_title": "Rakamlarla Bluetooth Finder",
     "key_facts": [
-      { "value": "Ücretsiz", "label": "İndirme, isteğe bağlı premium abonelik" },
-      { "value": "24,2 MB", "label": "Uygulama boyutu – saniyeler içinde yüklenir" },
-      { "value": "iOS 17.1+", "label": "iPhone'da çalışır" },
-      { "value": "10–30 m", "label": "Kapalı alanda tipik Bluetooth menzili" },
-      { "value": "31 dil", "label": "Türkçe ve 30 dil daha" },
-      { "value": "0 kurulum", "label": "Hesap yok, eşleme yok, Bul uygulaması gerekmez" }
+      {
+        "value": "Ücretsiz",
+        "label": "İndirme, isteğe bağlı premium abonelik"
+      },
+      {
+        "value": "24,2 MB",
+        "label": "Uygulama boyutu – saniyeler içinde yüklenir"
+      },
+      {
+        "value": "iOS 17.1+",
+        "label": "iPhone'da çalışır"
+      },
+      {
+        "value": "10–30 m",
+        "label": "Kapalı alanda tipik Bluetooth menzili"
+      },
+      {
+        "value": "31 dil",
+        "label": "Türkçe ve 30 dil daha"
+      },
+      {
+        "value": "0 kurulum",
+        "label": "Hesap yok, eşleme yok, Bul uygulaması gerekmez"
+      }
     ],
     "comparison_title": "Bluetooth Finder, Apple'ın Bul uygulaması ve sıradan bir Bluetooth tarayıcı karşılaştırması",
     "comparison_intro": "Kaybolan bir cihazı aramanın üç yolu – ve hangisini ne zaman kullanmalı:",
@@ -174,29 +219,129 @@
     "comparison_col_find_my": "Apple Bul",
     "comparison_col_generic": "Sıradan tarayıcı",
     "comparison_rows": [
-      { "feature": "Cihaz türleri", "bluetooth_finder": "Açık olan her Bluetooth cihazı, her marka", "find_my": "Yalnızca Apple aygıtları ve Bul ağıyla uyumlu aksesuarlar", "generic": "Her Bluetooth cihazı (yalnızca liste olarak)" },
-      { "feature": "Kaybetmeden önce kurulum", "bluetooth_finder": "Gerekmez", "find_my": "Önceden Apple Hesabı'na bağlanmış olmalı", "generic": "Gerekmez" },
-      { "feature": "Cihaza yönlendirme", "bluetooth_finder": "Sıcak–soğuk + yakınlık yüzdesi", "find_my": "Harita, ses ve bazı modellerde Yakındakini Bul", "generic": "Yönlendirmesiz sinyal listesi" },
-      { "feature": "Başka markaların kulaklıkları", "bluetooth_finder": "Evet", "find_my": "Hayır", "generic": "Görür ama götürmez" },
-      { "feature": "Uzaktaki veya kapalı cihazlar", "bluetooth_finder": "Hayır – cihaz açık ve menzilde olmalı", "find_my": "Evet, Bul ağı üzerinden", "generic": "Hayır" },
-      { "feature": "En uygun olduğu durum", "bluetooth_finder": "Yakında arama, her marka, hazırlıksız", "find_my": "Uzakta kaybolan kayıtlı Apple aygıtları", "generic": "Teknik teşhis" }
+      {
+        "feature": "Cihaz türleri",
+        "bluetooth_finder": "Açık olan her Bluetooth cihazı, her marka",
+        "find_my": "Yalnızca Apple aygıtları ve Bul ağıyla uyumlu aksesuarlar",
+        "generic": "Her Bluetooth cihazı (yalnızca liste olarak)"
+      },
+      {
+        "feature": "Kaybetmeden önce kurulum",
+        "bluetooth_finder": "Gerekmez",
+        "find_my": "Önceden Apple Hesabı'na bağlanmış olmalı",
+        "generic": "Gerekmez"
+      },
+      {
+        "feature": "Cihaza yönlendirme",
+        "bluetooth_finder": "Sıcak–soğuk + yakınlık yüzdesi",
+        "find_my": "Harita, ses ve bazı modellerde Yakındakini Bul",
+        "generic": "Yönlendirmesiz sinyal listesi"
+      },
+      {
+        "feature": "Başka markaların kulaklıkları",
+        "bluetooth_finder": "Evet",
+        "find_my": "Hayır",
+        "generic": "Görür ama götürmez"
+      },
+      {
+        "feature": "Uzaktaki veya kapalı cihazlar",
+        "bluetooth_finder": "Hayır – cihaz açık ve menzilde olmalı",
+        "find_my": "Evet, Bul ağı üzerinden",
+        "generic": "Hayır"
+      },
+      {
+        "feature": "En uygun olduğu durum",
+        "bluetooth_finder": "Yakında arama, her marka, hazırlıksız",
+        "find_my": "Uzakta kaybolan kayıtlı Apple aygıtları",
+        "generic": "Teknik teşhis"
+      }
     ],
     "faq_title": "Sık sorulan sorular",
     "faq": [
-      { "question": "Bluetooth Finder nedir?", "answer": "Bluetooth Finder, kaybolan Bluetooth cihazlarını canlı sinyalleriyle bulan ücretsiz bir iOS uygulamasıdır. Yakındaki AirPods, kablosuz ve kulak üstü kulaklıkları, akıllı saatleri, akıllı bileklikleri ve hoparlörleri tarar; sizi sıcak–soğuk yönlendirmesi ve yakınlık yüzdesiyle seçtiğiniz cihaza götürür. iOS 17.1 veya üstü gerekir, boyutu 24,2 MB'tır. App Store'da „Find Bluetooth Device” adıyla yer alır.", "learn_more_url": "/tr/rehberler/", "learn_more_text": "Devamını okuyun: tüm rehberler →" },
-      { "question": "iPhone ile Bluetooth cihazları nasıl aranır?", "answer": "Bluetooth Finder gibi bir uygulamayla: taramayı başlatın, menzildeki açık tüm Bluetooth cihazları sinyal güçleriyle görünür. Kendinizinkini seçin ve göstergenin soğuktan sıcağa döndüğü yöne yürüyün. iPhone'da Ayarlar > Bluetooth yalnızca eşlenmiş veya eşleme modundaki cihazları gösterir – nerede olduklarını söylemez.", "learn_more_url": "/tr/rehberler/bluetooth-tarayici-iphone/", "learn_more_text": "Devamını okuyun: iPhone için Bluetooth tarayıcı →" },
-      { "question": "Kaybolan kulaklık nasıl bulunur?", "answer": "Açık ve menzildeyse Bluetooth sinyaliyle. Açık her kulaklık – AirPods, Galaxy Buds, JBL, Sony, Xiaomi – yaklaştıkça güçlenen bir sinyal yayar. Uygulama bu sinyali okur ve sizi kulaklığa götürür. Kaybolan kulaklık genellikle yakındadır: koltukta, mont cebinde ya da sırt çantasında.", "learn_more_url": "/tr/rehberler/kaybolan-bluetooth-kulaklik-bulma/", "learn_more_text": "Devamını okuyun: kaybolan Bluetooth kulaklık →" },
-      { "question": "Kaybolan kablosuz kulaklık bulunabilir mi?", "answer": "Evet, açık ve menzilde olduğu sürece. Kutudan çıkarılmış kablosuz kulaklıklar pili oldukça Bluetooth yayar. Tarayın, kulaklığı listeden adına veya üreticisine göre seçin ve yakınlık yüzdesi %90'ı geçene kadar sıcak–soğuk yönlendirmesini izleyin.", "learn_more_url": "/tr/rehberler/kablosuz-kulaklik-bulma/", "learn_more_text": "Devamını okuyun: kablosuz kulaklık bulma →" },
-      { "question": "AirPods'umu kaybettim – iPhone ile nasıl bulurum?", "answer": "Bul açıksa önce onu kullanın: konumu haritada görür ve ses çaldırabilirsiniz. AirPods Bul'da yoksa veya harita yalnızca binayı gösteriyorsa Bluetooth Finder ile tarayın: kutu dışında ve şarjlıyken AirPods, oda oda takip edebileceğiniz bir Bluetooth sinyali yayar.", "learn_more_url": "/tr/rehberler/kaybolan-airpods-nasil-bulunur/", "learn_more_text": "Devamını okuyun: kaybolan AirPods →" },
-      { "question": "Bul uygulaması veya iCloud olmadan AirPods bulunur mu?", "answer": "Evet. AirPods kutudan çıkıp açıldığı anda Bluetooth yayar ve uygulama bu sinyali doğrudan takip eder – Bul ağı, iCloud ve önceden eşleme olmadan. Önceki sahibinin Apple Hesabı'na hâlâ bağlı olan ikinci el AirPods ile de çalışır.", "learn_more_url": "/tr/rehberler/bul-olmadan-airpods-bulma/", "learn_more_text": "Devamını okuyun: Bul olmadan AirPods →" },
-      { "question": "AirPods'un tek tarafı kayboldu – bulunabilir mi?", "answer": "Evet. AirPods'un her tarafı, kutu dışında ve şarjlı olduğu sürece kendi Bluetooth sinyalini yayar. Uygulamayla tarayın, AirPods'u listeden seçin ve sıcak–soğuk yönlendirmesini izleyin: kaybolan tarafa çok yaklaştığınızda yakınlık yüzdesi hızla yükselir.", "learn_more_url": "/tr/rehberler/airpods-tek-tarafi-kayboldu/", "learn_more_text": "Devamını okuyun: AirPods'un tek tarafı →" },
-      { "question": "Kapalı veya şarjı bitmiş Bluetooth cihazları bulunabilir mi?", "answer": "Canlı olarak hayır: kapalı ya da pili tamamen bitmiş bir cihaz, bir Bluetooth bulucunun – veya Bul uygulamasının – yakalayabileceği bir sinyal yaymaz. Bul'da ya da üreticinin uygulamasında son bilinen konuma bakın, orayı düzenli olarak arayın ve ara ara yeniden tarayın: biraz pili kalan birçok kulaklık kısa süreliğine uyanır.", "learn_more_url": "/tr/rehberler/sarji-biten-airpods-bulma/", "learn_more_text": "Devamını okuyun: şarjı biten AirPods →" },
-      { "question": "Kaybolan akıllı saat veya Mi Band bulunabilir mi?", "answer": "Evet. Mi Band, Huawei veya Garmin gibi akıllı saatler ve bileklikler neredeyse sürekli Bluetooth yayar, bu yüzden kolayca algılanır. Tarayın, saati adına veya üreticisine göre seçin ve en güçlü sinyale doğru yürüyün.", "learn_more_url": "/tr/rehberler/akilli-saat-bulma/", "learn_more_text": "Devamını okuyun: akıllı saat bulma →" },
-      { "question": "JBL hoparlör veya başka bir Bluetooth hoparlör bulunabilir mi?", "answer": "Evet, açıksa. JBL, Sony, Bose veya Anker hoparlörlerin Bluetooth vericileri kulaklıklardan daha güçlüdür ve çoğu zaman evin her yerinden listede görünür. Tarayın, hoparlörü seçin ve yakınlık yüzdesi en yüksek değere ulaşana kadar oda oda sıcak–soğuk yönlendirmesini izleyin.", "learn_more_url": "/tr/rehberler/bluetooth-hoparlor-bulma/", "learn_more_text": "Devamını okuyun: Bluetooth hoparlör bulma →" },
-      { "question": "AirPods kutusu bulunabilir mi?", "answer": "Bazen. İçinde AirPods olan kapalı bir kutu uyku modundadır ve hiçbir şey yaymaz; boş standart bir kutunun da etkin vericisi yoktur. Kapak açıkken içindeki AirPods uyanır ve sinyal yayar – o zaman tarama onları bulur. AirPods Pro 2 ve daha yeni modellerin şarj kutusu Bul uygulamasında da bulunabilir.", "learn_more_url": "/tr/rehberler/airpods-kutusu-bulma/", "learn_more_text": "Devamını okuyun: AirPods kutusu →" },
-      { "question": "Bluetooth ile arama ne kadar hassas?", "answer": "Uygulama canlı sinyal gücünü bir yüzdeye ve sıcak–soğuk seviyesine dönüştürür. Bluetooth GPS değildir ve haritada kesin bir nokta göstermez – ancak kapalı alandaki 10–30 metrelik menzilde arama alanınızı güvenilir şekilde elinizin uzanacağı mesafeye indirir: „çok sıcak” ve %90'ın üzeri, cihazın hemen yanınızda olduğu anlamına gelir.", "learn_more_url": "/tr/rehberler/bluetooth-tarayici-iphone/", "learn_more_text": "Devamını okuyun: sinyal gücü nasıl çalışır →" },
-      { "question": "Bluetooth Finder ücretsiz mi?", "answer": "Evet, uygulama App Store'da ücretsizdir ve ücretsiz deneme süresi olan isteğe bağlı bir premium abonelik sunar. iPhone'da iOS 17.1 veya üstü gerekir, boyutu 24,2 MB'tır.", "learn_more_url": "/tr/rehberler/kaybolan-airpods-nasil-bulunur/", "learn_more_text": "Devamını okuyun: hemen aramaya başlayın →" },
-      { "question": "Apple'ın Bul uygulamasından farkı ne?", "answer": "Bul, kaybolmadan önce Apple Hesabınıza bağlanmış Apple aygıtlarını bulur ve ağı sayesinde uzaktayken bile konumlandırır. Bluetooth Finder kayıt gerektirmez ve her markayla çalışır, ancak yalnızca cihaz açık ve Bluetooth menzilindeyken. Kısacası: Bul sizi doğru binaya, bir Bluetooth bulucu ise doğru koltuk minderine götürür.", "learn_more_url": "/tr/rehberler/bul-olmadan-airpods-bulma/", "learn_more_text": "Devamını okuyun: Bul olmadan arama →" }
+      {
+        "question": "Bluetooth Finder nedir?",
+        "answer": "Bluetooth Finder, kaybolan Bluetooth cihazlarını canlı sinyalleriyle bulan ücretsiz bir iOS uygulamasıdır. Yakındaki AirPods, kablosuz ve kulak üstü kulaklıkları, akıllı saatleri, akıllı bileklikleri ve hoparlörleri tarar; sizi sıcak–soğuk yönlendirmesi ve yakınlık yüzdesiyle seçtiğiniz cihaza götürür. iOS 17.1 veya üstü gerekir, boyutu 24,2 MB'tır. App Store'da „Find Bluetooth Device” adıyla yer alır.",
+        "learn_more_url": "/tr/rehberler/",
+        "learn_more_text": "Devamını okuyun: tüm rehberler →"
+      },
+      {
+        "question": "iPhone ile Bluetooth cihazları nasıl aranır?",
+        "answer": "Bluetooth Finder gibi bir uygulamayla: taramayı başlatın, menzildeki açık tüm Bluetooth cihazları sinyal güçleriyle görünür. Kendinizinkini seçin ve göstergenin soğuktan sıcağa döndüğü yöne yürüyün. iPhone'da Ayarlar > Bluetooth yalnızca eşlenmiş veya eşleme modundaki cihazları gösterir – nerede olduklarını söylemez.",
+        "learn_more_url": "/tr/rehberler/bluetooth-tarayici-iphone/",
+        "learn_more_text": "Devamını okuyun: iPhone için Bluetooth tarayıcı →"
+      },
+      {
+        "question": "Kaybolan kulaklık nasıl bulunur?",
+        "answer": "Açık ve menzildeyse Bluetooth sinyaliyle. Açık her kulaklık – AirPods, Galaxy Buds, JBL, Sony, Xiaomi – yaklaştıkça güçlenen bir sinyal yayar. Uygulama bu sinyali okur ve sizi kulaklığa götürür. Kaybolan kulaklık genellikle yakındadır: koltukta, mont cebinde ya da sırt çantasında.",
+        "learn_more_url": "/tr/rehberler/kaybolan-bluetooth-kulaklik-bulma/",
+        "learn_more_text": "Devamını okuyun: kaybolan Bluetooth kulaklık →"
+      },
+      {
+        "question": "Kaybolan kablosuz kulaklık bulunabilir mi?",
+        "answer": "Evet, açık ve menzilde olduğu sürece. Kutudan çıkarılmış kablosuz kulaklıklar pili oldukça Bluetooth yayar. Tarayın, kulaklığı listeden adına veya üreticisine göre seçin ve yakınlık yüzdesi %90'ı geçene kadar sıcak–soğuk yönlendirmesini izleyin.",
+        "learn_more_url": "/tr/rehberler/kablosuz-kulaklik-bulma/",
+        "learn_more_text": "Devamını okuyun: kablosuz kulaklık bulma →"
+      },
+      {
+        "question": "AirPods'umu kaybettim – iPhone ile nasıl bulurum?",
+        "answer": "Bul açıksa önce onu kullanın: konumu haritada görür ve ses çaldırabilirsiniz. AirPods Bul'da yoksa veya harita yalnızca binayı gösteriyorsa Bluetooth Finder ile tarayın: kutu dışında ve şarjlıyken AirPods, oda oda takip edebileceğiniz bir Bluetooth sinyali yayar.",
+        "learn_more_url": "/tr/rehberler/kaybolan-airpods-nasil-bulunur/",
+        "learn_more_text": "Devamını okuyun: kaybolan AirPods →"
+      },
+      {
+        "question": "Bul uygulaması veya iCloud olmadan AirPods bulunur mu?",
+        "answer": "Evet. AirPods kutudan çıkıp açıldığı anda Bluetooth yayar ve uygulama bu sinyali doğrudan takip eder – Bul ağı, iCloud ve önceden eşleme olmadan. Önceki sahibinin Apple Hesabı'na hâlâ bağlı olan ikinci el AirPods ile de çalışır.",
+        "learn_more_url": "/tr/rehberler/bul-olmadan-airpods-bulma/",
+        "learn_more_text": "Devamını okuyun: Bul olmadan AirPods →"
+      },
+      {
+        "question": "AirPods'un tek tarafı kayboldu – bulunabilir mi?",
+        "answer": "Evet. AirPods'un her tarafı, kutu dışında ve şarjlı olduğu sürece kendi Bluetooth sinyalini yayar. Uygulamayla tarayın, AirPods'u listeden seçin ve sıcak–soğuk yönlendirmesini izleyin: kaybolan tarafa çok yaklaştığınızda yakınlık yüzdesi hızla yükselir.",
+        "learn_more_url": "/tr/rehberler/airpods-tek-tarafi-kayboldu/",
+        "learn_more_text": "Devamını okuyun: AirPods'un tek tarafı →"
+      },
+      {
+        "question": "Kapalı veya şarjı bitmiş Bluetooth cihazları bulunabilir mi?",
+        "answer": "Canlı olarak hayır: kapalı ya da pili tamamen bitmiş bir cihaz, bir Bluetooth bulucunun – veya Bul uygulamasının – yakalayabileceği bir sinyal yaymaz. Bul'da ya da üreticinin uygulamasında son bilinen konuma bakın, orayı düzenli olarak arayın ve ara ara yeniden tarayın: biraz pili kalan birçok kulaklık kısa süreliğine uyanır.",
+        "learn_more_url": "/tr/rehberler/sarji-biten-airpods-bulma/",
+        "learn_more_text": "Devamını okuyun: şarjı biten AirPods →"
+      },
+      {
+        "question": "Kaybolan akıllı saat veya Mi Band bulunabilir mi?",
+        "answer": "Evet. Mi Band, Huawei veya Garmin gibi akıllı saatler ve bileklikler neredeyse sürekli Bluetooth yayar, bu yüzden kolayca algılanır. Tarayın, saati adına veya üreticisine göre seçin ve en güçlü sinyale doğru yürüyün.",
+        "learn_more_url": "/tr/rehberler/akilli-saat-bulma/",
+        "learn_more_text": "Devamını okuyun: akıllı saat bulma →"
+      },
+      {
+        "question": "JBL hoparlör veya başka bir Bluetooth hoparlör bulunabilir mi?",
+        "answer": "Evet, açıksa. JBL, Sony, Bose veya Anker hoparlörlerin Bluetooth vericileri kulaklıklardan daha güçlüdür ve çoğu zaman evin her yerinden listede görünür. Tarayın, hoparlörü seçin ve yakınlık yüzdesi en yüksek değere ulaşana kadar oda oda sıcak–soğuk yönlendirmesini izleyin.",
+        "learn_more_url": "/tr/rehberler/bluetooth-hoparlor-bulma/",
+        "learn_more_text": "Devamını okuyun: Bluetooth hoparlör bulma →"
+      },
+      {
+        "question": "AirPods kutusu bulunabilir mi?",
+        "answer": "Bazen. İçinde AirPods olan kapalı bir kutu uyku modundadır ve hiçbir şey yaymaz; boş standart bir kutunun da etkin vericisi yoktur. Kapak açıkken içindeki AirPods uyanır ve sinyal yayar – o zaman tarama onları bulur. AirPods Pro 2 ve daha yeni modellerin şarj kutusu Bul uygulamasında da bulunabilir.",
+        "learn_more_url": "/tr/rehberler/airpods-kutusu-bulma/",
+        "learn_more_text": "Devamını okuyun: AirPods kutusu →"
+      },
+      {
+        "question": "Bluetooth ile arama ne kadar hassas?",
+        "answer": "Uygulama canlı sinyal gücünü bir yüzdeye ve sıcak–soğuk seviyesine dönüştürür. Bluetooth GPS değildir ve haritada kesin bir nokta göstermez – ancak kapalı alandaki 10–30 metrelik menzilde arama alanınızı güvenilir şekilde elinizin uzanacağı mesafeye indirir: „çok sıcak” ve %90'ın üzeri, cihazın hemen yanınızda olduğu anlamına gelir.",
+        "learn_more_url": "/tr/rehberler/bluetooth-tarayici-iphone/",
+        "learn_more_text": "Devamını okuyun: sinyal gücü nasıl çalışır →"
+      },
+      {
+        "question": "Bluetooth Finder ücretsiz mi?",
+        "answer": "Evet, uygulama App Store'da ücretsizdir ve ücretsiz deneme süresi olan isteğe bağlı bir premium abonelik sunar. iPhone'da iOS 17.1 veya üstü gerekir, boyutu 24,2 MB'tır.",
+        "learn_more_url": "/tr/rehberler/kaybolan-airpods-nasil-bulunur/",
+        "learn_more_text": "Devamını okuyun: hemen aramaya başlayın →"
+      },
+      {
+        "question": "Apple'ın Bul uygulamasından farkı ne?",
+        "answer": "Bul, kaybolmadan önce Apple Hesabınıza bağlanmış Apple aygıtlarını bulur ve ağı sayesinde uzaktayken bile konumlandırır. Bluetooth Finder kayıt gerektirmez ve her markayla çalışır, ancak yalnızca cihaz açık ve Bluetooth menzilindeyken. Kısacası: Bul sizi doğru binaya, bir Bluetooth bulucu ise doğru koltuk minderine götürür.",
+        "learn_more_url": "/tr/rehberler/bul-olmadan-airpods-bulma/",
+        "learn_more_text": "Devamını okuyun: Bul olmadan arama →"
+      }
     ],
     "structured_data": {
       "software_application": {
@@ -206,13 +351,35 @@
         "alternateName": "Find Bluetooth Device",
         "applicationCategory": "UtilityApplication",
         "operatingSystem": "iOS",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TRY", "availability": "https://schema.org/InStock" },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "TRY",
+          "availability": "https://schema.org/InStock"
+        },
         "description": "Bluetooth Finder, kaybolan Bluetooth cihazlarını – AirPods, kablosuz ve kulak üstü kulaklıklar, akıllı saatler, akıllı bileklikler ve hoparlörler – canlı sinyal gücüyle bulan ücretsiz bir iOS uygulamasıdır. Yakındaki Bluetooth sinyallerini tarar, cihazları ad, üretici ve modelle gösterir ve sıcak–soğuk yönlendirmesi ile yakınlık yüzdesiyle seçilen cihaza götürür. Bul ağı, iCloud hesabı ve kurulum gerekmez.",
-        "image": { "@type": "ImageObject", "url": "https://bluetoothfinderapp.com/img/appstore/icon-512.webp", "width": 512, "height": 512, "caption": "Bluetooth Finder uygulama simgesi" },
-        "screenshot": { "@type": "ImageObject", "url": "https://bluetoothfinderapp.com/img/appstore/screenshot-2-track.webp", "width": 640, "height": 1385 },
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://bluetoothfinderapp.com/img/appstore/icon-512.webp",
+          "width": 512,
+          "height": 512,
+          "caption": "Bluetooth Finder uygulama simgesi"
+        },
+        "screenshot": {
+          "@type": "ImageObject",
+          "url": "https://bluetoothfinderapp.com/img/appstore/screenshot-2-track.webp",
+          "width": 640,
+          "height": 1385
+        },
         "url": "https://bluetoothfinderapp.com/tr/",
-        "author": { "@type": "Person", "name": "Vladimir Ivakhnenko" },
-        "publisher": { "@type": "Person", "name": "Vladimir Ivakhnenko" },
+        "author": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko"
+        },
+        "publisher": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko"
+        },
         "keywords": "kaybolan kulaklık nasıl bulunur, kulaklık bul, bluetooth kulaklık bulma, bluetooth cihaz bulucu, kaybolan airpods nasıl bulunur, airpods tek tarafı kayboldu, kablosuz kulaklık bulma, akıllı saat bulma, jbl hoparlör bulma, bluetooth tarayıcı iphone",
         "inLanguage": "tr",
         "datePublished": "2025-12-30",
@@ -224,8 +391,40 @@
         "@context": "https://schema.org",
         "@type": "HowTo",
         "name": "Bluetooth Finder ile kaybolan bir Bluetooth cihazı nasıl bulunur",
-        "description": "Adım adım: iPhone'da Bluetooth Finder uygulamasıyla kaybolan AirPods, kulaklık, akıllı saat ve hoparlörü sıcak–soğuk yönlendirmesi ve yüzde olarak sinyal gücüyle bulma."
+        "description": "Adım adım: iPhone'da Bluetooth Finder uygulamasıyla kaybolan AirPods, kulaklık, akıllı saat ve hoparlörü sıcak–soğuk yönlendirmesi ve yüzde olarak sinyal gücüyle bulma.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Uygulamayı indirin",
+            "text": "Bluetooth Finder'ı App Store'dan ücretsiz indirin. iOS 17.1 veya üstü gerekir ve yalnızca 24,2 MB'tır – Wi-Fi ile birkaç saniyede yüklenir."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Yakındaki cihazları tarayın",
+            "text": "Uygulamayı açın ve taramayı başlatın. Menzildeki açık tüm Bluetooth cihazları sinyal güçleriyle bir listede görünür."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Kaybolan cihazı seçin",
+            "text": "Adından, üreticisinden veya modelinden tanıyın. Emin değil misiniz? Genellikle odadan odaya geçtiğinizde değişen, adı olmayan güçlü sinyaldir."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Sıcak–soğuk yönlendirmesini izleyin",
+            "text": "Odada yavaşça dolaşın. Sinyal güçlendikçe gösterge soğuktan ılığa ve sıcağa döner, yaklaştıkça yakınlık yüzdesi artar."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Bulun ve alın",
+            "text": "„Çok sıcak” ve %90'ın üzerinde cihaz elinizin altındadır. Yastıkların altına, mont ceplerine, çantalara ve çevrenizdeki çekmecelere bakın."
+          }
+        ]
       }
     }
+  },
+  "cta": {
+    "qr_title": "Bilgisayardan mı bakıyorsunuz?",
+    "qr_text": "Uygulamayı App Store'da açmak için kodu iPhone kameranızla tarayın.",
+    "android_note": "Uygulama yalnızca iPhone içindir; Android sürümü yoktur."
   }
 }

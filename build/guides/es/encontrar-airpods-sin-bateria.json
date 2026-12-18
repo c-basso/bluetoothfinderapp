@@ -1,29 +1,32 @@
 {
   "priority": 4,
+  "ct": "g-apdead",
   "en_slug": "find-dead-airpods",
-  "breadcrumb": "Encontrar AirPods sin batería",
-  "meta_title": "Cómo encontrar AirPods sin batería: qué funciona de verdad",
-  "meta_description": "Los AirPods sin batería no emiten señal. Aprende a saber si están descargados, usa la última ubicación de Buscar y detéctalos en cuanto recuperen carga.",
+  "title": "Cómo encontrar AirPods sin batería: qué funciona de verdad",
+  "description": "Los AirPods sin batería no emiten señal. Aprende a saber si están descargados, usa la última ubicación de Buscar y detéctalos en cuanto recuperen carga.",
   "keywords": "encontrar airpods sin batería, encontrar airpods apagados, cómo saber si los airpods están descargados, buscar airpods sin batería, buscar encuentra airpods sin batería, ubicación airpods descargados",
   "h1": "Cómo encontrar AirPods sin batería",
+  "nav_label": "Encontrar AirPods sin batería",
+  "card_title": "Encontrar AirPods sin batería",
+  "card_summary": "Qué funciona de verdad cuando la batería se ha agotado y cómo estar preparado para la próxima vez.",
   "quick_answer": "Los AirPods con la batería totalmente agotada no se pueden rastrear en directo: dejan de emitir Bluetooth, así que ninguna app (tampoco Buscar) puede detectarlos. Lo que funciona: consulta en Buscar la última ubicación conocida y busca allí; vuelve a escanear con un buscador Bluetooth de vez en cuando, porque a veces los auriculares se activan un momento con la carga residual; y revisa los sitios físicos donde suelen acabar los AirPods sin batería. Esta guía explica las tres cosas.",
   "sections": [
     {
-      "title": "La física honesta de un AirPod sin batería",
+      "heading": "La física honesta de un AirPod sin batería",
       "paragraphs": [
         "Todos los métodos para encontrar AirPods (Buscar, Búsqueda de precisión, el sonido de aviso, el escaneo Bluetooth) dependen de que los auriculares emitan una señal de radio. Sin batería no hay emisión, y sin emisión no hay nada que detectar. Cualquier app que prometa localizar en directo un AirPod totalmente descargado está prometiendo de más.",
         "Eso no significa que la búsqueda sea inútil. Significa que la estrategia pasa de rastrear una señal a reducir la zona física de búsqueda, y a estar preparado para captar la señal si vuelve."
       ]
     },
     {
-      "title": "Cómo saber si tus AirPods están sin batería",
+      "heading": "Cómo saber si tus AirPods están sin batería",
       "paragraphs": [
         "Antes de cambiar de estrategia, confirma que el problema es la batería. Unos AirPods descargados dan señales claras: en Buscar aparecen «Sin conexión» o «No se ha encontrado ninguna ubicación» con una hora pasada, Reproducir sonido falla o no empieza, no aparecen en la lista de Bluetooth del iPhone ni en el widget de batería, y un escaneo Bluetooth no los detecta.",
         "Si Buscar muestra una ubicación en directo o una hora reciente como «Ahora» o «Hace 2 minutos», no están sin batería: usa Reproducir sonido y escanea enseguida. Si la última hora es de hace varias horas, supón que la batería se agotó en ese momento y toma ese lugar y esa hora como tu zona de búsqueda."
       ]
     },
     {
-      "title": "Tres cosas que funcionan de verdad",
+      "heading": "Tres cosas que funcionan de verdad",
       "paragraphs": [
         "Primero, la última ubicación conocida. Si Buscar estaba configurado, registró dónde estuvieron los AirPods conectados por última vez. Ese punto es tu zona de búsqueda: ve allí y busca con método.",
         "Segundo, la carga residual. Las baterías «agotadas» a menudo recuperan un poco de tensión tras reposar, y unos AirPods que vuelven un momento a un estuche cargado emiten de nuevo. Escanear la zona con un buscador Bluetooth cada pocas horas no cuesta nada y suele dar resultado.",
@@ -31,29 +34,31 @@
       ]
     }
   ],
-  "steps_title": "La rutina de recuperación (15 minutos al día)",
-  "steps": [
-    {
-      "title": "Fija la última ubicación conocida",
-      "description": "Abre Buscar → Dispositivos → tus AirPods. Apunta la hora y la dirección de la última ubicación, aunque ponga «Sin conexión»."
-    },
-    {
-      "title": "Escanea la zona con Buscador Bluetooth Perdido",
-      "description": "En esa ubicación, haz un escaneo Bluetooth. Si les queda algo de carga y están fuera del estuche, aparecerán en la lista: sigue la guía de frío y calor de inmediato."
-    },
-    {
-      "title": "Haz el barrido físico",
-      "description": "¿Sin señal? Revisa los sitios más probables: cojines, bolsillos, la colada, debajo de los muebles, las guías de los asientos del coche y el forro de los bolsos."
-    },
-    {
-      "title": "Vuelve a escanear con regularidad",
-      "description": "Repite el escaneo por la mañana y por la noche durante unos días. Una breve recuperación de la batería o que alguien mueva los auriculares puede volver a poner una señal en el aire."
-    },
-    {
-      "title": "Prepárate para la próxima vez",
-      "description": "Ten instalado un buscador Bluetooth y activa en Buscar los avisos de olvido. Los dispositivos que se detectan mientras aún emiten se encuentran en minutos, no en días."
-    }
-  ],
+  "steps": {
+    "heading": "La rutina de recuperación (15 minutos al día)",
+    "items": [
+      {
+        "name": "Fija la última ubicación conocida",
+        "text": "Abre Buscar → Dispositivos → tus AirPods. Apunta la hora y la dirección de la última ubicación, aunque ponga «Sin conexión»."
+      },
+      {
+        "name": "Escanea la zona con Buscador Bluetooth Perdido",
+        "text": "En esa ubicación, haz un escaneo Bluetooth. Si les queda algo de carga y están fuera del estuche, aparecerán en la lista: sigue la guía de frío y calor de inmediato."
+      },
+      {
+        "name": "Haz el barrido físico",
+        "text": "¿Sin señal? Revisa los sitios más probables: cojines, bolsillos, la colada, debajo de los muebles, las guías de los asientos del coche y el forro de los bolsos."
+      },
+      {
+        "name": "Vuelve a escanear con regularidad",
+        "text": "Repite el escaneo por la mañana y por la noche durante unos días. Una breve recuperación de la batería o que alguien mueva los auriculares puede volver a poner una señal en el aire."
+      },
+      {
+        "name": "Prepárate para la próxima vez",
+        "text": "Ten instalado un buscador Bluetooth y activa en Buscar los avisos de olvido. Los dispositivos que se detectan mientras aún emiten se encuentran en minutos, no en días."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "¿Buscar muestra mis AirPods si están sin batería?",
@@ -76,20 +81,13 @@
       "answer": "Sí, de vez en cuando. Si alguien vuelve a meter los auriculares en un estuche con carga, o la tensión residual reactiva uno un momento, un escaneo lo detectará. Escanear la zona 30 segundos no cuesta nada."
     }
   ],
-  "cta_title": "Capta la señal en cuanto vuelva",
-  "cta_text": "Ten Buscador Bluetooth Perdido instalado y escanea tu zona de búsqueda a diario. Y la próxima vez, encuentra tus dispositivos mientras aún emiten.",
+  "cta": {
+    "title": "Capta la señal en cuanto vuelva",
+    "text": "Ten Buscador Bluetooth Perdido instalado y escanea tu zona de búsqueda a diario. Y la próxima vez, encuentra tus dispositivos mientras aún emiten."
+  },
   "related": [
-    {
-      "url": "/es/guias/como-encontrar-airpods-perdidos/",
-      "title": "Cómo encontrar AirPods perdidos"
-    },
-    {
-      "url": "/es/guias/encontrar-estuche-airpods-perdido/",
-      "title": "Encontrar estuche de AirPods perdido"
-    },
-    {
-      "url": "/es/guias/encontrar-un-airpod-perdido/",
-      "title": "Encontrar un AirPod perdido"
-    }
+    "como-encontrar-airpods-perdidos",
+    "encontrar-estuche-airpods-perdido",
+    "encontrar-un-airpod-perdido"
   ]
 }

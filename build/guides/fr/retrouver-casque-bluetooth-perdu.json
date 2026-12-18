@@ -1,54 +1,59 @@
 {
   "priority": 5,
+  "ct": "g-phones",
   "en_slug": "find-lost-bluetooth-headphones",
-  "breadcrumb": "Retrouver un casque Bluetooth",
-  "meta_title": "Localiser un casque Sony, Bose ou JBL perdu, même éteint",
-  "meta_description": "Casque ou écouteurs Sony, Bose, JBL : ils ne sont pas dans Localiser. Allumés, l'iPhone suit leur signal Bluetooth. Éteints ? Voici où chercher en premier.",
+  "title": "Localiser un casque Sony, Bose ou JBL perdu, même éteint",
+  "description": "Casque ou écouteurs Sony, Bose, JBL : ils ne sont pas dans Localiser. Allumés, l'iPhone suit leur signal Bluetooth. Éteints ? Voici où chercher en premier.",
   "keywords": "casque bluetooth perdu, retrouver casque bluetooth, localiser casque bluetooth, retrouver écouteurs bluetooth perdus, peut-on localiser un casque bluetooth, localiser casque bose, retrouver casque sony, casque jbl perdu",
   "h1": "Casque ou écouteurs Bluetooth perdus : comment les retrouver",
+  "nav_label": "Retrouver un casque Bluetooth",
+  "card_title": "Retrouver un casque ou des écouteurs Bluetooth",
+  "card_summary": "Sony, Bose, JBL ou Beats : la plupart des casques ne sont pas dans « Localiser ». Repérez-les grâce à l'intensité du signal.",
   "quick_answer": "La plupart des casques Bluetooth – Sony, Bose, JBL, Sennheiser et beaucoup de Beats – ne sont pas dans le réseau « Localiser » d'Apple : pas de carte. Mais tant qu'ils sont allumés, ils émettent un signal Bluetooth d'une portée de 10 à 30 mètres en intérieur. Une app de localisation Bluetooth sur iPhone suit l'intensité de ce signal et vous guide jusqu'au casque grâce au guidage chaud-froid.",
   "sections": [
     {
-      "title": "Peut-on localiser un casque Bluetooth ?",
+      "heading": "Peut-on localiser un casque Bluetooth ?",
       "paragraphs": [
         "Sur une carte, généralement non : « Localiser » d'Apple couvre les appareils audio Apple et une courte liste d'accessoires certifiés. Presque tout le reste, y compris la plupart des casques haut de gamme Sony, Bose et Sennheiser, n'a pas de localisation réseau. Certaines apps de fabricants indiquent l'heure de la dernière connexion, mais rien qui vous y conduise.",
         "À proximité, en revanche, oui : tout casque Bluetooth possède un module radio. Allumé, il émet en permanence – c'est ainsi que votre téléphone le trouve pour se connecter – et beaucoup restent allumés des heures après avoir été posés : les minuteurs d'extinction automatique vont de 15 minutes à plusieurs heures, et certains modèles ne s'éteignent jamais par défaut."
       ]
     },
     {
-      "title": "Un casque se retrouve facilement grâce à son signal",
+      "heading": "Un casque se retrouve facilement grâce à son signal",
       "paragraphs": [
         "Comparé à un petit écouteur intra-auriculaire, un casque est le cas idéal : antennes plus grandes, puissance d'émission plus élevée et batteries de 30 à 60 heures d'autonomie. S'il était allumé quand vous l'avez perdu, il émet très probablement en ce moment même.",
         "Le signal contient en plus des informations utiles comme le nom (souvent « WH-1000XM5 », « Bose QC » ou « JBL Tune »), le fabricant et le modèle. Vous savez ainsi avec certitude que vous suivez votre casque et non l'enceinte des voisins."
       ]
     },
     {
-      "title": "Et si le casque est éteint ?",
+      "heading": "Et si le casque est éteint ?",
       "paragraphs": [
         "Soyons honnêtes : un casque éteint n'émet rien, aucune app ne peut donc le détecter en direct. Vous pouvez en revanche réduire la zone de recherche et le capter dès qu'il se rallume.",
         "Partez de l'heure et du lieu : votre iPhone et la plupart des apps de fabricants savent quand le casque a été connecté pour la dernière fois. L'extinction automatique intervient généralement 5 à 30 minutes après la fin de la musique, le casque se trouve donc presque toujours à une ou deux pièces du dernier lieu d'utilisation. Regardez dans les sacs, sacs à dos, la voiture, sous le lit, dans le canapé et près des chargeurs – et relancez un scan régulièrement."
       ]
     }
   ],
-  "steps_title": "Retrouver votre casque avec « Retrouver appareil Bluetooth »",
-  "steps": [
-    {
-      "title": "Installez l'app et lancez un scan",
-      "description": "Téléchargez « Retrouver appareil Bluetooth » dans l'App Store (gratuit, iOS 17.1+), ouvrez l'app et lancez un scan là où vous pensez avoir laissé le casque."
-    },
-    {
-      "title": "Trouvez votre modèle dans la liste",
-      "description": "Les casques apparaissent généralement avec leur nom de modèle. Si le nom est générique, vérifiez le fabricant et le modèle dans les détails de l'appareil."
-    },
-    {
-      "title": "Sélectionnez-le et suivez le guidage chaud-froid",
-      "description": "Parcourez lentement la zone. L'indicateur devient plus chaud à mesure que le signal se renforce ; le pourcentage de proximité confirme la direction."
-    },
-    {
-      "title": "Trouvez l'endroit exact",
-      "description": "À Très chaud / au-delà de 90 %, il est à portée de main. Vérifiez les sacs, tiroirs de bureau, sièges arrière, casiers de salle de sport et portemanteaux."
-    }
-  ],
+  "steps": {
+    "heading": "Retrouver votre casque avec « Retrouver appareil Bluetooth »",
+    "items": [
+      {
+        "name": "Installez l'app et lancez un scan",
+        "text": "Téléchargez « Retrouver appareil Bluetooth » dans l'App Store (gratuit, iOS 17.1+), ouvrez l'app et lancez un scan là où vous pensez avoir laissé le casque."
+      },
+      {
+        "name": "Trouvez votre modèle dans la liste",
+        "text": "Les casques apparaissent généralement avec leur nom de modèle. Si le nom est générique, vérifiez le fabricant et le modèle dans les détails de l'appareil."
+      },
+      {
+        "name": "Sélectionnez-le et suivez le guidage chaud-froid",
+        "text": "Parcourez lentement la zone. L'indicateur devient plus chaud à mesure que le signal se renforce ; le pourcentage de proximité confirme la direction."
+      },
+      {
+        "name": "Trouvez l'endroit exact",
+        "text": "À Très chaud / au-delà de 90 %, il est à portée de main. Vérifiez les sacs, tiroirs de bureau, sièges arrière, casiers de salle de sport et portemanteaux."
+      }
+    ]
+  },
   "tips": [
     "Si rien n'apparaît, le casque s'est peut-être éteint automatiquement. Cherchez au dernier lieu d'utilisation et relancez un scan plus tard.",
     "Beaucoup de casques émettent aussi pendant la charge – pensez au câble de charge derrière le bureau.",
@@ -72,20 +77,13 @@
       "answer": "En général 10 à 30 mètres en intérieur – à peu près un appartement ou un plateau de bureau. Passez d'une pièce à l'autre en scannant ; dès qu'il est à portée, il apparaît dans la liste."
     }
   ],
-  "cta_title": "Votre casque émet probablement en ce moment",
-  "cta_text": "Scannez, sélectionnez-le et suivez le guidage chaud-froid. Fonctionne avec toutes les marques. Gratuit dans l'App Store.",
+  "cta": {
+    "title": "Votre casque émet probablement en ce moment",
+    "text": "Scannez, sélectionnez-le et suivez le guidage chaud-froid. Fonctionne avec toutes les marques. Gratuit dans l'App Store."
+  },
   "related": [
-    {
-      "url": "/fr/guides/retrouver-ecouteurs-sans-fil-perdus/",
-      "title": "Retrouver des écouteurs sans fil perdus"
-    },
-    {
-      "url": "/fr/guides/retrouver-ecouteurs-eteints/",
-      "title": "Retrouver des écouteurs éteints ou déchargés"
-    },
-    {
-      "url": "/fr/guides/retrouver-enceinte-bluetooth-perdue/",
-      "title": "Retrouver une enceinte Bluetooth"
-    }
+    "retrouver-ecouteurs-sans-fil-perdus",
+    "retrouver-ecouteurs-eteints",
+    "retrouver-enceinte-bluetooth-perdue"
   ]
 }

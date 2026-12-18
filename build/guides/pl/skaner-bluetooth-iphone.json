@@ -1,51 +1,56 @@
 {
   "priority": 9,
+  "ct": "g-scanner",
   "en_slug": "bluetooth-scanner-iphone",
-  "breadcrumb": "Skaner Bluetooth na iPhone’a",
-  "meta_title": "Skaner Bluetooth na iPhone’a: urządzenia Bluetooth w pobliżu",
-  "meta_description": "Skaner Bluetooth na iPhone’a: zobacz wszystkie urządzenia Bluetooth w pobliżu z siłą sygnału, producentem i modelem – i znajdź to, którego szukasz.",
+  "title": "Skaner Bluetooth na iPhone’a: urządzenia Bluetooth w pobliżu",
+  "description": "Skaner Bluetooth na iPhone’a: zobacz wszystkie urządzenia Bluetooth w pobliżu z siłą sygnału, producentem i modelem – i znajdź to, którego szukasz.",
   "keywords": "skaner bluetooth iphone, skaner bluetooth, urządzenia bluetooth w pobliżu, wykrywanie urządzeń bluetooth, jak zobaczyć urządzenia bluetooth w pobliżu, wyszukiwarka urządzeń bluetooth, aplikacja skaner bluetooth",
   "h1": "Skaner Bluetooth na iPhone’a: zobacz urządzenia w pobliżu",
+  "nav_label": "Skaner Bluetooth na iPhone’a",
+  "card_title": "Skaner Bluetooth na iPhone’a",
+  "card_summary": "Zobacz wszystkie urządzenia Bluetooth wokół siebie z siłą sygnału, producentem i modelem – i sprawdź, co jest czym.",
   "quick_answer": "iPhone w Ustawienia → Bluetooth pokazuje tylko urządzenia sparowane lub w trybie parowania. Żeby zobaczyć wszystkie włączone urządzenia Bluetooth w pobliżu – z siłą sygnału, nazwą, producentem i modelem – potrzebujesz aplikacji skanera, takiej jak Bluetooth Finder. Wybierz dowolne urządzenie z listy, a wskazówki gorąco–zimno doprowadzą cię do niego.",
   "sections": [
     {
-      "title": "Czego nie pokazują ustawienia iPhone’a",
+      "heading": "Czego nie pokazują ustawienia iPhone’a",
       "paragraphs": [
         "Lista w Ustawienia → Bluetooth to lista połączeń, a nie skaner. Widzisz w niej swoje sparowane urządzenia oraz te, które są akurat w trybie parowania – ale nie zobaczysz tam słuchawek sąsiada, zegarka leżącego w szufladzie ani siły sygnału.",
         "Aplikacja skanera odczytuje wszystkie pakiety Bluetooth Low Energy w zasięgu. Dzięki temu widzisz, co faktycznie nadaje wokół ciebie, i możesz zmierzyć, jak daleko to jest."
       ]
     },
     {
-      "title": "Jak czytać siłę sygnału",
+      "heading": "Jak czytać siłę sygnału",
       "paragraphs": [
         "Siła sygnału (RSSI) maleje wraz z odległością, ale wpływają na nią też ściany, ciało i metal. Bluetooth Finder przelicza ją na zrozumiały procent bliskości i poziomy zimno, ciepło, gorąco, bardzo gorąco, żeby nie trzeba było interpretować liczb w dBm.",
         "Najważniejszy jest trend: jeśli procent rośnie, gdy idziesz w jakimś kierunku, zbliżasz się. Powyżej 90% urządzenie jest zwykle w odległości ręki."
       ]
     }
   ],
-  "steps_title": "Jak skanować urządzenia Bluetooth w aplikacji Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Zainstaluj Bluetooth Finder",
-      "description": "Pobierz aplikację z App Store (za darmo, 24,2 MB, iOS 17.1+) i zezwól na dostęp do Bluetooth."
-    },
-    {
-      "title": "Rozpocznij skanowanie",
-      "description": "Po kilku sekundach zobaczysz listę wszystkich włączonych urządzeń Bluetooth w zasięgu z siłą sygnału na żywo."
-    },
-    {
-      "title": "Sprawdź dane urządzenia",
-      "description": "Stuknij urządzenie, by zobaczyć nazwę, producenta i model – tak rozpoznasz słuchawki, zegarki, głośniki i inne sprzęty."
-    },
-    {
-      "title": "Wybierz urządzenie do odnalezienia",
-      "description": "Gdy znajdziesz to, którego szukasz, przejdź do trybu szukania ze wskazówkami gorąco–zimno."
-    },
-    {
-      "title": "Idź za procentem bliskości",
-      "description": "Poruszaj się w kierunku, w którym procent rośnie, aż wskaźnik pokaże „bardzo gorąco”."
-    }
-  ],
+  "steps": {
+    "heading": "Jak skanować urządzenia Bluetooth w aplikacji Bluetooth Finder",
+    "items": [
+      {
+        "name": "Zainstaluj Bluetooth Finder",
+        "text": "Pobierz aplikację z App Store (za darmo, 24,2 MB, iOS 17.1+) i zezwól na dostęp do Bluetooth."
+      },
+      {
+        "name": "Rozpocznij skanowanie",
+        "text": "Po kilku sekundach zobaczysz listę wszystkich włączonych urządzeń Bluetooth w zasięgu z siłą sygnału na żywo."
+      },
+      {
+        "name": "Sprawdź dane urządzenia",
+        "text": "Stuknij urządzenie, by zobaczyć nazwę, producenta i model – tak rozpoznasz słuchawki, zegarki, głośniki i inne sprzęty."
+      },
+      {
+        "name": "Wybierz urządzenie do odnalezienia",
+        "text": "Gdy znajdziesz to, którego szukasz, przejdź do trybu szukania ze wskazówkami gorąco–zimno."
+      },
+      {
+        "name": "Idź za procentem bliskości",
+        "text": "Poruszaj się w kierunku, w którym procent rośnie, aż wskaźnik pokaże „bardzo gorąco”."
+      }
+    ]
+  },
   "tips": [
     "Urządzenia bez nazwy to często akcesoria w trybie oszczędzania energii – sprawdź producenta w danych urządzenia.",
     "Przejdź kilka kroków i zobacz, które sygnały się zmieniają – pomaga to odróżnić twoje urządzenie od sprzętu sąsiadów.",
@@ -66,20 +71,13 @@
       "answer": "Tak. Aplikacja tylko odbiera sygnały, które urządzenia same publicznie nadają, i nie łączy się z nimi. Nie wymaga konta ani parowania."
     }
   ],
-  "cta_title": "Zobacz, co nadaje wokół ciebie",
-  "cta_text": "Zeskanuj urządzenia Bluetooth w pobliżu i znajdź to, którego szukasz. Za darmo, bez konfiguracji.",
+  "cta": {
+    "title": "Zobacz, co nadaje wokół ciebie",
+    "text": "Zeskanuj urządzenia Bluetooth w pobliżu i znajdź to, którego szukasz. Za darmo, bez konfiguracji."
+  },
   "related": [
-    {
-      "url": "/pl/poradniki/zgubione-sluchawki-bluetooth/",
-      "title": "Zgubione słuchawki Bluetooth"
-    },
-    {
-      "url": "/pl/poradniki/zgubiony-smartwatch/",
-      "title": "Zgubiony smartwatch lub opaska"
-    },
-    {
-      "url": "/pl/poradniki/airpods-bez-aplikacji-znajdz/",
-      "title": "Jak znaleźć AirPods bez aplikacji Znajdź"
-    }
+    "zgubione-sluchawki-bluetooth",
+    "zgubiony-smartwatch",
+    "airpods-bez-aplikacji-znajdz"
   ]
 }

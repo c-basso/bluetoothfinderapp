@@ -1,54 +1,59 @@
 {
   "priority": 5,
+  "ct": "g-phones",
   "en_slug": "find-lost-bluetooth-headphones",
-  "breadcrumb": "Trovare cuffie Bluetooth perse",
-  "meta_title": "Cuffie Bluetooth perse? Come trovarle, anche spente (JBL, Sony)",
-  "meta_description": "Cuffie JBL, Sony o Bose perse in casa? Non sono in Dov'è, ma se accese l'iPhone segue il loro segnale Bluetooth. Se sono spente, ecco dove cercare prima.",
+  "title": "Cuffie Bluetooth perse? Come trovarle, anche spente (JBL, Sony)",
+  "description": "Cuffie JBL, Sony o Bose perse in casa? Non sono in Dov'è, ma se accese l'iPhone segue il loro segnale Bluetooth. Se sono spente, ecco dove cercare prima.",
   "keywords": "come trovare cuffie bluetooth perse, trovare cuffie bluetooth, cuffie bluetooth perse in casa, app per trovare le cuffie bluetooth, trova le mie cuffie, localizzare cuffie bluetooth, cuffie bose perse, cuffie sony perse, cuffie jbl perse",
   "h1": "Come trovare cuffie Bluetooth perse",
+  "nav_label": "Trovare cuffie Bluetooth perse",
+  "card_title": "Come trovare cuffie Bluetooth perse",
+  "card_summary": "Sony, Bose, JBL o Beats: quasi nessuna cuffia è in Dov'è. Individuale grazie all'intensità del segnale.",
   "quick_answer": "La maggior parte delle cuffie Bluetooth – Sony, Bose, JBL, Sennheiser e molte Beats – non è nella rete Dov'è di Apple: niente mappa. Ma finché sono accese trasmettono un segnale Bluetooth con una portata di 10–30 metri al chiuso. Un'app localizzatore Bluetooth su iPhone segue l'intensità di quel segnale e ti guida fino alle cuffie con la guida caldo-freddo.",
   "sections": [
     {
-      "title": "Si possono localizzare le cuffie Bluetooth?",
+      "heading": "Si possono localizzare le cuffie Bluetooth?",
       "paragraphs": [
         "Su una mappa, di solito no: Dov'è di Apple copre i dispositivi audio Apple e un breve elenco di accessori certificati. Quasi tutto il resto, incluse la maggior parte delle cuffie di fascia alta Sony, Bose e Sennheiser, non ha una localizzazione di rete. Alcune app dei produttori indicano l'orario dell'ultima connessione, ma niente che ti ci porti.",
         "Nelle vicinanze, invece, sì: ogni cuffia Bluetooth ha un modulo radio. Quando è accesa trasmette di continuo – è così che il telefono la trova per collegarsi – e molte restano accese per ore dopo essere state appoggiate: i timer di spegnimento automatico vanno da 15 minuti a diverse ore, e alcuni modelli per impostazione predefinita non si spengono mai."
       ]
     },
     {
-      "title": "Le cuffie si ritrovano facilmente dal segnale",
+      "heading": "Le cuffie si ritrovano facilmente dal segnale",
       "paragraphs": [
         "Rispetto a un piccolo auricolare in-ear, una cuffia è il caso ideale: antenne più grandi, potenza di trasmissione maggiore e batterie da 30–60 ore. Se era accesa quando l'hai persa, molto probabilmente sta trasmettendo proprio adesso.",
         "Il segnale contiene inoltre informazioni utili come il nome (spesso \"WH-1000XM5\", \"Bose QC\" o \"JBL Tune\"), il produttore e il modello. Così sai con certezza che stai seguendo le tue cuffie e non la cassa dei vicini."
       ]
     },
     {
-      "title": "E se le cuffie sono spente?",
+      "heading": "E se le cuffie sono spente?",
       "paragraphs": [
         "Siamo onesti: cuffie spente non trasmettono nulla, quindi nessuna app può rilevarle in tempo reale. Puoi però restringere la zona di ricerca e captarle appena si riaccendono.",
         "Parti da orario e luogo: il tuo iPhone e la maggior parte delle app dei produttori sanno quando le cuffie sono state collegate l'ultima volta. Lo spegnimento automatico arriva di solito 5–30 minuti dopo la fine della musica, quindi le cuffie sono quasi sempre a una o due stanze dal luogo dell'ultimo utilizzo. Guarda in borse, zaini, auto, sotto il letto, nel divano e vicino ai caricabatterie – e ripeti la scansione regolarmente."
       ]
     }
   ],
-  "steps_title": "Trovare le tue cuffie con Trovare Cuffie Bluetooth",
-  "steps": [
-    {
-      "title": "Installa l'app e avvia una scansione",
-      "description": "Scarica Trovare Cuffie Bluetooth da App Store (gratis, iOS 17.1+), apri l'app e avvia una scansione dove pensi di aver lasciato le cuffie."
-    },
-    {
-      "title": "Trova il tuo modello nell'elenco",
-      "description": "Le cuffie compaiono di solito con il nome del modello. Se il nome è generico, controlla produttore e modello nei dettagli del dispositivo."
-    },
-    {
-      "title": "Selezionale e segui la guida caldo-freddo",
-      "description": "Percorri lentamente la zona. L'indicatore diventa più caldo man mano che il segnale si rafforza; la percentuale di prossimità conferma la direzione."
-    },
-    {
-      "title": "Trova il punto esatto",
-      "description": "Con Molto caldo / oltre il 90% sono a portata di mano. Controlla borse, cassetti della scrivania, sedili posteriori, armadietti della palestra e attaccapanni."
-    }
-  ],
+  "steps": {
+    "heading": "Trovare le tue cuffie con Trovare Cuffie Bluetooth",
+    "items": [
+      {
+        "name": "Installa l'app e avvia una scansione",
+        "text": "Scarica Trovare Cuffie Bluetooth da App Store (gratis, iOS 17.1+), apri l'app e avvia una scansione dove pensi di aver lasciato le cuffie."
+      },
+      {
+        "name": "Trova il tuo modello nell'elenco",
+        "text": "Le cuffie compaiono di solito con il nome del modello. Se il nome è generico, controlla produttore e modello nei dettagli del dispositivo."
+      },
+      {
+        "name": "Selezionale e segui la guida caldo-freddo",
+        "text": "Percorri lentamente la zona. L'indicatore diventa più caldo man mano che il segnale si rafforza; la percentuale di prossimità conferma la direzione."
+      },
+      {
+        "name": "Trova il punto esatto",
+        "text": "Con Molto caldo / oltre il 90% sono a portata di mano. Controlla borse, cassetti della scrivania, sedili posteriori, armadietti della palestra e attaccapanni."
+      }
+    ]
+  },
   "tips": [
     "Se non compare nulla, le cuffie potrebbero essersi spente automaticamente. Cerca nel luogo dell'ultimo utilizzo e ripeti la scansione più tardi.",
     "Molte cuffie trasmettono anche durante la ricarica – pensa al cavo di ricarica dietro la scrivania.",
@@ -72,20 +77,13 @@
       "answer": "In genere 10–30 metri al chiuso – più o meno un appartamento o un piano di ufficio. Passa da una stanza all'altra scansionando; appena sono nel raggio d'azione, compaiono nell'elenco."
     }
   ],
-  "cta_title": "Probabilmente le tue cuffie stanno trasmettendo proprio ora",
-  "cta_text": "Scansiona, selezionale e segui la guida caldo-freddo. Funziona con tutte le marche. Gratis su App Store.",
+  "cta": {
+    "title": "Probabilmente le tue cuffie stanno trasmettendo proprio ora",
+    "text": "Scansiona, selezionale e segui la guida caldo-freddo. Funziona con tutte le marche. Gratis su App Store."
+  },
   "related": [
-    {
-      "url": "/it/guide/trovare-auricolari-wireless-persi/",
-      "title": "Trovare auricolari wireless persi"
-    },
-    {
-      "url": "/it/guide/trovare-airpods-scarichi/",
-      "title": "Trovare AirPods scarichi o cuffie spente"
-    },
-    {
-      "url": "/it/guide/trovare-cassa-bluetooth-persa/",
-      "title": "Trovare una cassa Bluetooth persa"
-    }
+    "trovare-auricolari-wireless-persi",
+    "trovare-airpods-scarichi",
+    "trovare-cassa-bluetooth-persa"
   ]
 }

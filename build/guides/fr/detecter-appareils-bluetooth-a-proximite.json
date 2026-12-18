@@ -1,22 +1,25 @@
 {
   "priority": 9,
+  "ct": "g-scanner",
   "en_slug": "bluetooth-scanner-iphone",
-  "breadcrumb": "Détecter les appareils Bluetooth à proximité",
-  "meta_title": "Détecter les appareils Bluetooth à proximité sur iPhone",
-  "meta_description": "Voyez tous les appareils Bluetooth autour de vous sur iPhone : nom, fabricant, modèle et intensité du signal. Retrouvez ou identifiez un appareil.",
+  "title": "Détecter les appareils Bluetooth à proximité sur iPhone",
+  "description": "Voyez tous les appareils Bluetooth autour de vous sur iPhone : nom, fabricant, modèle et intensité du signal. Retrouvez ou identifiez un appareil.",
   "keywords": "détecter appareils bluetooth à proximité, scanner bluetooth iphone, appareils bluetooth à proximité, voir appareils bluetooth autour de moi, détecter appareil bluetooth caché, application scanner bluetooth, localiser appareil bluetooth",
   "h1": "Détecter les appareils Bluetooth à proximité avec l'iPhone",
+  "nav_label": "Détecter les appareils Bluetooth à proximité",
+  "card_title": "Détecter les appareils Bluetooth à proximité",
+  "card_summary": "Voyez tous les appareils Bluetooth autour de vous avec l'intensité du signal, le fabricant et le modèle – et identifiez chacun.",
   "quick_answer": "Dans Réglages → Bluetooth, l'iPhone n'affiche que les appareils jumelés et ceux en mode jumelage – pas la vue d'ensemble. Une app de scanner Bluetooth comme « Retrouver appareil Bluetooth » affiche tous les appareils qui émettent à proximité, avec leur nom, fabricant, modèle et l'intensité du signal en direct. Vous pouvez ainsi retrouver des appareils perdus, identifier des appareils inconnus et voir ce qui émet réellement autour de vous.",
   "sections": [
     {
-      "title": "Ce que les Réglages de l'iPhone ne vous montrent pas",
+      "heading": "Ce que les Réglages de l'iPhone ne vous montrent pas",
       "paragraphs": [
         "iOS garde volontairement la liste Bluetooth des Réglages courte : vos appareils jumelés et les accessoires en mode jumelage. Autour de vous, beaucoup d'autres appareils émettent pourtant : écouteurs en veille, montres connectées, téléviseurs, bracelets d'activité, enceintes et appareils d'autres personnes. Rien de tout cela n'apparaît dans les Réglages.",
         "Une app de scanner écoute les mêmes signaux Bluetooth Low Energy que votre iPhone reçoit de toute façon et les affiche tous : chaque appareil, l'intensité de son signal et ses informations d'identification lorsque l'appareil les transmet."
       ]
     },
     {
-      "title": "Ce que vous pouvez faire avec un scan complet",
+      "heading": "Ce que vous pouvez faire avec un scan complet",
       "paragraphs": [
         "La liste du scan est utile dans de nombreuses situations du quotidien :"
       ],
@@ -29,25 +32,27 @@
       ]
     }
   ],
-  "steps_title": "Scanner les appareils à proximité avec « Retrouver appareil Bluetooth »",
-  "steps": [
-    {
-      "title": "Ouvrez l'app et scannez",
-      "description": "« Retrouver appareil Bluetooth » détecte immédiatement : tous les appareils qui émettent à portée apparaissent dans une liste en direct."
-    },
-    {
-      "title": "Lisez selon l'intensité du signal",
-      "description": "Les signaux les plus forts sont physiquement les plus proches. Les appareils dans votre poche sont en haut, les appareils éloignés en bas."
-    },
-    {
-      "title": "Consultez les détails de l'appareil",
-      "description": "Touchez une entrée pour voir le nom, le fabricant et le modèle quand ils sont disponibles – en général suffisant pour savoir exactement de quoi il s'agit."
-    },
-    {
-      "title": "Localisez l'appareil recherché",
-      "description": "Sélectionnez un appareil et utilisez le guidage chaud-froid et le pourcentage de proximité pour aller droit à son emplacement."
-    }
-  ],
+  "steps": {
+    "heading": "Scanner les appareils à proximité avec « Retrouver appareil Bluetooth »",
+    "items": [
+      {
+        "name": "Ouvrez l'app et scannez",
+        "text": "« Retrouver appareil Bluetooth » détecte immédiatement : tous les appareils qui émettent à portée apparaissent dans une liste en direct."
+      },
+      {
+        "name": "Lisez selon l'intensité du signal",
+        "text": "Les signaux les plus forts sont physiquement les plus proches. Les appareils dans votre poche sont en haut, les appareils éloignés en bas."
+      },
+      {
+        "name": "Consultez les détails de l'appareil",
+        "text": "Touchez une entrée pour voir le nom, le fabricant et le modèle quand ils sont disponibles – en général suffisant pour savoir exactement de quoi il s'agit."
+      },
+      {
+        "name": "Localisez l'appareil recherché",
+        "text": "Sélectionnez un appareil et utilisez le guidage chaud-froid et le pourcentage de proximité pour aller droit à son emplacement."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Pourquoi mon iPhone n'affiche-t-il pas tous les appareils Bluetooth dans les Réglages ?",
@@ -62,20 +67,13 @@
       "answer": "Oui. Le scan reçoit passivement des signaux publics que les appareils émettent volontairement pour tous – les mêmes que votre téléphone traite en permanence. L'app ne se connecte pas aux appareils des autres et ne modifie rien. Le scan s'effectue sur votre iPhone."
     }
   ],
-  "cta_title": "Voyez tout ce qui émet autour de vous",
-  "cta_text": "Scannez, identifiez et localisez n'importe quel appareil Bluetooth à proximité. Gratuit dans l'App Store.",
+  "cta": {
+    "title": "Voyez tout ce qui émet autour de vous",
+    "text": "Scannez, identifiez et localisez n'importe quel appareil Bluetooth à proximité. Gratuit dans l'App Store."
+  },
   "related": [
-    {
-      "url": "/fr/guides/retrouver-airpods-perdus/",
-      "title": "Retrouver des AirPods perdus"
-    },
-    {
-      "url": "/fr/guides/retrouver-montre-connectee-perdue/",
-      "title": "Retrouver une montre connectée perdue"
-    },
-    {
-      "url": "/fr/guides/retrouver-casque-bluetooth-perdu/",
-      "title": "Retrouver un casque ou des écouteurs Bluetooth"
-    }
+    "retrouver-airpods-perdus",
+    "retrouver-montre-connectee-perdue",
+    "retrouver-casque-bluetooth-perdu"
   ]
 }

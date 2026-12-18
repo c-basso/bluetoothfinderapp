@@ -1,51 +1,56 @@
 {
   "priority": 6,
+  "ct": "g-earbuds",
   "en_slug": "find-lost-earbuds",
-  "breadcrumb": "Căști wireless pierdute",
-  "meta_title": "Căști wireless pierdute – cum le găsești (Galaxy Buds, JBL)",
-  "meta_description": "Ai pierdut căștile wireless Galaxy Buds, Xiaomi, JBL sau AirPods? Iată cum le găsești cu iPhone-ul după semnalul Bluetooth – o metodă pentru orice marcă.",
+  "title": "Căști wireless pierdute – cum le găsești (Galaxy Buds, JBL)",
+  "description": "Ai pierdut căștile wireless Galaxy Buds, Xiaomi, JBL sau AirPods? Iată cum le găsești cu iPhone-ul după semnalul Bluetooth – o metodă pentru orice marcă.",
   "keywords": "căști wireless pierdute, cum găsesc căștile wireless, căști in-ear pierdute, căști true wireless pierdute, galaxy buds pierdute, căști xiaomi pierdute, am pierdut căștile wireless",
   "h1": "Căști wireless pierdute – cum le găsești",
+  "nav_label": "Căști wireless pierdute",
+  "card_title": "Căști wireless pierdute",
+  "card_summary": "Galaxy Buds, Xiaomi, JBL sau orice altă marcă: o singură metodă le găsește pe toate, cât timp sunt pornite.",
   "quick_answer": "Căștile wireless pornite și scoase din carcasă emit semnal Bluetooth cât au baterie – indiferent de marcă. Scanează zona cu Bluetooth Finder, alege căștile după nume sau producător și urmează indicațiile cald–rece. Când procentul de apropiere trece de 90%, căștile sunt la îndemână.",
   "sections": [
     {
-      "title": "O singură metodă pentru orice marcă",
+      "heading": "O singură metodă pentru orice marcă",
       "paragraphs": [
         "Galaxy Buds le poți căuta în SmartThings Find, AirPods în aplicația Găsire, iar multe mărci au aplicații proprii – dar doar dacă folosești un telefon de la același producător și ai configurat totul dinainte. Cu un iPhone și căști Samsung, Xiaomi sau JBL rămâi de obicei fără unealtă.",
         "Semnalul Bluetooth e comun tuturor. Orice căști wireless îl emit la fel, așa că Bluetooth Finder funcționează la fel cu Galaxy Buds, Redmi Buds, JBL Tune, Sony WF, Jabra, Soundcore și AirPods."
       ]
     },
     {
-      "title": "Unde se pierd cel mai des căștile wireless",
+      "heading": "Unde se pierd cel mai des căștile wireless",
       "paragraphs": [
         "Căștile wireless sunt mici și ușoare: cad când îți dai jos gluga, căciula sau hanoracul, alunecă printre pernele canapelei și între scaunele mașinii, rămân uitate în buzunarele gecilor și în geanta de sală.",
         "În cele mai multe cazuri, sunt la câțiva metri de locul unde le-ai folosit ultima dată. Exact raza potrivită pentru căutarea după semnal Bluetooth."
       ]
     }
   ],
-  "steps_title": "Cum găsești căștile wireless cu Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Descarcă Bluetooth Finder",
-      "description": "Instalează aplicația din App Store (gratuit, 24,2 MB, iOS 17.1+) și permite accesul la Bluetooth."
-    },
-    {
-      "title": "Pornește scanarea",
-      "description": "Toate dispozitivele Bluetooth pornite din apropiere apar cu puterea semnalului. Caută numele modelului sau producătorul: Samsung, Xiaomi, JBL."
-    },
-    {
-      "title": "Alege-ți căștile",
-      "description": "Dacă ai pierdut o singură cască, pune-o pe cealaltă în carcasa închisă, ca să nu încurce rezultatul."
-    },
-    {
-      "title": "Urmează indicațiile cald–rece",
-      "description": "Mergi încet. Indicatorul trece de la rece la călduț și cald, iar procentul de apropiere crește."
-    },
-    {
-      "title": "Caută în jur la „foarte cald”",
-      "description": "Peste 90%, verifică spațiile din canapea, buzunarele, gluga, podeaua mașinii și geanta."
-    }
-  ],
+  "steps": {
+    "heading": "Cum găsești căștile wireless cu Bluetooth Finder",
+    "items": [
+      {
+        "name": "Descarcă Bluetooth Finder",
+        "text": "Instalează aplicația din App Store (gratuit, 24,2 MB, iOS 17.1+) și permite accesul la Bluetooth."
+      },
+      {
+        "name": "Pornește scanarea",
+        "text": "Toate dispozitivele Bluetooth pornite din apropiere apar cu puterea semnalului. Caută numele modelului sau producătorul: Samsung, Xiaomi, JBL."
+      },
+      {
+        "name": "Alege-ți căștile",
+        "text": "Dacă ai pierdut o singură cască, pune-o pe cealaltă în carcasa închisă, ca să nu încurce rezultatul."
+      },
+      {
+        "name": "Urmează indicațiile cald–rece",
+        "text": "Mergi încet. Indicatorul trece de la rece la călduț și cald, iar procentul de apropiere crește."
+      },
+      {
+        "name": "Caută în jur la „foarte cald”",
+        "text": "Peste 90%, verifică spațiile din canapea, buzunarele, gluga, podeaua mașinii și geanta."
+      }
+    ]
+  },
   "tips": [
     "Deconectează căștile de la telefon în Configurări → Bluetooth – neconectate, emit mai des.",
     "În mașină, scanează pe rând de pe fiecare scaun: caroseria metalică schimbă mult semnalul.",
@@ -66,20 +71,13 @@
       "answer": "De obicei 10–30 de metri în interior. Căștile in-ear au antene mai slabe decât cele over-ear, așa că începe scanarea aproape de locul unde le-ai folosit ultima dată."
     }
   ],
-  "cta_title": "Orice marcă, o singură aplicație",
-  "cta_text": "Scanează zona și urmează semnalul până la căștile tale wireless. Gratuit, fără configurare.",
+  "cta": {
+    "title": "Orice marcă, o singură aplicație",
+    "text": "Scanează zona și urmează semnalul până la căștile tale wireless. Gratuit, fără configurare."
+  },
   "related": [
-    {
-      "url": "/ro/ghiduri/casti-bluetooth-pierdute/",
-      "title": "Căști Bluetooth pierdute"
-    },
-    {
-      "url": "/ro/ghiduri/o-casca-airpods-pierduta/",
-      "title": "Ai pierdut o cască AirPods"
-    },
-    {
-      "url": "/ro/ghiduri/cum-gasesti-airpods-pierdute/",
-      "title": "Cum găsești AirPods pierdute"
-    }
+    "casti-bluetooth-pierdute",
+    "o-casca-airpods-pierduta",
+    "cum-gasesti-airpods-pierdute"
   ]
 }

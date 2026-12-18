@@ -1,46 +1,51 @@
 {
   "priority": 7,
+  "ct": "g-watch",
   "en_slug": "find-lost-smartwatch",
-  "breadcrumb": "Smartwatch oder Fitnessarmband finden",
-  "meta_title": "Smartwatch oder Fitnessarmband verloren? So findest du es",
-  "meta_description": "Fitbit, Garmin, Xiaomi Band oder Apple Watch verlegt? Smartwatches senden fast ständig Bluetooth. So findest du deine Uhr in Wohnung oder Sporttasche mit dem iPhone.",
+  "title": "Smartwatch oder Fitnessarmband verloren? So findest du es",
+  "description": "Fitbit, Garmin, Xiaomi Band oder Apple Watch verlegt? Smartwatches senden fast ständig Bluetooth. So findest du deine Uhr in Wohnung oder Sporttasche mit dem iPhone.",
   "keywords": "smartwatch finden, smartwatch verloren, fitnessarmband verloren, fitnessarmband finden, fitbit finden, garmin uhr finden, xiaomi band finden, apple watch finden, fitness tracker finden",
   "h1": "Smartwatch oder Fitnessarmband finden",
+  "nav_label": "Smartwatch oder Fitnessarmband finden",
+  "card_title": "Smartwatch oder Fitnessarmband finden",
+  "card_summary": "Fitbit, Garmin, Xiaomi Band oder Apple Watch: Finde sie in der Wohnung oder in der Sporttasche über ihr Bluetooth-Signal.",
   "quick_answer": "Smartwatches und Fitnessarmbänder gehören zu den am leichtesten auffindbaren Geräten: Sie senden fast ununterbrochen Bluetooth, und ihre Akkus halten Tage bis Wochen. Scanne mit einer Bluetooth-Finder-App, wähle deine Uhr in der Liste und folge der Heiß-Kalt-Anzeige. Bei einer Apple Watch probier zuerst „Wo ist?“; bei Fitbit, Garmin, Xiaomi, Amazfit und den meisten anderen ist die Signalortung die wichtigste Option.",
   "sections": [
     {
-      "title": "Uhren hören nie auf zu senden",
+      "heading": "Uhren hören nie auf zu senden",
       "paragraphs": [
         "Anders als Kopfhörer, die im Case ruhen, ist eine Smartwatch dafür gebaut, verbunden zu bleiben – sie sendet also fast ständig Bluetooth, ob auf dem Nachttisch, in der Sporttasche oder zwischen den Sofakissen. Mit einem Akku für mehrere Tage (bei Fitnessarmbändern oft 5–14 Tage) bleibt eine verlegte Uhr lange auffindbar.",
         "Die Werkzeuge der Marken unterscheiden sich stark: Die Apple Watch unterstützt „Wo ist?“ mit Ton und Karte; die Fitbit-App zeigt teils einen ungefähren Standort der letzten Synchronisierung; viele Garmin-, Xiaomi-, Amazfit- und günstige Armbänder bieten kaum mehr als die Zeit der letzten Verbindung. Die Signalortung funktioniert bei allen gleich."
       ]
     },
     {
-      "title": "Wo Uhren wirklich landen",
+      "heading": "Wo Uhren wirklich landen",
       "paragraphs": [
         "Uhren werden zu vorhersehbaren Zeiten abgenommen: zum Laden, Duschen, Spülen, Schlafen und beim Sport. Die üblichen Verdächtigen sind deshalb Ladegeräte (auch hinter Möbeln), Badregale, die Küchenarbeitsplatte, der Nachttisch, die Sporttasche und Jackenärmel. Scanne zuerst, um zu bestätigen, dass die Uhr in Reichweite ist, und lass die Heiß-Kalt-Anzeige den Raum für dich wählen."
       ]
     }
   ],
-  "steps_title": "Smartwatch mit „Verlorenes Gerät finden“ aufspüren",
-  "steps": [
-    {
-      "title": "Wohnung oder Sporttasche scannen",
-      "description": "Öffne die App und scanne. Uhren erscheinen zuverlässig, weil sie häufig senden – achte auf Modellnamen oder Hersteller."
-    },
-    {
-      "title": "Deine Uhr auswählen",
-      "description": "Bestätige über die Gerätedetails (Name, Hersteller, Modell), dass es deine ist – praktisch in Haushalten mit mehreren Wearables."
-    },
-    {
-      "title": "Durch die Räume gehen",
-      "description": "Geh von Raum zu Raum und beobachte die Anzeige. Der Raum, in dem sie von Warm auf Heiß springt, ist der richtige."
-    },
-    {
-      "title": "Aufspüren und typische Stellen prüfen",
-      "description": "Bei Sehr heiß / über 90 % prüf Ladegeräte, Regale, Taschen, Rucksackfächer und unter dem Bett in Griffweite."
-    }
-  ],
+  "steps": {
+    "heading": "Smartwatch mit „Verlorenes Gerät finden“ aufspüren",
+    "items": [
+      {
+        "name": "Wohnung oder Sporttasche scannen",
+        "text": "Öffne die App und scanne. Uhren erscheinen zuverlässig, weil sie häufig senden – achte auf Modellnamen oder Hersteller."
+      },
+      {
+        "name": "Deine Uhr auswählen",
+        "text": "Bestätige über die Gerätedetails (Name, Hersteller, Modell), dass es deine ist – praktisch in Haushalten mit mehreren Wearables."
+      },
+      {
+        "name": "Durch die Räume gehen",
+        "text": "Geh von Raum zu Raum und beobachte die Anzeige. Der Raum, in dem sie von Warm auf Heiß springt, ist der richtige."
+      },
+      {
+        "name": "Aufspüren und typische Stellen prüfen",
+        "text": "Bei Sehr heiß / über 90 % prüf Ladegeräte, Regale, Taschen, Rucksackfächer und unter dem Bett in Griffweite."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Kann ich meine Fitbit oder Garmin klingeln lassen?",
@@ -55,20 +60,13 @@
       "answer": "Ja, fang dort an: „Wo ist?“ zeigt eine Karte und spielt einen Ton ab. Ist die Uhr offline, lautlos oder der Ton nicht zu hören, kann ein Bluetooth-Scan ihr Signal erkennen und verfolgen, solange sie eingeschaltet und in Reichweite ist."
     }
   ],
-  "cta_title": "Deine Uhr sendet noch – vielleicht tagelang",
-  "cta_text": "Scanne jetzt und folge ihrem Signal bis zum Ladegerät, Regal oder zur Sporttasche. Kostenlos im App Store.",
+  "cta": {
+    "title": "Deine Uhr sendet noch – vielleicht tagelang",
+    "text": "Scanne jetzt und folge ihrem Signal bis zum Ladegerät, Regal oder zur Sporttasche. Kostenlos im App Store."
+  },
   "related": [
-    {
-      "url": "/de/ratgeber/bluetooth-geraete-in-der-naehe-finden/",
-      "title": "Bluetooth-Geräte in der Nähe finden"
-    },
-    {
-      "url": "/de/ratgeber/bluetooth-kopfhoerer-finden/",
-      "title": "Verlorene Bluetooth-Kopfhörer finden"
-    },
-    {
-      "url": "/de/ratgeber/bluetooth-lautsprecher-finden/",
-      "title": "Bluetooth-Lautsprecher finden"
-    }
+    "bluetooth-geraete-in-der-naehe-finden",
+    "bluetooth-kopfhoerer-finden",
+    "bluetooth-lautsprecher-finden"
   ]
 }

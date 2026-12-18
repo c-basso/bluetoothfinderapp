@@ -1,51 +1,56 @@
 {
   "priority": 1,
+  "ct": "g-aplost",
   "en_slug": "how-to-find-lost-airpods",
-  "breadcrumb": "Ritrovare gli AirPods persi",
-  "meta_title": "Come ritrovare gli AirPods persi (con o senza Dov'è)",
-  "meta_description": "AirPods persi? Controlla la posizione in Dov'è, poi segui il loro segnale Bluetooth in tempo reale fino a trovarli – anche senza Dov'è.",
+  "title": "Come ritrovare gli AirPods persi (con o senza Dov'è)",
+  "description": "AirPods persi? Controlla la posizione in Dov'è, poi segui il loro segnale Bluetooth in tempo reale fino a trovarli – anche senza Dov'è.",
   "keywords": "come ritrovare airpods persi, ritrovare airpods, airpods persi, come rintracciare gli airpods, trovare airpods persi in casa, ritrovare airpods con iphone, cercare airpods",
   "h1": "Come ritrovare gli AirPods persi: il metodo che funziona",
+  "nav_label": "Ritrovare gli AirPods persi",
+  "card_title": "Come ritrovare gli AirPods persi",
+  "card_summary": "Tutti i metodi che funzionano davvero: Dov'è, riprodurre un suono e seguire il segnale Bluetooth quando Dov'è non basta.",
   "quick_answer": "Se Dov'è era attivo, apri prima l'app Dov'è: mostra i tuoi AirPods su una mappa e può riprodurre un suono, purché siano fuori dalla custodia e carichi. Se Dov'è non è disponibile, mostra solo una posizione vecchia o il suono è troppo debole, usa un'app localizzatore Bluetooth: quando sono accesi gli AirPods trasmettono un segnale Bluetooth, e seguendone l'intensità arrivi dritto da loro.",
   "sections": [
     {
-      "title": "Parti da Dov'è – e conoscine i limiti",
+      "heading": "Parti da Dov'è – e conoscine i limiti",
       "paragraphs": [
         "Per gli AirPods associati al tuo iPhone, Dov'è di Apple è la prima mossa: Dov'è → Dispositivi → i tuoi AirPods, guarda la mappa e tocca \"Riproduci suono\" se sono nelle vicinanze. Gli AirPods Pro 2 e successivi offrono anche la ricerca di precisione con freccia di direzione.",
         "In tre situazioni comuni, però, Dov'è non basta. La posizione sulla mappa di solito è precisa solo a livello di edificio – non ti dice sotto quale cuscino. Il suono è debole e non funziona quando gli AirPods sono nella custodia. E se gli AirPods non sono mai stati aggiunti a Dov'è, appartengono a un altro Account Apple (comprati usati) o risultano \"Offline\", l'app non può fare nulla."
       ]
     },
     {
-      "title": "Perché il segnale Bluetooth trova quello che Dov'è non trova",
+      "heading": "Perché il segnale Bluetooth trova quello che Dov'è non trova",
       "paragraphs": [
         "Finché gli AirPods sono fuori dalla custodia e hanno batteria, ogni auricolare trasmette segnali Bluetooth Low Energy. La loro portata è di circa 10–30 metri al chiuso, e la loro intensità aumenta nettamente man mano che ti avvicini.",
         "Un'app localizzatore Bluetooth legge quel segnale direttamente – senza Account Apple, senza configurazione e senza rete Dov'è. È quindi lo strumento ideale per gli ultimi 30 metri: Dov'è ti porta nella stanza giusta, il segnale sotto il cuscino giusto."
       ]
     }
   ],
-  "steps_title": "Come ritrovare i tuoi AirPods con Trovare Cuffie Bluetooth",
-  "steps": [
-    {
-      "title": "Scarica e apri l'app",
-      "description": "Installa Trovare Cuffie Bluetooth da App Store (gratis, 24,2 MB, iOS 17.1+) e consenti l'accesso al Bluetooth quando l'app lo chiede."
-    },
-    {
-      "title": "Scansiona i dispositivi vicini",
-      "description": "Avvia una scansione. Tutti i dispositivi Bluetooth accesi nel raggio d'azione compaiono in un elenco con l'intensità del segnale in tempo reale – cerca i tuoi AirPods per nome."
-    },
-    {
-      "title": "Seleziona i tuoi AirPods",
-      "description": "Tocca i tuoi AirPods nell'elenco. Se non mostrano un nome, controlla nei dettagli che il produttore indicato sia Apple."
-    },
-    {
-      "title": "Percorri lentamente la zona",
-      "description": "Attraversa le stanze in cui li avevi l'ultima volta. L'indicatore passa da Freddo a Tiepido e poi a Caldo man mano che il segnale si rafforza."
-    },
-    {
-      "title": "Con Molto caldo, cerca intorno a te",
-      "description": "Quando l'app mostra Molto caldo e la percentuale di prossimità supera il 90%, i tuoi AirPods sono a portata di mano: guarda sotto i cuscini, nelle tasche, nelle borse, negli zaini e sotto i mobili."
-    }
-  ],
+  "steps": {
+    "heading": "Come ritrovare i tuoi AirPods con Trovare Cuffie Bluetooth",
+    "items": [
+      {
+        "name": "Scarica e apri l'app",
+        "text": "Installa Trovare Cuffie Bluetooth da App Store (gratis, 24,2 MB, iOS 17.1+) e consenti l'accesso al Bluetooth quando l'app lo chiede."
+      },
+      {
+        "name": "Scansiona i dispositivi vicini",
+        "text": "Avvia una scansione. Tutti i dispositivi Bluetooth accesi nel raggio d'azione compaiono in un elenco con l'intensità del segnale in tempo reale – cerca i tuoi AirPods per nome."
+      },
+      {
+        "name": "Seleziona i tuoi AirPods",
+        "text": "Tocca i tuoi AirPods nell'elenco. Se non mostrano un nome, controlla nei dettagli che il produttore indicato sia Apple."
+      },
+      {
+        "name": "Percorri lentamente la zona",
+        "text": "Attraversa le stanze in cui li avevi l'ultima volta. L'indicatore passa da Freddo a Tiepido e poi a Caldo man mano che il segnale si rafforza."
+      },
+      {
+        "name": "Con Molto caldo, cerca intorno a te",
+        "text": "Quando l'app mostra Molto caldo e la percentuale di prossimità supera il 90%, i tuoi AirPods sono a portata di mano: guarda sotto i cuscini, nelle tasche, nelle borse, negli zaini e sotto i mobili."
+      }
+    ]
+  },
   "tips": [
     "Cerca stanza per stanza, annota la percentuale più alta in ognuna e concentrati sulla migliore.",
     "Tieni l'iPhone ad altezze diverse: il segnale è più forte quando non c'è nulla tra te e il dispositivo.",
@@ -66,20 +71,13 @@
       "answer": "Sì. Un AirPod completamente scarico non trasmette più nulla, e nessuna app – nemmeno Dov'è – può rilevarlo in tempo reale. Se la batteria potrebbe essere a zero, cerca nell'ultima posizione nota in Dov'è e ripeti la scansione ogni tanto."
     }
   ],
-  "cta_title": "Molto probabilmente i tuoi AirPods sono nel raggio d'azione proprio ora",
-  "cta_text": "Scansionali e segui la guida caldo-freddo finché non li hai sotto gli occhi. Gratis, senza configurazione.",
+  "cta": {
+    "title": "Molto probabilmente i tuoi AirPods sono nel raggio d'azione proprio ora",
+    "text": "Scansionali e segui la guida caldo-freddo finché non li hai sotto gli occhi. Gratis, senza configurazione."
+  },
   "related": [
-    {
-      "url": "/it/guide/trovare-airpods-senza-dov-e/",
-      "title": "Trovare gli AirPods senza Dov'è"
-    },
-    {
-      "url": "/it/guide/trovare-un-airpod-perso/",
-      "title": "Trovare un solo AirPod perso"
-    },
-    {
-      "url": "/it/guide/trovare-airpods-scarichi/",
-      "title": "Trovare AirPods scarichi o cuffie spente"
-    }
+    "trovare-airpods-senza-dov-e",
+    "trovare-un-airpod-perso",
+    "trovare-airpods-scarichi"
   ]
 }

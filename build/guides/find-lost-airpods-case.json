@@ -1,21 +1,25 @@
 {
   "priority": 10,
-  "breadcrumb": "Find Lost AirPods Case",
-  "meta_title": "How to Find a Lost AirPods Case – The Honest Guide",
-  "meta_description": "A closed AirPods case with buds inside doesn't broadcast Bluetooth. Here's when a lost case IS findable, how to search for it, and how Find My handles cases by model.",
+  "ct": "g-apcase",
+  "es_slug": "encontrar-estuche-airpods-perdido",
+  "title": "How to Find a Lost AirPods Case – The Honest Guide",
+  "description": "A closed AirPods case with buds inside doesn't broadcast Bluetooth. Here's when a lost case IS findable, how to search for it, and how Find My handles cases by model.",
   "keywords": "find lost airpods case, lost airpods case only, find airpods charging case, airpods case finder, track airpods case",
   "h1": "How to Find a Lost AirPods Case",
+  "nav_label": "Find Lost AirPods Case",
+  "card_title": "Find a Lost AirPods Case",
+  "card_summary": "The honest answer about tracking a case — when it's findable, when it isn't, and what to do either way.",
   "quick_answer": "Whether a lost AirPods case is trackable depends on the model. The AirPods Pro 2 case has its own speaker and Find My support — use Find My and play a sound. Standard cases have no electronics for tracking, and a closed case puts the earbuds inside to sleep, so nothing broadcasts. Your options: open-case moments (a case with the lid open and buds inside briefly advertises), searching by the buds if they're out of the case, and a smart physical search.",
   "sections": [
     {
-      "title": "Why Cases Are the Hardest AirPods Loss",
+      "heading": "Why Cases Are the Hardest AirPods Loss",
       "paragraphs": [
         "The charging case is mostly a battery with a lid. On every model except the AirPods Pro 2 (and later) case, it has no speaker and no independent Find My presence — Apple tracks the earbuds, not the box. And when the buds are inside with the lid shut, they sleep to save power, which silences the only transmitters in the package.",
         "That's why \"lost the case with the buds inside\" is the worst-case scenario, and honest advice matters: no Bluetooth finder can detect a fully closed, sleeping case. What you can do is exploit the moments when the package does transmit."
       ]
     },
     {
-      "title": "When a Lost Case IS Findable",
+      "heading": "When a Lost Case IS Findable",
       "paragraphs": [
         "Three situations put a signal back on the air:"
       ],
@@ -26,29 +30,31 @@
       ]
     }
   ],
-  "steps_title": "The Search Plan, In Order",
-  "steps": [
-    {
-      "title": "Check Find My first",
-      "description": "For AirPods Pro 2 and later, select the case and play a sound. For other models, note the last known location of the earbuds — the case is usually with them."
-    },
-    {
-      "title": "Scan with Find Bluetooth Device",
-      "description": "Run a scan in the search area. If the lid is open or ajar, the buds inside may be advertising — if they appear, follow the hot–cold guidance."
-    },
-    {
-      "title": "Search charge-and-pocket spots",
-      "description": "No signal? Cases live in predictable places: chargers, desk edges, jacket and jeans pockets, bag side pouches, car cup holders and couch gaps."
-    },
-    {
-      "title": "Re-scan after moving things",
-      "description": "Shaking out a bag or moving cushions can pop a lid open. Scan again after each area you disturb."
-    },
-    {
-      "title": "Prevent the next loss",
-      "description": "Keep a Bluetooth finder installed and consider a Find My-capable case model — the difference in findability is enormous."
-    }
-  ],
+  "steps": {
+    "heading": "The Search Plan, In Order",
+    "items": [
+      {
+        "name": "Check Find My first",
+        "text": "For AirPods Pro 2 and later, select the case and play a sound. For other models, note the last known location of the earbuds — the case is usually with them."
+      },
+      {
+        "name": "Scan with Find Bluetooth Device",
+        "text": "Run a scan in the search area. If the lid is open or ajar, the buds inside may be advertising — if they appear, follow the hot–cold guidance."
+      },
+      {
+        "name": "Search charge-and-pocket spots",
+        "text": "No signal? Cases live in predictable places: chargers, desk edges, jacket and jeans pockets, bag side pouches, car cup holders and couch gaps."
+      },
+      {
+        "name": "Re-scan after moving things",
+        "text": "Shaking out a bag or moving cushions can pop a lid open. Scan again after each area you disturb."
+      },
+      {
+        "name": "Prevent the next loss",
+        "text": "Keep a Bluetooth finder installed and consider a Find My-capable case model — the difference in findability is enormous."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Can I track an empty AirPods case?",
@@ -63,21 +69,13 @@
       "answer": "That's the easy version: the missing bud broadcasts on its own while charged. See our guide to finding one lost AirPod — put the found bud in the case and track the missing one by signal."
     }
   ],
-  "cta_title": "Catch the case in its talkative moments",
-  "cta_text": "Scan while you search — an open lid is all it takes for the buds inside to give themselves away.",
+  "cta": {
+    "title": "Catch the case in its talkative moments",
+    "text": "Scan while you search — an open lid is all it takes for the buds inside to give themselves away."
+  },
   "related": [
-    {
-      "url": "/guides/find-one-lost-airpod/",
-      "title": "Find One Lost AirPod"
-    },
-    {
-      "url": "/guides/find-dead-airpods/",
-      "title": "How to Find Dead AirPods"
-    },
-    {
-      "url": "/guides/how-to-find-lost-airpods/",
-      "title": "How to Find Lost AirPods"
-    }
-  ],
-  "es_slug": "encontrar-estuche-airpods-perdido"
+    "find-one-lost-airpod",
+    "find-dead-airpods",
+    "how-to-find-lost-airpods"
+  ]
 }

@@ -1,46 +1,51 @@
 {
   "priority": 7,
+  "ct": "g-watch",
   "en_slug": "find-lost-smartwatch",
-  "breadcrumb": "Retrouver une montre connectée",
-  "meta_title": "Montre connectée perdue : localiser Fitbit, Garmin, Xiaomi",
-  "meta_description": "Montre connectée ou bracelet d'activité perdu ? Fitbit, Garmin, Xiaomi Band ou Apple Watch émettent en Bluetooth : retrouvez-les avec l'iPhone.",
+  "title": "Montre connectée perdue : localiser Fitbit, Garmin, Xiaomi",
+  "description": "Montre connectée ou bracelet d'activité perdu ? Fitbit, Garmin, Xiaomi Band ou Apple Watch émettent en Bluetooth : retrouvez-les avec l'iPhone.",
   "keywords": "montre connectée perdue, localiser montre connectée, retrouver montre connectée, bracelet connecté perdu, retrouver fitbit perdu, localiser montre garmin, xiaomi band perdu, apple watch perdue maison",
   "h1": "Montre connectée ou bracelet d'activité perdu : comment le retrouver",
+  "nav_label": "Retrouver une montre connectée",
+  "card_title": "Retrouver une montre connectée perdue",
+  "card_summary": "Fitbit, Garmin, Xiaomi Band ou Apple Watch : retrouvez-la dans l'appartement ou le sac de sport grâce à son signal Bluetooth.",
   "quick_answer": "Les montres connectées et bracelets d'activité font partie des appareils les plus faciles à retrouver : ils émettent en Bluetooth presque en continu, et leur batterie tient des jours, voire des semaines. Scannez avec une app de localisation Bluetooth, choisissez votre montre dans la liste et suivez le guidage chaud-froid. Pour une Apple Watch, essayez d'abord « Localiser » ; pour Fitbit, Garmin, Xiaomi, Amazfit et la plupart des autres, la localisation par le signal est la principale option.",
   "sections": [
     {
-      "title": "Les montres n'arrêtent jamais d'émettre",
+      "heading": "Les montres n'arrêtent jamais d'émettre",
       "paragraphs": [
         "Contrairement aux écouteurs qui dorment dans leur boîtier, une montre connectée est conçue pour rester connectée – elle émet donc en Bluetooth presque en permanence, qu'elle soit sur la table de nuit, dans le sac de sport ou entre les coussins du canapé. Avec une batterie de plusieurs jours (souvent 5 à 14 jours pour un bracelet d'activité), une montre égarée reste détectable longtemps.",
         "Les outils des marques sont très inégaux : l'Apple Watch prend en charge « Localiser » avec son et carte ; l'app Fitbit affiche parfois une position approximative de la dernière synchronisation ; beaucoup de montres Garmin, Xiaomi, Amazfit et de bracelets économiques n'offrent guère plus que l'heure de la dernière connexion. La localisation par le signal fonctionne de la même façon pour toutes."
       ]
     },
     {
-      "title": "Où atterrissent vraiment les montres",
+      "heading": "Où atterrissent vraiment les montres",
       "paragraphs": [
         "On retire sa montre à des moments prévisibles : pour la recharger, se doucher, faire la vaisselle, dormir et faire du sport. Les suspects habituels sont donc les chargeurs (y compris derrière les meubles), les étagères de la salle de bain, le plan de travail de la cuisine, la table de nuit, le sac de sport et les manches de veste. Scannez d'abord pour confirmer que la montre est à portée, puis laissez le guidage chaud-froid choisir la pièce pour vous."
       ]
     }
   ],
-  "steps_title": "Retrouver votre montre avec « Retrouver appareil Bluetooth »",
-  "steps": [
-    {
-      "title": "Scannez l'appartement ou le sac de sport",
-      "description": "Ouvrez l'app et lancez un scan. Les montres apparaissent de façon fiable car elles émettent souvent – cherchez le nom du modèle ou le fabricant."
-    },
-    {
-      "title": "Sélectionnez votre montre",
-      "description": "Confirmez grâce aux détails de l'appareil (nom, fabricant, modèle) qu'il s'agit bien de la vôtre – pratique dans un foyer avec plusieurs objets connectés."
-    },
-    {
-      "title": "Passez de pièce en pièce",
-      "description": "Déplacez-vous d'une pièce à l'autre en observant l'indicateur. La pièce où il passe de Tiède à Chaud est la bonne."
-    },
-    {
-      "title": "Localisez-la et vérifiez les endroits habituels",
-      "description": "À Très chaud / au-delà de 90 %, vérifiez les chargeurs, étagères, sacs, poches de sac à dos et sous le lit à portée de main."
-    }
-  ],
+  "steps": {
+    "heading": "Retrouver votre montre avec « Retrouver appareil Bluetooth »",
+    "items": [
+      {
+        "name": "Scannez l'appartement ou le sac de sport",
+        "text": "Ouvrez l'app et lancez un scan. Les montres apparaissent de façon fiable car elles émettent souvent – cherchez le nom du modèle ou le fabricant."
+      },
+      {
+        "name": "Sélectionnez votre montre",
+        "text": "Confirmez grâce aux détails de l'appareil (nom, fabricant, modèle) qu'il s'agit bien de la vôtre – pratique dans un foyer avec plusieurs objets connectés."
+      },
+      {
+        "name": "Passez de pièce en pièce",
+        "text": "Déplacez-vous d'une pièce à l'autre en observant l'indicateur. La pièce où il passe de Tiède à Chaud est la bonne."
+      },
+      {
+        "name": "Localisez-la et vérifiez les endroits habituels",
+        "text": "À Très chaud / au-delà de 90 %, vérifiez les chargeurs, étagères, sacs, poches de sac à dos et sous le lit à portée de main."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Peut-on faire sonner une Fitbit ou une Garmin ?",
@@ -55,20 +60,13 @@
       "answer": "Oui, commencez par là : « Localiser » affiche une carte et émet un son. Si la montre est hors ligne, en mode silencieux ou si le son est inaudible, un scan Bluetooth peut détecter son signal et le suivre tant qu'elle est allumée et à portée."
     }
   ],
-  "cta_title": "Votre montre émet encore – suivez-la",
-  "cta_text": "Scannez, sélectionnez votre montre et laissez le guidage chaud-froid vous mener jusqu'à elle. Gratuit dans l'App Store.",
+  "cta": {
+    "title": "Votre montre émet encore – suivez-la",
+    "text": "Scannez, sélectionnez votre montre et laissez le guidage chaud-froid vous mener jusqu'à elle. Gratuit dans l'App Store."
+  },
   "related": [
-    {
-      "url": "/fr/guides/detecter-appareils-bluetooth-a-proximite/",
-      "title": "Détecter les appareils Bluetooth à proximité"
-    },
-    {
-      "url": "/fr/guides/retrouver-ecouteurs-sans-fil-perdus/",
-      "title": "Retrouver des écouteurs sans fil perdus"
-    },
-    {
-      "url": "/fr/guides/retrouver-enceinte-bluetooth-perdue/",
-      "title": "Retrouver une enceinte Bluetooth"
-    }
+    "detecter-appareils-bluetooth-a-proximite",
+    "retrouver-ecouteurs-sans-fil-perdus",
+    "retrouver-enceinte-bluetooth-perdue"
   ]
 }

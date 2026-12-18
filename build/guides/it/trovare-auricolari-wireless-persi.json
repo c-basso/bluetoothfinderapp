@@ -1,51 +1,56 @@
 {
   "priority": 6,
+  "ct": "g-earbuds",
   "en_slug": "find-lost-earbuds",
-  "breadcrumb": "Trovare auricolari wireless persi",
-  "meta_title": "Auricolari wireless persi: Galaxy Buds, Xiaomi, JBL",
-  "meta_description": "Auricolari wireless persi? Galaxy Buds, Xiaomi, JBL, Soundcore o Jabra: un solo metodo li ritrova tutti dall'iPhone, senza l'app del produttore.",
+  "title": "Auricolari wireless persi: Galaxy Buds, Xiaomi, JBL",
+  "description": "Auricolari wireless persi? Galaxy Buds, Xiaomi, JBL, Soundcore o Jabra: un solo metodo li ritrova tutti dall'iPhone, senza l'app del produttore.",
   "keywords": "auricolari wireless persi, trovare auricolari persi, trovare auricolari bluetooth, galaxy buds persi, trovare galaxy buds con iphone, auricolare bluetooth perso, auricolari xiaomi persi, auricolari jbl persi",
   "h1": "Auricolari wireless persi: come ritrovarli, di qualsiasi marca",
+  "nav_label": "Trovare auricolari wireless persi",
+  "card_title": "Trovare auricolari wireless persi",
+  "card_summary": "Galaxy Buds, Xiaomi, JBL, Soundcore o qualsiasi altra marca: un solo metodo li ritrova tutti, purché siano accesi.",
   "quick_answer": "Gli auricolari wireless persi si possono ritrovare finché sono fuori dalla custodia e carichi: tutti trasmettono segnali Bluetooth Low Energy di cui un'app localizzatore può seguire l'intensità. Funziona con Galaxy Buds, Xiaomi, JBL, Jabra, Anker Soundcore, Nothing Ear e qualsiasi altra marca – dall'iPhone, senza l'app del produttore e senza account.",
   "sections": [
     {
-      "title": "Il problema delle tante marche",
+      "heading": "Il problema delle tante marche",
       "paragraphs": [
         "Ogni marca cerca a modo suo: SmartThings Find di Samsung funziona soprattutto con i telefoni Galaxy, l'app Jabra mostra un punto con l'ultima posizione, e molte marche economiche non offrono nulla. Se usi un iPhone con auricolari di un'altra marca – una combinazione molto comune – spesso non hai alcuna opzione: niente Dov'è, e la funzione di ricerca della marca è pensata per Android o non esiste.",
         "Il denominatore comune è il Bluetooth stesso. Tutti gli auricolari wireless lo usano, e tutti quelli accesi si annunciano più volte al secondo. Un solo metodo di localizzazione tramite segnale funziona per tutte le marche."
       ]
     },
     {
-      "title": "Cosa sapere prima di cercare",
+      "heading": "Cosa sapere prima di cercare",
       "paragraphs": [
         "Gli auricolari trasmettono quando sono fuori dalla custodia e carichi; nella custodia chiusa sono in stop. Un auricolare caduto da solo di solito trasmette ancora per diverse ore in stop.",
         "La portata è di 10–30 metri al chiuso: abbastanza corta per cercare stanza per stanza, abbastanza ampia perché una scansione copra di solito tutto l'appartamento o la tua zona dell'ufficio."
       ]
     }
   ],
-  "steps_title": "Trovare i tuoi auricolari con Trovare Cuffie Bluetooth",
-  "steps": [
-    {
-      "title": "Scansiona la zona più probabile",
-      "description": "Apri l'app nella stanza in cui avevi gli auricolari l'ultima volta e avvia una scansione. Tutti i dispositivi Bluetooth accesi nel raggio d'azione compaiono con l'intensità del loro segnale."
-    },
-    {
-      "title": "Riconosci i tuoi auricolari",
-      "description": "Cerca il nome del prodotto (ad es. \"Galaxy Buds3 Pro\", \"Redmi Buds\", \"Soundcore Liberty\" o \"Jabra Elite\") o controlla il produttore nei dettagli del dispositivo."
-    },
-    {
-      "title": "Riduci le interferenze",
-      "description": "Se l'elenco è lungo, porta gli altri dispositivi collegati in un'altra stanza: ciò che resta stabile nell'elenco è il tuo obiettivo."
-    },
-    {
-      "title": "Segui la guida caldo-freddo fino alla fonte",
-      "description": "Seleziona gli auricolari e muoviti lentamente. L'indicatore diventa più caldo e la percentuale sale man mano che ti avvicini."
-    },
-    {
-      "title": "Perlustra il punto caldo",
-      "description": "Con Molto caldo, cerca a fondo e nelle superfici morbide a portata di mano: gli auricolari sprofondano in cuscini, borse, zaini e fessure dell'auto."
-    }
-  ],
+  "steps": {
+    "heading": "Trovare i tuoi auricolari con Trovare Cuffie Bluetooth",
+    "items": [
+      {
+        "name": "Scansiona la zona più probabile",
+        "text": "Apri l'app nella stanza in cui avevi gli auricolari l'ultima volta e avvia una scansione. Tutti i dispositivi Bluetooth accesi nel raggio d'azione compaiono con l'intensità del loro segnale."
+      },
+      {
+        "name": "Riconosci i tuoi auricolari",
+        "text": "Cerca il nome del prodotto (ad es. \"Galaxy Buds3 Pro\", \"Redmi Buds\", \"Soundcore Liberty\" o \"Jabra Elite\") o controlla il produttore nei dettagli del dispositivo."
+      },
+      {
+        "name": "Riduci le interferenze",
+        "text": "Se l'elenco è lungo, porta gli altri dispositivi collegati in un'altra stanza: ciò che resta stabile nell'elenco è il tuo obiettivo."
+      },
+      {
+        "name": "Segui la guida caldo-freddo fino alla fonte",
+        "text": "Seleziona gli auricolari e muoviti lentamente. L'indicatore diventa più caldo e la percentuale sale man mano che ti avvicini."
+      },
+      {
+        "name": "Perlustra il punto caldo",
+        "text": "Con Molto caldo, cerca a fondo e nelle superfici morbide a portata di mano: gli auricolari sprofondano in cuscini, borse, zaini e fessure dell'auto."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Serve l'app del produttore?",
@@ -60,20 +65,13 @@
       "answer": "Nella custodia chiusa gli auricolari sono in stop e non compaiono nella scansione. Cerca la custodia a vista nei posti abituali, e ripeti la scansione se la custodia potrebbe essersi aperta o se un auricolare è caduto separatamente."
     }
   ],
-  "cta_title": "Un'app per tutte le marche di auricolari",
-  "cta_text": "Scansiona e segui il segnale dei tuoi auricolari, di qualsiasi marca. Gratis su App Store.",
+  "cta": {
+    "title": "Un'app per tutte le marche di auricolari",
+    "text": "Scansiona e segui il segnale dei tuoi auricolari, di qualsiasi marca. Gratis su App Store."
+  },
   "related": [
-    {
-      "url": "/it/guide/trovare-cuffie-bluetooth-perse/",
-      "title": "Come trovare cuffie Bluetooth perse"
-    },
-    {
-      "url": "/it/guide/trovare-un-airpod-perso/",
-      "title": "Trovare un solo AirPod perso"
-    },
-    {
-      "url": "/it/guide/trovare-dispositivi-bluetooth-vicini/",
-      "title": "Come trovare un dispositivo Bluetooth vicino"
-    }
+    "trovare-cuffie-bluetooth-perse",
+    "trovare-un-airpod-perso",
+    "trovare-dispositivi-bluetooth-vicini"
   ]
 }

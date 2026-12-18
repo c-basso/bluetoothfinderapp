@@ -1,51 +1,56 @@
 {
   "priority": 1,
+  "ct": "g-aplost",
   "en_slug": "how-to-find-lost-airpods",
-  "breadcrumb": "Zgubione AirPods",
-  "meta_title": "Zgubione AirPods? Jak je znaleźć (z aplikacją Znajdź i bez)",
-  "meta_description": "Zgubiłeś AirPods? Sprawdź lokalizację w aplikacji Znajdź, a potem idź za sygnałem Bluetooth na żywo, aż weźmiesz je do ręki – także całkiem bez Znajdź.",
+  "title": "Zgubione AirPods? Jak je znaleźć (z aplikacją Znajdź i bez)",
+  "description": "Zgubiłeś AirPods? Sprawdź lokalizację w aplikacji Znajdź, a potem idź za sygnałem Bluetooth na żywo, aż weźmiesz je do ręki – także całkiem bez Znajdź.",
   "keywords": "zgubione airpods, jak znaleźć airpods, zgubiłem airpods, szukanie airpods, airpods zgubione w domu, jak namierzyć airpods, znaleźć airpods iphone",
   "h1": "Zgubione AirPods? Jak szybko je znaleźć",
+  "nav_label": "Zgubione AirPods",
+  "card_title": "Zgubione AirPods? Jak je znaleźć",
+  "card_summary": "Wszystkie metody, które naprawdę działają: aplikacja Znajdź, odtwarzanie dźwięku i śledzenie sygnału Bluetooth, gdy Znajdź nie wystarcza.",
   "quick_answer": "Jeśli funkcja Znajdź była włączona, najpierw otwórz aplikację Znajdź: pokaże AirPods na mapie i odtworzy dźwięk, o ile są poza etui i mają baterię. Jeśli Znajdź jest niedostępna, pokazuje tylko starą lokalizację albo dźwięk jest za cichy, użyj aplikacji do szukania urządzeń Bluetooth: włączone AirPods nadają sygnał Bluetooth, a śledząc jego siłę, dojdziesz dokładnie do nich.",
   "sections": [
     {
-      "title": "Zacznij od aplikacji Znajdź – i poznaj jej ograniczenia",
+      "heading": "Zacznij od aplikacji Znajdź – i poznaj jej ograniczenia",
       "paragraphs": [
         "W przypadku AirPods sparowanych z twoim iPhone’em pierwszym krokiem jest aplikacja Znajdź od Apple: Znajdź → Urządzenia → twoje AirPods, sprawdź mapę i stuknij Odtwórz dźwięk, jeśli są w pobliżu. AirPods Pro 2 i nowsze oferują nawet Precyzyjne znajdowanie ze strzałką kierunku.",
         "W trzech częstych sytuacjach Znajdź nie pomoże. Lokalizacja na mapie jest zwykle dokładna tylko do poziomu budynku – pod którą poduszką kanapy, tego nie powie. Dźwięk jest cichy i nie działa, gdy AirPods leżą w etui. A jeśli AirPods nigdy nie zostały dodane do Znajdź, należą do innego konta Apple (kupione jako używane) albo mają status offline, aplikacja nic nie zrobi."
       ]
     },
     {
-      "title": "Dlaczego sygnał Bluetooth znajduje to, czego nie widzi Znajdź",
+      "heading": "Dlaczego sygnał Bluetooth znajduje to, czego nie widzi Znajdź",
       "paragraphs": [
         "Dopóki AirPods są poza etui i mają baterię, każda słuchawka nadaje sygnały Bluetooth Low Energy. W pomieszczeniach sięgają one około 10–30 metrów, a ich siła wyraźnie rośnie, gdy się zbliżasz.",
         "Aplikacja do szukania urządzeń Bluetooth odczytuje ten sygnał bezpośrednio – bez konta Apple, bez konfiguracji i bez sieci Znajdź. Dlatego to najlepsze narzędzie na ostatnie 30 metrów: Znajdź doprowadzi cię do właściwego pokoju, sygnał – do właściwej poduszki."
       ]
     }
   ],
-  "steps_title": "Jak znaleźć AirPods w aplikacji Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Pobierz i otwórz aplikację",
-      "description": "Zainstaluj Bluetooth Finder z App Store (za darmo, 24,2 MB, iOS 17.1+) i zezwól na dostęp do Bluetooth, gdy aplikacja o to poprosi."
-    },
-    {
-      "title": "Zeskanuj urządzenia w pobliżu",
-      "description": "Rozpocznij skanowanie. Wszystkie włączone urządzenia Bluetooth w zasięgu pojawią się na liście z siłą sygnału na żywo – znajdź swoje AirPods po nazwie."
-    },
-    {
-      "title": "Wybierz swoje AirPods",
-      "description": "Stuknij AirPods na liście. Jeśli nie widać nazwy, sprawdź w danych urządzenia, czy jako producent wyświetla się Apple."
-    },
-    {
-      "title": "Spokojnie przejdź przez pomieszczenie",
-      "description": "Chodź po pokojach, w których miałeś je ostatnio. Wskaźnik zmienia się z zimno przez ciepło na gorąco, gdy sygnał się wzmacnia."
-    },
-    {
-      "title": "Podnieś je przy „bardzo gorąco”",
-      "description": "Gdy aplikacja pokazuje „bardzo gorąco”, a procent bliskości przekracza 90%, AirPods są w zasięgu ręki: sprawdź pod poduszkami, w kieszeniach, torbach i pod meblami."
-    }
-  ],
+  "steps": {
+    "heading": "Jak znaleźć AirPods w aplikacji Bluetooth Finder",
+    "items": [
+      {
+        "name": "Pobierz i otwórz aplikację",
+        "text": "Zainstaluj Bluetooth Finder z App Store (za darmo, 24,2 MB, iOS 17.1+) i zezwól na dostęp do Bluetooth, gdy aplikacja o to poprosi."
+      },
+      {
+        "name": "Zeskanuj urządzenia w pobliżu",
+        "text": "Rozpocznij skanowanie. Wszystkie włączone urządzenia Bluetooth w zasięgu pojawią się na liście z siłą sygnału na żywo – znajdź swoje AirPods po nazwie."
+      },
+      {
+        "name": "Wybierz swoje AirPods",
+        "text": "Stuknij AirPods na liście. Jeśli nie widać nazwy, sprawdź w danych urządzenia, czy jako producent wyświetla się Apple."
+      },
+      {
+        "name": "Spokojnie przejdź przez pomieszczenie",
+        "text": "Chodź po pokojach, w których miałeś je ostatnio. Wskaźnik zmienia się z zimno przez ciepło na gorąco, gdy sygnał się wzmacnia."
+      },
+      {
+        "name": "Podnieś je przy „bardzo gorąco”",
+        "text": "Gdy aplikacja pokazuje „bardzo gorąco”, a procent bliskości przekracza 90%, AirPods są w zasięgu ręki: sprawdź pod poduszkami, w kieszeniach, torbach i pod meblami."
+      }
+    ]
+  },
   "tips": [
     "Szukaj pokój po pokoju, zapamiętaj najwyższy procent w każdym i skup się na najlepszym.",
     "Trzymaj iPhone’a na różnych wysokościach: sygnał jest najsilniejszy, gdy między tobą a urządzeniem nic nie ma.",
@@ -66,20 +71,13 @@
       "answer": "Tak. Całkowicie rozładowana słuchawka nic nie nadaje i żadna aplikacja – także Znajdź – nie zobaczy jej na żywo. Jeśli bateria mogła się wyczerpać, szukaj wokół ostatniej znanej lokalizacji w aplikacji Znajdź i co jakiś czas skanuj ponownie."
     }
   ],
-  "cta_title": "Twoje AirPods prawdopodobnie są teraz w zasięgu",
-  "cta_text": "Zeskanuj je i idź za wskazówkami gorąco–zimno, aż je zobaczysz. Za darmo, bez konfiguracji.",
+  "cta": {
+    "title": "Twoje AirPods prawdopodobnie są teraz w zasięgu",
+    "text": "Zeskanuj je i idź za wskazówkami gorąco–zimno, aż je zobaczysz. Za darmo, bez konfiguracji."
+  },
   "related": [
-    {
-      "url": "/pl/poradniki/airpods-bez-aplikacji-znajdz/",
-      "title": "Jak znaleźć AirPods bez aplikacji Znajdź"
-    },
-    {
-      "url": "/pl/poradniki/zgubiona-jedna-sluchawka-airpods/",
-      "title": "Zgubiona jedna słuchawka AirPods"
-    },
-    {
-      "url": "/pl/poradniki/rozladowane-airpods-jak-znalezc/",
-      "title": "Rozładowane lub wyłączone AirPods"
-    }
+    "airpods-bez-aplikacji-znajdz",
+    "zgubiona-jedna-sluchawka-airpods",
+    "rozladowane-airpods-jak-znalezc"
   ]
 }

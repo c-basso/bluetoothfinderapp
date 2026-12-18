@@ -10,16 +10,12 @@
     "og_description": "Znajdź AirPods, słuchawki i każde włączone urządzenie Bluetooth iPhone’em. Skanuj i idź za wskazówkami gorąco–zimno – bez konfiguracji. Za darmo.",
     "og_image": "https://bluetoothfinderapp.com/site_preview.png",
     "og_image_alt": "Bluetooth Finder: skanowanie urządzeń Bluetooth w pobliżu i szukanie zgubionych AirPods i słuchawek",
-    "og_image_width": "1140",
-    "og_image_height": "599",
     "og_locale": "pl_PL",
     "twitter_url": "https://bluetoothfinderapp.com/pl/",
     "twitter_title": "Bluetooth Finder – znajdź zgubione słuchawki i urządzenia Bluetooth",
     "twitter_description": "Znajdź AirPods, słuchawki i każde włączone urządzenie Bluetooth iPhone’em. Wskazówki gorąco–zimno i siła sygnału, bez konfiguracji.",
     "twitter_image": "https://bluetoothfinderapp.com/site_preview.png",
     "twitter_image_alt": "Bluetooth Finder: skanowanie urządzeń Bluetooth w pobliżu i szukanie zgubionych AirPods i słuchawek",
-    "twitter_image_width": "1140",
-    "twitter_image_height": "599",
     "canonical": "https://bluetoothfinderapp.com/pl/",
     "og_type": "website",
     "twitter_card": "summary_large_image",
@@ -131,13 +127,9 @@
     ]
   },
   "guides": {
-    "lang": "pl",
-    "og_locale": "pl_PL",
-    "date_locale": "pl-PL",
-    "home_url": "/pl/",
-    "guides_url": "/pl/poradniki/",
-    "guides_path": "pl/poradniki",
-    "site_name": "Bluetooth Finder",
+    "title": "Poradniki: jak odnaleźć zgubione urządzenie",
+    "subtitle": "Poradniki krok po kroku na najczęstsze sytuacje: co działa, co nie i jak odzyskać swój sprzęt.",
+    "read_label": "Czytaj poradnik →",
     "nav_name": "Bluetooth Finder",
     "labels": {
       "home": "Strona główna",
@@ -153,75 +145,15 @@
       "cta_button": "Pobierz w App Store",
       "cta_aria": "Pobierz Bluetooth Finder w App Store"
     },
-    "footer": {
-      "copyright": "© {year} Bluetooth Finder. Wszelkie prawa zastrzeżone.",
-      "privacy_link": "Polityka prywatności",
-      "terms_link": "Warunki korzystania"
-    },
     "hub": {
+      "title": "Poradniki: jak znaleźć zgubione słuchawki, AirPods i smartwatch",
+      "description": "Poradniki krok po kroku: jak iPhone’em znaleźć zgubione AirPods, słuchawki douszne i nauszne, smartwatch lub głośnik – także sprzęt spoza aplikacji Znajdź.",
       "h1": "Poradniki: jak odnaleźć zgubione urządzenia",
-      "meta_title": "Poradniki: jak znaleźć zgubione słuchawki, AirPods i smartwatch",
-      "meta_description": "Poradniki krok po kroku: jak iPhone’em znaleźć zgubione AirPods, słuchawki douszne i nauszne, smartwatch lub głośnik – także sprzęt spoza aplikacji Znajdź.",
       "intro_label": "Co tu znajdziesz",
       "intro": "Praktyczne i uczciwe poradniki na każdą sytuację: AirPods z aplikacją Znajdź i bez niej, jedna zgubiona słuchawka, słuchawki Sony, JBL i Bose, smartwatche, głośniki i rozładowane baterie. Każdy poradnik wyjaśnia, co naprawdę działa, i pokazuje, jak namierzyć urządzenie aplikacją Bluetooth Finder na iPhonie.",
       "cta_title": "Jedna aplikacja do wszystkich poradników na tej stronie",
       "cta_text": "Bluetooth Finder skanuje sygnały Bluetooth w pobliżu i prowadzi cię do każdego włączonego urządzenia wskazówkami gorąco–zimno i procentem bliskości. Za darmo, 24,2 MB, iOS 17.1+."
-    },
-    "title": "Poradniki: jak odnaleźć zgubione urządzenie",
-    "subtitle": "Poradniki krok po kroku na najczęstsze sytuacje: co działa, co nie i jak odzyskać swój sprzęt.",
-    "read_label": "Czytaj poradnik →",
-    "items": [
-      {
-        "url": "/pl/poradniki/jak-znalezc-zgubione-airpods/",
-        "title": "Zgubione AirPods? Jak je znaleźć",
-        "teaser": "Wszystkie metody, które naprawdę działają: aplikacja Znajdź, odtwarzanie dźwięku i śledzenie sygnału Bluetooth, gdy Znajdź nie wystarcza."
-      },
-      {
-        "url": "/pl/poradniki/airpods-bez-aplikacji-znajdz/",
-        "title": "Jak znaleźć AirPods bez aplikacji Znajdź",
-        "teaser": "Bez iCloud, używane AirPods albo Znajdź nigdy niewłączone? Nadal namierzysz je po sygnale Bluetooth."
-      },
-      {
-        "url": "/pl/poradniki/zgubiona-jedna-sluchawka-airpods/",
-        "title": "Zgubiona jedna słuchawka AirPods",
-        "teaser": "Pojedyncza słuchawka jest malutka i cicha – ale wciąż nadaje Bluetooth. Tak ją namierzysz."
-      },
-      {
-        "url": "/pl/poradniki/rozladowane-airpods-jak-znalezc/",
-        "title": "Rozładowane lub wyłączone AirPods",
-        "teaser": "Bateria padła albo sprzęt jest wyłączony? Co wtedy naprawdę pomaga – i jak przygotować się na następny raz."
-      },
-      {
-        "url": "/pl/poradniki/zgubione-sluchawki-bluetooth/",
-        "title": "Zgubione słuchawki Bluetooth",
-        "teaser": "Sony, JBL, Bose czy Beats: większości słuchawek nie ma w aplikacji Znajdź. Namierzysz je po sile sygnału."
-      },
-      {
-        "url": "/pl/poradniki/zgubione-sluchawki-douszne/",
-        "title": "Zgubione słuchawki douszne",
-        "teaser": "Galaxy Buds, Xiaomi, JBL czy każda inna marka: jedna metoda znajdzie je wszystkie, o ile są włączone."
-      },
-      {
-        "url": "/pl/poradniki/zgubiony-smartwatch/",
-        "title": "Zgubiony smartwatch lub opaska",
-        "teaser": "Mi Band, Garmin, Fitbit czy Apple Watch: znajdź je w domu lub w torbie na siłownię po sygnale Bluetooth."
-      },
-      {
-        "url": "/pl/poradniki/zgubiony-glosnik-bluetooth/",
-        "title": "Zgubiony głośnik Bluetooth",
-        "teaser": "Czy da się namierzyć głośnik JBL? Tak, jeśli jest włączony. Idź za jego silnym sygnałem, aż go znajdziesz."
-      },
-      {
-        "url": "/pl/poradniki/skaner-bluetooth-iphone/",
-        "title": "Skaner Bluetooth na iPhone’a",
-        "teaser": "Zobacz wszystkie urządzenia Bluetooth wokół siebie z siłą sygnału, producentem i modelem – i sprawdź, co jest czym."
-      },
-      {
-        "url": "/pl/poradniki/zgubione-etui-airpods/",
-        "title": "Zgubione etui od AirPods",
-        "teaser": "Uczciwa odpowiedź o etui ładującym: kiedy da się je namierzyć, kiedy nie i co wtedy zrobić."
-      }
-    ]
+    }
   },
   "final_cta": {
     "title": "Twoje urządzenie wciąż jest blisko. Odzyskaj je.",
@@ -255,12 +187,30 @@
     "last_updated_label": "Ostatnia aktualizacja",
     "key_facts_title": "Bluetooth Finder w liczbach",
     "key_facts": [
-      { "value": "Za darmo", "label": "Pobieranie, opcjonalna subskrypcja premium" },
-      { "value": "24,2 MB", "label": "Rozmiar aplikacji – instalacja w kilka sekund" },
-      { "value": "iOS 17.1+", "label": "Działa na iPhonie" },
-      { "value": "10–30 m", "label": "Typowy zasięg Bluetooth w pomieszczeniach" },
-      { "value": "31 języków", "label": "Po polsku i w 30 innych językach" },
-      { "value": "0 konfiguracji", "label": "Bez konta, bez parowania, bez aplikacji Znajdź" }
+      {
+        "value": "Za darmo",
+        "label": "Pobieranie, opcjonalna subskrypcja premium"
+      },
+      {
+        "value": "24,2 MB",
+        "label": "Rozmiar aplikacji – instalacja w kilka sekund"
+      },
+      {
+        "value": "iOS 17.1+",
+        "label": "Działa na iPhonie"
+      },
+      {
+        "value": "10–30 m",
+        "label": "Typowy zasięg Bluetooth w pomieszczeniach"
+      },
+      {
+        "value": "31 języków",
+        "label": "Po polsku i w 30 innych językach"
+      },
+      {
+        "value": "0 konfiguracji",
+        "label": "Bez konta, bez parowania, bez aplikacji Znajdź"
+      }
     ],
     "comparison_title": "Bluetooth Finder vs aplikacja Znajdź od Apple vs zwykły skaner Bluetooth",
     "comparison_intro": "Trzy sposoby szukania zgubionego urządzenia – i kiedy którego użyć:",
@@ -422,8 +372,14 @@
           "height": 1385
         },
         "url": "https://bluetoothfinderapp.com/pl/",
-        "author": { "@type": "Person", "name": "Vladimir Ivakhnenko" },
-        "publisher": { "@type": "Person", "name": "Vladimir Ivakhnenko" },
+        "author": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko"
+        },
+        "publisher": {
+          "@type": "Person",
+          "name": "Vladimir Ivakhnenko"
+        },
         "keywords": "znajdź moje słuchawki, jak znaleźć słuchawki bezprzewodowe, zgubione słuchawki bluetooth, zgubione słuchawki douszne, zgubione airpods, airpods bez aplikacji znajdź, zgubiony smartwatch, zgubiony głośnik jbl, wyszukiwarka urządzeń bluetooth, skaner bluetooth iphone",
         "inLanguage": "pl",
         "datePublished": "2025-12-30",
@@ -435,8 +391,40 @@
         "@context": "https://schema.org",
         "@type": "HowTo",
         "name": "Jak znaleźć zgubione urządzenie Bluetooth w aplikacji Bluetooth Finder",
-        "description": "Krok po kroku: jak w aplikacji Bluetooth Finder na iPhonie namierzyć zgubione AirPods, słuchawki, smartwatch lub głośnik dzięki wskazówkom gorąco–zimno i sile sygnału w procentach."
+        "description": "Krok po kroku: jak w aplikacji Bluetooth Finder na iPhonie namierzyć zgubione AirPods, słuchawki, smartwatch lub głośnik dzięki wskazówkom gorąco–zimno i sile sygnału w procentach.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Pobierz aplikację",
+            "text": "Pobierz Bluetooth Finder za darmo z App Store. Aplikacja wymaga iOS 17.1 lub nowszego i zajmuje tylko 24,2 MB – przez Wi-Fi zainstaluje się w kilka sekund."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Zeskanuj urządzenia w pobliżu",
+            "text": "Otwórz aplikację i rozpocznij skanowanie. Wszystkie włączone urządzenia Bluetooth w zasięgu pojawią się na liście z siłą sygnału."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Wybierz zgubione urządzenie",
+            "text": "Rozpoznasz je po nazwie, producencie lub modelu. Nie masz pewności? Zwykle to najsilniejszy sygnał bez nazwy, który zmienia się, gdy przechodzisz z pokoju do pokoju."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Idź za wskazówkami gorąco–zimno",
+            "text": "Spokojnie przechodź przez pomieszczenie. Wskaźnik zmienia się z zimno przez ciepło na gorąco, gdy sygnał się wzmacnia, a procent bliskości rośnie, gdy się zbliżasz."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Znajdź i podnieś urządzenie",
+            "text": "Przy „bardzo gorąco” i ponad 90% urządzenie jest w zasięgu ręki. Sprawdź pod poduszkami, w kieszeniach kurtek, torbach i szufladach wokół siebie."
+          }
+        ]
       }
     }
+  },
+  "cta": {
+    "qr_title": "Jesteś przy komputerze?",
+    "qr_text": "Zeskanuj kod aparatem iPhone’a, aby otworzyć aplikację w App Store.",
+    "android_note": "Aplikacja jest dostępna tylko na iPhone’a – nie ma wersji na Androida."
   }
 }

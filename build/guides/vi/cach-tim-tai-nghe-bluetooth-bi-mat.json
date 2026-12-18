@@ -1,51 +1,56 @@
 {
   "priority": 5,
+  "ct": "g-phones",
   "en_slug": "find-lost-bluetooth-headphones",
-  "breadcrumb": "Tai nghe Bluetooth bị mất",
-  "meta_title": "Cách tìm tai nghe Bluetooth bị mất (Sony, JBL, Bose)",
-  "meta_description": "Cách tìm tai nghe Bluetooth bị mất bằng iPhone: lần theo tín hiệu Bluetooth của tai nghe Sony, JBL, Bose hay Beats – kể cả khi không có trong ứng dụng Tìm.",
+  "title": "Cách tìm tai nghe Bluetooth bị mất (Sony, JBL, Bose)",
+  "description": "Cách tìm tai nghe Bluetooth bị mất bằng iPhone: lần theo tín hiệu Bluetooth của tai nghe Sony, JBL, Bose hay Beats – kể cả khi không có trong ứng dụng Tìm.",
   "keywords": "cách tìm tai nghe bluetooth bị mất, tìm lại tai nghe bluetooth, tìm tai nghe bị mất, ứng dụng tìm tai nghe, tai nghe sony bị mất, tai nghe jbl bị mất, tai nghe chụp tai bị mất",
   "h1": "Cách tìm tai nghe Bluetooth bị mất",
+  "nav_label": "Tai nghe Bluetooth bị mất",
+  "card_title": "Cách tìm tai nghe Bluetooth bị mất",
+  "card_summary": "Sony, JBL, Bose hay Beats: phần lớn tai nghe không có trong ứng dụng Tìm. Hãy tìm qua cường độ tín hiệu.",
   "quick_answer": "Nếu tai nghe còn bật và trong phạm vi, bạn có thể tìm qua tín hiệu Bluetooth. Mọi tai nghe đang bật – Sony, JBL, Bose, Beats, Sennheiser – đều phát tín hiệu mạnh dần khi bạn lại gần. Quét xung quanh bằng Bluetooth Finder, chọn tai nghe trong danh sách và đi theo chỉ dẫn nóng–lạnh cho đến khi phần trăm khoảng cách gần vượt 90%.",
   "sections": [
     {
-      "title": "Vì sao phần lớn tai nghe không có trong ứng dụng Tìm",
+      "heading": "Vì sao phần lớn tai nghe không có trong ứng dụng Tìm",
       "paragraphs": [
         "Ứng dụng Tìm của Apple hỗ trợ AirPods, một số mẫu Beats và một ít phụ kiện được chứng nhận cho mạng Tìm. Tai nghe Sony, JBL, Bose hay Sennheiser thường không có ở đó, còn ứng dụng của nhà sản xuất cùng lắm chỉ cho biết nơi kết nối với điện thoại lần cuối.",
         "Vì vậy khi tìm „cách tìm tai nghe bluetooth bị mất”, bạn thường gặp những bài viết dừng lại ở ứng dụng Tìm. Nếu tai nghe của bạn không có trong đó, bạn cần một cách dùng được với mọi hãng: tín hiệu Bluetooth."
       ]
     },
     {
-      "title": "Tín hiệu dẫn bạn tới tai nghe như thế nào",
+      "heading": "Tín hiệu dẫn bạn tới tai nghe như thế nào",
       "paragraphs": [
         "Tai nghe Bluetooth đang bật phát tín hiệu đều đặn – nhất là khi không kết nối với điện thoại và đang tìm kết nối. Trong nhà, tín hiệu đi được 10–30 mét.",
         "Bluetooth Finder hiển thị tín hiệu này kèm tên, nhà sản xuất và kiểu máy, rồi chuyển cường độ thành phần trăm khoảng cách gần và các mức lạnh, ấm, nóng, rất nóng. Tai nghe chụp tai có ăng-ten lớn hơn tai nghe nhét tai nên thường phát hiện được từ xa hơn."
       ]
     }
   ],
-  "steps_title": "Cách tìm tai nghe bằng Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Ngắt kết nối tai nghe với điện thoại",
-      "description": "Trong Cài đặt > Bluetooth, ngắt kết nối tai nghe (đừng xóa). Tai nghe không kết nối phát tín hiệu dày hơn và dễ phát hiện hơn."
-    },
-    {
-      "title": "Mở Bluetooth Finder",
-      "description": "Tải ứng dụng trên App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên) và bắt đầu quét."
-    },
-    {
-      "title": "Tìm tai nghe trong danh sách",
-      "description": "Tìm tên mẫu (ví dụ WH-1000XM5, Tune 510BT, QC45) hoặc nhà sản xuất – Sony, JBL, Bose."
-    },
-    {
-      "title": "Đi theo chỉ dẫn nóng–lạnh",
-      "description": "Đi từ phòng này sang phòng khác. Chỗ nào chỉ báo chuyển từ lạnh sang nóng là bạn đang lại gần."
-    },
-    {
-      "title": "Tìm quanh khi hiện „rất nóng”",
-      "description": "Trên 90%, tai nghe ở ngay cạnh bạn – xem dưới gối, sau sofa, trong balo và tủ."
-    }
-  ],
+  "steps": {
+    "heading": "Cách tìm tai nghe bằng Bluetooth Finder",
+    "items": [
+      {
+        "name": "Ngắt kết nối tai nghe với điện thoại",
+        "text": "Trong Cài đặt > Bluetooth, ngắt kết nối tai nghe (đừng xóa). Tai nghe không kết nối phát tín hiệu dày hơn và dễ phát hiện hơn."
+      },
+      {
+        "name": "Mở Bluetooth Finder",
+        "text": "Tải ứng dụng trên App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên) và bắt đầu quét."
+      },
+      {
+        "name": "Tìm tai nghe trong danh sách",
+        "text": "Tìm tên mẫu (ví dụ WH-1000XM5, Tune 510BT, QC45) hoặc nhà sản xuất – Sony, JBL, Bose."
+      },
+      {
+        "name": "Đi theo chỉ dẫn nóng–lạnh",
+        "text": "Đi từ phòng này sang phòng khác. Chỗ nào chỉ báo chuyển từ lạnh sang nóng là bạn đang lại gần."
+      },
+      {
+        "name": "Tìm quanh khi hiện „rất nóng”",
+        "text": "Trên 90%, tai nghe ở ngay cạnh bạn – xem dưới gối, sau sofa, trong balo và tủ."
+      }
+    ]
+  },
   "tips": [
     "Nếu tai nghe tự tắt, hãy tìm nhanh – sau vài phút không kết nối nó có thể tắt.",
     "Xem ứng dụng của nhà sản xuất (ví dụ Sony Headphones Connect): đôi khi có hiển thị nơi kết nối cuối cùng.",
@@ -66,20 +71,13 @@
       "answer": "Tai nghe đã tắt không phát tín hiệu nên không thể tìm theo thời gian thực. Hãy xem nơi kết nối cuối cùng trong ứng dụng của nhà sản xuất và tìm kỹ ở đó."
     }
   ],
-  "cta_title": "Tìm tai nghe của bạn – mọi hãng",
-  "cta_text": "Quét xung quanh và đi theo tín hiệu tới tai nghe Sony, JBL, Bose hay Beats. Miễn phí, không cần cài đặt.",
+  "cta": {
+    "title": "Tìm tai nghe của bạn – mọi hãng",
+    "text": "Quét xung quanh và đi theo tín hiệu tới tai nghe Sony, JBL, Bose hay Beats. Miễn phí, không cần cài đặt."
+  },
   "related": [
-    {
-      "url": "/vi/huong-dan/tim-tai-nghe-khong-day-bi-mat/",
-      "title": "Tai nghe không dây bị mất"
-    },
-    {
-      "url": "/vi/huong-dan/tim-airpods-het-pin/",
-      "title": "AirPods hết pin hoặc đã tắt"
-    },
-    {
-      "url": "/vi/huong-dan/quet-bluetooth-iphone/",
-      "title": "Quét Bluetooth trên iPhone"
-    }
+    "tim-tai-nghe-khong-day-bi-mat",
+    "tim-airpods-het-pin",
+    "quet-bluetooth-iphone"
   ]
 }

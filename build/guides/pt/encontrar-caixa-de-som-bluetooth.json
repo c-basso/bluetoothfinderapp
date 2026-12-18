@@ -1,51 +1,56 @@
 {
   "priority": 8,
+  "ct": "g-speaker",
   "en_slug": "find-lost-bluetooth-speaker",
-  "breadcrumb": "Caixa de som Bluetooth perdida",
-  "meta_title": "Caixa de som JBL perdida: como encontrar pelo Bluetooth",
-  "meta_description": "Dá para localizar uma caixa de som JBL? Sim, se estiver ligada. Veja como achar uma caixa de som Bluetooth perdida com o iPhone pela força do sinal.",
+  "title": "Caixa de som JBL perdida: como encontrar pelo Bluetooth",
+  "description": "Dá para localizar uma caixa de som JBL? Sim, se estiver ligada. Veja como achar uma caixa de som Bluetooth perdida com o iPhone pela força do sinal.",
   "keywords": "caixa de som jbl perdida, como encontrar caixa de som bluetooth, caixa de som bluetooth perdida, localizar caixa de som jbl, caixa de som portátil perdida, jbl go perdida",
   "h1": "Caixa de som Bluetooth perdida – como encontrar",
+  "nav_label": "Caixa de som Bluetooth perdida",
+  "card_title": "Caixa de som Bluetooth perdida",
+  "card_summary": "Dá para localizar uma caixa de som JBL? Sim, se estiver ligada. Siga o sinal forte dela até encontrar.",
   "quick_answer": "Se a caixa de som estiver ligada, dá para localizar. Caixas JBL, Sony, Bose ou Anker têm transmissores Bluetooth fortes e costumam aparecer na lista de qualquer lugar da casa ou do quintal. Faça a varredura com o Localizar Bluetooth Perdido, escolha a caixa e siga a indicação quente e frio até a porcentagem de proximidade chegar ao máximo.",
   "sections": [
     {
-      "title": "Primeiro, tente o som",
+      "heading": "Primeiro, tente o som",
       "paragraphs": [
         "Se a caixa está no alcance e ainda pareada com o seu celular, conecte e coloque uma música – é o jeito mais rápido. Apps como JBL Portable ou Sony Music Center também ajudam, mas só com conexão ativa.",
         "Quando a caixa não conecta, está sem volume ou outra pessoa está conectada nela, você precisa de outro jeito: seguir o sinal Bluetooth dela."
       ]
     },
     {
-      "title": "Por que caixas de som são fáceis de detectar",
+      "heading": "Por que caixas de som são fáceis de detectar",
       "paragraphs": [
         "Caixas portáteis têm baterias maiores e antenas mais fortes que os fones, então o sinal vai mais longe – dentro de casa, muitas vezes atravessa várias paredes; no quintal, chega a dezenas de metros.",
         "Isso faz a caixa aparecer rápido na lista, mas a força do sinal muda de forma mais suave. Por isso, com caixas de som, o melhor é comparar a porcentagem de proximidade entre cômodos, e não passo a passo."
       ]
     }
   ],
-  "steps_title": "Como encontrar a caixa de som com o Localizar Bluetooth Perdido",
-  "steps": [
-    {
-      "title": "Baixe o Localizar Bluetooth Perdido",
-      "description": "Instale o app pela App Store (grátis, 24,2 MB, iOS 17.1+)."
-    },
-    {
-      "title": "Inicie a varredura",
-      "description": "Procure o nome do modelo (ex.: JBL Go 3, JBL Flip 6, JBL Charge 5, SRS-XB) ou o fabricante."
-    },
-    {
-      "title": "Compare os cômodos",
-      "description": "Pare em cada cômodo e anote a porcentagem de proximidade. Escolha o que tiver o valor mais alto."
-    },
-    {
-      "title": "Reduza a área com o quente e frio",
-      "description": "No melhor cômodo, ande devagar até o indicador mostrar “muito quente”."
-    },
-    {
-      "title": "Confira os esconderijos",
-      "description": "Caixas de som costumam parar em armários, embaixo da cama, no porta-malas, na bolsa de praia ou na edícula."
-    }
-  ],
+  "steps": {
+    "heading": "Como encontrar a caixa de som com o Localizar Bluetooth Perdido",
+    "items": [
+      {
+        "name": "Baixe o Localizar Bluetooth Perdido",
+        "text": "Instale o app pela App Store (grátis, 24,2 MB, iOS 17.1+)."
+      },
+      {
+        "name": "Inicie a varredura",
+        "text": "Procure o nome do modelo (ex.: JBL Go 3, JBL Flip 6, JBL Charge 5, SRS-XB) ou o fabricante."
+      },
+      {
+        "name": "Compare os cômodos",
+        "text": "Pare em cada cômodo e anote a porcentagem de proximidade. Escolha o que tiver o valor mais alto."
+      },
+      {
+        "name": "Reduza a área com o quente e frio",
+        "text": "No melhor cômodo, ande devagar até o indicador mostrar “muito quente”."
+      },
+      {
+        "name": "Confira os esconderijos",
+        "text": "Caixas de som costumam parar em armários, embaixo da cama, no porta-malas, na bolsa de praia ou na edícula."
+      }
+    ]
+  },
   "tips": [
     "Muitas caixas desligam sozinhas depois de alguns minutos paradas – procure rápido enquanto ela transmite.",
     "Ao ar livre o alcance é maior, então comece dando uma volta pelo terreno e veja onde a porcentagem sobe.",
@@ -66,20 +71,13 @@
       "answer": "Os apps dos fabricantes funcionam principalmente com conexão ativa e normalmente não mostram localização no mapa. O scanner Bluetooth funciona sem conexão."
     }
   ],
-  "cta_title": "A caixa continua lá – em silêncio",
-  "cta_text": "Faça a varredura e siga o sinal forte dela. Grátis, sem configurar.",
+  "cta": {
+    "title": "A caixa continua lá – em silêncio",
+    "text": "Faça a varredura e siga o sinal forte dela. Grátis, sem configurar."
+  },
   "related": [
-    {
-      "url": "/pt/guias/scanner-bluetooth-iphone/",
-      "title": "Scanner Bluetooth para iPhone"
-    },
-    {
-      "url": "/pt/guias/encontrar-fone-bluetooth-perdido/",
-      "title": "Fone de ouvido Bluetooth perdido"
-    },
-    {
-      "url": "/pt/guias/encontrar-smartwatch-perdido/",
-      "title": "Smartwatch ou Mi Band perdido"
-    }
+    "scanner-bluetooth-iphone",
+    "encontrar-fone-bluetooth-perdido",
+    "encontrar-smartwatch-perdido"
   ]
 }

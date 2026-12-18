@@ -1,51 +1,56 @@
 {
   "priority": 10,
+  "ct": "g-apcase",
   "en_slug": "find-lost-airpods-case",
-  "breadcrumb": "Zgubione etui od AirPods",
-  "meta_title": "Zgubione etui od AirPods – jak je znaleźć? Uczciwa odpowiedź",
-  "meta_description": "Zgubione etui od AirPods? Kiedy da się je namierzyć, kiedy nie i co wtedy zrobić – z aplikacją Znajdź i skanerem Bluetooth na iPhonie.",
+  "title": "Zgubione etui od AirPods – jak je znaleźć? Uczciwa odpowiedź",
+  "description": "Zgubione etui od AirPods? Kiedy da się je namierzyć, kiedy nie i co wtedy zrobić – z aplikacją Znajdź i skanerem Bluetooth na iPhonie.",
   "keywords": "zgubione etui airpods, jak znaleźć etui od airpods, zgubione etui od słuchawek, etui airpods zgubione w domu, znaleźć etui airpods pro, zgubione etui ładujące airpods",
   "h1": "Zgubione etui od AirPods – jak je znaleźć",
+  "nav_label": "Zgubione etui od AirPods",
+  "card_title": "Zgubione etui od AirPods",
+  "card_summary": "Uczciwa odpowiedź o etui ładującym: kiedy da się je namierzyć, kiedy nie i co wtedy zrobić.",
   "quick_answer": "To zależy od modelu i tego, co jest w środku. Etui AirPods Pro 2 i nowszych ma własny głośnik i można je namierzyć w aplikacji Znajdź. Zamknięte etui ze słuchawkami w środku zwykle nic nie nadaje, a puste standardowe etui nie ma aktywnego nadajnika. Jeśli wieczko jest otwarte lub słuchawki leżą obok, aplikacja Bluetooth Finder wykryje AirPods i doprowadzi cię do etui.",
   "sections": [
     {
-      "title": "Które etui da się namierzyć",
+      "heading": "Które etui da się namierzyć",
       "paragraphs": [
         "Etui ładujące AirPods Pro 2, AirPods 4 z ANC i nowszych modeli ma własny moduł sieci Znajdź i głośnik: w aplikacji Znajdź zobaczysz je osobno na mapie i odtworzysz dźwięk. To najlepsza droga, jeśli masz taki model.",
         "Starsze etui (AirPods 1–3, AirPods Pro pierwszej generacji) same nie nadają. Lokalizację da się ustalić tylko pośrednio – przez słuchawki, gdy są w środku i wieczko jest otwarte, albo przez ostatnią lokalizację, gdy etui ostatnio łączyło się z iPhone’em."
       ]
     },
     {
-      "title": "Kiedy pomaga skaner Bluetooth",
+      "heading": "Kiedy pomaga skaner Bluetooth",
       "paragraphs": [
         "AirPods w otwartym etui się budzą i nadają sygnał Bluetooth – wtedy Bluetooth Finder je wykryje, a ty dojdziesz do etui wskazówkami gorąco–zimno. To samo dotyczy sytuacji, gdy słuchawki wypadły z etui i leżą obok.",
         "Uczciwie: zamknięte etui ze słuchawkami w środku lub puste starsze etui są niewidoczne dla każdego skanera. Wtedy pomaga ostatnia lokalizacja z aplikacji Znajdź i systematyczne przeszukanie miejsca."
       ]
     }
   ],
-  "steps_title": "Jak szukać etui od AirPods z aplikacją Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Sprawdź aplikację Znajdź",
-      "description": "Znajdź → Urządzenia: przy AirPods Pro 2 i nowszych etui widnieje osobno – odtwórz dźwięk z etui."
-    },
-    {
-      "title": "Zainstaluj Bluetooth Finder",
-      "description": "Pobierz aplikację z App Store (za darmo, 24,2 MB, iOS 17.1+)."
-    },
-    {
-      "title": "Rozpocznij skanowanie",
-      "description": "Jeśli AirPods są w otwartym etui lub obok niego, pojawią się na liście z Apple jako producentem."
-    },
-    {
-      "title": "Idź za wskazówkami gorąco–zimno",
-      "description": "Wybierz AirPods i idź tam, gdzie wskaźnik zmienia się z zimno na gorąco."
-    },
-    {
-      "title": "Jeśli nic się nie pojawia, przeszukaj systematycznie",
-      "description": "Zacznij od ostatniej lokalizacji: torby, kieszenie kurtek, samochód, szczeliny kanapy – i co jakiś czas skanuj ponownie."
-    }
-  ],
+  "steps": {
+    "heading": "Jak szukać etui od AirPods z aplikacją Bluetooth Finder",
+    "items": [
+      {
+        "name": "Sprawdź aplikację Znajdź",
+        "text": "Znajdź → Urządzenia: przy AirPods Pro 2 i nowszych etui widnieje osobno – odtwórz dźwięk z etui."
+      },
+      {
+        "name": "Zainstaluj Bluetooth Finder",
+        "text": "Pobierz aplikację z App Store (za darmo, 24,2 MB, iOS 17.1+)."
+      },
+      {
+        "name": "Rozpocznij skanowanie",
+        "text": "Jeśli AirPods są w otwartym etui lub obok niego, pojawią się na liście z Apple jako producentem."
+      },
+      {
+        "name": "Idź za wskazówkami gorąco–zimno",
+        "text": "Wybierz AirPods i idź tam, gdzie wskaźnik zmienia się z zimno na gorąco."
+      },
+      {
+        "name": "Jeśli nic się nie pojawia, przeszukaj systematycznie",
+        "text": "Zacznij od ostatniej lokalizacji: torby, kieszenie kurtek, samochód, szczeliny kanapy – i co jakiś czas skanuj ponownie."
+      }
+    ]
+  },
   "tips": [
     "Etui często ginie razem z kurtką lub torbą – sprawdź wszystkie kieszenie, także wewnętrzne.",
     "Jeśli masz słuchawki, a zgubiłeś tylko etui, Apple oferuje odpłatną wymianę samego etui.",
@@ -66,20 +71,13 @@
       "answer": "Tak, Apple oferuje odpłatną wymianę zgubionego etui ładującego dla większości modeli AirPods."
     }
   ],
-  "cta_title": "Słuchawki obok etui? Znajdziesz je",
-  "cta_text": "Zeskanuj okolicę – jeśli AirPods nadają, doprowadzą cię do etui. Za darmo, bez konfiguracji.",
+  "cta": {
+    "title": "Słuchawki obok etui? Znajdziesz je",
+    "text": "Zeskanuj okolicę – jeśli AirPods nadają, doprowadzą cię do etui. Za darmo, bez konfiguracji."
+  },
   "related": [
-    {
-      "url": "/pl/poradniki/jak-znalezc-zgubione-airpods/",
-      "title": "Zgubione AirPods? Jak je znaleźć"
-    },
-    {
-      "url": "/pl/poradniki/rozladowane-airpods-jak-znalezc/",
-      "title": "Rozładowane lub wyłączone AirPods"
-    },
-    {
-      "url": "/pl/poradniki/zgubiona-jedna-sluchawka-airpods/",
-      "title": "Zgubiona jedna słuchawka AirPods"
-    }
+    "jak-znalezc-zgubione-airpods",
+    "rozladowane-airpods-jak-znalezc",
+    "zgubiona-jedna-sluchawka-airpods"
   ]
 }

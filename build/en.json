@@ -10,16 +10,12 @@
     "og_description": "Find lost AirPods, earbuds, headphones and any Bluetooth device with your iPhone. Hot–cold proximity guidance and signal scanning, no setup needed.",
     "og_image": "https://bluetoothfinderapp.com/site_preview.png",
     "og_image_alt": "Find Bluetooth Device app – scan, track and find lost AirPods and Bluetooth devices",
-    "og_image_width": "1140",
-    "og_image_height": "599",
     "og_locale": "en_US",
     "twitter_url": "https://bluetoothfinderapp.com/",
     "twitter_title": "Bluetooth Finder App – AirPods, Earbud & Headphone Finder",
     "twitter_description": "Find lost AirPods, earbuds, headphones and any powered-on Bluetooth device with your iPhone. Hot–cold proximity guidance and signal strength scanning, no setup required.",
     "twitter_image": "https://bluetoothfinderapp.com/site_preview.png",
     "twitter_image_alt": "Find Bluetooth Device app – scan, track and find lost AirPods and Bluetooth devices",
-    "twitter_image_width": "1140",
-    "twitter_image_height": "599",
     "canonical": "https://bluetoothfinderapp.com/",
     "og_type": "website",
     "twitter_card": "summary_large_image",
@@ -131,13 +127,9 @@
     ]
   },
   "guides": {
-    "lang": "en",
-    "og_locale": "en_US",
-    "date_locale": "en-US",
-    "home_url": "/",
-    "guides_url": "/guides/",
-    "guides_path": "guides",
-    "site_name": "Bluetooth Finder",
+    "title": "Guides: Find Your Exact Device",
+    "subtitle": "Step-by-step guides for the most common lost-device situations — what works, what doesn't, and how to get your gear back.",
+    "read_label": "Read the guide →",
     "nav_name": "Bluetooth Finder",
     "labels": {
       "home": "Home",
@@ -153,75 +145,15 @@
       "cta_button": "Download on App Store",
       "cta_aria": "Download Find Bluetooth Device from the App Store"
     },
-    "footer": {
-      "copyright": "© {year} Bluetooth Finder. All rights reserved.",
-      "privacy_link": "Privacy Policy",
-      "terms_link": "Terms of Service"
-    },
     "hub": {
+      "title": "Lost Bluetooth Device Guides – AirPods, Earbuds, Headphones",
+      "description": "Step-by-step guides for finding lost AirPods, earbuds, headphones, smartwatches and speakers with your iPhone — including devices that aren't in Find My.",
       "h1": "Lost Device Guides",
-      "meta_title": "Lost Bluetooth Device Guides – AirPods, Earbuds, Headphones",
-      "meta_description": "Step-by-step guides for finding lost AirPods, earbuds, headphones, smartwatches and speakers with your iPhone — including devices that aren't in Find My.",
       "intro_label": "What's here",
       "intro": "Practical, honest guides for every lost-device situation: AirPods with or without Find My, a single missing earbud, non-Apple headphones and earbuds, smartwatches, speakers, and dead batteries. Each guide explains what actually works and walks you through finding the device with the Find Bluetooth Device app on iPhone.",
       "cta_title": "One app for every guide on this page",
       "cta_text": "Find Bluetooth Device scans nearby Bluetooth signals and guides you to any powered-on device with hot–cold feedback and a proximity percentage. Free, 24.2 MB, iOS 17.1+."
-    },
-    "title": "Guides: Find Your Exact Device",
-    "subtitle": "Step-by-step guides for the most common lost-device situations — what works, what doesn't, and how to get your gear back.",
-    "read_label": "Read the guide →",
-    "items": [
-      {
-        "url": "/guides/how-to-find-lost-airpods/",
-        "title": "How to Find Lost AirPods",
-        "teaser": "Every method that works: Find My, sound alerts, and Bluetooth signal tracking when Find My comes up short."
-      },
-      {
-        "url": "/guides/find-airpods-without-find-my/",
-        "title": "Find AirPods Without Find My",
-        "teaser": "No iCloud, secondhand AirPods, or Find My never set up? You can still track them by their Bluetooth signal."
-      },
-      {
-        "url": "/guides/find-one-lost-airpod/",
-        "title": "Find One Lost AirPod",
-        "teaser": "A single earbud is tiny and silent — but it still broadcasts Bluetooth. Here's how to hunt it down."
-      },
-      {
-        "url": "/guides/find-dead-airpods/",
-        "title": "How to Find Dead AirPods",
-        "teaser": "What actually works when the battery is gone, and how to be ready before it happens again."
-      },
-      {
-        "url": "/guides/find-lost-bluetooth-headphones/",
-        "title": "Find Lost Bluetooth Headphones",
-        "teaser": "Beats, Sony, Bose or JBL — most headphones aren't in Find My. Track them by signal strength instead."
-      },
-      {
-        "url": "/guides/find-lost-earbuds/",
-        "title": "Find Lost Earbuds (Any Brand)",
-        "teaser": "Galaxy Buds, Jabra, Anker and every other brand: one method finds them all while they're powered on."
-      },
-      {
-        "url": "/guides/find-lost-smartwatch/",
-        "title": "Find a Lost Smartwatch or Fitness Tracker",
-        "teaser": "Fitbit, Garmin, Amazfit or Apple Watch — locate it in your home or gym bag by its Bluetooth signal."
-      },
-      {
-        "url": "/guides/find-lost-bluetooth-speaker/",
-        "title": "Find a Lost Bluetooth Speaker",
-        "teaser": "Can you track a JBL speaker? Yes — while it's on. Follow its strong Bluetooth signal straight to it."
-      },
-      {
-        "url": "/guides/bluetooth-scanner-iphone/",
-        "title": "Bluetooth Scanner for iPhone",
-        "teaser": "See every Bluetooth device around you with signal strength, manufacturer and model — and what each one is."
-      },
-      {
-        "url": "/guides/find-lost-airpods-case/",
-        "title": "Find a Lost AirPods Case",
-        "teaser": "The honest answer about tracking a case — when it's findable, when it isn't, and what to do either way."
-      }
-    ]
+    }
   },
   "final_cta": {
     "title": "Your Device Is Still Nearby. Go Get It.",
@@ -459,8 +391,58 @@
         "@context": "https://schema.org",
         "@type": "HowTo",
         "name": "How to Find a Lost Bluetooth Device with Find Bluetooth Device",
-        "description": "Step-by-step: use the Find Bluetooth Device app on iPhone to locate lost AirPods, earbuds, headphones, smartwatches and speakers by following hot–cold proximity guidance and a signal strength percentage."
+        "description": "Step-by-step: use the Find Bluetooth Device app on iPhone to locate lost AirPods, earbuds, headphones, smartwatches and speakers by following hot–cold proximity guidance and a signal strength percentage.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Download the app",
+            "text": "Get Find Bluetooth Device free from the App Store. It needs iOS 17.1 or later and takes 24.2 MB — a few seconds on Wi-Fi."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Scan for nearby devices",
+            "text": "Open the app and start a scan. Every powered-on Bluetooth device in range appears in a list with its signal strength."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Pick the device you lost",
+            "text": "Identify your device by its name, manufacturer or model. Not sure which one it is? The strongest unnamed signal that follows you between rooms is usually it."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Follow hot–cold guidance",
+            "text": "Walk slowly around the area. The app shifts from Cold to Warm to Hot as the signal strengthens, and the proximity percentage climbs as you close in."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Pinpoint and grab it",
+            "text": "At Very Hot and 90%+, your device is within arm's reach. Check cushions, pockets, bags and drawers right around you."
+          }
+        ]
       }
     }
+  },
+  "cta": {
+    "qr_title": "On your computer?",
+    "qr_text": "Scan with your iPhone camera to open the app in the App Store.",
+    "android_note": "This app is for iPhone only — there is no Android version."
+  },
+  "llms": {
+    "entity": [
+      "Product type: iOS app to find lost or nearby Bluetooth devices (AirPods, earbuds, headphones, smartwatches, fitness trackers, speakers)",
+      "Features: real-time Bluetooth scan, hot & cold guidance, proximity percentage, device name, manufacturer and model",
+      "Works without the Find My network, an iCloud account or any prior setup",
+      "Developer: Vladimir Ivakhnenko",
+      "Category: Productivity",
+      "Platform: iPhone (Requires iOS 17.1 or later)",
+      "How it works: install from the App Store and allow Bluetooth, scan and pick the device, then follow the hot & cold cues and the proximity percentage until you are next to it"
+    ],
+    "numbers": [
+      "App size: 24.2 MB",
+      "Age rating: 4+",
+      "Software version: 1.4.2",
+      "Price: 0 USD",
+      "Website languages: 16"
+    ]
   }
 }

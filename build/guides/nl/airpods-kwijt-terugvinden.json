@@ -1,51 +1,56 @@
 {
   "priority": 1,
+  "ct": "g-aplost",
   "en_slug": "how-to-find-lost-airpods",
-  "breadcrumb": "AirPods kwijt",
-  "meta_title": "AirPods kwijt? Zo vind je ze terug (met én zonder Zoek mijn)",
-  "meta_description": "AirPods kwijt? Bekijk de locatie in Zoek mijn en volg daarna het live bluetooth-signaal tot je ze kunt pakken – ook helemaal zonder Zoek mijn.",
+  "title": "AirPods kwijt? Zo vind je ze terug (met én zonder Zoek mijn)",
+  "description": "AirPods kwijt? Bekijk de locatie in Zoek mijn en volg daarna het live bluetooth-signaal tot je ze kunt pakken – ook helemaal zonder Zoek mijn.",
   "keywords": "airpods kwijt, airpods terugvinden, airpods zoeken, airpods opsporen, verloren airpods vinden, airpods kwijt in huis, airpods vinden met iphone",
   "h1": "AirPods kwijt? Zo vind je ze snel terug",
+  "nav_label": "AirPods kwijt",
+  "card_title": "AirPods kwijt? Zo vind je ze terug",
+  "card_summary": "Alle methodes die echt werken: Zoek mijn, geluid afspelen en het bluetooth-signaal volgen als Zoek mijn niet genoeg is.",
   "quick_answer": "Stond Zoek mijn aan, open dan eerst de Zoek mijn-app: die toont je AirPods op een kaart en kan een geluid afspelen, zolang ze buiten de case zijn en batterij hebben. Is Zoek mijn niet beschikbaar, toont het alleen een oude locatie of is het geluid te zacht, gebruik dan een bluetooth finder-app: ingeschakelde AirPods zenden een bluetooth-signaal uit, en als je de sterkte daarvan volgt, kom je precies bij ze uit.",
   "sections": [
     {
-      "title": "Begin met Zoek mijn – en ken de grenzen",
+      "heading": "Begin met Zoek mijn – en ken de grenzen",
       "paragraphs": [
         "Voor AirPods die aan je iPhone gekoppeld zijn, is Zoek mijn van Apple de eerste stap: Zoek mijn → Apparaten → je AirPods, bekijk de kaart en tik op Speel geluid af als ze in de buurt zijn. AirPods Pro 2 en nieuwer bieden zelfs Nauwkeurig zoeken met een richtingspijl.",
         "In drie veelvoorkomende situaties helpt Zoek mijn je niet verder. De locatie op de kaart is meestal alleen op gebouwniveau nauwkeurig – onder welk bankkussen, dat vertelt hij niet. Het geluid is zacht en werkt niet als de AirPods in de case liggen. En zijn de AirPods nooit in Zoek mijn gezet, horen ze bij een ander Apple Account (tweedehands gekocht) of staan ze op Offline, dan kan de app niets."
       ]
     },
     {
-      "title": "Waarom het bluetooth-signaal vindt wat Zoek mijn mist",
+      "heading": "Waarom het bluetooth-signaal vindt wat Zoek mijn mist",
       "paragraphs": [
         "Zolang AirPods buiten de case zijn en batterij hebben, zendt elk oortje bluetooth low energy-signalen uit. Binnenshuis reiken die zo’n 10–30 meter, en de sterkte neemt duidelijk toe naarmate je dichterbij komt.",
         "Een bluetooth finder-app leest dat signaal rechtstreeks – zonder Apple Account, zonder instellen en zonder Zoek mijn-netwerk. Daarom is het hét hulpmiddel voor de laatste 30 meter: Zoek mijn brengt je naar de goede kamer, het signaal naar het goede kussen."
       ]
     }
   ],
-  "steps_title": "Zo vind je je AirPods met Bluetooth Apparaat Zoeker",
-  "steps": [
-    {
-      "title": "Download en open de app",
-      "description": "Installeer Bluetooth Apparaat Zoeker uit de App Store (gratis, 24,2 MB, iOS 17.1+) en geef toegang tot bluetooth als de app daarom vraagt."
-    },
-    {
-      "title": "Scan apparaten in de buurt",
-      "description": "Start een scan. Alle ingeschakelde bluetooth-apparaten binnen bereik verschijnen met hun live signaalsterkte in een lijst – zoek je AirPods op naam."
-    },
-    {
-      "title": "Kies je AirPods",
-      "description": "Tik op je AirPods in de lijst. Staat er geen naam bij, kijk dan in de apparaatgegevens of Apple als fabrikant wordt getoond."
-    },
-    {
-      "title": "Loop rustig door de ruimte",
-      "description": "Loop door de kamers waar je ze het laatst had. De indicator gaat van Koud via Warm naar Heet naarmate het signaal sterker wordt."
-    },
-    {
-      "title": "Pak ze bij Extra heet",
-      "description": "Toont de app Extra heet en ligt het nabijheidspercentage boven de 90 %, dan liggen je AirPods binnen handbereik: kijk onder kussens, in zakken, tassen en onder meubels."
-    }
-  ],
+  "steps": {
+    "heading": "Zo vind je je AirPods met Bluetooth Apparaat Zoeker",
+    "items": [
+      {
+        "name": "Download en open de app",
+        "text": "Installeer Bluetooth Apparaat Zoeker uit de App Store (gratis, 24,2 MB, iOS 17.1+) en geef toegang tot bluetooth als de app daarom vraagt."
+      },
+      {
+        "name": "Scan apparaten in de buurt",
+        "text": "Start een scan. Alle ingeschakelde bluetooth-apparaten binnen bereik verschijnen met hun live signaalsterkte in een lijst – zoek je AirPods op naam."
+      },
+      {
+        "name": "Kies je AirPods",
+        "text": "Tik op je AirPods in de lijst. Staat er geen naam bij, kijk dan in de apparaatgegevens of Apple als fabrikant wordt getoond."
+      },
+      {
+        "name": "Loop rustig door de ruimte",
+        "text": "Loop door de kamers waar je ze het laatst had. De indicator gaat van Koud via Warm naar Heet naarmate het signaal sterker wordt."
+      },
+      {
+        "name": "Pak ze bij Extra heet",
+        "text": "Toont de app Extra heet en ligt het nabijheidspercentage boven de 90 %, dan liggen je AirPods binnen handbereik: kijk onder kussens, in zakken, tassen en onder meubels."
+      }
+    ]
+  },
   "tips": [
     "Zoek kamer voor kamer, onthoud het hoogste percentage per kamer en concentreer je op de beste.",
     "Houd je iPhone op verschillende hoogtes: het signaal is het sterkst als er niets tussen jou en het apparaat zit.",
@@ -66,20 +71,13 @@
       "answer": "Ja. Een helemaal lege AirPod zendt niets meer uit, en geen enkele app – ook Zoek mijn niet – kan hem live zien. Kan de batterij leeg zijn, zoek dan rond de laatst bekende locatie in Zoek mijn en scan tussendoor opnieuw."
     }
   ],
-  "cta_title": "Je AirPods liggen waarschijnlijk nu binnen bereik",
-  "cta_text": "Scan ze en volg de warm-koudindicator tot je ze voor je ziet. Gratis, zonder instellen.",
+  "cta": {
+    "title": "Je AirPods liggen waarschijnlijk nu binnen bereik",
+    "text": "Scan ze en volg de warm-koudindicator tot je ze voor je ziet. Gratis, zonder instellen."
+  },
   "related": [
-    {
-      "url": "/nl/gidsen/airpods-vinden-zonder-zoek-mijn/",
-      "title": "AirPods vinden zonder Zoek mijn"
-    },
-    {
-      "url": "/nl/gidsen/een-airpod-kwijt/",
-      "title": "Eén AirPod kwijt"
-    },
-    {
-      "url": "/nl/gidsen/lege-airpods-vinden/",
-      "title": "Lege of uitgeschakelde AirPods vinden"
-    }
+    "airpods-vinden-zonder-zoek-mijn",
+    "een-airpod-kwijt",
+    "lege-airpods-vinden"
   ]
 }

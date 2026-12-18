@@ -1,51 +1,56 @@
 {
   "priority": 5,
+  "ct": "g-phones",
   "en_slug": "find-lost-bluetooth-headphones",
-  "breadcrumb": "Zgubione słuchawki Bluetooth",
-  "meta_title": "Jak znaleźć słuchawki JBL, Sony lub Bose? Także wyłączone",
-  "meta_description": "Słuchawek JBL, Sony czy Bose nie ma w aplikacji Znajdź. Włączone namierzysz iPhone’em po sygnale Bluetooth. Wyłączone? Podpowiadamy, gdzie szukać najpierw.",
+  "title": "Jak znaleźć słuchawki JBL, Sony lub Bose? Także wyłączone",
+  "description": "Słuchawek JBL, Sony czy Bose nie ma w aplikacji Znajdź. Włączone namierzysz iPhone’em po sygnale Bluetooth. Wyłączone? Podpowiadamy, gdzie szukać najpierw.",
   "keywords": "jak znaleźć słuchawki bezprzewodowe, znajdź moje słuchawki, zgubione słuchawki bluetooth, zgubione słuchawki bezprzewodowe, jak znaleźć zgubione słuchawki, zgubione słuchawki sony, zgubione słuchawki jbl, zgubione słuchawki nauszne",
   "h1": "Jak znaleźć zgubione słuchawki bezprzewodowe",
+  "nav_label": "Zgubione słuchawki Bluetooth",
+  "card_title": "Zgubione słuchawki Bluetooth",
+  "card_summary": "Sony, JBL, Bose czy Beats: większości słuchawek nie ma w aplikacji Znajdź. Namierzysz je po sile sygnału.",
   "quick_answer": "Jeśli słuchawki są włączone i w zasięgu, znajdziesz je po sygnale Bluetooth. Każde włączone słuchawki bezprzewodowe – Sony, JBL, Bose, Beats, Sennheiser – nadają sygnał, który rośnie, gdy się zbliżasz. Zeskanuj okolicę aplikacją Bluetooth Finder, wybierz słuchawki z listy i idź za wskazówkami gorąco–zimno, aż procent bliskości przekroczy 90%.",
   "sections": [
     {
-      "title": "Dlaczego większości słuchawek nie ma w aplikacji Znajdź",
+      "heading": "Dlaczego większości słuchawek nie ma w aplikacji Znajdź",
       "paragraphs": [
         "Aplikacja Znajdź od Apple obsługuje AirPods, część słuchawek Beats i nieliczne akcesoria z certyfikatem sieci Znajdź. Słuchawki Sony, JBL, Bose czy Sennheiser zwykle w niej nie występują, a aplikacje producentów pokazują co najwyżej miejsce ostatniego połączenia z telefonem.",
         "Dlatego wpisując „znajdź moje słuchawki”, zwykle trafiasz na porady, które kończą się na aplikacji Znajdź. Jeśli twoich słuchawek tam nie ma, potrzebujesz metody, która działa z każdą marką – sygnału Bluetooth."
       ]
     },
     {
-      "title": "Jak sygnał prowadzi cię do słuchawek",
+      "heading": "Jak sygnał prowadzi cię do słuchawek",
       "paragraphs": [
         "Włączone słuchawki bezprzewodowe regularnie nadają sygnał Bluetooth – zwłaszcza gdy nie są połączone z telefonem i szukają połączenia. W pomieszczeniach sięga on 10–30 metrów.",
         "Bluetooth Finder pokazuje ten sygnał z nazwą, producentem i modelem, a potem przelicza jego siłę na procent bliskości i poziomy zimno, ciepło, gorąco, bardzo gorąco. Słuchawki nauszne mają większe anteny niż douszne, więc zwykle wykryjesz je z dalszej odległości."
       ]
     }
   ],
-  "steps_title": "Jak znaleźć słuchawki w aplikacji Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Odłącz słuchawki od telefonu",
-      "description": "W Ustawienia → Bluetooth rozłącz słuchawki (nie usuwaj ich). Niepołączone słuchawki częściej nadają i łatwiej je wykryć."
-    },
-    {
-      "title": "Otwórz Bluetooth Finder",
-      "description": "Pobierz aplikację z App Store (za darmo, 24,2 MB, iOS 17.1+) i rozpocznij skanowanie."
-    },
-    {
-      "title": "Znajdź słuchawki na liście",
-      "description": "Szukaj nazwy modelu (np. WH-1000XM5, Tune 510BT, QC45) lub producenta – Sony, JBL, Bose."
-    },
-    {
-      "title": "Idź za wskazówkami gorąco–zimno",
-      "description": "Przechodź z pokoju do pokoju. Tam, gdzie wskaźnik zmienia się z zimno na gorąco, jesteś bliżej."
-    },
-    {
-      "title": "Przeszukaj miejsce przy „bardzo gorąco”",
-      "description": "Powyżej 90% słuchawki są tuż obok – sprawdź pod poduszkami, za kanapą, w plecaku i szafie."
-    }
-  ],
+  "steps": {
+    "heading": "Jak znaleźć słuchawki w aplikacji Bluetooth Finder",
+    "items": [
+      {
+        "name": "Odłącz słuchawki od telefonu",
+        "text": "W Ustawienia → Bluetooth rozłącz słuchawki (nie usuwaj ich). Niepołączone słuchawki częściej nadają i łatwiej je wykryć."
+      },
+      {
+        "name": "Otwórz Bluetooth Finder",
+        "text": "Pobierz aplikację z App Store (za darmo, 24,2 MB, iOS 17.1+) i rozpocznij skanowanie."
+      },
+      {
+        "name": "Znajdź słuchawki na liście",
+        "text": "Szukaj nazwy modelu (np. WH-1000XM5, Tune 510BT, QC45) lub producenta – Sony, JBL, Bose."
+      },
+      {
+        "name": "Idź za wskazówkami gorąco–zimno",
+        "text": "Przechodź z pokoju do pokoju. Tam, gdzie wskaźnik zmienia się z zimno na gorąco, jesteś bliżej."
+      },
+      {
+        "name": "Przeszukaj miejsce przy „bardzo gorąco”",
+        "text": "Powyżej 90% słuchawki są tuż obok – sprawdź pod poduszkami, za kanapą, w plecaku i szafie."
+      }
+    ]
+  },
   "tips": [
     "Jeśli słuchawki mają funkcję automatycznego wyłączania, szukaj szybko – po kilkunastu minutach bez połączenia mogą się wyłączyć.",
     "Sprawdź aplikację producenta (np. Sony Headphones Connect): czasem pokazuje miejsce ostatniego połączenia.",
@@ -66,20 +71,13 @@
       "answer": "Wyłączone słuchawki nie nadają, więc nie da się ich namierzyć na żywo. Sprawdź ostatnie miejsce połączenia w aplikacji producenta i przeszukaj je systematycznie."
     }
   ],
-  "cta_title": "Znajdź swoje słuchawki – każdej marki",
-  "cta_text": "Zeskanuj okolicę i idź za sygnałem do słuchawek Sony, JBL, Bose czy Beats. Za darmo, bez konfiguracji.",
+  "cta": {
+    "title": "Znajdź swoje słuchawki – każdej marki",
+    "text": "Zeskanuj okolicę i idź za sygnałem do słuchawek Sony, JBL, Bose czy Beats. Za darmo, bez konfiguracji."
+  },
   "related": [
-    {
-      "url": "/pl/poradniki/zgubione-sluchawki-douszne/",
-      "title": "Zgubione słuchawki douszne"
-    },
-    {
-      "url": "/pl/poradniki/rozladowane-airpods-jak-znalezc/",
-      "title": "Rozładowane lub wyłączone słuchawki"
-    },
-    {
-      "url": "/pl/poradniki/skaner-bluetooth-iphone/",
-      "title": "Skaner Bluetooth na iPhone’a"
-    }
+    "zgubione-sluchawki-douszne",
+    "rozladowane-airpods-jak-znalezc",
+    "skaner-bluetooth-iphone"
   ]
 }

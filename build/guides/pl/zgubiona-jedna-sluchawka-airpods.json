@@ -1,51 +1,56 @@
 {
   "priority": 3,
+  "ct": "g-ap1",
   "en_slug": "find-one-lost-airpod",
-  "breadcrumb": "Jedna słuchawka AirPods",
-  "meta_title": "Zgubiona jedna słuchawka AirPods – jak ją znaleźć",
-  "meta_description": "Zgubiłeś jedną słuchawkę AirPods? Każda nadaje własny sygnał Bluetooth. Tak namierzysz lewą lub prawą słuchawkę iPhone’em – krok po kroku.",
+  "title": "Zgubiona jedna słuchawka AirPods – jak ją znaleźć",
+  "description": "Zgubiłeś jedną słuchawkę AirPods? Każda nadaje własny sygnał Bluetooth. Tak namierzysz lewą lub prawą słuchawkę iPhone’em – krok po kroku.",
   "keywords": "zgubiona jedna słuchawka airpods, jak znaleźć jedną słuchawkę airpods, zgubiona lewa słuchawka airpods, zgubiona prawa słuchawka airpods, jedna słuchawka airpods zgubiona w domu",
   "h1": "Zgubiona jedna słuchawka AirPods – jak ją znaleźć",
+  "nav_label": "Jedna słuchawka AirPods",
+  "card_title": "Zgubiona jedna słuchawka AirPods",
+  "card_summary": "Pojedyncza słuchawka jest malutka i cicha – ale wciąż nadaje Bluetooth. Tak ją namierzysz.",
   "quick_answer": "Każda słuchawka AirPods nadaje własny sygnał Bluetooth, dopóki jest poza etui i ma baterię. Włóż drugą słuchawkę do etui i zamknij wieczko, żeby nie zagłuszała sygnału, a potem zeskanuj okolicę aplikacją Bluetooth Finder i idź za wskazówkami gorąco–zimno – procent bliskości gwałtownie rośnie, gdy jesteś tuż przy zgubionej słuchawce.",
   "sections": [
     {
-      "title": "Co potrafi aplikacja Znajdź przy jednej słuchawce",
+      "heading": "Co potrafi aplikacja Znajdź przy jednej słuchawce",
       "paragraphs": [
         "W aplikacji Znajdź możesz odtworzyć dźwięk osobno na lewej lub prawej słuchawce – to dobry pierwszy krok, jeśli AirPods są powiązane z twoim kontem Apple i słuchawka ma baterię.",
         "Dźwięk jest jednak cichy, a pojedyncza słuchawka łatwo chowa się w szczelinie kanapy, w kieszeni kurtki albo w pościeli, gdzie go nie usłyszysz. Mapa pokaże najwyżej budynek. Tu sprawdza się sygnał Bluetooth, który słuchawka nadaje niezależnie od tego, czy coś słychać."
       ]
     },
     {
-      "title": "Dlaczego druga słuchawka powinna być w etui",
+      "heading": "Dlaczego druga słuchawka powinna być w etui",
       "paragraphs": [
         "Obie słuchawki nadają pod tą samą nazwą. Jeśli druga leży obok ciebie, aplikacja może pokazywać jej silny sygnał zamiast tego, którego szukasz.",
         "Włóż słuchawkę, którą masz, do etui i zamknij wieczko – zamknięte AirPods przestają nadawać. Wtedy na liście zostaje tylko zgubiona słuchawka i każda zmiana procentu dotyczy właśnie jej."
       ]
     }
   ],
-  "steps_title": "Jak znaleźć jedną słuchawkę AirPods w aplikacji Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Schowaj drugą słuchawkę do etui",
-      "description": "Włóż słuchawkę, którą masz, do etui i zamknij wieczko, żeby na liście został tylko sygnał zgubionej."
-    },
-    {
-      "title": "Otwórz Bluetooth Finder",
-      "description": "Pobierz aplikację z App Store (za darmo, 24,2 MB, iOS 17.1+) i rozpocznij skanowanie w miejscu, gdzie ostatnio miałeś słuchawkę."
-    },
-    {
-      "title": "Wybierz AirPods z listy",
-      "description": "Zgubiona słuchawka pojawi się pod nazwą twoich AirPods lub z Apple jako producentem."
-    },
-    {
-      "title": "Zawężaj obszar krok po kroku",
-      "description": "Przechodź powoli, zatrzymując się co kilka kroków. Idź tam, gdzie wskaźnik zmienia się z ciepło na gorąco."
-    },
-    {
-      "title": "Szukaj nisko przy „bardzo gorąco”",
-      "description": "Powyżej 90% słuchawka jest w zasięgu ręki – sprawdź szczeliny kanapy, podłogę pod łóżkiem, kieszenie i kaptur kurtki."
-    }
-  ],
+  "steps": {
+    "heading": "Jak znaleźć jedną słuchawkę AirPods w aplikacji Bluetooth Finder",
+    "items": [
+      {
+        "name": "Schowaj drugą słuchawkę do etui",
+        "text": "Włóż słuchawkę, którą masz, do etui i zamknij wieczko, żeby na liście został tylko sygnał zgubionej."
+      },
+      {
+        "name": "Otwórz Bluetooth Finder",
+        "text": "Pobierz aplikację z App Store (za darmo, 24,2 MB, iOS 17.1+) i rozpocznij skanowanie w miejscu, gdzie ostatnio miałeś słuchawkę."
+      },
+      {
+        "name": "Wybierz AirPods z listy",
+        "text": "Zgubiona słuchawka pojawi się pod nazwą twoich AirPods lub z Apple jako producentem."
+      },
+      {
+        "name": "Zawężaj obszar krok po kroku",
+        "text": "Przechodź powoli, zatrzymując się co kilka kroków. Idź tam, gdzie wskaźnik zmienia się z ciepło na gorąco."
+      },
+      {
+        "name": "Szukaj nisko przy „bardzo gorąco”",
+        "text": "Powyżej 90% słuchawka jest w zasięgu ręki – sprawdź szczeliny kanapy, podłogę pod łóżkiem, kieszenie i kaptur kurtki."
+      }
+    ]
+  },
   "tips": [
     "Słuchawka na podłodze lub w kanapie ma słabszy sygnał – opuść iPhone’a niżej, gdy procent przestaje rosnąć.",
     "Szukaj od razu: pojedyncza słuchawka ma małą baterię i po kilku godzinach przestaje nadawać.",
@@ -66,20 +71,13 @@
       "answer": "Rozładowana słuchawka nie nadaje i nie da się jej namierzyć na żywo. Szukaj wokół ostatniej znanej lokalizacji z aplikacji Znajdź i skanuj ponownie co jakiś czas."
     }
   ],
-  "cta_title": "Mała słuchawka, mocna wskazówka",
-  "cta_text": "Zeskanuj okolicę i pozwól, by procent bliskości doprowadził cię do zgubionej słuchawki. Za darmo, bez konfiguracji.",
+  "cta": {
+    "title": "Mała słuchawka, mocna wskazówka",
+    "text": "Zeskanuj okolicę i pozwól, by procent bliskości doprowadził cię do zgubionej słuchawki. Za darmo, bez konfiguracji."
+  },
   "related": [
-    {
-      "url": "/pl/poradniki/jak-znalezc-zgubione-airpods/",
-      "title": "Zgubione AirPods? Jak je znaleźć"
-    },
-    {
-      "url": "/pl/poradniki/rozladowane-airpods-jak-znalezc/",
-      "title": "Rozładowane lub wyłączone AirPods"
-    },
-    {
-      "url": "/pl/poradniki/zgubione-etui-airpods/",
-      "title": "Zgubione etui od AirPods"
-    }
+    "jak-znalezc-zgubione-airpods",
+    "rozladowane-airpods-jak-znalezc",
+    "zgubione-etui-airpods"
   ]
 }

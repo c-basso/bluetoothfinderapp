@@ -1,14 +1,18 @@
 {
   "priority": 2,
-  "breadcrumb": "Find AirPods Without Find My",
-  "meta_title": "How to Find AirPods Without Find My or iCloud (It Works)",
-  "meta_description": "No Find My, no iCloud, secondhand AirPods? You can still find them: AirPods broadcast Bluetooth while powered on. Track the signal with an iPhone — here's how.",
+  "ct": "g-apnofm",
+  "es_slug": "encontrar-airpods-sin-buscar",
+  "title": "How to Find AirPods Without Find My or iCloud (It Works)",
+  "description": "No Find My, no iCloud, secondhand AirPods? You can still find them: AirPods broadcast Bluetooth while powered on. Track the signal with an iPhone — here's how.",
   "keywords": "find airpods without find my, find airpods without icloud, find lost airpods no find my, secondhand airpods find, track airpods without apple id",
   "h1": "How to Find AirPods Without Find My",
+  "nav_label": "Find AirPods Without Find My",
+  "card_title": "Find AirPods Without Find My",
+  "card_summary": "No iCloud, secondhand AirPods, or Find My never set up? You can still track them by their Bluetooth signal.",
   "quick_answer": "You can find lost AirPods without Find My by tracking their Bluetooth signal. Whenever AirPods are out of the case and charged, they broadcast Bluetooth Low Energy signals with a range of roughly 10–30 meters indoors. A Bluetooth finder app on your iPhone reads the live signal strength and guides you toward the earbuds — no iCloud account, Apple ID, or prior Find My setup required.",
   "sections": [
     {
-      "title": "Why You Might Be Locked Out of Find My",
+      "heading": "Why You Might Be Locked Out of Find My",
       "paragraphs": [
         "Find My only works for AirPods that were paired to your Apple Account before they went missing. That leaves a lot of people with no first-party option:"
       ],
@@ -21,36 +25,38 @@
       ]
     },
     {
-      "title": "The Signal Is Still There — You Just Need a Reader",
+      "heading": "The Signal Is Still There — You Just Need a Reader",
       "paragraphs": [
         "None of those situations stop the AirPods themselves from broadcasting. Bluetooth advertising is how AirPods stay discoverable, and it happens independently of Apple's network. As long as an earbud is out of its case and has battery, it announces itself several times per second.",
         "A Bluetooth finder app turns your iPhone into a receiver for those announcements. Signal strength (RSSI) rises predictably as you approach the source, so the app can tell you — in plain hot-and-cold terms — whether each step takes you closer or farther."
       ]
     }
   ],
-  "steps_title": "Track Your AirPods by Signal, Step by Step",
-  "steps": [
-    {
-      "title": "Install Find Bluetooth Device",
-      "description": "Free on the App Store, 24.2 MB, iOS 17.1+. No account or sign-in — it works entirely from live Bluetooth scanning."
-    },
-    {
-      "title": "Scan where you last had the AirPods",
-      "description": "Start in the most likely room. The scan lists every powered-on Bluetooth device in range with its signal strength."
-    },
-    {
-      "title": "Identify your AirPods in the list",
-      "description": "Look for their name or the Apple manufacturer tag in device details. Unnamed Apple devices with a steady signal are strong candidates."
-    },
-    {
-      "title": "Follow the hot–cold guidance",
-      "description": "Select the device and move slowly. Cold means walk elsewhere; Hot means you're closing in; the percentage confirms the trend."
-    },
-    {
-      "title": "Search the hotspot",
-      "description": "At Very Hot / 90%+, stop and search a one-meter radius: under cushions, in coat pockets, between car seats, inside bags."
-    }
-  ],
+  "steps": {
+    "heading": "Track Your AirPods by Signal, Step by Step",
+    "items": [
+      {
+        "name": "Install Find Bluetooth Device",
+        "text": "Free on the App Store, 24.2 MB, iOS 17.1+. No account or sign-in — it works entirely from live Bluetooth scanning."
+      },
+      {
+        "name": "Scan where you last had the AirPods",
+        "text": "Start in the most likely room. The scan lists every powered-on Bluetooth device in range with its signal strength."
+      },
+      {
+        "name": "Identify your AirPods in the list",
+        "text": "Look for their name or the Apple manufacturer tag in device details. Unnamed Apple devices with a steady signal are strong candidates."
+      },
+      {
+        "name": "Follow the hot–cold guidance",
+        "text": "Select the device and move slowly. Cold means walk elsewhere; Hot means you're closing in; the percentage confirms the trend."
+      },
+      {
+        "name": "Search the hotspot",
+        "text": "At Very Hot / 90%+, stop and search a one-meter radius: under cushions, in coat pockets, between car seats, inside bags."
+      }
+    ]
+  },
   "tips": [
     "If several Apple devices appear, put your own iPhone-connected gear in a drawer to reduce clutter, then re-scan.",
     "Scanning from the middle of each room gives cleaner readings than scanning from doorways.",
@@ -70,21 +76,13 @@
       "answer": "Not reliably. AirPods sleep inside a closed case and stop advertising. If the whole case is lost, see our guide on finding a lost AirPods case for what actually works."
     }
   ],
-  "cta_title": "No iCloud needed — just the live signal",
-  "cta_text": "Scan, pick your AirPods, and follow the signal. Most searches end in a few minutes.",
+  "cta": {
+    "title": "No iCloud needed — just the live signal",
+    "text": "Scan, pick your AirPods, and follow the signal. Most searches end in a few minutes."
+  },
   "related": [
-    {
-      "url": "/guides/how-to-find-lost-airpods/",
-      "title": "How to Find Lost AirPods"
-    },
-    {
-      "url": "/guides/find-lost-airpods-case/",
-      "title": "Find a Lost AirPods Case"
-    },
-    {
-      "url": "/guides/find-dead-airpods/",
-      "title": "Find Dead AirPods"
-    }
-  ],
-  "es_slug": "encontrar-airpods-sin-buscar"
+    "how-to-find-lost-airpods",
+    "find-lost-airpods-case",
+    "find-dead-airpods"
+  ]
 }

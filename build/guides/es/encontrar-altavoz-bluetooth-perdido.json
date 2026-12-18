@@ -1,54 +1,59 @@
 {
   "priority": 8,
+  "ct": "g-speaker",
   "en_slug": "find-lost-bluetooth-speaker",
-  "breadcrumb": "Encontrar altavoz Bluetooth perdido",
-  "meta_title": "¿Se puede rastrear un altavoz JBL? Cómo encontrarlo",
-  "meta_description": "Sí: si tu altavoz (bocina o parlante) JBL, Bose o Anker está encendido y a unos 30 m, sigue su señal Bluetooth con tu iPhone. Y qué hacer si está apagado.",
+  "title": "¿Se puede rastrear un altavoz JBL? Cómo encontrarlo",
+  "description": "Sí: si tu altavoz (bocina o parlante) JBL, Bose o Anker está encendido y a unos 30 m, sigue su señal Bluetooth con tu iPhone. Y qué hacer si está apagado.",
   "keywords": "se puede rastrear un altavoz jbl, encontrar altavoz jbl perdido, encontrar altavoz bluetooth perdido, rastrear bocina bluetooth, parlante bluetooth perdido, buscar mi altavoz, buscador de altavoz bluetooth",
   "h1": "Cómo encontrar un altavoz Bluetooth perdido",
+  "nav_label": "Encontrar altavoz Bluetooth perdido",
+  "card_title": "Encontrar un altavoz Bluetooth perdido",
+  "card_summary": "¿Se puede rastrear un altavoz (bocina o parlante) JBL? Sí, mientras esté encendido. Sigue su señal fuerte hasta él.",
   "quick_answer": "Sí, puedes rastrear un altavoz JBL perdido (o Bose, Anker, Sony), siempre que esté encendido y dentro del alcance Bluetooth, unos 30 metros. La mayoría de los altavoces (también llamados bocinas o parlantes) no tienen GPS ni localización en mapa, pero emiten constantemente una señal Bluetooth potente. Escanea con una app buscadora Bluetooth, elige el altavoz y sigue la guía de frío y calor. Si está apagado, nada puede detectarlo: busca donde se usó por última vez y vuelve a escanear más tarde.",
   "sections": [
     {
-      "title": "¿Se puede rastrear un altavoz JBL?",
+      "heading": "¿Se puede rastrear un altavoz JBL?",
       "paragraphs": [
         "Sí, con una condición: tiene que estar encendido. La mayoría de los altavoces JBL (Flip, Charge, Clip, Go, Xtreme) no tienen GPS, y la mayoría no forman parte de Buscar de Apple ni de Encontrar de Google, así que no hay un mapa que muestre dónde están. La app de JBL controla el sonido y los ajustes; no es un localizador.",
         "Lo que sí tienen todos los altavoces JBL es una radio Bluetooth que sigue emitiendo mientras están encendidos. Una app buscadora Bluetooth lee la intensidad de esa señal y te dice si te acercas o te alejas, así que puedes llegar al altavoz aunque ninguna app pueda marcarlo en un mapa. Lo mismo vale para los altavoces Bose SoundLink, Anker Soundcore, Sony, UE y Marshall."
       ]
     },
     {
-      "title": "Altavoces: el mejor caso posible",
+      "heading": "Altavoces: el mejor caso posible",
       "paragraphs": [
         "Los altavoces Bluetooth están hechos para detectarse desde cualquier punto de una habitación y a través de los muebles, así que su señal es potente y estable. Donde la señal de un auricular parpadea a 20 metros, la de un altavoz suele leerse con claridad en toda una planta, lo que hace que el rastreo de frío y calor sea rápido y sin dudas.",
         "Además, son fáciles de identificar: los altavoces casi siempre emiten el nombre del producto («JBL Flip 6», «Bose SoundLink»), así que no hay que adivinar cuál de la lista es el tuyo."
       ]
     },
     {
-      "title": "El único inconveniente: el apagado automático",
+      "heading": "El único inconveniente: el apagado automático",
       "paragraphs": [
         "Muchos altavoces se apagan tras 10–20 minutos sin uso para ahorrar batería; es habitual en los modelos de JBL y Anker. Si el escaneo no encuentra nada, lo más probable es que el altavoz esté apagado, no perdido. Busca donde sonó por última vez, y recuerda: si alguien lo encuentra y lo enciende, tu siguiente escaneo lo detectará al instante.",
         "Un truco extra: si el altavoz está encendido y sigue emparejado con tu móvil, reproduce cualquier audio. Un altavoz sonando a todo volumen dentro de un armario se delata solo."
       ]
     }
   ],
-  "steps_title": "Rastrea la señal del altavoz",
-  "steps": [
-    {
-      "title": "Prueba primero el truco del emparejamiento",
-      "description": "Si tu iPhone todavía muestra el altavoz conectado, reproduce audio a través de él y escucha. Esto solo suele bastar para terminar la búsqueda."
-    },
-    {
-      "title": "Escanea con Buscador Bluetooth Perdido",
-      "description": "¿No suena? Escanea la zona. Un altavoz encendido aparece con una señal fuerte y normalmente con el nombre completo del producto."
-    },
-    {
-      "title": "Sigue el rastro de frío y calor",
-      "description": "Selecciona el altavoz y camina. Las señales potentes de los altavoces hacen que la tendencia sea clara: el porcentaje sube rápido al acercarte."
-    },
-    {
-      "title": "Revisa los sitios cerrados del punto caliente",
-      "description": "Los altavoces acaban en estanterías y bolsas: armarios, muebles, el maletero del coche, bolsas de pícnic o debajo de toallas. Con Muy caliente, abre lo que tengas cerca."
-    }
-  ],
+  "steps": {
+    "heading": "Rastrea la señal del altavoz",
+    "items": [
+      {
+        "name": "Prueba primero el truco del emparejamiento",
+        "text": "Si tu iPhone todavía muestra el altavoz conectado, reproduce audio a través de él y escucha. Esto solo suele bastar para terminar la búsqueda."
+      },
+      {
+        "name": "Escanea con Buscador Bluetooth Perdido",
+        "text": "¿No suena? Escanea la zona. Un altavoz encendido aparece con una señal fuerte y normalmente con el nombre completo del producto."
+      },
+      {
+        "name": "Sigue el rastro de frío y calor",
+        "text": "Selecciona el altavoz y camina. Las señales potentes de los altavoces hacen que la tendencia sea clara: el porcentaje sube rápido al acercarte."
+      },
+      {
+        "name": "Revisa los sitios cerrados del punto caliente",
+        "text": "Los altavoces acaban en estanterías y bolsas: armarios, muebles, el maletero del coche, bolsas de pícnic o debajo de toallas. Con Muy caliente, abre lo que tengas cerca."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "¿Se puede rastrear un altavoz JBL?",
@@ -67,20 +72,13 @@
       "answer": "Solo mientras esté dentro del alcance Bluetooth (unos 30 metros). Los buscadores Bluetooth sirven para dispositivos extraviados, no para el rastreo a distancia; en caso de robo, comprueba si la marca ofrece localización en red y presenta una denuncia."
     }
   ],
-  "cta_title": "Si está encendido, lo encontrarás en minutos",
-  "cta_text": "Los altavoces tienen las señales más potentes de todos los dispositivos Bluetooth. Escanea y sigue el rastro.",
+  "cta": {
+    "title": "Si está encendido, lo encontrarás en minutos",
+    "text": "Los altavoces tienen las señales más potentes de todos los dispositivos Bluetooth. Escanea y sigue el rastro."
+  },
   "related": [
-    {
-      "url": "/es/guias/encontrar-auriculares-bluetooth-perdidos/",
-      "title": "Encontrar auriculares Bluetooth perdidos"
-    },
-    {
-      "url": "/es/guias/escaner-bluetooth-iphone/",
-      "title": "Escáner Bluetooth para iPhone"
-    },
-    {
-      "url": "/es/guias/encontrar-reloj-inteligente-perdido/",
-      "title": "Encontrar reloj inteligente perdido"
-    }
+    "encontrar-auriculares-bluetooth-perdidos",
+    "escaner-bluetooth-iphone",
+    "encontrar-reloj-inteligente-perdido"
   ]
 }

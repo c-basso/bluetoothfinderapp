@@ -1,51 +1,56 @@
 {
   "priority": 3,
+  "ct": "g-ap1",
   "en_slug": "find-one-lost-airpod",
-  "breadcrumb": "Mất 1 bên AirPods",
-  "meta_title": "Mất 1 bên tai nghe AirPods: cách tìm lại",
-  "meta_description": "Mất 1 bên tai nghe AirPods? Mỗi bên phát tín hiệu Bluetooth riêng. Đây là cách tìm tai nghe bên trái hoặc bên phải bằng iPhone, từng bước.",
+  "title": "Mất 1 bên tai nghe AirPods: cách tìm lại",
+  "description": "Mất 1 bên tai nghe AirPods? Mỗi bên phát tín hiệu Bluetooth riêng. Đây là cách tìm tai nghe bên trái hoặc bên phải bằng iPhone, từng bước.",
   "keywords": "mất 1 bên tai nghe airpods, mất một bên airpods, mất tai nghe airpods bên trái, mất tai nghe airpods bên phải, tìm 1 bên airpods",
   "h1": "Mất 1 bên tai nghe AirPods – cách tìm lại",
+  "nav_label": "Mất 1 bên AirPods",
+  "card_title": "Mất 1 bên tai nghe AirPods",
+  "card_summary": "Một bên tai nghe rất nhỏ và im lặng – nhưng vẫn phát Bluetooth. Đây là cách tìm.",
   "quick_answer": "Mỗi bên AirPods phát tín hiệu Bluetooth riêng khi ở ngoài hộp và còn pin. Cất bên còn lại vào hộp và đóng nắp để không bị nhiễu, sau đó quét xung quanh bằng Bluetooth Finder và đi theo chỉ dẫn nóng–lạnh – phần trăm khoảng cách gần tăng vọt khi bạn ở ngay cạnh bên tai nghe bị mất.",
   "sections": [
     {
-      "title": "Ứng dụng Tìm làm được gì với một bên tai nghe",
+      "heading": "Ứng dụng Tìm làm được gì với một bên tai nghe",
       "paragraphs": [
         "Trong ứng dụng Tìm, bạn có thể phát âm thanh riêng trên tai nghe bên trái hoặc bên phải – một bước đầu hữu ích nếu AirPods liên kết với Tài khoản Apple của bạn và bên đó còn pin.",
         "Nhưng âm thanh khá nhỏ, và một bên tai nghe dễ dàng lẩn vào khe sofa, túi áo khoác hay chăn gối, nơi bạn không nghe thấy. Bản đồ cũng chỉ cho biết tới mức tòa nhà. Đây là lúc tín hiệu Bluetooth phát huy tác dụng, vì tai nghe vẫn phát tín hiệu dù không có tiếng."
       ]
     },
     {
-      "title": "Vì sao bên còn lại nên nằm trong hộp",
+      "heading": "Vì sao bên còn lại nên nằm trong hộp",
       "paragraphs": [
         "Hai bên phát tín hiệu dưới cùng một tên. Nếu bên kia ở gần bạn, ứng dụng có thể hiển thị tín hiệu mạnh của nó thay vì bên bạn đang tìm.",
         "Hãy cho bên còn lại vào hộp và đóng nắp – AirPods trong hộp đóng nắp sẽ ngừng phát. Như vậy danh sách chỉ còn bên bị mất, và mọi thay đổi phần trăm đều thuộc về nó."
       ]
     }
   ],
-  "steps_title": "Cách tìm 1 bên AirPods bằng Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Cất bên còn lại vào hộp",
-      "description": "Cho bên AirPods còn lại vào hộp và đóng nắp, để danh sách chỉ còn tín hiệu của bên bị mất."
-    },
-    {
-      "title": "Mở Bluetooth Finder",
-      "description": "Tải ứng dụng trên App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên) và bắt đầu quét ở nơi bạn dùng tai nghe lần cuối."
-    },
-    {
-      "title": "Chọn AirPods trong danh sách",
-      "description": "Bên bị mất hiện với tên AirPods của bạn hoặc nhà sản xuất là Apple."
-    },
-    {
-      "title": "Thu hẹp khu vực từng bước",
-      "description": "Đi chậm, dừng lại sau mỗi vài bước. Đi về phía chỉ báo chuyển từ ấm sang nóng."
-    },
-    {
-      "title": "Tìm thấp khi hiện „rất nóng”",
-      "description": "Trên 90%, tai nghe nằm trong tầm tay – xem khe sofa, gầm giường, túi áo và mũ áo khoác."
-    }
-  ],
+  "steps": {
+    "heading": "Cách tìm 1 bên AirPods bằng Bluetooth Finder",
+    "items": [
+      {
+        "name": "Cất bên còn lại vào hộp",
+        "text": "Cho bên AirPods còn lại vào hộp và đóng nắp, để danh sách chỉ còn tín hiệu của bên bị mất."
+      },
+      {
+        "name": "Mở Bluetooth Finder",
+        "text": "Tải ứng dụng trên App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên) và bắt đầu quét ở nơi bạn dùng tai nghe lần cuối."
+      },
+      {
+        "name": "Chọn AirPods trong danh sách",
+        "text": "Bên bị mất hiện với tên AirPods của bạn hoặc nhà sản xuất là Apple."
+      },
+      {
+        "name": "Thu hẹp khu vực từng bước",
+        "text": "Đi chậm, dừng lại sau mỗi vài bước. Đi về phía chỉ báo chuyển từ ấm sang nóng."
+      },
+      {
+        "name": "Tìm thấp khi hiện „rất nóng”",
+        "text": "Trên 90%, tai nghe nằm trong tầm tay – xem khe sofa, gầm giường, túi áo và mũ áo khoác."
+      }
+    ]
+  },
   "tips": [
     "Tai nghe nằm trên sàn hay trong sofa có tín hiệu yếu hơn – hạ iPhone thấp xuống khi phần trăm ngừng tăng.",
     "Tìm ngay: một bên tai nghe có pin nhỏ và sẽ ngừng phát sau vài giờ.",
@@ -66,20 +71,13 @@
       "answer": "Tai nghe hết pin không phát tín hiệu nên không thể tìm theo thời gian thực. Hãy tìm quanh vị trí cuối cùng trong ứng dụng Tìm và thỉnh thoảng quét lại."
     }
   ],
-  "cta_title": "Tai nghe nhỏ, manh mối rõ",
-  "cta_text": "Quét xung quanh và để phần trăm khoảng cách gần dẫn bạn tới bên tai nghe bị mất. Miễn phí, không cần cài đặt.",
+  "cta": {
+    "title": "Tai nghe nhỏ, manh mối rõ",
+    "text": "Quét xung quanh và để phần trăm khoảng cách gần dẫn bạn tới bên tai nghe bị mất. Miễn phí, không cần cài đặt."
+  },
   "related": [
-    {
-      "url": "/vi/huong-dan/cach-tim-airpods-bi-mat/",
-      "title": "Cách tìm AirPods bị mất"
-    },
-    {
-      "url": "/vi/huong-dan/tim-airpods-het-pin/",
-      "title": "AirPods hết pin hoặc đã tắt"
-    },
-    {
-      "url": "/vi/huong-dan/tim-hop-sac-airpods-bi-mat/",
-      "title": "Mất hộp sạc AirPods"
-    }
+    "cach-tim-airpods-bi-mat",
+    "tim-airpods-het-pin",
+    "tim-hop-sac-airpods-bi-mat"
   ]
 }

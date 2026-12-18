@@ -1,50 +1,56 @@
 {
   "priority": 1,
-  "breadcrumb": "How to Find Lost AirPods",
-  "meta_title": "How to Find Lost AirPods (With or Without Find My) – 2026",
-  "meta_description": "Lost your AirPods? Use Find My for the map location, then track the live Bluetooth signal to pinpoint them. Step-by-step guide that works even without Find My.",
+  "ct": "g-aplost",
+  "es_slug": "como-encontrar-airpods-perdidos",
+  "title": "How to Find Lost AirPods (With or Without Find My) – 2026",
+  "description": "Lost your AirPods? Use Find My for the map location, then track the live Bluetooth signal to pinpoint them. Step-by-step guide that works even without Find My.",
   "keywords": "how to find lost airpods, find my lost airpods, find lost airpods, lost airpods at home, track lost airpods iphone",
   "h1": "How to Find Lost AirPods",
+  "nav_label": "How to Find Lost AirPods",
+  "card_title": "How to Find Lost AirPods",
+  "card_summary": "Every method that works: Find My, sound alerts, and Bluetooth signal tracking when Find My comes up short.",
   "quick_answer": "If Find My was enabled, open the Find My app first — it shows your AirPods on a map and can play a sound while they're out of the case and charged. If Find My isn't available, only shows a stale location, or the sound is too quiet to hear, use a Bluetooth finder app: AirPods broadcast a Bluetooth signal whenever they're powered on, and following that signal's strength leads you to within arm's reach.",
   "sections": [
     {
-      "title": "Start With Find My — Then Know Its Limits",
+      "heading": "Start With Find My — Then Know Its Limits",
       "paragraphs": [
         "Apple's Find My is the right first step for AirPods that were paired to your iPhone: open Find My → Devices → your AirPods, check the map, and tap Play Sound if they're nearby. AirPods Pro 2 and later can even give directional guidance.",
         "But Find My has three common failure modes. The map location is often accurate only to a building — it can't tell you which couch cushion. The sound alert is quiet and won't play if the AirPods are in the case. And if the AirPods were never set up with Find My, belong to another Apple Account (secondhand pairs), or show \"Offline,\" the app can't do anything at all."
       ]
     },
     {
-      "title": "Why Bluetooth Signal Tracking Finds What Find My Can't",
+      "heading": "Why Bluetooth Signal Tracking Finds What Find My Can't",
       "paragraphs": [
         "Whenever AirPods are out of their case and have battery, each earbud broadcasts Bluetooth Low Energy signals. Those signals reach roughly 10–30 meters indoors, and their strength rises sharply as you get closer to the source.",
         "A Bluetooth finder app reads that signal directly — no Apple Account, no prior setup, no Find My network. That makes it the practical tool for the last 30 meters of the search: Find My gets you to the right room, signal tracking gets you to the right cushion."
       ]
     }
   ],
-  "steps_title": "Find Your AirPods With the Find Bluetooth Device App",
-  "steps": [
-    {
-      "title": "Download and open the app",
-      "description": "Install Find Bluetooth Device from the App Store (free, 24.2 MB, iOS 17.1+) and allow Bluetooth access when prompted."
-    },
-    {
-      "title": "Scan for nearby devices",
-      "description": "Start a scan. Every powered-on Bluetooth device in range appears in a list with live signal strength — look for your AirPods by name."
-    },
-    {
-      "title": "Select your AirPods",
-      "description": "Tap your AirPods in the list. If they don't show a name, check the device details for the Apple manufacturer label."
-    },
-    {
-      "title": "Walk the search area slowly",
-      "description": "Move through the rooms where you last had them. The hot–cold indicator shifts from Cold to Warm to Hot as the signal strengthens."
-    },
-    {
-      "title": "Pinpoint at Very Hot",
-      "description": "When the app shows Very Hot and the proximity percentage passes 90%, your AirPods are within arm's reach — check cushions, pockets, bags and under furniture."
-    }
-  ],
+  "steps": {
+    "heading": "Find Your AirPods With the Find Bluetooth Device App",
+    "items": [
+      {
+        "name": "Download and open the app",
+        "text": "Install Find Bluetooth Device from the App Store (free, 24.2 MB, iOS 17.1+) and allow Bluetooth access when prompted."
+      },
+      {
+        "name": "Scan for nearby devices",
+        "text": "Start a scan. Every powered-on Bluetooth device in range appears in a list with live signal strength — look for your AirPods by name."
+      },
+      {
+        "name": "Select your AirPods",
+        "text": "Tap your AirPods in the list. If they don't show a name, check the device details for the Apple manufacturer label."
+      },
+      {
+        "name": "Walk the search area slowly",
+        "text": "Move through the rooms where you last had them. The hot–cold indicator shifts from Cold to Warm to Hot as the signal strengthens."
+      },
+      {
+        "name": "Pinpoint at Very Hot",
+        "text": "When the app shows Very Hot and the proximity percentage passes 90%, your AirPods are within arm's reach — check cushions, pockets, bags and under furniture."
+      }
+    ]
+  },
   "tips": [
     "Search one room at a time; note the highest percentage you see in each room, then focus on the best one.",
     "Hold your iPhone at different heights — signal is strongest with a clear line to the device.",
@@ -65,21 +71,13 @@
       "answer": "Yes. A fully dead AirPod stops broadcasting and cannot be detected by any app or by Find My in real time. If they might be dead, search the last known location from Find My and re-scan periodically."
     }
   ],
-  "cta_title": "Your AirPods are probably in Bluetooth range right now",
-  "cta_text": "Scan for them and follow the hot–cold guidance until you're right on top of them. Free download, no setup.",
+  "cta": {
+    "title": "Your AirPods are probably in Bluetooth range right now",
+    "text": "Scan for them and follow the hot–cold guidance until you're right on top of them. Free download, no setup."
+  },
   "related": [
-    {
-      "url": "/guides/find-airpods-without-find-my/",
-      "title": "Find AirPods Without Find My"
-    },
-    {
-      "url": "/guides/find-one-lost-airpod/",
-      "title": "Find One Lost AirPod"
-    },
-    {
-      "url": "/guides/find-dead-airpods/",
-      "title": "How to Find Dead AirPods"
-    }
-  ],
-  "es_slug": "como-encontrar-airpods-perdidos"
+    "find-airpods-without-find-my",
+    "find-one-lost-airpod",
+    "find-dead-airpods"
+  ]
 }

@@ -1,51 +1,57 @@
 {
   "priority": 6,
+  "ct": "g-earbuds",
   "en_slug": "find-lost-earbuds",
-  "breadcrumb": "Retrouver des écouteurs sans fil",
-  "meta_title": "Écouteurs sans fil perdus : Galaxy Buds, Xiaomi, JBL, JVC",
-  "meta_description": "Écouteurs sans fil perdus ? Galaxy Buds, Xiaomi, JBL, JVC ou Jabra : une seule méthode les retrouve tous depuis l'iPhone, sans l'app du fabricant.",
+  "title": "Écouteurs sans fil perdus : Galaxy Buds, Xiaomi, JBL, JVC",
+  "description": "Écouteurs sans fil perdus ? Galaxy Buds, Xiaomi, JBL, JVC ou Jabra : une seule méthode les retrouve tous depuis l'iPhone, sans l'app du fabricant.",
   "keywords": "écouteurs sans fil perdus, retrouver écouteurs sans fil, retrouver écouteurs bluetooth, galaxy buds perdus, retrouver galaxy buds avec iphone, oreillette bluetooth perdue, écouteurs jvc perdus, écouteurs xiaomi perdus",
   "h1": "Écouteurs sans fil perdus : comment les retrouver, quelle que soit la marque",
+  "og_title": "Écouteurs sans fil perdus : comment les retrouver",
+  "nav_label": "Retrouver des écouteurs sans fil",
+  "card_title": "Retrouver des écouteurs sans fil perdus",
+  "card_summary": "Galaxy Buds, Xiaomi, JBL, JVC ou toute autre marque : une seule méthode les retrouve tous, tant qu'ils sont allumés.",
   "quick_answer": "On peut retrouver des écouteurs sans fil perdus tant qu'ils sont hors du boîtier et chargés : tous émettent des signaux Bluetooth Low Energy dont une app de localisation peut suivre l'intensité. Cela fonctionne avec les Galaxy Buds, Xiaomi, JBL, JVC, Jabra, Anker Soundcore, Nothing Ear et toute autre marque – depuis l'iPhone, sans l'app du fabricant et sans compte.",
   "sections": [
     {
-      "title": "Le problème des marques multiples",
+      "heading": "Le problème des marques multiples",
       "paragraphs": [
         "Chaque marque cherche à sa façon : SmartThings Find de Samsung fonctionne surtout avec les téléphones Galaxy, l'app Jabra affiche un point avec la dernière position, et beaucoup de marques économiques ne proposent rien du tout. Si vous utilisez un iPhone avec des écouteurs d'une autre marque – une combinaison très courante –, vous n'avez souvent aucune option : pas de « Localiser », et la fonction de recherche de la marque est pensée pour Android ou absente.",
         "Le dénominateur commun, c'est le Bluetooth lui-même. Tous les écouteurs sans fil l'utilisent, et tous ceux qui sont allumés se signalent plusieurs fois par seconde. Une seule méthode de localisation par le signal fonctionne pour toutes les marques."
       ]
     },
     {
-      "title": "Ce qu'il faut savoir avant de chercher",
+      "heading": "Ce qu'il faut savoir avant de chercher",
       "paragraphs": [
         "Les écouteurs émettent quand ils sont hors du boîtier et chargés ; dans un boîtier fermé, ils sont en veille. Une oreillette tombée seule émet généralement encore plusieurs heures en veille.",
         "La portée est de 10 à 30 mètres en intérieur : assez courte pour chercher pièce par pièce, assez grande pour qu'un scan couvre généralement tout l'appartement ou votre espace de bureau."
       ]
     }
   ],
-  "steps_title": "Retrouver vos écouteurs avec « Retrouver appareil Bluetooth »",
-  "steps": [
-    {
-      "title": "Scannez la zone probable",
-      "description": "Ouvrez l'app dans la pièce où vous aviez vos écouteurs en dernier et lancez un scan. Tous les appareils Bluetooth allumés à portée apparaissent avec l'intensité de leur signal."
-    },
-    {
-      "title": "Identifiez vos écouteurs",
-      "description": "Cherchez le nom du produit (par ex. « Galaxy Buds3 Pro », « Redmi Buds », « JVC HA-A » ou « Jabra Elite ») ou vérifiez le fabricant dans les détails de l'appareil."
-    },
-    {
-      "title": "Réduisez les interférences",
-      "description": "Si la liste est longue, emportez vos autres appareils connectés dans une autre pièce : ce qui reste stable dans la liste est votre cible."
-    },
-    {
-      "title": "Suivez le guidage chaud-froid jusqu'à la source",
-      "description": "Sélectionnez les écouteurs et déplacez-vous lentement. L'indicateur devient plus chaud et le pourcentage augmente à mesure que vous approchez."
-    },
-    {
-      "title": "Fouillez le point chaud",
-      "description": "À Très chaud, cherchez en profondeur et dans le mou à portée de main : les écouteurs s'enfoncent dans les coussins, les sacs, les sacs à dos et les interstices de la voiture."
-    }
-  ],
+  "steps": {
+    "heading": "Retrouver vos écouteurs avec « Retrouver appareil Bluetooth »",
+    "items": [
+      {
+        "name": "Scannez la zone probable",
+        "text": "Ouvrez l'app dans la pièce où vous aviez vos écouteurs en dernier et lancez un scan. Tous les appareils Bluetooth allumés à portée apparaissent avec l'intensité de leur signal."
+      },
+      {
+        "name": "Identifiez vos écouteurs",
+        "text": "Cherchez le nom du produit (par ex. « Galaxy Buds3 Pro », « Redmi Buds », « JVC HA-A » ou « Jabra Elite ») ou vérifiez le fabricant dans les détails de l'appareil."
+      },
+      {
+        "name": "Réduisez les interférences",
+        "text": "Si la liste est longue, emportez vos autres appareils connectés dans une autre pièce : ce qui reste stable dans la liste est votre cible."
+      },
+      {
+        "name": "Suivez le guidage chaud-froid jusqu'à la source",
+        "text": "Sélectionnez les écouteurs et déplacez-vous lentement. L'indicateur devient plus chaud et le pourcentage augmente à mesure que vous approchez."
+      },
+      {
+        "name": "Fouillez le point chaud",
+        "text": "À Très chaud, cherchez en profondeur et dans le mou à portée de main : les écouteurs s'enfoncent dans les coussins, les sacs, les sacs à dos et les interstices de la voiture."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Faut-il l'app du fabricant ?",
@@ -60,20 +66,13 @@
       "answer": "Dans un boîtier fermé, les écouteurs sont en veille et n'apparaissent pas dans le scan. Cherchez le boîtier des yeux aux endroits habituels, et relancez un scan si le boîtier a pu s'ouvrir ou si un écouteur est tombé séparément."
     }
   ],
-  "cta_title": "Une app pour toutes les marques d'écouteurs",
-  "cta_text": "Scannez et suivez le signal de vos écouteurs, quelle que soit la marque. Gratuit dans l'App Store.",
+  "cta": {
+    "title": "Une app pour toutes les marques d'écouteurs",
+    "text": "Scannez et suivez le signal de vos écouteurs, quelle que soit la marque. Gratuit dans l'App Store."
+  },
   "related": [
-    {
-      "url": "/fr/guides/retrouver-casque-bluetooth-perdu/",
-      "title": "Retrouver un casque ou des écouteurs Bluetooth"
-    },
-    {
-      "url": "/fr/guides/retrouver-un-airpod-perdu/",
-      "title": "Retrouver un seul AirPod perdu"
-    },
-    {
-      "url": "/fr/guides/detecter-appareils-bluetooth-a-proximite/",
-      "title": "Détecter les appareils Bluetooth à proximité"
-    }
+    "retrouver-casque-bluetooth-perdu",
+    "retrouver-un-airpod-perdu",
+    "detecter-appareils-bluetooth-a-proximite"
   ]
 }

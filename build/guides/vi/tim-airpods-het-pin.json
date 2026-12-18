@@ -1,51 +1,56 @@
 {
   "priority": 4,
+  "ct": "g-apdead",
   "en_slug": "find-dead-airpods",
-  "breadcrumb": "AirPods hết pin",
-  "meta_title": "AirPods hết pin có tìm được không? Câu trả lời thật",
-  "meta_description": "Mất AirPods hay tai nghe khi đã hết pin? Không thể tìm theo thời gian thực. Điều thực sự hiệu quả: vị trí cuối cùng, quét lại và tìm có phương pháp.",
+  "title": "AirPods hết pin có tìm được không? Câu trả lời thật",
+  "description": "Mất AirPods hay tai nghe khi đã hết pin? Không thể tìm theo thời gian thực. Điều thực sự hiệu quả: vị trí cuối cùng, quét lại và tìm có phương pháp.",
   "keywords": "tìm airpods hết pin, tai nghe hết pin bị mất, tìm tai nghe bluetooth đã tắt, airpods ngoại tuyến, airpods không tìm thấy vị trí",
   "h1": "AirPods hết pin hoặc đã tắt – có tìm được không",
+  "nav_label": "AirPods hết pin",
+  "card_title": "AirPods hết pin hoặc đã tắt",
+  "card_summary": "Hết pin hay tắt nguồn? Điều gì vẫn thực sự giúp được – và cách chuẩn bị cho lần sau.",
   "quick_answer": "Nói thật: AirPods đã hết pin hoặc tắt nguồn không thể tìm theo thời gian thực – chúng không phát tín hiệu nào mà ứng dụng có thể dùng, kể cả ứng dụng Tìm. Hãy xem vị trí cuối cùng trong Tìm, tìm kỹ ở đó và thỉnh thoảng quét bằng Bluetooth Finder: tai nghe còn chút pin thường thức dậy trong giây lát, đó là lúc bạn bắt được tín hiệu.",
   "sections": [
     {
-      "title": "Điều gì xảy ra khi hết pin",
+      "heading": "Điều gì xảy ra khi hết pin",
       "paragraphs": [
         "AirPods chỉ phát Bluetooth khi còn điện. Khi pin về 0, tai nghe im lặng: không phát âm thanh, không cập nhật vị trí trên mạng Tìm và không xuất hiện trong bất kỳ ứng dụng quét nào. Trong ứng dụng Tìm, bạn sẽ thấy Ngoại tuyến, Không tìm thấy vị trí nào hoặc chỉ vị trí cuối cùng.",
         "Tin tốt: „hết pin” hiếm khi là cạn kiệt hoàn toàn. Tai nghe thường tự tắt khi còn vài phần trăm và thức dậy chốc lát, ví dụ khi bị xê dịch. Vì vậy nên quét nhiều lần, không chỉ một lần."
       ]
     },
     {
-      "title": "Vị trí cuối cùng là điểm xuất phát tốt nhất",
+      "heading": "Vị trí cuối cùng là điểm xuất phát tốt nhất",
       "paragraphs": [
         "Nếu AirPods có trong Tìm, ứng dụng sẽ cho biết lần kết nối cuối ở đâu. Điều đó thu hẹp việc tìm kiếm về một căn nhà, một chiếc xe hay một văn phòng.",
         "Sau đó hãy tìm có phương pháp: bắt đầu từ chỗ bạn ngồi hoặc thay đồ, kiểm tra chỗ thấp và các khe, và cứ vài phút lại quét lại bằng Bluetooth Finder. Chỉ một lần tín hiệu lóe lên kèm phần trăm khoảng cách gần là đủ để biết đúng phòng."
       ]
     }
   ],
-  "steps_title": "Cách tìm AirPods hết pin với Bluetooth Finder",
-  "steps": [
-    {
-      "title": "Xem vị trí cuối cùng",
-      "description": "Mở Tìm > Thiết bị > AirPods và ghi lại địa điểm, thời gian cuối cùng."
-    },
-    {
-      "title": "Cài đặt Bluetooth Finder",
-      "description": "Tải ứng dụng trên App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên)."
-    },
-    {
-      "title": "Quét theo từng đợt",
-      "description": "Bắt đầu quét tại vị trí cuối cùng và lặp lại sau mỗi vài phút trong lúc tìm quanh phòng."
-    },
-    {
-      "title": "AirPods hiện ra – đi theo tín hiệu ngay",
-      "description": "Nếu tai nghe thức dậy trong giây lát, hãy chọn và đi theo chỉ dẫn nóng–lạnh trước khi chúng tắt lại."
-    },
-    {
-      "title": "Chuẩn bị cho lần sau",
-      "description": "Khi tìm thấy, hãy sạc, bật Tìm và giữ Bluetooth Finder trên iPhone – lần sau chỉ mất hai phút."
-    }
-  ],
+  "steps": {
+    "heading": "Cách tìm AirPods hết pin với Bluetooth Finder",
+    "items": [
+      {
+        "name": "Xem vị trí cuối cùng",
+        "text": "Mở Tìm > Thiết bị > AirPods và ghi lại địa điểm, thời gian cuối cùng."
+      },
+      {
+        "name": "Cài đặt Bluetooth Finder",
+        "text": "Tải ứng dụng trên App Store (miễn phí, 24,2 MB, iOS 17.1 trở lên)."
+      },
+      {
+        "name": "Quét theo từng đợt",
+        "text": "Bắt đầu quét tại vị trí cuối cùng và lặp lại sau mỗi vài phút trong lúc tìm quanh phòng."
+      },
+      {
+        "name": "AirPods hiện ra – đi theo tín hiệu ngay",
+        "text": "Nếu tai nghe thức dậy trong giây lát, hãy chọn và đi theo chỉ dẫn nóng–lạnh trước khi chúng tắt lại."
+      },
+      {
+        "name": "Chuẩn bị cho lần sau",
+        "text": "Khi tìm thấy, hãy sạc, bật Tìm và giữ Bluetooth Finder trên iPhone – lần sau chỉ mất hai phút."
+      }
+    ]
+  },
   "tips": [
     "Tìm ở nơi pin có thể đã cạn: trong buổi tập dài, trên chuyến đi hay khi ngủ quên đeo tai nghe.",
     "Hộp sạc đóng nắp có tai nghe bên trong cũng không phát tín hiệu – hãy tìm bằng mắt và bằng tay trong túi xách, túi áo.",
@@ -66,20 +71,13 @@
       "answer": "Không theo thời gian thực. Tai nghe Sony, JBL hay Samsung đã tắt không phát tín hiệu. Hãy xem nơi kết nối cuối cùng trong ứng dụng của nhà sản xuất nếu có, rồi quét lại khi tai nghe được bật."
     }
   ],
-  "cta_title": "Lần sau, tìm thấy trong hai phút",
-  "cta_text": "Cài Bluetooth Finder ngay – khi tai nghe đang bật, ứng dụng dẫn bạn tới bằng chỉ dẫn nóng–lạnh. Miễn phí.",
+  "cta": {
+    "title": "Lần sau, tìm thấy trong hai phút",
+    "text": "Cài Bluetooth Finder ngay – khi tai nghe đang bật, ứng dụng dẫn bạn tới bằng chỉ dẫn nóng–lạnh. Miễn phí."
+  },
   "related": [
-    {
-      "url": "/vi/huong-dan/cach-tim-airpods-bi-mat/",
-      "title": "Cách tìm AirPods bị mất"
-    },
-    {
-      "url": "/vi/huong-dan/tim-hop-sac-airpods-bi-mat/",
-      "title": "Mất hộp sạc AirPods"
-    },
-    {
-      "url": "/vi/huong-dan/cach-tim-tai-nghe-bluetooth-bi-mat/",
-      "title": "Cách tìm tai nghe Bluetooth bị mất"
-    }
+    "cach-tim-airpods-bi-mat",
+    "tim-hop-sac-airpods-bi-mat",
+    "cach-tim-tai-nghe-bluetooth-bi-mat"
   ]
 }

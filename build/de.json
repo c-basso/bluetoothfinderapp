@@ -10,16 +10,12 @@
     "og_description": "Finde AirPods, Kopfhörer und jedes eingeschaltete Bluetooth-Gerät mit deinem iPhone. Signal scannen, Heiß-Kalt-Anzeige folgen – ohne Einrichtung.",
     "og_image": "https://bluetoothfinderapp.com/site_preview.png",
     "og_image_alt": "App „Verlorenes Gerät finden“: Bluetooth-Geräte scannen, orten und verlorene AirPods und Kopfhörer finden",
-    "og_image_width": "1140",
-    "og_image_height": "599",
     "og_locale": "de_DE",
     "twitter_url": "https://bluetoothfinderapp.com/de/",
     "twitter_title": "Verlorenes Gerät finden – Bluetooth-Geräte per iPhone orten",
     "twitter_description": "Finde AirPods, Kopfhörer und jedes eingeschaltete Bluetooth-Gerät mit deinem iPhone. Heiß-Kalt-Anzeige und Signalstärke, ohne Einrichtung.",
     "twitter_image": "https://bluetoothfinderapp.com/site_preview.png",
     "twitter_image_alt": "App „Verlorenes Gerät finden“: Bluetooth-Geräte scannen, orten und verlorene AirPods und Kopfhörer finden",
-    "twitter_image_width": "1140",
-    "twitter_image_height": "599",
     "canonical": "https://bluetoothfinderapp.com/de/",
     "og_type": "website",
     "twitter_card": "summary_large_image",
@@ -131,13 +127,9 @@
     ]
   },
   "guides": {
-    "lang": "de",
-    "og_locale": "de_DE",
-    "date_locale": "de-DE",
-    "home_url": "/de/",
-    "guides_url": "/de/ratgeber/",
-    "guides_path": "de/ratgeber",
-    "site_name": "Bluetooth Finder",
+    "title": "Ratgeber: So findest du dein Gerät",
+    "subtitle": "Schritt-für-Schritt-Anleitungen für die häufigsten Situationen: was funktioniert, was nicht und wie du dein Gerät zurückbekommst.",
+    "read_label": "Ratgeber lesen →",
     "nav_name": "Verlorenes Gerät finden",
     "labels": {
       "home": "Startseite",
@@ -153,75 +145,15 @@
       "cta_button": "Laden im App Store",
       "cta_aria": "Verlorenes Gerät finden im App Store laden"
     },
-    "footer": {
-      "copyright": "© {year} Bluetooth Finder. Alle Rechte vorbehalten.",
-      "privacy_link": "Datenschutz",
-      "terms_link": "Nutzungsbedingungen"
-    },
     "hub": {
+      "title": "Ratgeber: Verlorene Bluetooth-Geräte finden – AirPods & Kopfhörer",
+      "description": "Schritt-für-Schritt-Ratgeber, um verlorene AirPods, Bluetooth-Kopfhörer, Smartwatches und Lautsprecher mit dem iPhone zu finden – auch Geräte, die nicht in „Wo ist?“ sind.",
       "h1": "Ratgeber: Verlorene Geräte finden",
-      "meta_title": "Ratgeber: Verlorene Bluetooth-Geräte finden – AirPods & Kopfhörer",
-      "meta_description": "Schritt-für-Schritt-Ratgeber, um verlorene AirPods, Bluetooth-Kopfhörer, Smartwatches und Lautsprecher mit dem iPhone zu finden – auch Geräte, die nicht in „Wo ist?“ sind.",
       "intro_label": "Was dich hier erwartet",
       "intro": "Praktische, ehrliche Ratgeber für jede Situation: AirPods mit oder ohne „Wo ist?“, ein einzelner verlorener Ohrhörer, Kopfhörer von Sony, Bose und JBL, Smartwatches, Lautsprecher und leere Akkus. Jeder Ratgeber erklärt, was wirklich funktioniert, und zeigt dir, wie du dein Gerät mit der App „Verlorenes Gerät finden“ auf dem iPhone aufspürst.",
       "cta_title": "Eine App für alle Ratgeber auf dieser Seite",
       "cta_text": "„Verlorenes Gerät finden“ scannt Bluetooth-Signale in der Nähe und führt dich mit Heiß-Kalt-Anzeige und Nähe in Prozent zu jedem eingeschalteten Gerät. Kostenlos, 24,2 MB, iOS 17.1+."
-    },
-    "title": "Ratgeber: So findest du dein Gerät",
-    "subtitle": "Schritt-für-Schritt-Anleitungen für die häufigsten Situationen: was funktioniert, was nicht und wie du dein Gerät zurückbekommst.",
-    "read_label": "Ratgeber lesen →",
-    "items": [
-      {
-        "url": "/de/ratgeber/airpods-finden/",
-        "title": "AirPods finden",
-        "teaser": "Alle Methoden, die wirklich funktionieren: „Wo ist?“, Ton abspielen und Bluetooth-Signal verfolgen, wenn „Wo ist?“ nicht reicht."
-      },
-      {
-        "url": "/de/ratgeber/airpods-finden-ohne-wo-ist/",
-        "title": "AirPods finden ohne „Wo ist?“",
-        "teaser": "Kein iCloud, gebrauchte AirPods oder „Wo ist?“ nie aktiviert? Du kannst sie trotzdem über ihr Bluetooth-Signal orten."
-      },
-      {
-        "url": "/de/ratgeber/einzelnen-airpod-finden/",
-        "title": "Einzelnen AirPod finden",
-        "teaser": "Ein einzelner Ohrhörer ist winzig und stumm – aber er sendet weiter Bluetooth. So spürst du ihn auf."
-      },
-      {
-        "url": "/de/ratgeber/ausgeschaltete-kopfhoerer-finden/",
-        "title": "Ausgeschaltete Kopfhörer finden",
-        "teaser": "Akku leer oder Gerät aus? Was dann wirklich noch hilft – und wie du beim nächsten Mal vorbereitet bist."
-      },
-      {
-        "url": "/de/ratgeber/bluetooth-kopfhoerer-finden/",
-        "title": "Verlorene Bluetooth-Kopfhörer finden",
-        "teaser": "Sony, Bose, JBL oder Beats: Die meisten Kopfhörer sind nicht in „Wo ist?“. Orte sie über ihre Signalstärke."
-      },
-      {
-        "url": "/de/ratgeber/in-ear-kopfhoerer-finden/",
-        "title": "Kabellose In-Ear-Kopfhörer finden",
-        "teaser": "Galaxy Buds, Xiaomi, JBL oder jede andere Marke: Eine Methode findet sie alle, solange sie eingeschaltet sind."
-      },
-      {
-        "url": "/de/ratgeber/smartwatch-finden/",
-        "title": "Smartwatch oder Fitnessarmband finden",
-        "teaser": "Fitbit, Garmin, Xiaomi Band oder Apple Watch: Finde sie in der Wohnung oder in der Sporttasche über ihr Bluetooth-Signal."
-      },
-      {
-        "url": "/de/ratgeber/bluetooth-lautsprecher-finden/",
-        "title": "Bluetooth-Lautsprecher finden",
-        "teaser": "Kann man eine JBL Box orten? Ja, solange sie eingeschaltet ist. Folge ihrem starken Signal bis zu ihr."
-      },
-      {
-        "url": "/de/ratgeber/bluetooth-geraete-in-der-naehe-finden/",
-        "title": "Bluetooth-Geräte in der Nähe finden",
-        "teaser": "Sieh alle Bluetooth-Geräte um dich herum mit Signalstärke, Hersteller und Modell – und finde heraus, was was ist."
-      },
-      {
-        "url": "/de/ratgeber/airpods-case-finden/",
-        "title": "AirPods Case finden",
-        "teaser": "Die ehrliche Antwort zum Ladecase: wann du es orten kannst, wann nicht und was du jeweils tun solltest."
-      }
-    ]
+    }
   },
   "final_cta": {
     "title": "Dein Gerät ist noch in der Nähe. Hol es dir zurück.",
@@ -459,8 +391,40 @@
         "@context": "https://schema.org",
         "@type": "HowTo",
         "name": "So findest du ein verlorenes Bluetooth-Gerät mit „Verlorenes Gerät finden“",
-        "description": "Schritt für Schritt: Mit der App „Verlorenes Gerät finden“ auf dem iPhone verlorene AirPods, Kopfhörer, Smartwatches und Lautsprecher über die Heiß-Kalt-Anzeige und die Signalstärke in Prozent orten."
+        "description": "Schritt für Schritt: Mit der App „Verlorenes Gerät finden“ auf dem iPhone verlorene AirPods, Kopfhörer, Smartwatches und Lautsprecher über die Heiß-Kalt-Anzeige und die Signalstärke in Prozent orten.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "App laden",
+            "text": "Lade „Verlorenes Gerät finden“ kostenlos im App Store. Die App braucht iOS 17.1 oder neuer und ist nur 24,2 MB groß – im WLAN in Sekunden installiert."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Geräte in der Nähe scannen",
+            "text": "Öffne die App und starte einen Scan. Alle eingeschalteten Bluetooth-Geräte in Reichweite erscheinen in einer Liste mit ihrer Signalstärke."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Verlorenes Gerät auswählen",
+            "text": "Erkenne es an Name, Hersteller oder Modell. Unsicher? Meist ist es das stärkste Signal ohne Namen, das sich ändert, wenn du von Raum zu Raum gehst."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Der Heiß-Kalt-Anzeige folgen",
+            "text": "Geh langsam durch den Bereich. Die Anzeige wechselt von Kalt über Warm zu Heiß, je stärker das Signal wird, und die Nähe in Prozent steigt, während du dich näherst."
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Gerät aufspüren und einsammeln",
+            "text": "Bei Sehr heiß und über 90 % ist dein Gerät in Griffweite. Sieh unter Kissen, in Jackentaschen, Taschen und Schubladen um dich herum nach."
+          }
+        ]
       }
     }
+  },
+  "cta": {
+    "qr_title": "Am Computer?",
+    "qr_text": "Scanne den Code mit der iPhone-Kamera, um die App im App Store zu öffnen.",
+    "android_note": "Die App gibt es nur für das iPhone – eine Android-Version gibt es nicht."
   }
 }

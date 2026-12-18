@@ -1,51 +1,56 @@
 {
   "priority": 8,
+  "ct": "g-speaker",
   "en_slug": "find-lost-bluetooth-speaker",
-  "breadcrumb": "Bluetooth hoparlör",
-  "meta_title": "Bluetooth hoparlör veya JBL kayboldu: nasıl bulunur",
-  "meta_description": "JBL hoparlör bulunabilir mi? Açıksa evet. Kaybolan Bluetooth hoparlörü iPhone ile sinyal gücünden adım adım bulun.",
+  "title": "Bluetooth hoparlör veya JBL kayboldu: nasıl bulunur",
+  "description": "JBL hoparlör bulunabilir mi? Açıksa evet. Kaybolan Bluetooth hoparlörü iPhone ile sinyal gücünden adım adım bulun.",
   "keywords": "bluetooth hoparlör kayboldu, jbl hoparlör bulma, jbl hoparlör kayboldu, bluetooth hoparlör bulma, taşınabilir hoparlör kayboldu",
   "h1": "Kaybolan Bluetooth hoparlör nasıl bulunur",
+  "nav_label": "Bluetooth hoparlör",
+  "card_title": "Bluetooth hoparlör kayboldu",
+  "card_summary": "JBL hoparlör bulunabilir mi? Açıksa evet. Güçlü sinyalini bulana kadar takip edin.",
   "quick_answer": "Hoparlör açıksa bulunabilir. JBL, Sony, Bose veya Anker hoparlörlerin güçlü Bluetooth vericileri vardır ve çoğu zaman evin ya da bahçenin her yerinden listede görünür. Bluetooth Finder ile çevrenizi tarayın, hoparlörü seçin ve yakınlık yüzdesi en yüksek değere ulaşana kadar sıcak–soğuk yönlendirmesini izleyin.",
   "sections": [
     {
-      "title": "Önce sesi deneyin",
+      "heading": "Önce sesi deneyin",
       "paragraphs": [
         "Hoparlör menzildeyse ve hâlâ telefonunuzla eşliyse bağlanıp müzik açın – en hızlı yol budur. JBL Portable veya Sony Music Center uygulamaları da yardımcı olur, ama yalnızca etkin bir bağlantıyla.",
         "Hoparlör bağlanmıyorsa, sesi kapalıysa ya da başka biri bağlıysa başka bir yönteme ihtiyacınız var: Bluetooth sinyalini takip etmek."
       ]
     },
     {
-      "title": "Hoparlörler neden kolay algılanır",
+      "heading": "Hoparlörler neden kolay algılanır",
       "paragraphs": [
         "Taşınabilir hoparlörlerin pilleri daha büyük, antenleri kulaklıklardan daha güçlüdür; sinyalleri daha uzağa ulaşır – evde çoğu zaman birkaç duvarın ötesine, bahçede onlarca metreye.",
         "Bu, hoparlörün listede hızlı göründüğü ama sinyal gücünün daha yumuşak değiştiği anlamına gelir. Bu yüzden hoparlörlerde yakınlık yüzdesini adım adım değil, odalar arasında karşılaştırmak daha iyidir."
       ]
     }
   ],
-  "steps_title": "Bluetooth Finder ile hoparlör bulma",
-  "steps": [
-    {
-      "title": "Bluetooth Finder'ı yükleyin",
-      "description": "Uygulamayı App Store'dan indirin (ücretsiz, 24,2 MB, iOS 17.1+)."
-    },
-    {
-      "title": "Taramayı başlatın",
-      "description": "Model adını (ör. JBL Flip 6, JBL Charge 5, JBL Go 3, SRS-XB) veya üreticiyi arayın."
-    },
-    {
-      "title": "Odaları karşılaştırın",
-      "description": "Her odada durup yakınlık yüzdesini not edin. En yüksek değeri gösteren odayı seçin."
-    },
-    {
-      "title": "Sıcak–soğuk ile alanı daraltın",
-      "description": "En iyi odada gösterge „çok sıcak” olana kadar yavaşça dolaşın."
-    },
-    {
-      "title": "Saklanma yerlerine bakın",
-      "description": "Hoparlörler sık sık dolaplara, yatak altına, bagaja, plaj çantasına veya bahçe deposuna gider."
-    }
-  ],
+  "steps": {
+    "heading": "Bluetooth Finder ile hoparlör bulma",
+    "items": [
+      {
+        "name": "Bluetooth Finder'ı yükleyin",
+        "text": "Uygulamayı App Store'dan indirin (ücretsiz, 24,2 MB, iOS 17.1+)."
+      },
+      {
+        "name": "Taramayı başlatın",
+        "text": "Model adını (ör. JBL Flip 6, JBL Charge 5, JBL Go 3, SRS-XB) veya üreticiyi arayın."
+      },
+      {
+        "name": "Odaları karşılaştırın",
+        "text": "Her odada durup yakınlık yüzdesini not edin. En yüksek değeri gösteren odayı seçin."
+      },
+      {
+        "name": "Sıcak–soğuk ile alanı daraltın",
+        "text": "En iyi odada gösterge „çok sıcak” olana kadar yavaşça dolaşın."
+      },
+      {
+        "name": "Saklanma yerlerine bakın",
+        "text": "Hoparlörler sık sık dolaplara, yatak altına, bagaja, plaj çantasına veya bahçe deposuna gider."
+      }
+    ]
+  },
   "tips": [
     "Birçok hoparlör birkaç dakika kullanılmayınca kendiliğinden kapanır – hâlâ yayın yaparken hızlı arayın.",
     "Açık alanda menzil daha geniştir; önce alanı dolaşıp yüzdenin nerede arttığına bakın.",
@@ -66,20 +71,13 @@
       "answer": "Üretici uygulamaları çoğunlukla etkin bağlantıyla çalışır ve genellikle haritada konum göstermez. Bluetooth tarayıcı bağlantı olmadan çalışır."
     }
   ],
-  "cta_title": "Hoparlör orada – sadece sessiz",
-  "cta_text": "Çevrenizi tarayın ve güçlü sinyalini takip edin. Ücretsiz, kurulum yok.",
+  "cta": {
+    "title": "Hoparlör orada – sadece sessiz",
+    "text": "Çevrenizi tarayın ve güçlü sinyalini takip edin. Ücretsiz, kurulum yok."
+  },
   "related": [
-    {
-      "url": "/tr/rehberler/bluetooth-tarayici-iphone/",
-      "title": "iPhone için Bluetooth tarayıcı"
-    },
-    {
-      "url": "/tr/rehberler/kaybolan-bluetooth-kulaklik-bulma/",
-      "title": "Kaybolan Bluetooth kulaklık nasıl bulunur"
-    },
-    {
-      "url": "/tr/rehberler/akilli-saat-bulma/",
-      "title": "Akıllı saat veya Mi Band kayboldu"
-    }
+    "bluetooth-tarayici-iphone",
+    "kaybolan-bluetooth-kulaklik-bulma",
+    "akilli-saat-bulma"
   ]
 }

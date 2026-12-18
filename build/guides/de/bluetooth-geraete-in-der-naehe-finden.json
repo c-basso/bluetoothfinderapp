@@ -1,22 +1,25 @@
 {
   "priority": 9,
+  "ct": "g-scanner",
   "en_slug": "bluetooth-scanner-iphone",
-  "breadcrumb": "Bluetooth-Geräte in der Nähe finden",
-  "meta_title": "Bluetooth-Geräte in der Nähe finden: Bluetooth-Scanner fürs iPhone",
-  "meta_description": "Das iPhone zeigt nicht alle Bluetooth-Geräte. Mit einem Bluetooth-Scanner siehst du jedes Gerät in der Nähe mit Signalstärke, Hersteller und Modell.",
+  "title": "Bluetooth-Geräte in der Nähe finden: Bluetooth-Scanner fürs iPhone",
+  "description": "Das iPhone zeigt nicht alle Bluetooth-Geräte. Mit einem Bluetooth-Scanner siehst du jedes Gerät in der Nähe mit Signalstärke, Hersteller und Modell.",
   "keywords": "bluetooth geräte in der nähe finden, bluetooth geräte finden, bluetooth scanner iphone, bluetooth geräte suchen, versteckte bluetooth geräte finden, bluetooth geräte anzeigen iphone, ble scanner",
   "h1": "Bluetooth-Geräte in der Nähe finden – mit dem iPhone",
+  "nav_label": "Bluetooth-Geräte in der Nähe finden",
+  "card_title": "Bluetooth-Geräte in der Nähe finden",
+  "card_summary": "Sieh alle Bluetooth-Geräte um dich herum mit Signalstärke, Hersteller und Modell – und finde heraus, was was ist.",
   "quick_answer": "Unter Einstellungen → Bluetooth zeigt das iPhone nur gekoppelte Geräte und solche im Kopplungsmodus, nicht das ganze Bild. Eine Bluetooth-Scanner-App wie „Verlorenes Gerät finden“ zeigt alle Geräte, die in der Nähe senden – mit Name, Hersteller, Modell und Live-Signalstärke. So findest du verlorene Geräte, erkennst unbekannte und siehst, was in deiner Umgebung wirklich funkt.",
   "sections": [
     {
-      "title": "Was dir die iPhone-Einstellungen nicht zeigen",
+      "heading": "Was dir die iPhone-Einstellungen nicht zeigen",
       "paragraphs": [
         "iOS hält die Bluetooth-Liste in den Einstellungen bewusst kurz: deine gekoppelten Geräte und Zubehör im Kopplungsmodus. Rundherum senden aber viel mehr Geräte: Kopfhörer im Ruhezustand, Smartwatches, Fernseher, Fitnessarmbänder, Lautsprecher und Geräte anderer Personen. Nichts davon taucht in den Einstellungen auf.",
         "Eine Scanner-App hört dieselben Bluetooth-Low-Energy-Meldungen, die dein iPhone ohnehin empfängt, und zeigt sie alle an: jedes Gerät, seine Signalstärke und die Erkennungsdaten, sofern das Gerät sie sendet."
       ]
     },
     {
-      "title": "Was du mit einem vollständigen Scan machen kannst",
+      "heading": "Was du mit einem vollständigen Scan machen kannst",
       "paragraphs": [
         "Die Scan-Liste ist in vielen Alltagssituationen nützlich:"
       ],
@@ -29,25 +32,27 @@
       ]
     }
   ],
-  "steps_title": "Bluetooth-Geräte in der Nähe mit „Verlorenes Gerät finden“ anzeigen",
-  "steps": [
-    {
-      "title": "App öffnen und scannen",
-      "description": "„Verlorenes Gerät finden“ erkennt sofort: Alle Geräte, die in Reichweite senden, erscheinen in einer Live-Liste."
-    },
-    {
-      "title": "Nach Signalstärke lesen",
-      "description": "Die stärksten Signale sind physisch am nächsten. Deine Geräte in der Tasche stehen oben, weit entfernte unten."
-    },
-    {
-      "title": "Gerätedetails ansehen",
-      "description": "Tippe auf einen Eintrag, um Name, Hersteller und Modell zu sehen, sofern verfügbar – meist genug, um genau zu wissen, was es ist."
-    },
-    {
-      "title": "Das gesuchte Gerät orten",
-      "description": "Wähle ein Gerät und nutze Heiß-Kalt-Anzeige und Nähe in Prozent, um direkt zu seinem Standort zu gehen."
-    }
-  ],
+  "steps": {
+    "heading": "Bluetooth-Geräte in der Nähe mit „Verlorenes Gerät finden“ anzeigen",
+    "items": [
+      {
+        "name": "App öffnen und scannen",
+        "text": "„Verlorenes Gerät finden“ erkennt sofort: Alle Geräte, die in Reichweite senden, erscheinen in einer Live-Liste."
+      },
+      {
+        "name": "Nach Signalstärke lesen",
+        "text": "Die stärksten Signale sind physisch am nächsten. Deine Geräte in der Tasche stehen oben, weit entfernte unten."
+      },
+      {
+        "name": "Gerätedetails ansehen",
+        "text": "Tippe auf einen Eintrag, um Name, Hersteller und Modell zu sehen, sofern verfügbar – meist genug, um genau zu wissen, was es ist."
+      },
+      {
+        "name": "Das gesuchte Gerät orten",
+        "text": "Wähle ein Gerät und nutze Heiß-Kalt-Anzeige und Nähe in Prozent, um direkt zu seinem Standort zu gehen."
+      }
+    ]
+  },
   "faq": [
     {
       "question": "Warum zeigt mein iPhone nicht alle Bluetooth-Geräte in den Einstellungen?",
@@ -62,20 +67,13 @@
       "answer": "Ja. Der Scan empfängt passiv öffentliche Meldungen, die Geräte bewusst für alle senden – dieselben Signale, die dein Handy ohnehin ständig verarbeitet. Die App verbindet sich nicht mit fremden Geräten und verändert nichts. Der Scan läuft auf deinem iPhone."
     }
   ],
-  "cta_title": "Sieh, was um dich herum sendet",
-  "cta_text": "Scanne alle Bluetooth-Geräte in der Nähe und orte das, das du suchst. Kostenlos im App Store.",
+  "cta": {
+    "title": "Sieh, was um dich herum sendet",
+    "text": "Scanne alle Bluetooth-Geräte in der Nähe und orte das, das du suchst. Kostenlos im App Store."
+  },
   "related": [
-    {
-      "url": "/de/ratgeber/bluetooth-kopfhoerer-finden/",
-      "title": "Verlorene Bluetooth-Kopfhörer finden"
-    },
-    {
-      "url": "/de/ratgeber/smartwatch-finden/",
-      "title": "Smartwatch oder Fitnessarmband finden"
-    },
-    {
-      "url": "/de/ratgeber/airpods-finden/",
-      "title": "AirPods finden"
-    }
+    "bluetooth-kopfhoerer-finden",
+    "smartwatch-finden",
+    "airpods-finden"
   ]
 }

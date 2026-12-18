@@ -1,0 +1,1 @@
+{{#if meta.language_links}}<nav class="footer-languages" aria-label="Languages"><ul>{{#each meta.language_links as |l|}}<li><a href="{{l.url|path}}" hreflang="{{l.hreflang}}" lang="{{l.hreflang}}"{{#if l.current}} aria-current="true"{{/if}}>{{l.name}}</a></li>{{/each}}</ul></nav>{{/if}}
