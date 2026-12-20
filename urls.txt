@@ -194,3 +194,5 @@ https://bluetoothfinderapp.com/guides/airpods-case-tracker/
 https://bluetoothfinderapp.com/guides/find-jbl-earbuds-headphones/
 https://bluetoothfinderapp.com/guides/find-lost-fitbit/
 https://bluetoothfinderapp.com/guides/find-lost-garmin-watch/
+https://bluetoothfinderapp.com/guides/find-lost-jlab-earbuds/
+https://bluetoothfinderapp.com/guides/find-lost-jaybird-earbuds/

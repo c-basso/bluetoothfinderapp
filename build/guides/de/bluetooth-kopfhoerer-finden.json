@@ -8,8 +8,8 @@
   "h1": "Verlorene Bluetooth-Kopfhörer finden und orten",
   "nav_label": "Verlorene Bluetooth-Kopfhörer finden",
   "card_title": "Verlorene Bluetooth-Kopfhörer finden",
-  "card_summary": "Sony, Bose, JBL oder Beats: Die meisten Kopfhörer sind nicht in „Wo ist?“. Orte sie über ihre Signalstärke.",
-  "quick_answer": "Die meisten Bluetooth-Kopfhörer – Sony, Bose, JBL, Sennheiser und viele Beats – sind nicht in Apples „Wo ist?“-Netzwerk, also gibt es keine Karte. Solange sie eingeschaltet sind, senden sie aber ein Bluetooth-Signal mit 10–30 Metern Reichweite in Innenräumen. Eine Bluetooth-Finder-App auf dem iPhone verfolgt die Stärke dieses Signals und führt dich mit Heiß und Kalt zu den Kopfhörern.",
+  "card_summary": "Sony, Bose oder JBL: Die meisten Kopfhörer sind nicht in „Wo ist?“. Orte sie über ihre Signalstärke.",
+  "quick_answer": "Die meisten Bluetooth-Kopfhörer – Sony, Bose, JBL und Sennheiser – sind nicht in Apples „Wo ist?“-Netzwerk (Ausnahme: Beats), also gibt es keine Karte. Solange sie eingeschaltet sind, senden sie aber ein Bluetooth-Signal mit 10–30 Metern Reichweite in Innenräumen. Eine Bluetooth-Finder-App auf dem iPhone verfolgt die Stärke dieses Signals und führt dich mit Heiß und Kalt zu den Kopfhörern.",
   "sections": [
     {
       "heading": "Kann man Bluetooth-Kopfhörer orten?",

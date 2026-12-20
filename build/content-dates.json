@@ -1,122 +1,132 @@
 {
   "pages": {
     "guide:de:airpods-case-finden": {
-      "hash": "eb6a9dea02c22cdd4c5020b51749eb0bb729fb9d",
-      "date": "2026-12-18",
+      "hash": "903a5af7cb69832a78dd270eb951ee9031ad1320",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:de:airpods-finden": {
-      "hash": "33b81c4f6c1cc4d782d2f397691a83ad5e4e867a",
-      "date": "2026-12-18",
+      "hash": "e240fc1296348a7467fa0f7f8886486f774200bd",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:de:airpods-finden-ohne-wo-ist": {
-      "hash": "8e2eea33f14e868a92b2962c55b27bc9f9e3379d",
-      "date": "2026-12-18",
+      "hash": "d80af82e55812f3e5d3a1901dd2f0b76b868753d",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:de:ausgeschaltete-kopfhoerer-finden": {
-      "hash": "54ee089cfd4fd09ab91de6c28dd13276a825f129",
-      "date": "2026-12-18",
+      "hash": "cc03b0deb272ad4b170a6bada437376c479ed3bd",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:de:bluetooth-geraete-in-der-naehe-finden": {
-      "hash": "f857f363e856bf20259b884954920bce43a81847",
-      "date": "2026-12-18",
+      "hash": "16bf160339be239229b0d5fddcf95d8b4fa73bce",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:de:bluetooth-kopfhoerer-finden": {
-      "hash": "c9ba0256865ba933226edcee96ef5f953ae96f36",
-      "date": "2026-12-18",
+      "hash": "41aedf463d715c872cce6ef6283fd36d3e474a5f",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:de:bluetooth-lautsprecher-finden": {
-      "hash": "e6e0aec86bb87c536971bbb3e17c09ae3d2f5584",
-      "date": "2026-12-18",
+      "hash": "94f3cab3150f03e1d9a4958786b63c068f6fe0ae",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:de:einzelnen-airpod-finden": {
-      "hash": "c65c68293444ed02fc7910a4a27caf7b0b9a2735",
-      "date": "2026-12-18",
+      "hash": "41d21f64004c08283891cff1d7eabbc6f40df440",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:de:in-ear-kopfhoerer-finden": {
-      "hash": "92f5652fe6edfc9339fbca3b6e411ad84454b03e",
-      "date": "2026-12-18",
+      "hash": "70625da2d5fbb7ee9cf38c30d50863ed1876b288",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:de:smartwatch-finden": {
-      "hash": "e325bab257b085e0c9e8ebbbe97aac9b41d0c493",
-      "date": "2026-12-18",
+      "hash": "5cb99fe364a794e8155fff24196c8d750afd4130",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:airpods-case-tracker": {
-      "hash": "707b3d5b2f715987d95889eb30cc433de4f2957d",
+      "hash": "18074ba8f3b6c95ac69b513a298b3aad197f0157",
       "date": "2026-12-20",
       "published": "2026-12-20"
     },
     "guide:en:bluetooth-scanner-iphone": {
-      "hash": "5096bd006140a734871899df1b7a476d96773108",
+      "hash": "1724e7acf94b05405b68252d0fffe4700abbd5b2",
       "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:find-airpods-without-find-my": {
-      "hash": "88cb96fb02ec2d303874743f8bb236c3fc794701",
+      "hash": "164adb108c6504995e118bfc37d89d8a27230617",
       "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:find-dead-airpods": {
-      "hash": "b41a2a4e0ea54bac2f112062985b099d6863362f",
+      "hash": "3b2ce9940cb2de23e1d6f4001457731b27ce2eaa",
       "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:find-jbl-earbuds-headphones": {
-      "hash": "1b7ebd1734233c75ff5a151812d3c698e174e1dc",
+      "hash": "04e76ba3bfc3521677d6fd91ec523572ce3d0814",
       "date": "2026-12-20",
       "published": "2026-12-20"
     },
     "guide:en:find-lost-airpods-case": {
-      "hash": "4600253ff39f40d4ceb62a84e10ca97d98a959cb",
+      "hash": "bf36b2b85879bd19006e3618a146798d8ef03483",
       "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:find-lost-bluetooth-headphones": {
-      "hash": "d3d1ab4e4c8f08d93834fec42b8095a9cccfdba7",
+      "hash": "b931972ef25c5c66ce0e6a9759d93a832a91f774",
       "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:find-lost-bluetooth-speaker": {
-      "hash": "fb84e3ebe7fff08c0da746c21e19f205ab1318e3",
+      "hash": "656425157d636631752fa9b1efdd036b3bb90b07",
       "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:find-lost-earbuds": {
-      "hash": "d9c76a0d8948dcf8e22d18f279da4bc5fddfd76e",
+      "hash": "a7b88f1136869ac31e84806e85230b76a1e4691d",
       "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:find-lost-fitbit": {
-      "hash": "f9ce0c9b944ea6219e6885545c7b87f270566398",
+      "hash": "57103b9619ed8a92172f9135d25bbe7ffe073065",
       "date": "2026-12-20",
       "published": "2026-12-20"
     },
     "guide:en:find-lost-garmin-watch": {
-      "hash": "4c31f30eeed9ee12421646d507344c098962d979",
+      "hash": "99b9fc6a32e402b6230c96a9b8665c1bb984a875",
+      "date": "2026-12-20",
+      "published": "2026-12-20"
+    },
+    "guide:en:find-lost-jaybird-earbuds": {
+      "hash": "e26b65fde16206df795113e4e8c678012d4e4851",
+      "date": "2026-12-20",
+      "published": "2026-12-20"
+    },
+    "guide:en:find-lost-jlab-earbuds": {
+      "hash": "94a968c039b1a7dd77733238729216faed175532",
       "date": "2026-12-20",
       "published": "2026-12-20"
     },
     "guide:en:find-lost-smartwatch": {
-      "hash": "cd8ab51a43ca1e7133c0aad9386f648a1aa7de3c",
+      "hash": "11ce379d32c471a5b0a4b4a6cbd6abb89acc077d",
       "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:find-one-lost-airpod": {
-      "hash": "c151006a4bd4a0ffad46a4752abab95662a43b03",
+      "hash": "dd68ffa65062115a2d116e0411a652370bec322e",
       "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:how-to-find-lost-airpods": {
-      "hash": "b255250fa7c3192f806a7e3bfeb806afe0e530ed",
+      "hash": "78ba41662973d6a39d611c41cc9bc86085c6b362",
       "date": "2026-12-20",
       "published": "2026-12-18"
     },
@@ -171,103 +181,103 @@
       "published": "2026-12-18"
     },
     "guide:fr:detecter-appareils-bluetooth-a-proximite": {
-      "hash": "f06d892cf13b2441bc621633cbdec3cf013a13e0",
-      "date": "2026-12-18",
+      "hash": "8a36e66da522a8f05b7ce11015f08177a94b16e0",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:fr:retrouver-airpods-perdus": {
-      "hash": "bb67a0befe7196b9165c914d85cb5f44bd39c81b",
-      "date": "2026-12-18",
+      "hash": "09516104c484e099f7d21854ad7600249a44756f",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:fr:retrouver-airpods-sans-localiser": {
-      "hash": "51455f4343de1a7230702f91f8beb696e3e1bc0f",
-      "date": "2026-12-18",
+      "hash": "0b6f9f0f6f6dbcbb3779b17dd54800097cafc4e7",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:fr:retrouver-boitier-airpods-perdu": {
-      "hash": "c0305feff588bf360b313d1d8ab4d6c86dccc9d3",
-      "date": "2026-12-18",
+      "hash": "f7310ba1b327bb5a2b06501e56b72ed97f05620e",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:fr:retrouver-casque-bluetooth-perdu": {
-      "hash": "8b984a24c0d4b4e28c457d56fe88e1a5826080ae",
-      "date": "2026-12-18",
+      "hash": "80e79a3affafe430d79dc898ae931fc24cafca0b",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:fr:retrouver-ecouteurs-eteints": {
-      "hash": "0fc1e50fb32d20307da2d819ca6661798a5ae2fd",
-      "date": "2026-12-18",
+      "hash": "d96aeffde4a8f8fc14eab97e1dc6bc0eddb2d6d2",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:fr:retrouver-ecouteurs-sans-fil-perdus": {
-      "hash": "9efc2d45e74c8e3f3713fba8293565aa485d8fca",
-      "date": "2026-12-18",
+      "hash": "e6ab2c8658a73c02eb86a99a3dec43d4bf56f5bd",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:fr:retrouver-enceinte-bluetooth-perdue": {
-      "hash": "e8fa267cfdbf00b5386de6fa3854157cc9e8f7ae",
-      "date": "2026-12-18",
+      "hash": "5121182738847dffcb686354d5e3aabf60f351ae",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:fr:retrouver-montre-connectee-perdue": {
-      "hash": "7d592e8258f4426ad183e83d0af4163ea74964bb",
-      "date": "2026-12-18",
+      "hash": "de25e8ba7bf2e2791d9203a7a2b91a9403b890d0",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:fr:retrouver-un-airpod-perdu": {
-      "hash": "537a265c471ee81c1e3bcc38547cec9cb2f32031",
-      "date": "2026-12-18",
+      "hash": "dbd2a772727bb27f1f2090f8e2c3c2a9e0c1c7a6",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:it:come-ritrovare-airpods-persi": {
-      "hash": "ea48abcbd90fb49b3be56d9ff8a0e65279487207",
-      "date": "2026-12-18",
+      "hash": "750043b5e26a1db8b3bf10919d53df1e84ba141f",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:it:trovare-airpods-scarichi": {
-      "hash": "d69489a2e60eee4db59413136f8092024a8265b8",
-      "date": "2026-12-18",
+      "hash": "314a660e86545aab442f5fc028e81ba8934d5b16",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:it:trovare-airpods-senza-dov-e": {
-      "hash": "1370aca7c25bd5ca5a55e24af1642e3a7e967b5e",
-      "date": "2026-12-18",
+      "hash": "533ff9b6ac1b156a5714c8bc6af0ca7892672768",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:it:trovare-auricolari-wireless-persi": {
-      "hash": "12f0119be9f8ac9d0f7fa9799fa5245a76536c04",
-      "date": "2026-12-18",
+      "hash": "591c1718c068d50e1b68dd143cf767496a13e46e",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:it:trovare-cassa-bluetooth-persa": {
-      "hash": "9dcce26ba85cdcbbf25c4960c09b0a2f4b68436b",
-      "date": "2026-12-18",
+      "hash": "c04ac84a538d608c936abba57487cd33d2c6de56",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:it:trovare-cuffie-bluetooth-perse": {
-      "hash": "12fc76e2b5f669be668dde1c18d9e8d5a4ae5642",
-      "date": "2026-12-18",
+      "hash": "6d1f7ef4c517de9c686856ac981e8d993fb7709a",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:it:trovare-custodia-airpods-persa": {
-      "hash": "7188bcb89d280525683c89da82fbda8f2c190ce4",
-      "date": "2026-12-18",
+      "hash": "8a228bef9eceec75b081b9a77b00c17b79796dda",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:it:trovare-dispositivi-bluetooth-vicini": {
-      "hash": "4e1f0d4045a91a784195e1d7e9ec39d334f6922d",
-      "date": "2026-12-18",
+      "hash": "54bc1e32d0847d158d0ff2acae2f166bc7e1e488",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:it:trovare-smartwatch-perso": {
-      "hash": "9047a791a8c5ede4c095ab2cc7d2278b5c89c0e6",
-      "date": "2026-12-18",
+      "hash": "8bc1f6e5459a71751a7f442cc46b44b1a0b25bf4",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:it:trovare-un-airpod-perso": {
-      "hash": "963bfa788f67232d8088f6f6a96cbd022e98ffe8",
-      "date": "2026-12-18",
+      "hash": "638cefad19a0efe8d578cf026b51b6675a852b66",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:jp:bluetooth-scanner-iphone": {
@@ -321,53 +331,53 @@
       "published": "2026-12-18"
     },
     "guide:ko:bluetooth-scanner-iphone": {
-      "hash": "386d48be80441a7554e7b4ac19d0a306a0ae9460",
-      "date": "2026-12-18",
+      "hash": "2b9fc7ee141a6cf1825f54a5e86572a14b9ac3e7",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:ko:find-airpods-without-find-my": {
-      "hash": "ef5ff19a8f8fbb2a88f71bf0f4e596f0a801ab31",
-      "date": "2026-12-18",
+      "hash": "9951d4dc66a1ead5ea192c5687ac2de39a8a72cd",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:ko:find-dead-airpods": {
-      "hash": "883aaef6bec3c3d4035d93bcd091d7555f415c89",
-      "date": "2026-12-18",
+      "hash": "5b60f444464b41b69aaea1c7c2360e6dad17c41b",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:ko:find-lost-airpods-case": {
-      "hash": "8a9bb44c87a10da0936c56788c27735e61be334d",
-      "date": "2026-12-18",
+      "hash": "cd4607f910538bacf425c419d7b6c5fa47cdee83",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:ko:find-lost-bluetooth-headphones": {
-      "hash": "e37b354e61179866e6a6cd4aaab650ae14cded81",
-      "date": "2026-12-18",
+      "hash": "144ac37db081a378e46a1dae0bdd1c36d75d997e",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:ko:find-lost-bluetooth-speaker": {
-      "hash": "bc57f8f4b63914d1d7e399dbcc3a1656a8e178d5",
-      "date": "2026-12-18",
+      "hash": "2ca4297f6a447d372be176ba9b2280b4e5f4aa8e",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:ko:find-lost-earbuds": {
-      "hash": "17b35e7783fccb000874e9a94d8ea14ad88ca959",
-      "date": "2026-12-18",
+      "hash": "4ca74518806bef134949bdea59494def00f7b8f0",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:ko:find-lost-smartwatch": {
-      "hash": "5e0029f7c09e63ea69d79b97734286529dc3169b",
-      "date": "2026-12-18",
+      "hash": "3f28b7cc27242d03c14b92078f9a03357ec26014",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:ko:find-one-lost-airpod": {
-      "hash": "90abbaca36a8319bfaba82f90e29f6b0d47b8134",
-      "date": "2026-12-18",
+      "hash": "1bc54cdb820387a6354baddda5be038aca6c7f3b",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:ko:how-to-find-lost-airpods": {
-      "hash": "52d5e7a93ac4bb2f75adf6d42baf32bcefd79a2b",
-      "date": "2026-12-18",
+      "hash": "fe551f88c58b8e2fd63c6b04f9e513e6fc540fe3",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:nl:airpods-case-kwijt": {
@@ -821,12 +831,12 @@
       "published": "2026-12-18"
     },
     "home:de": {
-      "hash": "0e5b4f478d8f69f50081282d3e4c438a15fd6a95",
-      "date": "2026-12-18",
+      "hash": "2d33fa4294a568bff7278a6d027104123ca585de",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "home:en": {
-      "hash": "6e7e7d6b7f58b0651a2510b70d16922b8e78520b",
+      "hash": "d4f6d894bed4b79f424772941178c8f60f1a611b",
       "date": "2026-12-20",
       "published": "2026-12-18"
     },
@@ -836,13 +846,13 @@
       "published": "2026-12-18"
     },
     "home:fr": {
-      "hash": "c71e212f7750db19661d5b534f7fef8bbfab6f1a",
-      "date": "2026-12-18",
+      "hash": "01bbc6767d59de7b1205976716a1bdc2c8d2444c",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "home:it": {
-      "hash": "570b8512ccb2543bc9a28745b5c7d192b6617094",
-      "date": "2026-12-18",
+      "hash": "5db5cea01ec4a43bfc892f3d72118f5fcffd011f",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "home:jp": {
@@ -851,8 +861,8 @@
       "published": "2026-12-18"
     },
     "home:ko": {
-      "hash": "19295d85a0c929808d426033739c72e46760b931",
-      "date": "2026-12-18",
+      "hash": "9ec23a04eed46ecaf3bb9ad4078d16c74d16312e",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "home:nl": {
@@ -901,12 +911,12 @@
       "published": "2026-12-18"
     },
     "hub:de": {
-      "hash": "4d22499e0693633ade7cb76ca2cb6cd839169aff",
-      "date": "2026-12-18",
+      "hash": "0e9dd586997dd2606c693ae58dfa6482ca835129",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "hub:en": {
-      "hash": "124ba42e37aa00b10b731a21389d3eba8f07e5b2",
+      "hash": "f4f5251eebb1105690c5626cc00376995c568ad3",
       "date": "2026-12-20",
       "published": "2026-12-18"
     },
@@ -916,13 +926,13 @@
       "published": "2026-12-18"
     },
     "hub:fr": {
-      "hash": "3de818a3037856975beca06d15a3ac4e409885d0",
-      "date": "2026-12-18",
+      "hash": "b17b051c06088bbfb80458c1456b11ef5ae11781",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "hub:it": {
-      "hash": "ffece3aa949086dab1b1164795695a73d78f92e0",
-      "date": "2026-12-18",
+      "hash": "1eda679847856dcde22078238aced15dce3ef983",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "hub:jp": {
@@ -931,8 +941,8 @@
       "published": "2026-12-18"
     },
     "hub:ko": {
-      "hash": "0ccc20c559d3fbfdc520c26af340016d1a1b32ac",
-      "date": "2026-12-18",
+      "hash": "08bc476bede077f0e912526daa42876b4b91f88b",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "hub:nl": {

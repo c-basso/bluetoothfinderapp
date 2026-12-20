@@ -46,6 +46,8 @@
 - [How to Find Lost JBL Earbuds and Headphones](https://bluetoothfinderapp.com/guides/find-jbl-earbuds-headphones/): Lost JBL earbuds or headphones? Ring them in the JBL app, check Google Find Hub, or follow their Bluetooth signal with an iPhone, even when not connected.
 - [How to Find a Lost Fitbit](https://bluetoothfinderapp.com/guides/find-lost-fitbit/): Fitbit has no Find My, no map and no ring. Check the last sync, try syncing in the area, then follow its Bluetooth signal with your iPhone. Step by step.
 - [How to Find a Lost Garmin Watch](https://bluetoothfinderapp.com/guides/find-lost-garmin-watch/): Lost your Garmin? Make it beep with Find My Device in Garmin Connect, check its last known location, or follow its Bluetooth signal with your iPhone.
+- [How to Find Lost JLab Earbuds](https://bluetoothfinderapp.com/guides/find-lost-jlab-earbuds/): The JLab app can't find earbuds. Use Google Find Hub on Android, or follow their Bluetooth signal with an iPhone while they're out of the case.
+- [How to Find Lost Jaybird Earbuds](https://bluetoothfinderapp.com/guides/find-lost-jaybird-earbuds/): Jaybird's Find My Buds shows only where your earbuds were last connected. Here's how to use it, and how to track Jaybird earbuds by Bluetooth signal.
 
 ## Other languages
 - Español: [home page](https://bluetoothfinderapp.com/es/), [guides](https://bluetoothfinderapp.com/es/guias/)

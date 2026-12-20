@@ -1,0 +1,88 @@
+{
+  "priority": 16,
+  "ct": "g-jaybird",
+  "title": "Jaybird Find My Buds: How to Find Lost Jaybird Earbuds",
+  "description": "Jaybird's Find My Buds shows only where your earbuds were last connected. Here's how to use it, and how to track Jaybird earbuds by Bluetooth signal.",
+  "keywords": "find my buds jaybird, jaybird find my buds, find lost jaybird earbuds, jaybird vista lost, jaybird run lost, find jaybird earbuds",
+  "h1": "How to Find Lost Jaybird Earbuds",
+  "nav_label": "Find Jaybird Earbuds",
+  "card_title": "Find Lost Jaybird Earbuds",
+  "card_summary": "Find My Buds in the Jaybird app shows the last connected spot. The Bluetooth signal does the rest.",
+  "quick_answer": "The Jaybird app's Find My Buds feature shows the last place your earbuds were connected to your phone, but only if you turned it on before they were lost: it's off by default and needs location access. It can't ring the earbuds or show a live position. To find Jaybird earbuds such as Vista, Vista 2 or Run, go to that last location and scan with a Bluetooth finder app: earbuds that are out of the case and charged broadcast a signal you can follow until they're within arm's reach.",
+  "sections": [
+    {
+      "heading": "How Jaybird Find My Buds Works",
+      "paragraphs": [
+        "Find My Buds records your phone's location each time the earbuds are connected. When they go missing, the app shows the last place that happened, and its accuracy is only as good as your phone's location.",
+        "Two limits matter. The feature is disabled by default, so it only helps if you enabled it earlier and allowed location access. And it shows a past location, not where the earbuds are now."
+      ]
+    },
+    {
+      "heading": "Find My Buds Shows Nothing? Track the Signal",
+      "paragraphs": [
+        "If Find My Buds was off, or the location is vague, use the earbuds' own Bluetooth signal. Jaybird earbuds that are out of the case and charged advertise over Bluetooth even when they're not connected to your phone, and a Bluetooth finder app lists them with their signal strength.",
+        "Indoors the signal reaches about 10–30 meters. Start where you last used the earbuds, or at the location Find My Buds shows, and move slowly while you watch the signal."
+      ]
+    },
+    {
+      "heading": "Where Lost Jaybird Earbuds Usually Are",
+      "paragraphs": [
+        "Jaybird earbuds are built for sport, so they tend to go missing around workouts:"
+      ],
+      "list": [
+        "Gym bag, locker and the floor around benches and machines",
+        "Jacket, hoodie and shorts pockets, including clothes in the laundry",
+        "The car, especially between the seat and the console",
+        "Along the route of your last run or ride"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Find Jaybird Earbuds With Find Bluetooth Device",
+    "items": [
+      {
+        "name": "Check Find My Buds",
+        "text": "If it was enabled, open the Jaybird app and note the last connected location. That's your search area."
+      },
+      {
+        "name": "Scan there",
+        "text": "Open Find Bluetooth Device and start a scan. Jaybird earbuds usually appear with their model name, such as \"Jaybird Vista 2\"."
+      },
+      {
+        "name": "Follow hot–cold",
+        "text": "Select the earbuds and walk slowly. The indicator warms up and the percentage climbs as you get closer."
+      },
+      {
+        "name": "Search within arm's reach",
+        "text": "At Very Hot, check bags, pockets, benches and the gaps beside car seats."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Where is Find My Buds in the Jaybird app?",
+      "answer": "It's a feature of the Jaybird app for supported earbuds. Turn it on and allow location access while your earbuds are connected. It only records locations from that point on."
+    },
+    {
+      "question": "Can Jaybird Find My Buds make the earbuds ring?",
+      "answer": "No. It shows the last location where the earbuds were connected to your phone. To get closer, follow the earbuds' Bluetooth signal with a finder app."
+    },
+    {
+      "question": "Can I find Jaybird earbuds without the app?",
+      "answer": "Yes, while they're out of the case and charged: scan with a Bluetooth finder app and follow the signal strength. That works even if Find My Buds was never enabled."
+    },
+    {
+      "question": "Can I find dead Jaybird earbuds?",
+      "answer": "Not by signal: dead earbuds send nothing. Use the last location in Find My Buds, if it was on, and search the usual spots."
+    }
+  ],
+  "cta": {
+    "title": "Find My Buds shows where. The signal shows exactly where.",
+    "text": "Start at the last location and let Find Bluetooth Device walk you to the earbuds."
+  },
+  "related": [
+    "find-lost-earbuds",
+    "find-lost-jlab-earbuds",
+    "find-one-lost-airpod"
+  ]
+}

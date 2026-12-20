@@ -8,8 +8,8 @@
   "h1": "Casque ou écouteurs Bluetooth perdus : comment les retrouver",
   "nav_label": "Retrouver un casque Bluetooth",
   "card_title": "Retrouver un casque ou des écouteurs Bluetooth",
-  "card_summary": "Sony, Bose, JBL ou Beats : la plupart des casques ne sont pas dans « Localiser ». Repérez-les grâce à l'intensité du signal.",
-  "quick_answer": "La plupart des casques Bluetooth – Sony, Bose, JBL, Sennheiser et beaucoup de Beats – ne sont pas dans le réseau « Localiser » d'Apple : pas de carte. Mais tant qu'ils sont allumés, ils émettent un signal Bluetooth d'une portée de 10 à 30 mètres en intérieur. Une app de localisation Bluetooth sur iPhone suit l'intensité de ce signal et vous guide jusqu'au casque grâce au guidage chaud-froid.",
+  "card_summary": "Sony, Bose ou JBL : la plupart des casques ne sont pas dans « Localiser ». Repérez-les grâce à l'intensité du signal.",
+  "quick_answer": "La plupart des casques Bluetooth – Sony, Bose, JBL, Sennheiser – ne sont pas dans le réseau « Localiser » d'Apple (les Beats font exception) : pas de carte. Mais tant qu'ils sont allumés, ils émettent un signal Bluetooth d'une portée de 10 à 30 mètres en intérieur. Une app de localisation Bluetooth sur iPhone suit l'intensité de ce signal et vous guide jusqu'au casque grâce au guidage chaud-froid.",
   "sections": [
     {
       "heading": "Peut-on localiser un casque Bluetooth ?",

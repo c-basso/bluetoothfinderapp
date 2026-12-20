@@ -313,6 +313,18 @@
         "learn_more_text": "Learn more: Find Lost Earbuds →"
       },
       {
+        "question": "Is there an app to find lost earbuds or headphones?",
+        "answer": "Yes. Find Bluetooth Device works as an earbud finder and headphone finder for any brand: it lists every powered-on Bluetooth device nearby and guides you with hot–cold feedback and a proximity percentage. Unlike brand apps, it doesn't need the earbuds to be connected or registered first, and it's a free download.",
+        "learn_more_url": "/guides/find-lost-earbuds/",
+        "learn_more_text": "Learn more: Find Lost Earbuds →"
+      },
+      {
+        "question": "Can it find JBL, JLab or Jaybird earbuds?",
+        "answer": "Yes. Brand apps can usually only ring earbuds that are still connected, or show where they were last used. Find Bluetooth Device detects JBL, JLab, Jaybird and other earbuds by their own Bluetooth signal while they're out of the case and charged.",
+        "learn_more_url": "/guides/find-jbl-earbuds-headphones/",
+        "learn_more_text": "Learn more: Find JBL Earbuds →"
+      },
+      {
         "question": "Can I find a lost smartwatch or fitness tracker?",
         "answer": "Yes. Smartwatches and fitness bands like Fitbit, Garmin and Amazfit broadcast Bluetooth almost constantly, which makes them reliable targets. Scan, select your watch by name or manufacturer, and walk toward the strongest signal.",
         "learn_more_url": "/guides/find-lost-smartwatch/",

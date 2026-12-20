@@ -46,6 +46,8 @@
 - [How to Find Lost JBL Earbuds and Headphones](https://bluetoothfinderapp.com/guides/find-jbl-earbuds-headphones/): Lost JBL earbuds or headphones? Ring them in the JBL app, check Google Find Hub, or follow their Bluetooth signal with an iPhone, even when not connected.
 - [How to Find a Lost Fitbit](https://bluetoothfinderapp.com/guides/find-lost-fitbit/): Fitbit has no Find My, no map and no ring. Check the last sync, try syncing in the area, then follow its Bluetooth signal with your iPhone. Step by step.
 - [How to Find a Lost Garmin Watch](https://bluetoothfinderapp.com/guides/find-lost-garmin-watch/): Lost your Garmin? Make it beep with Find My Device in Garmin Connect, check its last known location, or follow its Bluetooth signal with your iPhone.
+- [How to Find Lost JLab Earbuds](https://bluetoothfinderapp.com/guides/find-lost-jlab-earbuds/): The JLab app can't find earbuds. Use Google Find Hub on Android, or follow their Bluetooth signal with an iPhone while they're out of the case.
+- [How to Find Lost Jaybird Earbuds](https://bluetoothfinderapp.com/guides/find-lost-jaybird-earbuds/): Jaybird's Find My Buds shows only where your earbuds were last connected. Here's how to use it, and how to track Jaybird earbuds by Bluetooth signal.
 
 ## Guides in full (English)
 
@@ -441,6 +443,50 @@ A: The watch has to be within Bluetooth range of the paired phone and have batte
 Q: How long will a lost Garmin keep broadcasting?
 A: Until the battery runs out, which for most Garmin watches is days to weeks in smartwatch mode. That gives you plenty of time, but search soon to be safe.
 
+### How to Find Lost JLab Earbuds
+URL: https://bluetoothfinderapp.com/guides/find-lost-jlab-earbuds/
+
+JLab earbuds can be tracked only in limited ways. The JLab app has no find feature. Many JLab models that support Google Fast Pair, such as Go Pop+, JBuds Mini and Epic Air ANC, work with Google's Find Hub on Android: it shows where they were last connected and can ring the left or right earbud while they're connected. On an iPhone, or for models like the Go Air Pop that aren't supported, use a Bluetooth finder app: JLab earbuds that are out of the case and charged broadcast a Bluetooth signal you can follow.
+
+1. Scan where you last used them: Open the app and start a scan. JLab earbuds usually appear with their model name, for example "JLab GO Air Pop" or "JBuds Mini".
+2. Put the found bud away: If only one earbud is missing, put the other in the case and close the lid so only the lost one broadcasts.
+3. Follow hot–cold: Select the earbuds and walk slowly. The indicator warms up and the percentage climbs as you get closer.
+4. Search within arm's reach: At Very Hot, check cushions, bedding, bags and pockets right around you.
+
+Q: Can you track JLab earbuds?
+A: Models with Google Fast Pair can show their last location and ring in Google's Find Hub on Android. The JLab app can't track earbuds, and Apple's Find My doesn't support them. On any phone, powered-on JLab earbuds can be tracked by their Bluetooth signal.
+
+Q: How do I find my JLab Go Air Pop earbuds?
+A: The Go Air Pop isn't supported by the JLab app. Scan with a Bluetooth finder app while the earbuds are out of the case and charged, and follow the signal strength to them.
+
+Q: Do JLab earbuds work with Apple Find My?
+A: No. On an iPhone, use a Bluetooth finder app to follow their signal while they're powered on.
+
+Q: Can I find JLab earbuds that are dead or in the case?
+A: Not by signal: dead earbuds, or earbuds in a closed case, send nothing. On Android, check the last known location in Find Hub; otherwise search where you last used them.
+
+### How to Find Lost Jaybird Earbuds
+URL: https://bluetoothfinderapp.com/guides/find-lost-jaybird-earbuds/
+
+The Jaybird app's Find My Buds feature shows the last place your earbuds were connected to your phone, but only if you turned it on before they were lost: it's off by default and needs location access. It can't ring the earbuds or show a live position. To find Jaybird earbuds such as Vista, Vista 2 or Run, go to that last location and scan with a Bluetooth finder app: earbuds that are out of the case and charged broadcast a signal you can follow until they're within arm's reach.
+
+1. Check Find My Buds: If it was enabled, open the Jaybird app and note the last connected location. That's your search area.
+2. Scan there: Open Find Bluetooth Device and start a scan. Jaybird earbuds usually appear with their model name, such as "Jaybird Vista 2".
+3. Follow hot–cold: Select the earbuds and walk slowly. The indicator warms up and the percentage climbs as you get closer.
+4. Search within arm's reach: At Very Hot, check bags, pockets, benches and the gaps beside car seats.
+
+Q: Where is Find My Buds in the Jaybird app?
+A: It's a feature of the Jaybird app for supported earbuds. Turn it on and allow location access while your earbuds are connected. It only records locations from that point on.
+
+Q: Can Jaybird Find My Buds make the earbuds ring?
+A: No. It shows the last location where the earbuds were connected to your phone. To get closer, follow the earbuds' Bluetooth signal with a finder app.
+
+Q: Can I find Jaybird earbuds without the app?
+A: Yes, while they're out of the case and charged: scan with a Bluetooth finder app and follow the signal strength. That works even if Find My Buds was never enabled.
+
+Q: Can I find dead Jaybird earbuds?
+A: Not by signal: dead earbuds send nothing. Use the last location in Find My Buds, if it was on, and search the usual spots.
+
 ## How-to guides (Español)
 - [Español guides hub](https://bluetoothfinderapp.com/es/guias/)
 - [Cómo encontrar tus AirPods perdidos](https://bluetoothfinderapp.com/es/guias/como-encontrar-airpods-perdidos/): ¿Perdiste tus AirPods? Así los encuentras: Buscar te muestra el mapa y una app Bluetooth sigue su señal en directo, incluso sin Buscar.
@@ -675,6 +721,12 @@ Yes. Find Bluetooth Device works with any brand — Sony, Bose, Beats, JBL, Senn
 
 ### Can it find Galaxy Buds, Jabra and other earbuds?
 Yes. Any earbuds that are powered on and in Bluetooth range appear in the scan list with their signal strength, regardless of brand. Select them and follow the hot–cold guidance to their hiding spot.
+
+### Is there an app to find lost earbuds or headphones?
+Yes. Find Bluetooth Device works as an earbud finder and headphone finder for any brand: it lists every powered-on Bluetooth device nearby and guides you with hot–cold feedback and a proximity percentage. Unlike brand apps, it doesn't need the earbuds to be connected or registered first, and it's a free download.
+
+### Can it find JBL, JLab or Jaybird earbuds?
+Yes. Brand apps can usually only ring earbuds that are still connected, or show where they were last used. Find Bluetooth Device detects JBL, JLab, Jaybird and other earbuds by their own Bluetooth signal while they're out of the case and charged.
 
 ### Can I find a lost smartwatch or fitness tracker?
 Yes. Smartwatches and fitness bands like Fitbit, Garmin and Amazfit broadcast Bluetooth almost constantly, which makes them reliable targets. Scan, select your watch by name or manufacturer, and walk toward the strongest signal.

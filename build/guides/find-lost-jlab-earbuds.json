@@ -1,0 +1,94 @@
+{
+  "priority": 15,
+  "ct": "g-jlab",
+  "title": "How to Find Lost JLab Earbuds (Can You Track JLab?)",
+  "description": "The JLab app can't find earbuds. Use Google Find Hub on Android, or follow their Bluetooth signal with an iPhone while they're out of the case.",
+  "keywords": "how to find my jlab earbuds, can you track jlab earbuds, how to find lost jlab earbuds, find jlab earbuds, jlab go air pop lost, jlab earbuds find my",
+  "h1": "How to Find Lost JLab Earbuds",
+  "nav_label": "Find JLab Earbuds",
+  "card_title": "Find Lost JLab Earbuds",
+  "card_summary": "No finder in the JLab app: use Find Hub on Android, or the earbuds' Bluetooth signal on an iPhone.",
+  "quick_answer": "JLab earbuds can be tracked only in limited ways. The JLab app has no find feature. Many JLab models that support Google Fast Pair, such as Go Pop+, JBuds Mini and Epic Air ANC, work with Google's Find Hub on Android: it shows where they were last connected and can ring the left or right earbud while they're connected. On an iPhone, or for models like the Go Air Pop that aren't supported, use a Bluetooth finder app: JLab earbuds that are out of the case and charged broadcast a Bluetooth signal you can follow.",
+  "sections": [
+    {
+      "heading": "Can You Track JLab Earbuds?",
+      "paragraphs": [
+        "It depends on the model and on your phone:"
+      ],
+      "list": [
+        "JLab app: no find feature. It adjusts sound and controls only.",
+        "Google Find Hub on Android: JLab models with Google Fast Pair show their last connected location and can ring one earbud at a time while connected. JLab's help center lists the supported models.",
+        "Apple Find My: not supported. JLab earbuds don't appear in Find My on an iPhone.",
+        "Bluetooth signal tracking: works with every JLab model on any phone, while the earbuds are out of the case and charged."
+      ]
+    },
+    {
+      "heading": "How to Find JLab Earbuds on iPhone",
+      "paragraphs": [
+        "With no Find My support, an iPhone can't show JLab earbuds on a map. It can still detect them: earbuds that are out of the case and powered on, but not connected to your phone, keep advertising over Bluetooth several times a second. A Bluetooth finder app lists them with their signal strength, and the signal climbs as you get closer.",
+        "Budget earbuds like the Go Air Pop are among the most commonly lost, so check the usual spots first: sofa cushions, bedding, jacket pockets, bags and the car."
+      ]
+    },
+    {
+      "heading": "How to Find JLab Earbuds on Android With Find Hub",
+      "paragraphs": [
+        "If your JLab earbuds were paired with Google Fast Pair, open Find Hub, select the earbuds and check the last known location. If they're nearby and still connected, tap Ring Left or Ring Right to play a sound on the missing earbud.",
+        "Find Hub doesn't help with earbuds that are dead, in a closed case, or out of range. Then the last location is your starting point for a signal scan or a manual search."
+      ]
+    },
+    {
+      "heading": "Lost the JLab Case?",
+      "paragraphs": [
+        "JLab cases have no tracking and no speaker, and the earbuds inside go to sleep when the lid is closed. Search the places where you last charged or put away the earbuds. If you think the lid could be open, scan anyway: earbuds in an open case may still be broadcasting."
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Find JLab Earbuds With Find Bluetooth Device",
+    "items": [
+      {
+        "name": "Scan where you last used them",
+        "text": "Open the app and start a scan. JLab earbuds usually appear with their model name, for example \"JLab GO Air Pop\" or \"JBuds Mini\"."
+      },
+      {
+        "name": "Put the found bud away",
+        "text": "If only one earbud is missing, put the other in the case and close the lid so only the lost one broadcasts."
+      },
+      {
+        "name": "Follow hot–cold",
+        "text": "Select the earbuds and walk slowly. The indicator warms up and the percentage climbs as you get closer."
+      },
+      {
+        "name": "Search within arm's reach",
+        "text": "At Very Hot, check cushions, bedding, bags and pockets right around you."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Can you track JLab earbuds?",
+      "answer": "Models with Google Fast Pair can show their last location and ring in Google's Find Hub on Android. The JLab app can't track earbuds, and Apple's Find My doesn't support them. On any phone, powered-on JLab earbuds can be tracked by their Bluetooth signal."
+    },
+    {
+      "question": "How do I find my JLab Go Air Pop earbuds?",
+      "answer": "The Go Air Pop isn't supported by the JLab app. Scan with a Bluetooth finder app while the earbuds are out of the case and charged, and follow the signal strength to them."
+    },
+    {
+      "question": "Do JLab earbuds work with Apple Find My?",
+      "answer": "No. On an iPhone, use a Bluetooth finder app to follow their signal while they're powered on."
+    },
+    {
+      "question": "Can I find JLab earbuds that are dead or in the case?",
+      "answer": "Not by signal: dead earbuds, or earbuds in a closed case, send nothing. On Android, check the last known location in Find Hub; otherwise search where you last used them."
+    }
+  ],
+  "cta": {
+    "title": "No finder in the JLab app? Use the signal",
+    "text": "Find Bluetooth Device picks up JLab earbuds that are out of the case and guides you to them."
+  },
+  "related": [
+    "find-lost-earbuds",
+    "find-jbl-earbuds-headphones",
+    "find-one-lost-airpod"
+  ]
+}

@@ -4,11 +4,11 @@
   "es_slug": "encontrar-auriculares-bluetooth-perdidos",
   "title": "Lost Bluetooth Headphones? How to Find Them, Even If Off",
   "description": "No Find My for Bose, Sony or JBL? If they're on, your iPhone follows their Bluetooth signal. If they're turned off, here's where to look first.",
-  "keywords": "find lost bluetooth headphones, how to find lost bluetooth headphones that are turned off, can you track bose headphones, find my bose headphones, lost sony headphones, find beats headphones, track bluetooth headphones, find headphones, how to find lost headphones, lost headphones, how to find your headphones, find my bluetooth headphones, find headphones sound, how to find a lost bluetooth device that is off",
+  "keywords": "find lost bluetooth headphones, how to find lost bluetooth headphones that are turned off, can you track bose headphones, find my bose headphones, lost sony headphones, find beats headphones, track bluetooth headphones, find headphones, how to find lost headphones, lost headphones, how to find your headphones, find my bluetooth headphones, find headphones sound, how to find a lost bluetooth device that is off, lost bose headphones, how to find my bose headphones, how to find lost bose headphones",
   "h1": "How to Find Lost Bluetooth Headphones",
   "nav_label": "Find Lost Bluetooth Headphones",
   "card_title": "Find Lost Bluetooth Headphones",
-  "card_summary": "Beats, Sony, Bose or JBL — most headphones aren't in Find My. Track them by signal strength instead.",
+  "card_summary": "Sony, Bose or JBL: most headphones aren't in Find My. Track them by signal strength instead.",
   "quick_answer": "Most Bluetooth headphones, including Sony, Bose, JBL and Sennheiser, are not in Apple's Find My network (Beats are the exception), so there's no map to check. But while they're powered on, they broadcast a Bluetooth signal with a 10–30 meter indoor range. A Bluetooth finder app on your iPhone tracks that signal's strength and guides you to the headphones with hot–cold feedback.",
   "sections": [
     {
@@ -35,6 +35,13 @@
         "JBL: the JBL Headphones app's Find My Buds can ring supported earbuds while they're in range.",
         "Galaxy Buds and Pixel Buds: the Samsung and Google finder apps can make them beep, on Android.",
         "Sony, Bose and most over-ear headphones: no find-by-sound. Follow the Bluetooth signal instead."
+      ]
+    },
+    {
+      "heading": "How to Find Lost Bose Headphones",
+      "paragraphs": [
+        "Bose headphones aren't in Apple's Find My network, and Bose offers no live tracking. Some older models that use the Bose Connect app, such as SoundSport Free, have Find My Buds: it shows the last location where you used them, and once you're back within Bluetooth range it can play a chirp through the earbuds. Newer Bose models generally don't have this feature.",
+        "For any Bose model, the reliable method is the Bluetooth signal. QuietComfort headphones and earbuds broadcast while they're powered on, so a finder app picks them up and guides you to them. If they've turned themselves off, use the steps below for headphones that are turned off."
       ]
     },
     {
