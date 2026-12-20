@@ -7,3 +7,6 @@ gsc/
 # Google Indexing API rotation state (website-deploy index:google)
 .index-google-state.json
 .index-google-state.json.tmp
+
+# SEO keyword research (local only)
+seo/

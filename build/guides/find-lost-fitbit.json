@@ -1,0 +1,112 @@
+{
+  "priority": 13,
+  "ct": "g-fitbit",
+  "title": "How to Find a Lost Fitbit (No Find My? Here's What Works)",
+  "description": "Fitbit has no Find My, no map and no ring. Check the last sync, try syncing in the area, then follow its Bluetooth signal with your iPhone. Step by step.",
+  "keywords": "how to find lost fitbit, how can you find a lost fitbit, find my fitbit, find my fitbit watch, lost fitbit, fitbit finder, find fitbit charge, find fitbit inspire",
+  "h1": "How to Find a Lost Fitbit",
+  "nav_label": "Find a Lost Fitbit",
+  "card_title": "Find a Lost Fitbit",
+  "card_summary": "Fitbit can't ring or show a map. Last sync time and its Bluetooth signal are what find it.",
+  "quick_answer": "Fitbit trackers and watches have no Find My feature: they can't play a sound or show a live location. Instead, check when the device last synced in the Fitbit app, take your phone to where you think you lost it and try to sync (if it syncs, it's nearby), then scan with a Bluetooth finder app and follow the signal strength. Fitbit's own support recommends a Bluetooth locator app for exactly this. Fitbit batteries last days, so a lost tracker usually keeps broadcasting long enough to find it.",
+  "sections": [
+    {
+      "heading": "Is There a Find My Fitbit Feature?",
+      "paragraphs": [
+        "No. Fitbit devices don't appear in Apple's Find My, and Google's Find Hub doesn't locate Fitbit trackers either. The Fitbit app can't make a tracker ring or show it on a map.",
+        "The one exception is Fitbit Inspire 2, which supports Tile: in the Tile app you can see where the tracker was last connected and make it vibrate when it's in range."
+      ]
+    },
+    {
+      "heading": "What the Fitbit App Can Tell You",
+      "paragraphs": [
+        "The app can't locate the tracker, but it gives you two useful clues:"
+      ],
+      "list": [
+        "Last sync time: open the app (called Google Health in newer versions) and check when the device last synced. A recent sync means it was within Bluetooth range of your phone at that time.",
+        "Sync test: walk to the area where you think you lost it and pull down to sync. If the sync succeeds, the tracker is nearby, usually within 10 meters or so."
+      ]
+    },
+    {
+      "heading": "Why a Lost Fitbit Is Usually Findable by Signal",
+      "paragraphs": [
+        "Fitbit trackers are built to talk to your phone all day, so they broadcast Bluetooth regularly, and their batteries last several days. That combination is ideal for signal tracking: a lost Fitbit is usually still broadcasting, often for days after you lose it.",
+        "The catch is range. Indoors you'll pick up the signal within about 10–30 meters, so start where the last sync happened, or where you last remember wearing it."
+      ]
+    },
+    {
+      "heading": "Where Lost Fitbits Turn Up",
+      "paragraphs": [
+        "A Fitbit usually comes off in one of two ways: the band unclips during activity, or you take it off to charge or shower and forget it. Check:"
+      ],
+      "list": [
+        "Next to the charger, the bathroom sink and the shower",
+        "Bed sheets, under the pillow and the gap beside the mattress",
+        "Gym bag, locker and the floor around exercise machines",
+        "Jacket sleeves and pockets, and the laundry basket",
+        "The car seat and the area around the driver's door"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Find Your Fitbit With Find Bluetooth Device",
+    "items": [
+      {
+        "name": "Free up the tracker",
+        "text": "If the Fitbit is connected to your phone through the Fitbit app, it may not show up in a scan. Force-close the Fitbit app and turn off Bluetooth on any other phone or tablet it's paired with."
+      },
+      {
+        "name": "Scan where it last synced",
+        "text": "Open the app and start a scan. Fitbit devices usually appear with their model name, such as \"Charge 6\" or \"Inspire 3\"."
+      },
+      {
+        "name": "Follow hot–cold",
+        "text": "Select your Fitbit and walk slowly, pausing between steps. The indicator warms up and the percentage climbs as you get closer."
+      },
+      {
+        "name": "Check low and soft places",
+        "text": "At Very Hot, the tracker is within arm's reach: check bedding, cushions, bags, sleeves and the floor."
+      }
+    ]
+  },
+  "tips": [
+    "Search soon: the battery lasts days, but every hour of searching drains it.",
+    "A Fitbit lost outdoors broadcasts farther, often 30 meters or more in the open. Retrace your route slowly while scanning.",
+    "If the band broke during a run, walk the route back at the same pace and check the edges of the path."
+  ],
+  "faq": [
+    {
+      "question": "How can you find a lost Fitbit?",
+      "answer": "Check the last sync time in the Fitbit app, try to sync in the area where you think you lost it, and scan with a Bluetooth finder app to follow its signal. Fitbit's support recommends a Bluetooth locator app for this."
+    },
+    {
+      "question": "Can I make my Fitbit ring or vibrate to find it?",
+      "answer": "Not from the Fitbit app. Only Fitbit Inspire 2 can be made to vibrate, through the Tile app. For every other model, follow the Bluetooth signal instead."
+    },
+    {
+      "question": "Does Find My work with Fitbit?",
+      "answer": "No. Fitbit devices aren't part of Apple's Find My or Google's Find Hub, so there's no map location to check."
+    },
+    {
+      "question": "Can I find a Fitbit that's dead?",
+      "answer": "Not by signal: a dead tracker sends nothing. Use the last sync time to work out where it was, search there, and scan again in case it still has a little charge."
+    },
+    {
+      "question": "Why doesn't my Fitbit show up in the scan?",
+      "answer": "It may be connected to your phone through the Fitbit app, which can stop it from advertising. Force-close the Fitbit app, turn off Bluetooth on other paired devices, and scan again. It may also be out of range or out of battery."
+    },
+    {
+      "question": "How long will a lost Fitbit keep broadcasting?",
+      "answer": "Until the battery runs out, which for most Fitbit trackers is several days. The sooner you scan, the more battery is left."
+    }
+  ],
+  "cta": {
+    "title": "Your Fitbit is probably still broadcasting",
+    "text": "Days of battery mean days of signal. Scan with Find Bluetooth Device and follow it."
+  },
+  "related": [
+    "find-lost-garmin-watch",
+    "find-lost-smartwatch",
+    "bluetooth-scanner-iphone"
+  ]
+}

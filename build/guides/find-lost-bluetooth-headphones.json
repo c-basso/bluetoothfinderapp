@@ -4,12 +4,12 @@
   "es_slug": "encontrar-auriculares-bluetooth-perdidos",
   "title": "Lost Bluetooth Headphones? How to Find Them, Even If Off",
   "description": "No Find My for Bose, Sony or JBL? If they're on, your iPhone follows their Bluetooth signal. If they're turned off, here's where to look first.",
-  "keywords": "find lost bluetooth headphones, how to find lost bluetooth headphones that are turned off, can you track bose headphones, find my bose headphones, lost sony headphones, find beats headphones, track bluetooth headphones",
+  "keywords": "find lost bluetooth headphones, how to find lost bluetooth headphones that are turned off, can you track bose headphones, find my bose headphones, lost sony headphones, find beats headphones, track bluetooth headphones, find headphones, how to find lost headphones, lost headphones, how to find your headphones, find my bluetooth headphones, find headphones sound, how to find a lost bluetooth device that is off",
   "h1": "How to Find Lost Bluetooth Headphones",
   "nav_label": "Find Lost Bluetooth Headphones",
   "card_title": "Find Lost Bluetooth Headphones",
   "card_summary": "Beats, Sony, Bose or JBL — most headphones aren't in Find My. Track them by signal strength instead.",
-  "quick_answer": "Most Bluetooth headphones — Sony, Bose, JBL, Sennheiser and many Beats models — are not in Apple's Find My network, so there's no map to check. But while they're powered on, they broadcast a Bluetooth signal with a 10–30 meter indoor range. A Bluetooth finder app on your iPhone tracks that signal's strength and guides you to the headphones with hot–cold feedback.",
+  "quick_answer": "Most Bluetooth headphones, including Sony, Bose, JBL and Sennheiser, are not in Apple's Find My network (Beats are the exception), so there's no map to check. But while they're powered on, they broadcast a Bluetooth signal with a 10–30 meter indoor range. A Bluetooth finder app on your iPhone tracks that signal's strength and guides you to the headphones with hot–cold feedback.",
   "sections": [
     {
       "heading": "Why There's No \"Find My\" for Most Headphones",
@@ -23,6 +23,18 @@
       "paragraphs": [
         "Compared to a single earbud, headphones are a best-case scenario: bigger antennas, stronger transmit power, and batteries that last 30–60 hours. If your headphones were on when you misplaced them, there's a good chance they're still broadcasting right now.",
         "The signal also carries useful identity data — device name (often \"WH-1000XM5\" or \"Bose QC\"), manufacturer and model — so you can confirm you're tracking your own headphones and not a neighbor's speaker."
+      ]
+    },
+    {
+      "heading": "Can You Make Lost Headphones Play a Sound?",
+      "paragraphs": [
+        "Only some models, and only while they're connected. Here's what's possible:"
+      ],
+      "list": [
+        "Beats: Find My on an iPhone can play a sound on supported Beats headphones and earbuds.",
+        "JBL: the JBL Headphones app's Find My Buds can ring supported earbuds while they're in range.",
+        "Galaxy Buds and Pixel Buds: the Samsung and Google finder apps can make them beep, on Android.",
+        "Sony, Bose and most over-ear headphones: no find-by-sound. Follow the Bluetooth signal instead."
       ]
     },
     {
@@ -63,6 +75,10 @@
   ],
   "faq": [
     {
+      "question": "How do I find my lost headphones?",
+      "answer": "If they're Beats, check Find My. For other brands, scan with a Bluetooth finder app while the headphones are on: they appear in the list and you follow the signal strength to them. If they're off, start where they last connected to your phone and search a room or two around it."
+    },
+    {
       "question": "Can you track Bose headphones if they're lost?",
       "answer": "Not on a map. Bose headphones aren't part of Apple's Find My network, and the Bose app doesn't offer live location tracking. While they're powered on and within roughly 10–30 meters, you can track their Bluetooth signal with a finder app and walk to them."
     },
@@ -77,6 +93,10 @@
     {
       "question": "How close do I need to be to detect them?",
       "answer": "Typically within 10–30 meters indoors — about the size of an apartment or an office floor section. Walk between rooms while scanning; the moment they're in range, they appear in the list."
+    },
+    {
+      "question": "How do I find a lost Bluetooth device that is turned off?",
+      "answer": "No app can detect a device that's switched off, because it sends no signal. Work out when and where it last connected to your phone, search there, and scan again later: if someone moves it or plugs it in, it powers on and shows up."
     }
   ],
   "cta": {
@@ -84,8 +104,8 @@
     "text": "Scan now, pick your headphones from the list, and follow the signal to wherever you left them."
   },
   "related": [
+    "find-jbl-earbuds-headphones",
     "find-lost-earbuds",
-    "bluetooth-scanner-iphone",
-    "how-to-find-lost-airpods"
+    "bluetooth-scanner-iphone"
   ]
 }

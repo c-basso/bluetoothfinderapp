@@ -1,0 +1,115 @@
+{
+  "priority": 12,
+  "ct": "g-jbl",
+  "title": "Can You Track JBL Earbuds or Headphones? How to Find Them",
+  "description": "Lost JBL earbuds or headphones? Ring them in the JBL app, check Google Find Hub, or follow their Bluetooth signal with an iPhone, even when not connected.",
+  "keywords": "can you track jbl headphones, can you track jbl earbuds, how to find jbl earbuds, find jbl earbuds, how to find lost jbl earbuds, how to find jbl headphones when not connected, how to find my jbl earbuds when not connected, find my jbl buds",
+  "h1": "How to Find Lost JBL Earbuds and Headphones",
+  "nav_label": "Find JBL Earbuds",
+  "card_title": "Find Lost JBL Earbuds or Headphones",
+  "card_summary": "Find My Buds in the JBL app, Google Find Hub, and signal tracking for when they're not connected.",
+  "quick_answer": "Partly. On supported models, the JBL Headphones app has Find My Buds: it shows where and when you last used the earbuds and can ring them while they're in Bluetooth range. Many recent JBL earbuds and headphones, such as Live Buds 3, Tour Pro 3 and the Live 770NC, also work with Google's Find Hub on Android, which shows them on a map. JBL doesn't support Apple's Find My, so on an iPhone, or when the buds are no longer connected, the reliable method is a Bluetooth finder app: powered-on JBL earbuds keep broadcasting, and you follow the signal strength to them.",
+  "sections": [
+    {
+      "heading": "Can You Track JBL Earbuds and Headphones?",
+      "paragraphs": [
+        "It depends on the model and on your phone. There are three tools, and each covers a different situation:"
+      ],
+      "list": [
+        "JBL Headphones app → Find My Buds: last place and time you used the buds, and a ring you can play on the left or right earbud. Works on supported models and only while the buds are within Bluetooth range.",
+        "Google Find Hub (Android): many recent JBL models, including Live Buds 3 and 4, Live Beam 3 and 4, Live Flex 3 and 4, Tour Pro 2 and 3, Live 770NC and 780NC and Tour One M2 and M3, appear on a map if they were added to Find Hub before they were lost.",
+        "Apple Find My: not supported. JBL earbuds don't appear in Find My on an iPhone.",
+        "Bluetooth signal tracking: works with every JBL model on any phone, as long as the earbuds or headphones are powered on."
+      ]
+    },
+    {
+      "heading": "How to Ring JBL Earbuds With Find My Buds",
+      "paragraphs": [
+        "Open the JBL Headphones app, select your earbuds and open Find My Buds. Check the last location and time first: that's where you were when the buds last talked to your phone. If they're in range, tap Left or Right to ring the earbud you're missing.",
+        "The ring only works while the earbuds are connected to your phone. If the app can't reach them, they're either out of range, in a closed case, or out of battery, and you need one of the methods below."
+      ]
+    },
+    {
+      "heading": "How to Find JBL Earbuds When Not Connected",
+      "paragraphs": [
+        "Not connected doesn't mean silent. JBL earbuds and headphones that are out of the case and powered on but disconnected from your phone keep advertising over Bluetooth, several times a second. A Bluetooth finder app picks up that signal even though the JBL app shows them as disconnected.",
+        "That's the method that works on an iPhone and for older JBL models without Find My Buds. Indoors the signal reaches about 10–30 meters, so scan in the room where you last used them and move room by room if they don't show up."
+      ]
+    },
+    {
+      "heading": "JBL Headphones vs JBL Earbuds",
+      "paragraphs": [
+        "Over-ear JBL headphones are the easier search: they're bigger, they often stay powered on for days thanks to long battery life, and their signal is strong. If they don't turn off automatically, they're probably still broadcasting.",
+        "JBL earbuds are harder: a single bud is tiny, and with the lid closed both buds go to sleep in the case. If you lost the whole case, search the spots where you last charged or put them away, and scan again whenever you move bags or cushions, in case the lid opened."
+      ]
+    },
+    {
+      "heading": "Where Lost JBL Earbuds Usually Are",
+      "paragraphs": [
+        "Before scanning, check the usual places:"
+      ],
+      "list": [
+        "Sofa cushions, the bed and the floor around it",
+        "Pockets of jackets and jeans you wore, including clothes in the laundry",
+        "Gym bags, backpacks and their side pockets",
+        "Car seats, the gap beside the seat and the center console"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Find JBL Earbuds With Find Bluetooth Device",
+    "items": [
+      {
+        "name": "Put the found bud away",
+        "text": "If you lost one earbud, put the other in its case and close the lid so only the missing one broadcasts."
+      },
+      {
+        "name": "Scan",
+        "text": "Open the app where you last used the earbuds. JBL devices usually appear with their model name, for example \"JBL Live Pro 2\" or \"JBL Tune Buds\"."
+      },
+      {
+        "name": "Follow hot–cold",
+        "text": "Select your JBL device and walk slowly. The indicator warms up and the percentage climbs as you get closer."
+      },
+      {
+        "name": "Search within arm's reach",
+        "text": "At Very Hot, check soft, low places around you: cushions, bags, pockets and gaps beside seats."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "Can you track JBL headphones?",
+      "answer": "Some models, yes: many recent JBL headphones work with Google's Find Hub on Android and appear on a map. On an iPhone there's no map, but you can track powered-on JBL headphones by their Bluetooth signal with a finder app."
+    },
+    {
+      "question": "Can you track JBL earbuds?",
+      "answer": "Supported models can be rung and show their last location in the JBL Headphones app, and many recent ones work with Google Find Hub. On any phone and any model, powered-on JBL earbuds can be tracked by Bluetooth signal."
+    },
+    {
+      "question": "Do JBL earbuds work with Apple Find My?",
+      "answer": "No. JBL earbuds and headphones aren't part of Apple's Find My network. On an iPhone, use the JBL app's Find My Buds while they're in range, or a Bluetooth finder app."
+    },
+    {
+      "question": "How do I find my JBL earbuds when they're not connected?",
+      "answer": "Scan with a Bluetooth finder app. Disconnected earbuds that are out of the case and charged keep broadcasting, so they appear in the scan and you can follow the signal strength to them."
+    },
+    {
+      "question": "Can I find JBL earbuds that are dead or in a closed case?",
+      "answer": "Not by signal: dead earbuds, or earbuds in a closed case, send nothing. Check the last location in the JBL app or Find Hub, search the usual spots, and scan again later in case the case was opened."
+    },
+    {
+      "question": "Is the JBL Find My Buds feature GPS tracking?",
+      "answer": "No. It records where your phone was when the buds were last connected and rings the buds over Bluetooth when they're nearby. The earbuds themselves have no GPS."
+    }
+  ],
+  "cta": {
+    "title": "Not connected? Still findable",
+    "text": "Powered-on JBL earbuds keep broadcasting. Find Bluetooth Device picks up the signal and walks you to them."
+  },
+  "related": [
+    "find-lost-earbuds",
+    "find-lost-bluetooth-headphones",
+    "find-lost-bluetooth-speaker"
+  ]
+}

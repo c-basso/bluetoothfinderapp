@@ -69,6 +69,14 @@
     {
       "question": "Do AirPods have to be charged to be found?",
       "answer": "Yes. A fully dead AirPod stops broadcasting and cannot be detected by any app or by Find My in real time. If they might be dead, search the last known location from Find My and re-scan periodically."
+    },
+    {
+      "question": "How can I track my AirPods?",
+      "answer": "Open Find My → Devices → your AirPods to see where they are or were last connected, and play a sound if they're nearby. When the map isn't precise enough, or Find My isn't set up, track their live Bluetooth signal with a finder app."
+    },
+    {
+      "question": "Can you track AirPods without the case?",
+      "answer": "Yes. Each AirPod broadcasts on its own while it's out of the case and charged, so Find My can play a sound on it and a Bluetooth finder app can track its signal. The case itself is trackable only on newer models."
     }
   ],
   "cta": {

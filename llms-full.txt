@@ -21,7 +21,7 @@
 - Price: 0 USD
 - Website languages: 16
 - Public website: https://bluetoothfinderapp.com/
-- Last website build date: 2026-12-18
+- Last website build date: 2026-12-20
 
 ## Main sections
 - [Home](https://bluetoothfinderapp.com/): Product overview, how it works, FAQ, and App Store link
@@ -37,11 +37,15 @@
 - [How to Find One Lost AirPod](https://bluetoothfinderapp.com/guides/find-one-lost-airpod/): Lost one AirPod? Put the other in its case, play a sound on just the missing one in Find My, then follow its Bluetooth signal when the chirp is muffled.
 - [How to Find a Dead AirPod](https://bluetoothfinderapp.com/guides/find-dead-airpods/): Dead AirPods can't ring, but you can still find them: use Find My's last location, get notified when they reconnect, and search the spots they usually end up.
 - [How to Find Lost Bluetooth Headphones](https://bluetoothfinderapp.com/guides/find-lost-bluetooth-headphones/): No Find My for Bose, Sony or JBL? If they're on, your iPhone follows their Bluetooth signal. If they're turned off, here's where to look first.
-- [How to Find Lost Earbuds (Any Brand)](https://bluetoothfinderapp.com/guides/find-lost-earbuds/): Lost wireless earbuds of any brand? While they're out of the case and powered on, they broadcast Bluetooth. Track the signal with your iPhone — here's the full method.
+- [How to Find Lost Earbuds (Any Brand)](https://bluetoothfinderapp.com/guides/find-lost-earbuds/): Lost your earbuds? See which brands have their own Find My, where earbuds usually hide, and how to track any earbud's Bluetooth signal with your iPhone.
 - [How to Find a Lost Smartwatch or Fitness Tracker](https://bluetoothfinderapp.com/guides/find-lost-smartwatch/): Fitbit, Garmin, Amazfit and most fitness trackers can't play a sound or show a map. Track their Bluetooth signal with your iPhone instead — a step-by-step guide.
 - [How to Find a Lost Bluetooth Speaker](https://bluetoothfinderapp.com/guides/find-lost-bluetooth-speaker/): Yes — if your JBL, Bose or Anker speaker is powered on and within ~30 m, you can track its Bluetooth signal with your iPhone and walk straight to it. Here's how, plus what to do if it's off.
 - [Bluetooth Scanner for iPhone: See Every Device Around You](https://bluetoothfinderapp.com/guides/bluetooth-scanner-iphone/): iPhone Settings only shows paired devices. A Bluetooth scanner app reveals every device around you with signal strength, manufacturer and model — here's how to use one.
 - [How to Find a Lost AirPods Case](https://bluetoothfinderapp.com/guides/find-lost-airpods-case/): Lost your AirPods case? AirPods Pro 2, Pro 3 and AirPods 4 (ANC) cases ring and show on the Find My map. Older cases don't — here's how to find them anyway.
+- [Can You Track an AirPods Case?](https://bluetoothfinderapp.com/guides/airpods-case-tracker/): Some AirPods cases have their own tracking in Find My, most don't. See which cases you can track, how to do it, and what works for the rest.
+- [How to Find Lost JBL Earbuds and Headphones](https://bluetoothfinderapp.com/guides/find-jbl-earbuds-headphones/): Lost JBL earbuds or headphones? Ring them in the JBL app, check Google Find Hub, or follow their Bluetooth signal with an iPhone, even when not connected.
+- [How to Find a Lost Fitbit](https://bluetoothfinderapp.com/guides/find-lost-fitbit/): Fitbit has no Find My, no map and no ring. Check the last sync, try syncing in the area, then follow its Bluetooth signal with your iPhone. Step by step.
+- [How to Find a Lost Garmin Watch](https://bluetoothfinderapp.com/guides/find-lost-garmin-watch/): Lost your Garmin? Make it beep with Find My Device in Garmin Connect, check its last known location, or follow its Bluetooth signal with your iPhone.
 
 ## Guides in full (English)
 
@@ -65,6 +69,12 @@ A: Bluetooth range is typically 10–30 meters indoors, depending on walls and i
 Q: Do AirPods have to be charged to be found?
 A: Yes. A fully dead AirPod stops broadcasting and cannot be detected by any app or by Find My in real time. If they might be dead, search the last known location from Find My and re-scan periodically.
 
+Q: How can I track my AirPods?
+A: Open Find My → Devices → your AirPods to see where they are or were last connected, and play a sound if they're nearby. When the map isn't precise enough, or Find My isn't set up, track their live Bluetooth signal with a finder app.
+
+Q: Can you track AirPods without the case?
+A: Yes. Each AirPod broadcasts on its own while it's out of the case and charged, so Find My can play a sound on it and a Bluetooth finder app can track its signal. The case itself is trackable only on newer models.
+
 ### How to Find AirPods Without Find My
 URL: https://bluetoothfinderapp.com/guides/find-airpods-without-find-my/
 
@@ -75,6 +85,9 @@ You can find lost AirPods without Find My by tracking their Bluetooth signal. Wh
 3. Identify your AirPods in the list: Look for their name or the Apple manufacturer tag in device details. Unnamed Apple devices with a steady signal are strong candidates.
 4. Follow the hot–cold guidance: Select the device and move slowly. Cold means walk elsewhere; Hot means you're closing in; the percentage confirms the trend.
 5. Search the hotspot: At Very Hot / 90%+, stop and search a one-meter radius: under cushions, in coat pockets, between car seats, inside bags.
+
+Q: How do I find my lost AirPods without Find My?
+A: Scan with a Bluetooth finder app on any iPhone. AirPods that are out of the case and charged broadcast a Bluetooth signal whether or not Find My is set up, so you can follow the signal strength until they're within arm's reach. It also works for AirPods linked to another Apple Account.
 
 Q: Can I find AirPods that are linked to someone else's Apple Account?
 A: Yes. Bluetooth signal tracking doesn't touch the Apple Account at all — it reads the public Bluetooth advertisements the AirPods broadcast while powered on. This is the standard way to physically locate secondhand AirPods.
@@ -107,6 +120,15 @@ A: Retrace your route while scanning. Bluetooth reaches farther outdoors — oft
 
 Q: How do I find a missing AirPod bud in my house?
 A: Start in the room where it disconnected. Put the other bud in its case, play a sound on the missing one in Find My, and listen near the floor and soft furniture. If the chirp is muffled, scan with a Bluetooth finder and follow the hot–cold signal — it rises as you get closer, even through cushions.
+
+Q: How do I find a missing AirPod that's out of the case?
+A: Put the other AirPod in the case and close the lid, then play a sound on the missing one in Find My. If you can't hear it, scan with a Bluetooth finder app: a bud that's out of the case broadcasts its own signal until its battery runs out.
+
+Q: Can I find one AirPod if it's dead?
+A: Not by sound or signal: a dead AirPod sends nothing. Find My shows where it was last connected. Search there, and turn on notifications so you know if it gets any charge and comes back online.
+
+Q: Can I buy just one AirPod?
+A: Yes. Apple replaces a single left or right AirPod through Apple Support or an Apple Store for a fee, and it works with your existing case and other earbud.
 
 ### How to Find a Dead AirPod
 URL: https://bluetoothfinderapp.com/guides/find-dead-airpods/
@@ -149,12 +171,15 @@ A: Yes, occasionally. If anyone returns the buds to a case with charge, or resid
 ### How to Find Lost Bluetooth Headphones
 URL: https://bluetoothfinderapp.com/guides/find-lost-bluetooth-headphones/
 
-Most Bluetooth headphones — Sony, Bose, JBL, Sennheiser and many Beats models — are not in Apple's Find My network, so there's no map to check. But while they're powered on, they broadcast a Bluetooth signal with a 10–30 meter indoor range. A Bluetooth finder app on your iPhone tracks that signal's strength and guides you to the headphones with hot–cold feedback.
+Most Bluetooth headphones, including Sony, Bose, JBL and Sennheiser, are not in Apple's Find My network (Beats are the exception), so there's no map to check. But while they're powered on, they broadcast a Bluetooth signal with a 10–30 meter indoor range. A Bluetooth finder app on your iPhone tracks that signal's strength and guides you to the headphones with hot–cold feedback.
 
 1. Install and scan: Get Find Bluetooth Device from the App Store (free, iOS 17.1+), open it, and start a scan where you think you left the headphones.
 2. Spot your model in the list: Headphones usually appear under their model name. Check device details for manufacturer and model if the name is generic.
 3. Select and follow hot–cold: Walk the area slowly. The indicator warms as the signal strengthens; the proximity percentage confirms you're headed the right way.
 4. Pinpoint the spot: At Very Hot / 90%+, you're within arm's reach. Check bags, desk drawers, car back seats, gym lockers and coat hooks.
+
+Q: How do I find my lost headphones?
+A: If they're Beats, check Find My. For other brands, scan with a Bluetooth finder app while the headphones are on: they appear in the list and you follow the signal strength to them. If they're off, start where they last connected to your phone and search a room or two around it.
 
 Q: Can you track Bose headphones if they're lost?
 A: Not on a map. Bose headphones aren't part of Apple's Find My network, and the Bose app doesn't offer live location tracking. While they're powered on and within roughly 10–30 meters, you can track their Bluetooth signal with a finder app and walk to them.
@@ -168,25 +193,43 @@ A: Powered-off headphones don't broadcast and can't be detected by any app. Chec
 Q: How close do I need to be to detect them?
 A: Typically within 10–30 meters indoors — about the size of an apartment or an office floor section. Walk between rooms while scanning; the moment they're in range, they appear in the list.
 
+Q: How do I find a lost Bluetooth device that is turned off?
+A: No app can detect a device that's switched off, because it sends no signal. Work out when and where it last connected to your phone, search there, and scan again later: if someone moves it or plugs it in, it powers on and shows up.
+
 ### How to Find Lost Earbuds (Any Brand)
 URL: https://bluetoothfinderapp.com/guides/find-lost-earbuds/
 
-Lost earbuds can be found while they're out of their case and charged: every wireless earbud broadcasts Bluetooth Low Energy signals that a finder app can track by strength. This works for Galaxy Buds, Jabra, JBL, Anker Soundcore, Nothing Ear and every other brand — on an iPhone, without the brand's own companion app or an account.
+First try your brand's own finder: Find My for AirPods and Beats, Samsung Find or SmartThings Find for Galaxy Buds, Find Hub for Pixel Buds, and the Find My Buds or Find Device button in the JBL and Soundcore apps. Most of these only ring the buds while they're still connected, and many earbuds have no finder at all. In that case, scan with a Bluetooth finder app on your iPhone: every earbud that is out of its case and charged broadcasts a Bluetooth signal, so you can follow the signal strength until the bud is within arm's reach. This works for any brand and doesn't need the earbuds to be connected to your phone.
 
-1. Scan the likely area: Open the app in the room where you last had the earbuds and start a scan. All powered-on Bluetooth devices in range appear with signal strength.
-2. Identify your buds: Look for the product name (e.g. "Galaxy Buds3 Pro", "Jabra Elite") or match the manufacturer in device details.
-3. Reduce the noise: Put your own connected devices in another room if the list is crowded — what remains steady in the list is your target.
-4. Follow hot–cold to the source: Select the earbuds and move slowly. Watch the indicator warm and the percentage climb as you approach.
-5. Sweep the hotspot: At Very Hot, search soft, low places within arm's reach — earbuds sink into cushions, pockets, bags and car seat gaps.
+1. Scan the likely area: Open the app in the room where you last had the earbuds and start a scan. Every powered-on Bluetooth device in range appears with its signal strength.
+2. Identify your buds: Look for the product name (for example "Galaxy Buds3 Pro", "JBL Live Pro 2" or "JLab Go Air") or match the manufacturer in the device details.
+3. Reduce the noise: If the list is crowded, move your own connected devices to another room. What stays steady in the list is your target.
+4. Follow hot–cold to the source: Select the earbuds and walk slowly. The indicator warms up and the percentage climbs as you get closer.
+5. Sweep the hotspot: At Very Hot, search soft, low places within arm's reach: earbuds sink into cushions, pockets, bags and gaps beside car seats.
+
+Q: Is there a Find My for earbuds?
+A: Apple's Find My works with AirPods and Beats. Galaxy Buds use Samsung Find or SmartThings Find, and Pixel Buds use Google's Find Hub, both mainly on Android. JBL and Soundcore apps can ring some models while they're connected. For every other brand, or for non-Apple earbuds on an iPhone, a Bluetooth finder app is the way to track them.
+
+Q: How do I find my earbuds on iPhone?
+A: If they're AirPods or Beats, open Find My. For any other brand, use a Bluetooth finder app: it lists every powered-on Bluetooth device nearby, and you follow the signal strength of your earbuds until they're within arm's reach.
+
+Q: Can I find my earbuds if they're not connected?
+A: Yes, as long as they're out of the case and charged. Earbuds that aren't connected to a phone keep advertising over Bluetooth, and a finder app picks up that signal even though your Bluetooth settings show them as disconnected.
+
+Q: Can I find earbuds that are turned off or dead?
+A: Not by signal: switched-off or dead earbuds send nothing. Check the last known location in your brand's app if it has one, search the usual spots, and scan again later. If you use AirPods, the dead AirPods guide covers how to get notified when they turn back on.
+
+Q: How do I find a lost earbud case?
+A: Most earbud cases have no tracking and no speaker, so search for them visually first. A few recent cases can be found in Find Hub or Find My. If the buds were inside, scan anyway: if the lid is open or a bud fell out, you'll see its signal.
 
 Q: Do I need the brand's companion app?
-A: No. Bluetooth advertising is part of the standard every earbud implements. A Bluetooth finder app reads it directly, regardless of brand or which phone the earbuds were paired to.
+A: No. Bluetooth advertising is part of the standard every earbud implements. A Bluetooth finder app reads it directly, whatever the brand and whichever phone the earbuds were paired with.
 
 Q: Can I find earbuds that were paired to an Android phone?
-A: Yes. Pairing history doesn't matter — the app detects the earbuds' broadcast signal, not their connection. This makes an iPhone with a finder app a practical search tool for any household's earbuds.
+A: Yes. Pairing history doesn't matter: the app detects the earbuds' broadcast signal, not their connection. That makes an iPhone with a finder app a practical search tool for every pair of earbuds in the house.
 
-Q: What if the earbuds are in their case?
-A: Closed cases put earbuds to sleep, so they won't appear in a scan. Search for the case visually in the usual spots, and scan again if there's a chance the case is open or a bud fell out separately.
+Q: How long do lost earbuds keep broadcasting?
+A: Until the battery runs out. A single bud on standby typically lasts several hours, sometimes longer, so the sooner you scan, the better your chances.
 
 ### How to Find a Lost Smartwatch or Fitness Tracker
 URL: https://bluetoothfinderapp.com/guides/find-lost-smartwatch/
@@ -265,6 +308,15 @@ A: On AirPods Pro 2, AirPods Pro 3, AirPods 4 with Active Noise Cancellation and
 Q: How do I find my AirPods case without Find My?
 A: Retrace where you last charged or used the AirPods, search chargers, pockets, bags, the car and couch gaps, and scan with a Bluetooth finder: if the lid is open and the earbuds are inside, they advertise a signal you can follow.
 
+Q: Is there a way to find my AirPods case if Find My can't track it?
+A: Yes, but not by tracking. Check where Find My last saw the earbuds, search where you last charged or put the AirPods away, and scan with a Bluetooth finder in case the lid is open and the earbuds inside are broadcasting.
+
+Q: How do I find my AirPods Pro case?
+A: For AirPods Pro 2 or Pro 3, open Find My → Devices, select the case and tap Play Sound, or use Find for an arrow and the distance. The first-generation AirPods Pro case can't be tracked on its own: search by the earbuds' last known location.
+
+Q: How do I find my AirPods 4 case?
+A: If you have AirPods 4 with Active Noise Cancellation, select the case in Find My and play a sound. The AirPods 4 case without ANC has no speaker or tracking, so search where the earbuds were last connected and in the usual spots.
+
 Q: Can I track an empty AirPods case?
 A: Only a case that has its own tracking: AirPods Pro 2, AirPods Pro 3, AirPods 4 (ANC) and AirPods 5 with the Wireless Charging Case. An empty case from an older model has no active transmitter, so nothing can locate it — search by where you last had it.
 
@@ -280,13 +332,122 @@ A: Only while the lid is open — the earbuds wake and advertise briefly. With t
 Q: I found the case but an earbud is missing — now what?
 A: That's the easy version: the missing bud broadcasts on its own while charged. See our guide to finding one lost AirPod — put the found bud in the case and track the missing one by signal.
 
+### Can You Track an AirPods Case?
+URL: https://bluetoothfinderapp.com/guides/airpods-case-tracker/
+
+Yes, but only some cases. AirPods Pro 2, AirPods Pro 3, AirPods 4 with Active Noise Cancellation and AirPods 5 with the Wireless Charging Case have a case with its own speaker and its own spot in Find My: you can see it on the map, play a sound on it and mark it as lost, even when it's empty. Cases of AirPods 1st–3rd generation, the first AirPods Pro and AirPods 4 without ANC can't be tracked on their own: Find My only knows where the earbuds were last connected, and the case itself sends no signal when it's closed.
+
+1. Check Find My: On a trackable model, select the case and tap Play Sound or Directions. On an older model, note where the earbuds were last connected: the case is usually there.
+2. Scan for the earbuds: If the earbuds were in the case, scan with Find Bluetooth Device. If the lid is open, they appear in the list and you can follow the signal.
+3. Search the usual spots: Chargers, desks, jacket and jeans pockets, bag side pockets, the car and the gaps in the sofa.
+4. Mark it as lost or replace it: On a trackable case, turn on Mark As Lost. On an older case, if it's gone, order a replacement case for your model from Apple.
+
+Q: Can you track an AirPods case with nothing in it?
+A: Only if it's an AirPods Pro 2, AirPods Pro 3, AirPods 4 with ANC or AirPods 5 Wireless Charging Case. These cases have their own speaker and place in Find My. An empty case from an older model sends no signal and can't be tracked.
+
+Q: Can I track my AirPods case without the AirPods?
+A: Yes on the newer models listed above: select the case itself in Find My. On older models, the case is tracked only indirectly, through the last location of the earbuds that were inside it.
+
+Q: Is there a tracker for an AirPods case?
+A: Newer AirPods cases have tracking built in. For older cases, people use a protective cover with a slot for an AirTag or another item tracker, which then shows the case on the map.
+
+Q: Can I track a dead AirPods case?
+A: Not live. A case with no charge can't play a sound or update its location. Find My still shows where a trackable case was last seen, and Mark As Lost notifies you when it comes back online.
+
+Q: Can you ping an AirPods case?
+A: Yes on AirPods Pro 2, Pro 3, AirPods 4 with ANC and AirPods 5 Wireless Charging Case: select the case in the Find My app and tap Play Sound. Older cases have no speaker, so they can't be pinged.
+
+Q: How do I track an AirPods case on iCloud.com?
+A: iCloud.com shows your AirPods on the map, but it can't play a sound on the case. Use the Find My app on an iPhone, iPad or Mac for that.
+
+### How to Find Lost JBL Earbuds and Headphones
+URL: https://bluetoothfinderapp.com/guides/find-jbl-earbuds-headphones/
+
+Partly. On supported models, the JBL Headphones app has Find My Buds: it shows where and when you last used the earbuds and can ring them while they're in Bluetooth range. Many recent JBL earbuds and headphones, such as Live Buds 3, Tour Pro 3 and the Live 770NC, also work with Google's Find Hub on Android, which shows them on a map. JBL doesn't support Apple's Find My, so on an iPhone, or when the buds are no longer connected, the reliable method is a Bluetooth finder app: powered-on JBL earbuds keep broadcasting, and you follow the signal strength to them.
+
+1. Put the found bud away: If you lost one earbud, put the other in its case and close the lid so only the missing one broadcasts.
+2. Scan: Open the app where you last used the earbuds. JBL devices usually appear with their model name, for example "JBL Live Pro 2" or "JBL Tune Buds".
+3. Follow hot–cold: Select your JBL device and walk slowly. The indicator warms up and the percentage climbs as you get closer.
+4. Search within arm's reach: At Very Hot, check soft, low places around you: cushions, bags, pockets and gaps beside seats.
+
+Q: Can you track JBL headphones?
+A: Some models, yes: many recent JBL headphones work with Google's Find Hub on Android and appear on a map. On an iPhone there's no map, but you can track powered-on JBL headphones by their Bluetooth signal with a finder app.
+
+Q: Can you track JBL earbuds?
+A: Supported models can be rung and show their last location in the JBL Headphones app, and many recent ones work with Google Find Hub. On any phone and any model, powered-on JBL earbuds can be tracked by Bluetooth signal.
+
+Q: Do JBL earbuds work with Apple Find My?
+A: No. JBL earbuds and headphones aren't part of Apple's Find My network. On an iPhone, use the JBL app's Find My Buds while they're in range, or a Bluetooth finder app.
+
+Q: How do I find my JBL earbuds when they're not connected?
+A: Scan with a Bluetooth finder app. Disconnected earbuds that are out of the case and charged keep broadcasting, so they appear in the scan and you can follow the signal strength to them.
+
+Q: Can I find JBL earbuds that are dead or in a closed case?
+A: Not by signal: dead earbuds, or earbuds in a closed case, send nothing. Check the last location in the JBL app or Find Hub, search the usual spots, and scan again later in case the case was opened.
+
+Q: Is the JBL Find My Buds feature GPS tracking?
+A: No. It records where your phone was when the buds were last connected and rings the buds over Bluetooth when they're nearby. The earbuds themselves have no GPS.
+
+### How to Find a Lost Fitbit
+URL: https://bluetoothfinderapp.com/guides/find-lost-fitbit/
+
+Fitbit trackers and watches have no Find My feature: they can't play a sound or show a live location. Instead, check when the device last synced in the Fitbit app, take your phone to where you think you lost it and try to sync (if it syncs, it's nearby), then scan with a Bluetooth finder app and follow the signal strength. Fitbit's own support recommends a Bluetooth locator app for exactly this. Fitbit batteries last days, so a lost tracker usually keeps broadcasting long enough to find it.
+
+1. Free up the tracker: If the Fitbit is connected to your phone through the Fitbit app, it may not show up in a scan. Force-close the Fitbit app and turn off Bluetooth on any other phone or tablet it's paired with.
+2. Scan where it last synced: Open the app and start a scan. Fitbit devices usually appear with their model name, such as "Charge 6" or "Inspire 3".
+3. Follow hot–cold: Select your Fitbit and walk slowly, pausing between steps. The indicator warms up and the percentage climbs as you get closer.
+4. Check low and soft places: At Very Hot, the tracker is within arm's reach: check bedding, cushions, bags, sleeves and the floor.
+
+Q: How can you find a lost Fitbit?
+A: Check the last sync time in the Fitbit app, try to sync in the area where you think you lost it, and scan with a Bluetooth finder app to follow its signal. Fitbit's support recommends a Bluetooth locator app for this.
+
+Q: Can I make my Fitbit ring or vibrate to find it?
+A: Not from the Fitbit app. Only Fitbit Inspire 2 can be made to vibrate, through the Tile app. For every other model, follow the Bluetooth signal instead.
+
+Q: Does Find My work with Fitbit?
+A: No. Fitbit devices aren't part of Apple's Find My or Google's Find Hub, so there's no map location to check.
+
+Q: Can I find a Fitbit that's dead?
+A: Not by signal: a dead tracker sends nothing. Use the last sync time to work out where it was, search there, and scan again in case it still has a little charge.
+
+Q: Why doesn't my Fitbit show up in the scan?
+A: It may be connected to your phone through the Fitbit app, which can stop it from advertising. Force-close the Fitbit app, turn off Bluetooth on other paired devices, and scan again. It may also be out of range or out of battery.
+
+Q: How long will a lost Fitbit keep broadcasting?
+A: Until the battery runs out, which for most Fitbit trackers is several days. The sooner you scan, the more battery is left.
+
+### How to Find a Lost Garmin Watch
+URL: https://bluetoothfinderapp.com/guides/find-lost-garmin-watch/
+
+If the watch is within range of your paired phone, open Garmin Connect, select your watch and tap Find My Device: the watch vibrates and beeps until you press a button. If it's out of range, check its last known location in Garmin Connect, go there, and scan with a Bluetooth finder app, which follows the watch's signal even when it isn't connected to your phone. Garmin batteries last days or weeks, so a lost watch usually keeps broadcasting long enough to be found.
+
+1. Scan near the last known location: Open the app and start a scan. Garmin watches usually appear with their model name, such as "Forerunner 265" or "fēnix 8".
+2. Select the watch: Pick your Garmin from the list. If you see several devices, the one whose signal changes as you move is the one nearby.
+3. Follow hot–cold: Walk slowly and watch the indicator warm up and the percentage climb as you get closer.
+4. Try Find My Device at close range: Once the signal is strong, try Find My Device in Garmin Connect again: at close range the beep finishes the job.
+
+Q: How do I find my Garmin watch?
+A: Open Garmin Connect, select the watch and tap Find My Device to make it beep and vibrate. If it's out of range, check its last known location in Garmin Connect, go there, and scan with a Bluetooth finder app.
+
+Q: How do I find a Garmin watch without Bluetooth?
+A: A watch that isn't transmitting can't be detected by any app. Use the last known location in Garmin Connect and the time and place of your last activity to narrow down where it is, then search there.
+
+Q: Does Garmin work with Apple Find My?
+A: No. Garmin watches aren't part of Apple's Find My network. Use Garmin Connect's Find My Device and last known location, or follow the watch's Bluetooth signal with a finder app.
+
+Q: Why doesn't Find My Device make my Garmin beep?
+A: The watch has to be within Bluetooth range of the paired phone and have battery. If it's farther away, the phone can't connect. Move closer, using its Bluetooth signal in a finder app as a guide, and try again.
+
+Q: How long will a lost Garmin keep broadcasting?
+A: Until the battery runs out, which for most Garmin watches is days to weeks in smartwatch mode. That gives you plenty of time, but search soon to be safe.
+
 ## How-to guides (Español)
 - [Español guides hub](https://bluetoothfinderapp.com/es/guias/)
-- [Cómo encontrar AirPods perdidos](https://bluetoothfinderapp.com/es/guias/como-encontrar-airpods-perdidos/): ¿Has perdido tus AirPods? Usa Buscar para ver la ubicación en el mapa y sigue su señal Bluetooth en directo para dar con ellos. Guía paso a paso que funciona incluso sin Buscar.
+- [Cómo encontrar tus AirPods perdidos](https://bluetoothfinderapp.com/es/guias/como-encontrar-airpods-perdidos/): ¿Perdiste tus AirPods? Así los encuentras: Buscar te muestra el mapa y una app Bluetooth sigue su señal en directo, incluso sin Buscar.
 - [Cómo encontrar AirPods sin Buscar](https://bluetoothfinderapp.com/es/guias/encontrar-airpods-sin-buscar/): ¿Sin Buscar, sin iCloud o AirPods de segunda mano? Aún puedes encontrarlos: los AirPods emiten Bluetooth mientras están encendidos. Rastrea la señal con tu iPhone. Te explicamos cómo.
 - [Cómo encontrar un AirPod perdido](https://bluetoothfinderapp.com/es/guias/encontrar-un-airpod-perdido/): ¿Te falta un AirPod? Cada auricular emite su propia señal Bluetooth mientras tiene batería. Rastréalo con tu iPhone con la guía de frío y calor. Guía paso a paso.
 - [Cómo encontrar AirPods sin batería](https://bluetoothfinderapp.com/es/guias/encontrar-airpods-sin-bateria/): Los AirPods sin batería no emiten señal. Aprende a saber si están descargados, usa la última ubicación de Buscar y detéctalos en cuanto recuperen carga.
-- [Cómo encontrar auriculares Bluetooth perdidos](https://bluetoothfinderapp.com/es/guias/encontrar-auriculares-bluetooth-perdidos/): ¿Los auriculares JBL, Sony o Bose se pueden rastrear? No salen en Buscar, pero encendidos tu iPhone sigue su señal Bluetooth. ¿Apagados? Mira aquí primero.
+- [Cómo encontrar tus audífonos Bluetooth perdidos](https://bluetoothfinderapp.com/es/guias/encontrar-auriculares-bluetooth-perdidos/): ¿Los auriculares JBL, Sony o Bose se pueden rastrear? No salen en Buscar, pero encendidos tu iPhone sigue su señal Bluetooth. ¿Apagados? Mira aquí primero.
 - [Cómo encontrar auriculares inalámbricos perdidos (cualquier marca)](https://bluetoothfinderapp.com/es/guias/encontrar-auriculares-inalambricos-perdidos/): ¿Perdiste tus auriculares inalámbricos, sean de la marca que sean? Fuera del estuche y encendidos emiten Bluetooth: rastrea su señal con tu iPhone.
 - [Cómo encontrar un reloj inteligente o una pulsera de actividad perdidos](https://bluetoothfinderapp.com/es/guias/encontrar-reloj-inteligente-perdido/): Fitbit, Garmin, Xiaomi Band y la mayoría de pulseras no pueden reproducir un sonido ni mostrar un mapa. Rastrea su señal Bluetooth con tu iPhone. Guía paso a paso.
 - [Cómo encontrar un altavoz Bluetooth perdido](https://bluetoothfinderapp.com/es/guias/encontrar-altavoz-bluetooth-perdido/): Sí: si tu altavoz (bocina o parlante) JBL, Bose o Anker está encendido y a unos 30 m, sigue su señal Bluetooth con tu iPhone. Y qué hacer si está apagado.
@@ -541,4 +702,4 @@ Yes. The scan list shows every powered-on Bluetooth device in range with its sig
 - Privacy: https://bluetoothfinderapp.com/privacy.html
 - Terms: https://bluetoothfinderapp.com/terms.html
 
-Last updated: 2026-12-18
+Last updated: 2026-12-20

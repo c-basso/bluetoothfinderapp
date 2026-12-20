@@ -4,12 +4,12 @@
   "en_slug": "find-lost-bluetooth-headphones",
   "title": "¿Perdiste tus audífonos? Encuentra JBL, Sony o Bose, aun apagados",
   "description": "¿Los auriculares JBL, Sony o Bose se pueden rastrear? No salen en Buscar, pero encendidos tu iPhone sigue su señal Bluetooth. ¿Apagados? Mira aquí primero.",
-  "keywords": "encontrar auriculares bluetooth perdidos, cómo encontrar auriculares bluetooth apagados, encontrar audífonos bluetooth perdidos, app para encontrar audífonos bluetooth, rastrear auriculares bose, auriculares sony perdidos, encontrar auriculares beats",
-  "h1": "Cómo encontrar auriculares Bluetooth perdidos",
+  "keywords": "cómo encontrar mis audífonos, como encontrar mis audífonos, buscar mis audífonos, encontrar mis audífonos, encontrar auriculares bluetooth perdidos, cómo encontrar auriculares bluetooth apagados, encontrar audífonos bluetooth perdidos, app para encontrar audífonos bluetooth, rastrear auriculares bose, auriculares sony perdidos, encontrar auriculares beats",
+  "h1": "Cómo encontrar tus audífonos Bluetooth perdidos",
   "nav_label": "Encontrar auriculares Bluetooth perdidos",
   "card_title": "Encontrar auriculares Bluetooth perdidos",
   "card_summary": "Beats, Sony, Bose o JBL: la mayoría de los auriculares (audífonos) no están en Buscar. Rastréalos por la intensidad de señal.",
-  "quick_answer": "La mayoría de los auriculares (o audífonos) Bluetooth, como Sony, Bose, JBL, Sennheiser y muchos Beats, no están en la red Buscar de Apple, así que no hay mapa que consultar. Pero mientras están encendidos emiten una señal Bluetooth con un alcance de 10–30 metros en interiores. Una app buscadora Bluetooth en tu iPhone rastrea la intensidad de esa señal y te guía hasta los auriculares con indicaciones de frío y calor.",
+  "quick_answer": "La mayoría de los auriculares (o audífonos) Bluetooth, como Sony, Bose, JBL y Sennheiser, no están en la red Buscar de Apple (los Beats son la excepción), así que no hay mapa que consultar. Pero mientras están encendidos emiten una señal Bluetooth con un alcance de 10–30 metros en interiores. Una app buscadora Bluetooth en tu iPhone rastrea la intensidad de esa señal y te guía hasta los auriculares con indicaciones de frío y calor.",
   "sections": [
     {
       "heading": "Por qué la mayoría de los auriculares no tienen «Buscar»",
@@ -62,6 +62,10 @@
     "En una oficina llena de dispositivos Bluetooth, usa el campo del fabricante para descartar monitores, ratones y aparatos de otras personas."
   ],
   "faq": [
+    {
+      "question": "¿Cómo encuentro mis audífonos Bluetooth?",
+      "answer": "Si son Beats, abre Buscar. Si son de otra marca, escanea con una app buscadora Bluetooth mientras estén encendidos: aparecen en la lista y sigues la intensidad de la señal hasta ellos. Si están apagados, empieza por el lugar donde se conectaron por última vez a tu móvil."
+    },
     {
       "question": "¿Se pueden rastrear unos auriculares Bose perdidos?",
       "answer": "En un mapa, no. Los auriculares Bose no forman parte de la red Buscar de Apple y la app de Bose no ofrece localización en directo. Mientras estén encendidos y a unos 10–30 metros, puedes rastrear su señal Bluetooth con una app buscadora y llegar hasta ellos."

@@ -1,0 +1,99 @@
+{
+  "priority": 14,
+  "ct": "g-garmin",
+  "title": "How to Find a Lost Garmin Watch (With or Without Bluetooth)",
+  "description": "Lost your Garmin? Make it beep with Find My Device in Garmin Connect, check its last known location, or follow its Bluetooth signal with your iPhone.",
+  "keywords": "find garmin watch, how to find lost garmin watch, how to find garmin watch without bluetooth, find my garmin, garmin find my device, lost garmin watch, garmin last known location",
+  "h1": "How to Find a Lost Garmin Watch",
+  "nav_label": "Find a Lost Garmin",
+  "card_title": "Find a Lost Garmin Watch",
+  "card_summary": "Find My Device in Garmin Connect, last known location, and signal tracking when the watch won't respond.",
+  "quick_answer": "If the watch is within range of your paired phone, open Garmin Connect, select your watch and tap Find My Device: the watch vibrates and beeps until you press a button. If it's out of range, check its last known location in Garmin Connect, go there, and scan with a Bluetooth finder app, which follows the watch's signal even when it isn't connected to your phone. Garmin batteries last days or weeks, so a lost watch usually keeps broadcasting long enough to be found.",
+  "sections": [
+    {
+      "heading": "Find My Device in Garmin Connect",
+      "paragraphs": [
+        "Open the Garmin Connect app, go to your devices, select the watch and choose Find My Device. Your phone searches for the paired watch, and when it connects the watch vibrates and beeps until you press a button on it.",
+        "This needs the watch to be within Bluetooth range of your phone and to have battery. If nothing happens, walk to other rooms and try again, or check the last known location below."
+      ]
+    },
+    {
+      "heading": "Check the Garmin's Last Known Location",
+      "paragraphs": [
+        "On supported watches, Garmin Connect can show the last known location of your watch: the place where it was last connected to your phone. Select the watch in the app and look for Last Known Location. That's your search area: go there, try Find My Device again, and scan if the watch doesn't respond."
+      ]
+    },
+    {
+      "heading": "How to Find a Garmin Watch Without Bluetooth",
+      "paragraphs": [
+        "If the watch's Bluetooth is off, or it isn't paired with your phone, Find My Device can't reach it, and no app can detect a watch that isn't transmitting. What's left is the last known location in Garmin Connect, the time and place of your last synced activity, and a search of the usual spots.",
+        "In practice, Bluetooth on a Garmin is rarely fully off: the watch advertises its presence even when it isn't connected to your phone. That's why a Bluetooth finder app often finds a watch that Garmin Connect reports as disconnected."
+      ]
+    },
+    {
+      "heading": "Where Lost Garmin Watches Turn Up",
+      "paragraphs": [
+        "Garmins usually go missing after an activity or a charge. Check:"
+      ],
+      "list": [
+        "Next to the charger and on the nightstand",
+        "Gym bag, locker, bike bag and jersey pockets",
+        "The car, especially after a run or ride",
+        "Bathroom and shower, if you take it off to wash",
+        "Along the route of your last activity, if the band broke"
+      ]
+    }
+  ],
+  "steps": {
+    "heading": "Find Your Garmin With Find Bluetooth Device",
+    "items": [
+      {
+        "name": "Scan near the last known location",
+        "text": "Open the app and start a scan. Garmin watches usually appear with their model name, such as \"Forerunner 265\" or \"fēnix 8\"."
+      },
+      {
+        "name": "Select the watch",
+        "text": "Pick your Garmin from the list. If you see several devices, the one whose signal changes as you move is the one nearby."
+      },
+      {
+        "name": "Follow hot–cold",
+        "text": "Walk slowly and watch the indicator warm up and the percentage climb as you get closer."
+      },
+      {
+        "name": "Try Find My Device at close range",
+        "text": "Once the signal is strong, try Find My Device in Garmin Connect again: at close range the beep finishes the job."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "How do I find my Garmin watch?",
+      "answer": "Open Garmin Connect, select the watch and tap Find My Device to make it beep and vibrate. If it's out of range, check its last known location in Garmin Connect, go there, and scan with a Bluetooth finder app."
+    },
+    {
+      "question": "How do I find a Garmin watch without Bluetooth?",
+      "answer": "A watch that isn't transmitting can't be detected by any app. Use the last known location in Garmin Connect and the time and place of your last activity to narrow down where it is, then search there."
+    },
+    {
+      "question": "Does Garmin work with Apple Find My?",
+      "answer": "No. Garmin watches aren't part of Apple's Find My network. Use Garmin Connect's Find My Device and last known location, or follow the watch's Bluetooth signal with a finder app."
+    },
+    {
+      "question": "Why doesn't Find My Device make my Garmin beep?",
+      "answer": "The watch has to be within Bluetooth range of the paired phone and have battery. If it's farther away, the phone can't connect. Move closer, using its Bluetooth signal in a finder app as a guide, and try again."
+    },
+    {
+      "question": "How long will a lost Garmin keep broadcasting?",
+      "answer": "Until the battery runs out, which for most Garmin watches is days to weeks in smartwatch mode. That gives you plenty of time, but search soon to be safe."
+    }
+  ],
+  "cta": {
+    "title": "Weeks of battery, weeks of signal",
+    "text": "A lost Garmin keeps broadcasting long after it stops syncing. Find Bluetooth Device follows the signal to it."
+  },
+  "related": [
+    "find-lost-fitbit",
+    "find-lost-smartwatch",
+    "bluetooth-scanner-iphone"
+  ]
+}

@@ -64,6 +64,10 @@
   ],
   "faq": [
     {
+      "question": "How do I find my lost AirPods without Find My?",
+      "answer": "Scan with a Bluetooth finder app on any iPhone. AirPods that are out of the case and charged broadcast a Bluetooth signal whether or not Find My is set up, so you can follow the signal strength until they're within arm's reach. It also works for AirPods linked to another Apple Account."
+    },
+    {
       "question": "Can I find AirPods that are linked to someone else's Apple Account?",
       "answer": "Yes. Bluetooth signal tracking doesn't touch the Apple Account at all — it reads the public Bluetooth advertisements the AirPods broadcast while powered on. This is the standard way to physically locate secondhand AirPods."
     },

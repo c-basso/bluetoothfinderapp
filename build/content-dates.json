@@ -50,59 +50,79 @@
       "date": "2026-12-18",
       "published": "2026-12-18"
     },
+    "guide:en:airpods-case-tracker": {
+      "hash": "707b3d5b2f715987d95889eb30cc433de4f2957d",
+      "date": "2026-12-20",
+      "published": "2026-12-20"
+    },
     "guide:en:bluetooth-scanner-iphone": {
-      "hash": "3ff4a25aecdb5ed15efcc18c5397ed5d585d254b",
-      "date": "2026-12-18",
+      "hash": "5096bd006140a734871899df1b7a476d96773108",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:find-airpods-without-find-my": {
-      "hash": "f6320dc112f2db360adaf97dc9ea883496cc5bb3",
-      "date": "2026-12-18",
+      "hash": "88cb96fb02ec2d303874743f8bb236c3fc794701",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:find-dead-airpods": {
-      "hash": "5b0190d2a9a4148cbb9a20dd41f40dc54926ef63",
-      "date": "2026-12-18",
+      "hash": "b41a2a4e0ea54bac2f112062985b099d6863362f",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
+    "guide:en:find-jbl-earbuds-headphones": {
+      "hash": "1b7ebd1734233c75ff5a151812d3c698e174e1dc",
+      "date": "2026-12-20",
+      "published": "2026-12-20"
+    },
     "guide:en:find-lost-airpods-case": {
-      "hash": "f3776fb91dc286a983331319b460a843d8c8422d",
-      "date": "2026-12-18",
+      "hash": "4600253ff39f40d4ceb62a84e10ca97d98a959cb",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:find-lost-bluetooth-headphones": {
-      "hash": "5ee9843d387e47b2c562b5292a237886b48b6310",
-      "date": "2026-12-18",
+      "hash": "d3d1ab4e4c8f08d93834fec42b8095a9cccfdba7",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:find-lost-bluetooth-speaker": {
-      "hash": "fa9d214622bdcf37bae3babb046fa18fc3cd1aeb",
-      "date": "2026-12-18",
+      "hash": "fb84e3ebe7fff08c0da746c21e19f205ab1318e3",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:find-lost-earbuds": {
-      "hash": "3a91d0b0481167478dfc4605264858b0635fb72b",
-      "date": "2026-12-18",
+      "hash": "d9c76a0d8948dcf8e22d18f279da4bc5fddfd76e",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
+    "guide:en:find-lost-fitbit": {
+      "hash": "f9ce0c9b944ea6219e6885545c7b87f270566398",
+      "date": "2026-12-20",
+      "published": "2026-12-20"
+    },
+    "guide:en:find-lost-garmin-watch": {
+      "hash": "4c31f30eeed9ee12421646d507344c098962d979",
+      "date": "2026-12-20",
+      "published": "2026-12-20"
+    },
     "guide:en:find-lost-smartwatch": {
-      "hash": "9c07e571e737c1e1ebbeb6adba0fc333e61df948",
-      "date": "2026-12-18",
+      "hash": "cd8ab51a43ca1e7133c0aad9386f648a1aa7de3c",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:find-one-lost-airpod": {
-      "hash": "62122eb14bd7c5a2db4f2a601cf622ad4a7f5f02",
-      "date": "2026-12-18",
+      "hash": "c151006a4bd4a0ffad46a4752abab95662a43b03",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:en:how-to-find-lost-airpods": {
-      "hash": "b96b0090b1dfca40b031be1d19008b0d2a9f20c8",
-      "date": "2026-12-18",
+      "hash": "b255250fa7c3192f806a7e3bfeb806afe0e530ed",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:es:como-encontrar-airpods-perdidos": {
-      "hash": "68f28da16148cec2224822c2641be9ee034351d7",
-      "date": "2026-12-18",
+      "hash": "94b627d660fff67dbfa8376b3caa913f8f17b534",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:es:encontrar-airpods-sin-bateria": {
@@ -121,8 +141,8 @@
       "published": "2026-12-18"
     },
     "guide:es:encontrar-auriculares-bluetooth-perdidos": {
-      "hash": "08a9874cc66104d71de454674adb631974dfa3d2",
-      "date": "2026-12-18",
+      "hash": "6979608ca422527ea3cf62dec48cb059fe05bd1d",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "guide:es:encontrar-auriculares-inalambricos-perdidos": {
@@ -806,8 +826,8 @@
       "published": "2026-12-18"
     },
     "home:en": {
-      "hash": "1a46b3c7c9e34addfe82c29f138576d1f3d5550e",
-      "date": "2026-12-18",
+      "hash": "6e7e7d6b7f58b0651a2510b70d16922b8e78520b",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "home:es": {
@@ -886,8 +906,8 @@
       "published": "2026-12-18"
     },
     "hub:en": {
-      "hash": "8b6fd639e00aebde9a8b766671cd893c6f16aebb",
-      "date": "2026-12-18",
+      "hash": "124ba42e37aa00b10b731a21389d3eba8f07e5b2",
+      "date": "2026-12-20",
       "published": "2026-12-18"
     },
     "hub:es": {

@@ -21,7 +21,7 @@
 - Price: 0 USD
 - Website languages: 16
 - Public website: https://bluetoothfinderapp.com/
-- Last website build date: 2026-12-18
+- Last website build date: 2026-12-20
 
 ## Main sections
 - [Home](https://bluetoothfinderapp.com/): Product overview, how it works, FAQ, and App Store link
@@ -37,11 +37,15 @@
 - [How to Find One Lost AirPod](https://bluetoothfinderapp.com/guides/find-one-lost-airpod/): Lost one AirPod? Put the other in its case, play a sound on just the missing one in Find My, then follow its Bluetooth signal when the chirp is muffled.
 - [How to Find a Dead AirPod](https://bluetoothfinderapp.com/guides/find-dead-airpods/): Dead AirPods can't ring, but you can still find them: use Find My's last location, get notified when they reconnect, and search the spots they usually end up.
 - [How to Find Lost Bluetooth Headphones](https://bluetoothfinderapp.com/guides/find-lost-bluetooth-headphones/): No Find My for Bose, Sony or JBL? If they're on, your iPhone follows their Bluetooth signal. If they're turned off, here's where to look first.
-- [How to Find Lost Earbuds (Any Brand)](https://bluetoothfinderapp.com/guides/find-lost-earbuds/): Lost wireless earbuds of any brand? While they're out of the case and powered on, they broadcast Bluetooth. Track the signal with your iPhone — here's the full method.
+- [How to Find Lost Earbuds (Any Brand)](https://bluetoothfinderapp.com/guides/find-lost-earbuds/): Lost your earbuds? See which brands have their own Find My, where earbuds usually hide, and how to track any earbud's Bluetooth signal with your iPhone.
 - [How to Find a Lost Smartwatch or Fitness Tracker](https://bluetoothfinderapp.com/guides/find-lost-smartwatch/): Fitbit, Garmin, Amazfit and most fitness trackers can't play a sound or show a map. Track their Bluetooth signal with your iPhone instead — a step-by-step guide.
 - [How to Find a Lost Bluetooth Speaker](https://bluetoothfinderapp.com/guides/find-lost-bluetooth-speaker/): Yes — if your JBL, Bose or Anker speaker is powered on and within ~30 m, you can track its Bluetooth signal with your iPhone and walk straight to it. Here's how, plus what to do if it's off.
 - [Bluetooth Scanner for iPhone: See Every Device Around You](https://bluetoothfinderapp.com/guides/bluetooth-scanner-iphone/): iPhone Settings only shows paired devices. A Bluetooth scanner app reveals every device around you with signal strength, manufacturer and model — here's how to use one.
 - [How to Find a Lost AirPods Case](https://bluetoothfinderapp.com/guides/find-lost-airpods-case/): Lost your AirPods case? AirPods Pro 2, Pro 3 and AirPods 4 (ANC) cases ring and show on the Find My map. Older cases don't — here's how to find them anyway.
+- [Can You Track an AirPods Case?](https://bluetoothfinderapp.com/guides/airpods-case-tracker/): Some AirPods cases have their own tracking in Find My, most don't. See which cases you can track, how to do it, and what works for the rest.
+- [How to Find Lost JBL Earbuds and Headphones](https://bluetoothfinderapp.com/guides/find-jbl-earbuds-headphones/): Lost JBL earbuds or headphones? Ring them in the JBL app, check Google Find Hub, or follow their Bluetooth signal with an iPhone, even when not connected.
+- [How to Find a Lost Fitbit](https://bluetoothfinderapp.com/guides/find-lost-fitbit/): Fitbit has no Find My, no map and no ring. Check the last sync, try syncing in the area, then follow its Bluetooth signal with your iPhone. Step by step.
+- [How to Find a Lost Garmin Watch](https://bluetoothfinderapp.com/guides/find-lost-garmin-watch/): Lost your Garmin? Make it beep with Find My Device in Garmin Connect, check its last known location, or follow its Bluetooth signal with your iPhone.
 
 ## Other languages
 - Español: [home page](https://bluetoothfinderapp.com/es/), [guides](https://bluetoothfinderapp.com/es/guias/)
@@ -68,4 +72,4 @@
 - Privacy: https://bluetoothfinderapp.com/privacy.html
 - Terms: https://bluetoothfinderapp.com/terms.html
 
-Last updated: 2026-12-18
+Last updated: 2026-12-20
