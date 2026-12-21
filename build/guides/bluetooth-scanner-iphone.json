@@ -24,7 +24,7 @@
         "The scan list turns out to be useful in a lot of everyday situations:"
       ],
       "list": [
-        "Find lost gear — spot your earbuds or watch in the list, then track them by signal strength",
+        "Find lost gear — spot your <a href=\"/guides/find-lost-earbuds/\">lost earbuds</a> or watch in the list, then track them by signal strength",
         "Identify mystery devices — the manufacturer and model fields tell you what that unnamed signal actually is",
         "Check a space — see what's transmitting in a rental, hotel room or meeting room",
         "Confirm a device is alive — if it broadcasts, it's powered on and in range, which instantly narrows any search",

@@ -29,7 +29,7 @@ module.exports = {
                 '.hero', '.hero-content', '.logo-wrapper', '.logo', '.subtitle', '.hero-meta', '.cta-button',
                 '.qr-card', '.android-note', '.sticky-cta',
                 '.guide-nav', '.guide-nav-brand', '.guide-nav-cta', '.guide-article', '.guide-breadcrumbs', '.guide-header',
-                '.guide-updated', '.guide-answer', '.tldr-box', '.tldr-label', '.tldr-text', '.guide-inline-cta', '.guide-section',
+                '.guide-updated', '.guide-answer', '.tldr-box', '.tldr-label', '.tldr-text', '.guide-inline-cta', '.guide-section', '.guide-section a',
                 '.guide-hub', '.guide-hub-grid', '.guides-grid', '.guide-card', '.guide-card-link'
             ]
         },

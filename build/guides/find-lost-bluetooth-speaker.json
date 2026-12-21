@@ -14,7 +14,7 @@
     {
       "heading": "Can You Track a JBL Speaker?",
       "paragraphs": [
-        "Yes, with one condition: it has to be powered on. Most JBL speakers — Flip, Charge, Clip, Go, Xtreme — have no GPS, and most aren't part of Apple Find My or Google's Find Hub, so there's no map showing where they are. The JBL app controls sound and settings; it isn't a tracker.",
+        "Yes, with one condition: it has to be powered on. Most JBL speakers — Flip, Charge, Clip, Go, Xtreme — have no GPS, and most aren't part of Apple Find My or Google's Find Hub, so there's no map showing where they are. The JBL app controls sound and settings; it isn't a tracker. JBL earbuds and headphones are different: some models can be rung or shown on a map, as explained in <a href=\"/guides/find-jbl-earbuds-headphones/\">how to find JBL earbuds and headphones</a>.",
         "What every JBL speaker does have is a Bluetooth radio that keeps advertising while it's on. A Bluetooth finder app reads that signal's strength and tells you whether you're getting warmer or colder, so you can walk to the speaker even though no app can pin it on a map. The same works for Bose SoundLink, Anker Soundcore, Sony, UE and Marshall speakers."
       ]
     },

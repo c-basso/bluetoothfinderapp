@@ -27,14 +27,14 @@
       "heading": "Dead or Just Out of Range?",
       "paragraphs": [
         "If Find My shows a live location or a recent time like \"Now\" or \"2 minutes ago\", they aren't dead — use Play Sound and a Bluetooth scan right away. If the last time is hours old, assume the battery ran out around then, and treat that place and time as your search zone.",
-        "A single earbud dies faster than one sitting in its case, so it's common for one AirPod to be dead while the other still shows up. If that's your situation, the one-lost-AirPod guide below walks through finding the missing side."
+        "A single earbud dies faster than one sitting in its case, so it's common for one AirPod to be dead while the other still shows up. If that's your situation, the <a href=\"/guides/find-one-lost-airpod/\">guide to finding one lost AirPod</a> walks through finding the missing side."
       ]
     },
     {
       "heading": "Dead AirPod Out of the Case, or Inside a Dead Case?",
       "paragraphs": [
         "A loose earbud that died out of its case is the common case. It can't play a sound, so work from Find My's last location and the time it went offline, then search the places listed below. Earbuds are small and usually end up within a few meters of where you last wore them.",
-        "AirPods sitting inside a closed case usually don't show up in a Bluetooth scan, even when charged. On AirPods Pro 2 and later and AirPods 4 with Active Noise Cancellation, the case appears in Find My on its own and has a speaker you can ring, but only while the case has charge. If the case is dead too, nothing transmits: use the last location from Find My and search by hand."
+        "AirPods sitting inside a closed case usually don't show up in a Bluetooth scan, even when charged. On AirPods Pro 2 and later and AirPods 4 with Active Noise Cancellation, the case appears in Find My on its own and has a speaker you can ring, but only while the case has charge. If the case is dead too, nothing transmits: use the last location from Find My and search by hand. Which cases can be tracked on their own, and how, is covered in <a href=\"/guides/find-lost-airpods-case/\">how to find a lost AirPods case</a>."
       ]
     },
     {
@@ -62,7 +62,7 @@
     {
       "heading": "Dead Earbuds That Aren't AirPods",
       "paragraphs": [
-        "The same physics applies to Galaxy Buds, Sony, Jabra, Beats and every other wireless earbud: once the battery is empty, nothing transmits. Most non-Apple earbuds have no last-location feature at all, so the last place you used them and a periodic Bluetooth scan are your only leads — the lost-earbuds guide covers brand-specific apps that may help."
+        "The same physics applies to Galaxy Buds, Sony, Jabra, Beats and every other wireless earbud: once the battery is empty, nothing transmits. Most non-Apple earbuds have no last-location feature at all, so the last place you used them and a periodic Bluetooth scan are your only leads — the guide to <a href=\"/guides/find-lost-earbuds/\">finding lost earbuds of any brand</a> covers brand-specific apps that may help."
       ]
     }
   ],

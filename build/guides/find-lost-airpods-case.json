@@ -19,7 +19,7 @@
       "list": [
         "AirPods Pro 2 and AirPods Pro 3: the case shows on the Find My map, plays a sound, can be marked as lost on its own, and Find My can show an arrow and the distance to it.",
         "AirPods 4 with Active Noise Cancellation and AirPods 5 with the Wireless Charging Case: the case shows on the map, plays a sound and can be marked as lost on its own.",
-        "AirPods (1st, 2nd and 3rd generation), AirPods Pro (1st generation) and AirPods 4 without ANC: the case has no tracking of its own. Find My only knows where the earbuds were last connected."
+        "AirPods (1st, 2nd and 3rd generation), AirPods Pro (1st generation) and AirPods 4 without ANC: the case has no tracking of its own. Find My only knows where the earbuds were last connected. If you keep losing an older case, there are <a href=\"/guides/airpods-case-tracker/\">ways to add tracking to an AirPods case</a>."
       ]
     },
     {
@@ -67,7 +67,7 @@
     {
       "heading": "Can't Find It? You Can Replace Just the Case",
       "paragraphs": [
-        "If the case is gone for good, you don't need new AirPods: Apple sells a replacement charging case for your model through Apple Support and Apple Stores, and your existing earbuds pair with it. If you lose only an earbud, the one-lost-AirPod guide below shows how to find it by its own signal."
+        "If the case is gone for good, you don't need new AirPods: Apple sells a replacement charging case for your model through Apple Support and Apple Stores, and your existing earbuds pair with it. If you lose only an earbud, you can <a href=\"/guides/find-one-lost-airpod/\">find one lost AirPod by its own signal</a>."
       ]
     }
   ],

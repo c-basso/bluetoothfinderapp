@@ -20,7 +20,7 @@
         "Find My was never enabled, or the AirPods were reset",
         "The AirPods are secondhand and still tied to the previous owner's Apple Account",
         "You're signed out of iCloud or can't access the account",
-        "The AirPods show \"Offline\" or \"No location found\" in Find My",
+        "The AirPods show \"Offline\" or \"No location found\" in Find My (if the battery may have run out, see <a href=\"/guides/find-dead-airpods/\">how to find dead AirPods</a>)",
         "You're trying to find AirPods that were paired to an Android phone or a computer"
       ]
     },

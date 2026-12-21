@@ -21,8 +21,9 @@
         "Samsung Galaxy Buds: Samsung Find and SmartThings Find show the buds on a map and make them beep. Both are built around Galaxy and Android phones, so from an iPhone you usually can't use them.",
         "Google Pixel Buds Pro 2 and 2a: the Find Hub app (formerly Find My Device) shows the earbuds and the charging case on a map and plays a chime. Android only.",
         "Sony: Apple's Find My doesn't support Sony headphones. Recent models work with Google's Find Hub on Android, mainly to show the last known location.",
-        "JBL: the JBL Headphones app's Find My Buds shows where and when you last used the buds and can ring them when they're in range, on supported models.",
+        "JBL: the JBL Headphones app's Find My Buds shows where and when you last used the buds and can ring them when they're in range, on supported models. More in <a href=\"/guides/find-jbl-earbuds-headphones/\">how to track JBL earbuds</a>.",
         "Soundcore and most budget brands: at best a Find Device button that beeps the buds while they're still connected. No map, no last location.",
+        "Jaybird: Find My Buds in the Jaybird app shows the last place the buds were connected, if it was turned on before the loss (<a href=\"/guides/find-lost-jaybird-earbuds/\">how to find lost Jaybird earbuds</a>).",
         "Everything else: nothing. No app, no sound, no map."
       ]
     },
@@ -30,7 +31,7 @@
       "heading": "Why a Signal Scan Works for Every Brand",
       "paragraphs": [
         "Brand finders fail in the most common situation: the buds have disconnected from your phone, or you use an iPhone with non-Apple earbuds. Then there's nothing to ring and no map to open.",
-        "Bluetooth is the common denominator. Every wireless earbud speaks it, and every powered-on earbud that isn't connected to a phone advertises its presence several times a second. A Bluetooth finder app reads those signals directly, so one method covers Galaxy Buds, JBL, JLab, Sony, Soundcore, Nothing, Jabra and every other brand, without the brand's app or account.",
+        "Bluetooth is the common denominator. Every wireless earbud speaks it, and every powered-on earbud that isn't connected to a phone advertises its presence several times a second. A Bluetooth finder app reads those signals directly, so one method covers Galaxy Buds, JBL, <a href=\"/guides/find-lost-jlab-earbuds/\">JLab earbuds</a>, Sony, Soundcore, Nothing, Jabra and every other brand, without the brand's app or account.",
         "Indoors the signal reaches about 10–30 meters. That's small enough that you search room by room, and large enough that one scan usually covers a whole apartment."
       ]
     },
@@ -51,14 +52,14 @@
       "heading": "Lost One Earbud? Find the Missing Bud",
       "paragraphs": [
         "Losing a single earbud is the most common case, and the hardest to solve by ear: a lone bud is tiny and usually lands somewhere soft that muffles any sound it plays.",
-        "Put the earbud you still have back in its case and close the lid. It stops broadcasting, so the only signal from your pair is the missing bud. Then scan: each earbud advertises on its own, so the lost one shows up as a separate device you can follow. If you lost one AirPod, see the dedicated guide for the Find My steps."
+        "Put the earbud you still have back in its case and close the lid. It stops broadcasting, so the only signal from your pair is the missing bud. Then scan: each earbud advertises on its own, so the lost one shows up as a separate device you can follow. If you lost one AirPod, see <a href=\"/guides/find-one-lost-airpod/\">how to find one lost AirPod</a> for the Find My steps."
       ]
     },
     {
       "heading": "Earbuds Not Connected or Turned Off",
       "paragraphs": [
         "Not connected is good news. Earbuds that are out of the case and charged but no longer connected to your phone are exactly the ones that keep broadcasting, so a scan finds them even though your phone's Bluetooth settings show them as disconnected.",
-        "Turned off, dead or inside a closed case is the hard case: the buds send nothing, so neither a scan nor the brand's app can locate them right now. Check the last known location in the brand's app if it has one, search the spots above, and scan again later in case the case was opened or a bud fell out."
+        "Turned off, dead or inside a closed case is the hard case: the buds send nothing, so neither a scan nor the brand's app can locate them right now. Check the last known location in the brand's app if it has one, search the spots above, and scan again later in case the case was opened or a bud fell out. Over-ear models behave the same way: see <a href=\"/guides/find-lost-bluetooth-headphones/\">how to find headphones that are turned off</a>."
       ]
     },
     {

@@ -21,7 +21,7 @@
 - Price: 0 USD
 - Website languages: 16
 - Public website: https://bluetoothfinderapp.com/
-- Last website build date: 2026-12-20
+- Last website build date: 2026-12-21
 
 ## Main sections
 - [Home](https://bluetoothfinderapp.com/): Product overview, how it works, FAQ, and App Store link
@@ -74,4 +74,4 @@
 - Privacy: https://bluetoothfinderapp.com/privacy.html
 - Terms: https://bluetoothfinderapp.com/terms.html
 
-Last updated: 2026-12-20
+Last updated: 2026-12-21

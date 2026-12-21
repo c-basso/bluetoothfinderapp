@@ -32,8 +32,8 @@
       ],
       "list": [
         "Beats: Find My on an iPhone can play a sound on supported Beats headphones and earbuds.",
-        "JBL: the JBL Headphones app's Find My Buds can ring supported earbuds while they're in range.",
-        "Galaxy Buds and Pixel Buds: the Samsung and Google finder apps can make them beep, on Android.",
+        "JBL: the JBL Headphones app's Find My Buds can ring supported earbuds while they're in range. See <a href=\"/guides/find-jbl-earbuds-headphones/\">how to track JBL headphones and earbuds</a>.",
+        "Galaxy Buds and Pixel Buds: the Samsung and Google finder apps can make them beep, on Android. Other brands are covered in <a href=\"/guides/find-lost-earbuds/\">finding lost earbuds by brand</a>.",
         "Sony, Bose and most over-ear headphones: no find-by-sound. Follow the Bluetooth signal instead."
       ]
     },
